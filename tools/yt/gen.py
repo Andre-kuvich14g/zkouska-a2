@@ -30,6 +30,8 @@ def fr(x): return round(x * FPS) / FPS
 
 
 FIX = {  # ручні правки тексту для чоловічого голосу / без справжніх імен родини
+    'm22': [('od manžela', 'od manželky')],
+    'm16': [('černé šaty a nové boty', 'černý oblek a nové boty')],
     'p15': [('jsem byla', 'jsem byl'), ('Chtěla bych', 'Chtěl bych'), ('Marija Koval', 'Andrij Koval')],
     'p20': [('jsem udělala', 'jsem udělal'), ('Chtěla bych', 'Chtěl bych'), ('Julija', 'Andrij')],
 }
@@ -147,6 +149,7 @@ def m_lesson(D, n):
           f'Mluvení, úloha jedna. Téma {n}: {cz}. Deset otázek. Poslouchejte otázku a odpovězte nahlas.', pad=0.7)
     for k, (q, a) in enumerate(qa, 1):
         q, a = masc(q), masc(a); sd = scene(f'{P.id}_q{k}') or P.side
+        for x, y in FIX.get(P.id, []): a = a.replace(x, y)
         base = dict(kind='m-q', k=k, q=q, cz=cz)
         P.add(base, q, pad=0.5, side=sd)
         P.wait(dict(base, kind='m'), 5, 'Teď vy! Odpovězte nahlas.', side=sd)
