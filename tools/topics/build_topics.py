@@ -135,6 +135,10 @@ def build():
                     ld.append({'@context': 'https://schema.org', '@type': 'VideoObject', 'name': vm['title'][:100], 'description': desc[:300],
                                'thumbnailUrl': f'{BASE}learn/yt/{vid}.jpg', 'uploadDate': vm['date'] + 'T' + vm.get('time', '12:00') + ':00+01:00',
                                'embedUrl': f'https://www.youtube.com/embed/{vid}', 'url': f'https://www.youtube.com/watch?v={vid}', 'inLanguage': 'cs'})
+            # 29.11 (+1 % сайт): посилання на збірку «Velké opakování», де є ця тема
+            C = (n - 1) // 5 + 1; ck = {'m': 'om1_', 'd': 'om2_', 'v': 'om3_', 'r': 'om4_', 'f': 'sb_p', 'p': 'sb_p'}.get(vl, '?') + str(C); cid = IDS.get(ck)
+            if isinstance(cid, str):
+                inner += f'<p class="lead"><a href="https://www.youtube.com/watch?v={cid}" rel="noopener">📚 Velké opakování – témata {5 * C - 4}–{5 * C} v jednom videu</a> · усі 5 тем блоку в одному відео</p>'
             inner += body(key, it) + cta(lh, n)
             prev = links[n - 2] if n > 1 else None; nxt = links[n] if n < len(links) else None
             inner += '<div class="nav">' + (f'<a href="../{prev[2]}/">← {prev[0]}. {E(prev[1]["cz"])}</a>' if prev else '<span></span>') + (f'<a href="../{nxt[2]}/">{nxt[0]}. {E(nxt[1]["cz"])} →</a>' if nxt else '') + '</div>'
