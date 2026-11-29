@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:11,430
+Viết, bài một. Mẫu đơn số 22. Bạn muốn đăng ký với nha sĩ mới. Hãy điền bảng hỏi. Trả lời bằng câu hoàn chỉnh, ít nhất mười từ.
+
+2
+00:00:12,267 --> 00:00:14,171
+Tại sao bạn tìm nha sĩ mới?
+
+3
+00:00:24,833 --> 00:00:29,742
+Tôi tìm nha sĩ mới vì tôi đã chuyển nhà và nha sĩ cũ ở xa.
+
+4
+00:00:30,800 --> 00:00:32,757
+Bạn có vấn đề gì về răng không?
+
+5
+00:00:43,400 --> 00:00:47,159
+Hiện tôi bị đau một cái răng hàm dưới bên trái, nhất là khi uống nước lạnh.
+
+6
+00:00:48,200 --> 00:00:50,340
+Khi nào bạn có thể đến khám lần đầu?
+
+7
+00:01:01,000 --> 00:01:04,890
+Tôi có thể đến khám lần đầu vào sáng thứ Ba hoặc thứ Năm trước giờ làm.
+
+8
+00:01:05,933 --> 00:01:14,473
+Hãy điền mẫu đơn 22 trên trang Zkouška A2 nanečisto. Đường link ở phần mô tả video. Và hãy đăng ký kênh — mỗi ngày đều có video mới.

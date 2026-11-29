@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,994
+Mluvení, úloha dvě. Karta číslo 22. Voláte do pizzerie. Chcete objednat jídlo domů. Položte čtyři otázky.
+
+2
+00:00:10,833 --> 00:00:14,488
+Voláte do pizzerie. Chcete objednat jídlo domů.
+
+3
+00:00:15,333 --> 00:00:16,898
+Pizzerie Napoli, dobrý den.
+
+4
+00:00:22,533 --> 00:00:24,569
+Dobrý den, vozíte jídlo domů?
+
+5
+00:00:25,133 --> 00:00:26,881
+Ano, vozíme po celém městě.
+
+6
+00:00:32,533 --> 00:00:34,255
+Kolik stojí velká pizza?
+
+7
+00:00:34,800 --> 00:00:37,253
+Velká pizza stojí 220 Kč.
+
+8
+00:00:42,900 --> 00:00:44,334
+Kdy ji přivezete?
+
+9
+00:00:44,900 --> 00:00:47,484
+Pizzu přivezeme asi za 40 minut.
+
+10
+00:00:53,133 --> 00:00:55,090
+Můžu platit kartou u řidiče?
+
+11
+00:00:55,633 --> 00:00:58,008
+Ano, řidič má platební terminál.
+
+12
+00:00:58,667 --> 00:01:01,773
+Děkuju za informace. Na shledanou.
+
+13
+00:01:02,433 --> 00:01:03,737
+Dobrou chuť.
+
+14
+00:01:04,400 --> 00:01:14,194
+Procvičte si kartu 22 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.

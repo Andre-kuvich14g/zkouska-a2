@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:11,430
+Writing, task one. Form number 22. You want to register with a new dentist. Fill in the questionnaire. Answer in a full sentence, at least ten words.
+
+2
+00:00:12,267 --> 00:00:14,171
+Why are you looking for a new dentist?
+
+3
+00:00:24,833 --> 00:00:29,742
+I'm looking for a new dentist because I moved and my old dentist is far away.
+
+4
+00:00:30,800 --> 00:00:32,757
+Do you have any problems with your teeth?
+
+5
+00:00:43,400 --> 00:00:47,159
+Right now one tooth on the lower left hurts, especially when I drink cold water.
+
+6
+00:00:48,200 --> 00:00:50,340
+When can you come for the first check-up?
+
+7
+00:01:01,000 --> 00:01:04,890
+I can come for the first check-up on Tuesday or Thursday morning before work.
+
+8
+00:01:05,933 --> 00:01:14,473
+Fill in form 22 on the Zkouška A2 nanečisto website. The link is in the video description. And subscribe to the channel — there's a new video every day.

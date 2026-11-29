@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,994
+Nói, bài hai. Thẻ số 22. Bạn gọi điện đến tiệm pizza. Bạn muốn đặt đồ ăn về nhà. Hãy đặt bốn câu hỏi.
+
+2
+00:00:10,833 --> 00:00:14,488
+Bạn gọi điện đến tiệm pizza. Bạn muốn đặt đồ ăn về nhà.
+
+3
+00:00:15,333 --> 00:00:16,898
+Tiệm pizza Napoli xin chào.
+
+4
+00:00:22,533 --> 00:00:24,569
+Xin chào, các bạn có giao đồ ăn tận nhà không?
+
+5
+00:00:25,133 --> 00:00:26,881
+Có, chúng tôi giao khắp thành phố.
+
+6
+00:00:32,533 --> 00:00:34,255
+Pizza cỡ lớn giá bao nhiêu?
+
+7
+00:00:34,800 --> 00:00:37,253
+Pizza cỡ lớn giá 220 korun.
+
+8
+00:00:42,900 --> 00:00:44,334
+Khi nào các bạn giao tới?
+
+9
+00:00:44,900 --> 00:00:47,484
+Chúng tôi sẽ giao pizza trong khoảng 40 phút.
+
+10
+00:00:53,133 --> 00:00:55,090
+Tôi có thể trả bằng thẻ cho tài xế không?
+
+11
+00:00:55,633 --> 00:00:58,008
+Có, tài xế có máy quẹt thẻ.
+
+12
+00:00:58,667 --> 00:01:01,773
+Cảm ơn thông tin. Tạm biệt.
+
+13
+00:01:02,433 --> 00:01:03,737
+Chúc ngon miệng.
+
+14
+00:01:04,400 --> 00:01:14,194
+Hãy luyện thẻ 22 trên trang Zkouška A2 nanečisto. Đường link ở phần mô tả video. Và hãy đăng ký kênh — mỗi ngày đều có video mới.

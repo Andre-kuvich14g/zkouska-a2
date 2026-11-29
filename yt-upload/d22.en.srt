@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,994
+Speaking, task two. Card number 22. You are calling a pizzeria. You want to order food to your home. Ask four questions.
+
+2
+00:00:10,833 --> 00:00:14,488
+You are calling a pizzeria. You want to order food to your home.
+
+3
+00:00:15,333 --> 00:00:16,898
+Pizzeria Napoli, hello.
+
+4
+00:00:22,533 --> 00:00:24,569
+Hello, do you deliver food?
+
+5
+00:00:25,133 --> 00:00:26,881
+Yes, we deliver all over town.
+
+6
+00:00:32,533 --> 00:00:34,255
+How much is a large pizza?
+
+7
+00:00:34,800 --> 00:00:37,253
+A large pizza costs 220 crowns.
+
+8
+00:00:42,900 --> 00:00:44,334
+When will you bring it?
+
+9
+00:00:44,900 --> 00:00:47,484
+We'll bring the pizza in about 40 minutes.
+
+10
+00:00:53,133 --> 00:00:55,090
+Can I pay the driver by card?
+
+11
+00:00:55,633 --> 00:00:58,008
+Yes, the driver has a card terminal.
+
+12
+00:00:58,667 --> 00:01:01,773
+Thank you for the information. Goodbye.
+
+13
+00:01:02,433 --> 00:01:03,737
+Enjoy your meal.
+
+14
+00:01:04,400 --> 00:01:14,194
+Practise card 22 on the Zkouška A2 nanečisto website. The link is in the video description. And subscribe to the channel — there's a new video every day.

@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:11,430
+Psaní, úloha jedna. Formulář číslo 22. Chcete se registrovat u nového zubaře. Vyplňte dotazník. Odpovězte celou větou, minimálně deset slov.
+
+2
+00:00:12,267 --> 00:00:14,171
+Proč hledáte nového zubaře?
+
+3
+00:00:24,833 --> 00:00:29,742
+Hledám nového zubaře, protože jsem se přestěhoval a starý zubař je daleko.
+
+4
+00:00:30,800 --> 00:00:32,757
+Máte nějaké problémy se zuby?
+
+5
+00:00:43,400 --> 00:00:47,159
+Teď mě bolí jeden zub vlevo dole, hlavně když piju studenou vodu.
+
+6
+00:00:48,200 --> 00:00:50,340
+Kdy můžete přijít na první prohlídku?
+
+7
+00:01:01,000 --> 00:01:04,890
+Na první prohlídku můžu přijít v úterý nebo ve čtvrtek ráno před prací.
+
+8
+00:01:05,933 --> 00:01:14,473
+Vyplňte formulář 22 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.
