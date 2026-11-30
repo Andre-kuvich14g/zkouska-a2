@@ -32,6 +32,7 @@ def fr(x): return round(x * FPS) / FPS
 FIX = {  # ручні правки тексту для чоловічого голосу / без справжніх імен родини
     'm22': [('od manžela', 'od manželky')],
     'm16': [('černé šaty a nové boty', 'černý oblek a nové boty')],
+    'p23': [('Bydlím v Kralupech, Lobečská 12', 'Bydlím v Mělníku, Nádražní 12')],
     'p15': [('jsem byla', 'jsem byl'), ('Chtěla bych', 'Chtěl bych'), ('Marija Koval', 'Andrij Koval')],
     'p20': [('jsem udělala', 'jsem udělal'), ('Chtěla bych', 'Chtěl bych'), ('Julija', 'Andrij')],
 }
