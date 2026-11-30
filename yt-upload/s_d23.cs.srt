@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,941
+Mluvení, úloha dvě. Karta číslo 23. Jste v lékárně. Potřebujete lék na kašel. Položte čtyři otázky.
+
+2
+00:00:10,800 --> 00:00:14,220
+Jste v lékárně. Potřebujete lék na kašel.
+
+3
+00:00:15,067 --> 00:00:17,651
+Dobrý den. Co pro vás můžu udělat?
+
+4
+00:00:23,300 --> 00:00:26,459
+Dobrý den, máte lék na kašel bez receptu?
+
+5
+00:00:27,000 --> 00:00:29,323
+Ano, tento sirup je bez receptu.
+
+6
+00:00:34,967 --> 00:00:36,166
+Kolik stojí?
+
+7
+00:00:36,700 --> 00:00:38,552
+Stojí 159 Kč.
+
+8
+00:00:44,200 --> 00:00:46,105
+Kolikrát denně ho mám brát?
+
+9
+00:00:46,667 --> 00:00:48,049
+Berte ho třikrát denně.
+
+10
+00:00:53,700 --> 00:00:55,265
+Můžou ho brát i děti?
+
+11
+00:00:55,800 --> 00:00:59,455
+Ano, děti od šesti let, ale jen poloviční dávku.
+
+12
+00:01:00,100 --> 00:01:03,206
+Děkuju za informace. Na shledanou.
+
+13
+00:01:03,867 --> 00:01:05,406
+Brzy se uzdravte.
+
+14
+00:01:06,067 --> 00:01:15,129
+Procvičte si kartu 23 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.

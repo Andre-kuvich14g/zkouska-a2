@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,972
+Viết, bài một. Mẫu đơn số 23. Bạn bị một tai nạn ô tô nhỏ. Hãy điền mẫu đơn cho công ty bảo hiểm. Trả lời bằng câu hoàn chỉnh, ít nhất mười từ.
+
+2
+00:00:13,833 --> 00:00:15,816
+Tai nạn xảy ra ở đâu và khi nào?
+
+3
+00:00:26,467 --> 00:00:30,513
+Tai nạn xảy ra chiều hôm qua ở bãi đỗ xe cạnh siêu thị ở Kralupy.
+
+4
+00:00:31,567 --> 00:00:32,714
+Chuyện gì đã xảy ra?
+
+5
+00:00:43,367 --> 00:00:47,544
+Khi tôi lùi xe, tôi đâm vào một chiếc ô tô khác và làm vỡ đèn của nó.
+
+6
+00:00:48,600 --> 00:00:51,001
+Ai có mặt lúc tai nạn và có ai bị thương không?
+
+7
+00:01:01,667 --> 00:01:05,922
+Có tôi và chủ chiếc xe kia, không ai bị thương.
+
+8
+00:01:06,967 --> 00:01:16,342
+Hãy điền mẫu đơn 23 trên trang Zkouška A2 nanečisto. Đường link ở phần mô tả video. Và hãy đăng ký kênh — mỗi ngày đều có video mới.

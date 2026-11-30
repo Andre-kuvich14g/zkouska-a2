@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,941
+Speaking, task two. Card number 23. You are at the pharmacy. You need cough medicine. Ask four questions.
+
+2
+00:00:10,800 --> 00:00:14,220
+You are at the pharmacy. You need cough medicine.
+
+3
+00:00:15,067 --> 00:00:17,651
+Good afternoon. What can I do for you?
+
+4
+00:00:23,300 --> 00:00:26,459
+Hello, do you have cough medicine without a prescription?
+
+5
+00:00:27,000 --> 00:00:29,323
+Yes, this syrup is available without a prescription.
+
+6
+00:00:34,967 --> 00:00:36,166
+How much is it?
+
+7
+00:00:36,700 --> 00:00:38,552
+It costs 159 crowns.
+
+8
+00:00:44,200 --> 00:00:46,105
+How many times a day should I take it?
+
+9
+00:00:46,667 --> 00:00:48,049
+Take it three times a day.
+
+10
+00:00:53,700 --> 00:00:55,265
+Can children take it too?
+
+11
+00:00:55,800 --> 00:00:59,455
+Yes, children from six years old, but only half a dose.
+
+12
+00:01:00,100 --> 00:01:03,206
+Thank you for the information. Goodbye.
+
+13
+00:01:03,867 --> 00:01:05,406
+Get well soon.
+
+14
+00:01:06,067 --> 00:01:15,129
+Practise card 23 on the Zkouška A2 nanečisto website. The link is in the video description. And subscribe to the channel — there's a new video every day.

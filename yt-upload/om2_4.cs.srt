@@ -1,0 +1,359 @@
+1
+00:00:00,200 --> 00:00:12,449
+Všech pět karet z lekcí šestnáct až dvacet – celé dialogy se zkoušejícím. A navíc dvanáct užitečných otázek a pět chyb, kvůli kterým lidé ztrácejí body. Připravte se a ptejte se nahlas!
+
+2
+00:00:13,800 --> 00:00:28,374
+Jak úloha dvě funguje? Dostanete dvě karty se situací. Na každé kartě položíte čtyři otázky: tři podle nápovědy a jednu vlastní. Zkoušející vám odpovídá. Celkem můžete dostat dvanáct bodů.
+
+3
+00:00:29,733 --> 00:00:42,923
+Na kartě jsou jen krátké nápovědy. Vy z nich musíte udělat celou zdvořilou otázku. Teď si projdeme všech pět karet. Nejdřív se zeptejte sami, pak uslyšíte vzorovou otázku a odpověď zkoušejícího.
+
+4
+00:00:44,267 --> 00:00:47,242
+Karta šestnáct: Jste v kavárně.
+
+5
+00:00:48,000 --> 00:00:51,629
+Jste v kavárně. Chcete udělat oslavu pro kolegy.
+
+6
+00:00:52,467 --> 00:00:55,051
+Dobrý den. Co pro vás můžu udělat?
+
+7
+00:01:00,700 --> 00:01:03,676
+Dobrý den, máte volnou místnost na oslavu?
+
+8
+00:01:04,233 --> 00:01:06,817
+Ano, máme salonek pro 20 lidí.
+
+9
+00:01:12,467 --> 00:01:14,084
+Kolik to stojí za osobu?
+
+10
+00:01:14,633 --> 00:01:17,008
+Stojí to 350 Kč za osobu.
+
+11
+00:01:22,667 --> 00:01:24,049
+Můžeme mít hudbu?
+
+12
+00:01:24,600 --> 00:01:27,001
+Ano, můžete pustit vlastní hudbu.
+
+13
+00:01:32,667 --> 00:01:34,702
+Do kolika hodin můžeme zůstat?
+
+14
+00:01:35,267 --> 00:01:37,354
+Můžete zůstat do 23 hodin.
+
+15
+00:01:38,000 --> 00:01:41,106
+Děkuju za informace. Na shledanou.
+
+16
+00:01:41,767 --> 00:01:42,888
+Těšíme se.
+
+17
+00:01:43,533 --> 00:01:46,927
+Karta sedmnáct: Jste na nádraží v informacích.
+
+18
+00:01:47,667 --> 00:01:51,295
+Jste na nádraží v informacích. Chcete jet vlakem do Vídně.
+
+19
+00:01:52,133 --> 00:01:54,717
+Dobrý den. Co pro vás můžu udělat?
+
+20
+00:02:00,367 --> 00:02:02,820
+Dobrý den, kdy jede vlak do Vídně?
+
+21
+00:02:03,367 --> 00:02:04,932
+Vlak jede v 9:20.
+
+22
+00:02:10,567 --> 00:02:12,184
+Kolik stojí jízdenka?
+
+23
+00:02:12,733 --> 00:02:14,951
+Jízdenka stojí 650 Kč.
+
+24
+00:02:20,600 --> 00:02:22,217
+Potřebuju místenku?
+
+25
+00:02:22,767 --> 00:02:25,560
+Místenku doporučuji, stojí 50 Kč.
+
+26
+00:02:31,200 --> 00:02:32,948
+Je ve vlaku jídelní vůz?
+
+27
+00:02:33,500 --> 00:02:35,823
+Ano, jídelní vůz je uprostřed vlaku.
+
+28
+00:02:36,467 --> 00:02:39,573
+Děkuju za informace. Na shledanou.
+
+29
+00:02:40,233 --> 00:02:41,616
+Šťastnou cestu.
+
+30
+00:02:42,267 --> 00:02:45,895
+Karta osmnáct: Jste v obchodě s nábytkem.
+
+31
+00:02:46,633 --> 00:02:50,210
+Jste v obchodě s nábytkem. Chcete koupit postel.
+
+32
+00:02:51,067 --> 00:02:53,651
+Dobrý den. Co pro vás můžu udělat?
+
+33
+00:02:59,300 --> 00:03:01,753
+Dobrý den, jak velká je tato postel?
+
+34
+00:03:02,300 --> 00:03:05,119
+Postel je 160 krát 200 centimetrů.
+
+35
+00:03:10,767 --> 00:03:11,966
+Kolik stojí?
+
+36
+00:03:12,500 --> 00:03:14,170
+Stojí 12 000 Kč.
+
+37
+00:03:19,833 --> 00:03:21,398
+Dovezete mi ji domů?
+
+38
+00:03:21,933 --> 00:03:24,021
+Ano, dopravu domů vám zajistíme.
+
+39
+00:03:29,667 --> 00:03:31,206
+Je v ceně i matrace?
+
+40
+00:03:31,767 --> 00:03:33,906
+Ne, matraci musíte koupit zvlášť.
+
+41
+00:03:34,567 --> 00:03:37,673
+Děkuju za informace. Na shledanou.
+
+42
+00:03:38,333 --> 00:03:39,585
+Na shledanou.
+
+43
+00:03:40,233 --> 00:03:43,392
+Karta devatenáct: Jste v hotelu.
+
+44
+00:03:44,133 --> 00:03:47,840
+Jste v hotelu. Chcete zjistit informace o pokoji.
+
+45
+00:03:48,700 --> 00:03:51,284
+Dobrý den. Co pro vás můžu udělat?
+
+46
+00:03:56,933 --> 00:03:58,916
+Dobrý den, je v pokoji Wi-Fi?
+
+47
+00:03:59,467 --> 00:04:01,633
+Wi-Fi je zdarma, heslo je na pokoji.
+
+48
+00:04:07,267 --> 00:04:09,015
+Do kolika musíme odejít?
+
+49
+00:04:09,567 --> 00:04:11,132
+Check-out je do 10 hodin.
+
+50
+00:04:16,767 --> 00:04:18,253
+Kde můžu parkovat?
+
+51
+00:04:18,800 --> 00:04:20,287
+Parkování je za hotelem.
+
+52
+00:04:25,933 --> 00:04:27,603
+Můžu mít pozdní snídani?
+
+53
+00:04:28,167 --> 00:04:31,090
+Ano, o víkendu je snídaně až do 11 hodin.
+
+54
+00:04:31,733 --> 00:04:34,840
+Děkuju za informace. Na shledanou.
+
+55
+00:04:35,500 --> 00:04:36,882
+Příjemný pobyt.
+
+56
+00:04:37,533 --> 00:04:40,117
+Karta dvacet: Jste v zoo.
+
+57
+00:04:40,867 --> 00:04:43,842
+Jste v zoo. Chcete jít s dětmi na prohlídku.
+
+58
+00:04:44,700 --> 00:04:47,284
+Dobrý den. Co pro vás můžu udělat?
+
+59
+00:04:52,933 --> 00:04:55,517
+Dobrý den, kolik stojí vstupenka pro děti?
+
+60
+00:04:56,067 --> 00:04:57,632
+Děti platí 100 Kč.
+
+61
+00:05:03,267 --> 00:05:04,936
+Kdy je krmení zvířat?
+
+62
+00:05:05,500 --> 00:05:07,222
+Krmení je ve 14 hodin.
+
+63
+00:05:12,867 --> 00:05:14,353
+Je tady restaurace?
+
+64
+00:05:14,900 --> 00:05:16,570
+Ano, restaurace je u vchodu.
+
+65
+00:05:22,233 --> 00:05:24,034
+Můžu si půjčit kočárek?
+
+66
+00:05:24,600 --> 00:05:27,288
+Ano, kočárky půjčujeme u pokladny zdarma.
+
+67
+00:05:27,933 --> 00:05:31,040
+Děkuju za informace. Na shledanou.
+
+68
+00:05:31,700 --> 00:05:32,899
+Hezký den.
+
+69
+00:05:33,533 --> 00:05:38,024
+Teď dvanáct užitečných otázek. Poslouchejte a opakujte nahlas.
+
+70
+00:05:39,167 --> 00:05:41,124
+Máte i bezlaktózové mléko?
+
+71
+00:05:44,767 --> 00:05:46,619
+Můžu si kávu vzít s sebou?
+
+72
+00:05:50,267 --> 00:05:52,119
+Musím v Praze přestupovat?
+
+73
+00:05:55,767 --> 00:05:57,724
+V kolik hodin přijede vlak do Brna?
+
+74
+00:06:01,367 --> 00:06:03,350
+Kolik stojí doprava nábytku domů?
+
+75
+00:06:07,000 --> 00:06:08,905
+Můžete postel i smontovat?
+
+76
+00:06:12,567 --> 00:06:14,706
+Máte tenhle stůl i v bílé barvě?
+
+77
+00:06:18,367 --> 00:06:20,271
+Máte volný pokoj na dvě noci?
+
+78
+00:06:23,933 --> 00:06:25,681
+Je snídaně v ceně pokoje?
+
+79
+00:06:29,333 --> 00:06:31,473
+Do kolika hodin je zoo otevřená?
+
+80
+00:06:35,133 --> 00:06:36,672
+Máte slevu pro děti?
+
+81
+00:06:40,333 --> 00:06:41,951
+Kde je pavilon slonů?
+
+82
+00:06:45,600 --> 00:06:48,445
+Pět typických chyb, kvůli kterým lidé ztrácejí body.
+
+83
+00:06:52,100 --> 00:06:58,446
+Správně: Kolik to stojí? Nečtěte jen slovo z karty. Udělejte celou otázku.
+
+84
+00:07:02,600 --> 00:07:10,173
+Správně: Můžu platit kartou? Musíte se ptát, ne oznamovat. Otázka končí otazníkem.
+
+85
+00:07:14,333 --> 00:07:21,306
+Správně: Máte volný termín? Se zkoušejícím mluvíte formálně – vykáte: máte, můžete.
+
+86
+00:07:25,467 --> 00:07:33,641
+Správně: Kdy jede vlak do Brna? Tázací slovo dejte na začátek: kdy, kde, kolik.
+
+87
+00:07:37,800 --> 00:07:47,045
+Správně: Je tam parkoviště? Čtvrtou otázku si připravte předem. Hodí se: Je tam parkoviště? Můžu přijít i v sobotu?
+
+88
+00:07:48,700 --> 00:08:06,853
+Shrnutí. Za prvé: z nápovědy udělejte celou otázku. Za druhé: vykejte – máte, můžete. Za třetí: tázací slovo dejte na začátek. A za čtvrté: vlastní otázku mějte připravenou předem.
+
+89
+00:08:08,500 --> 00:08:18,607
+Která karta je pro vás nejtěžší? Napište do komentáře svou vlastní otázku. A jestli vám video pomáhá, odebírejte kanál – každý den je tu nové video.
+
+90
+00:08:20,267 --> 00:08:33,509
+Na webu Zkouška A2 nanečisto si můžete všechny karty procvičit zdarma – web vás poslouchá a kontroluje otázku. Odkaz je v popisu. Zítra: velké opakování Mluvení, úloha tři.

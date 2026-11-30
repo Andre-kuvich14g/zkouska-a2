@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,941
+Nói, bài hai. Thẻ số 23. Bạn đang ở hiệu thuốc. Bạn cần thuốc ho. Hãy đặt bốn câu hỏi.
+
+2
+00:00:10,800 --> 00:00:14,220
+Bạn đang ở hiệu thuốc. Bạn cần thuốc ho.
+
+3
+00:00:15,067 --> 00:00:17,651
+Xin chào. Tôi có thể giúp gì cho bạn?
+
+4
+00:00:23,300 --> 00:00:26,459
+Xin chào, chị có thuốc ho không cần đơn không?
+
+5
+00:00:27,000 --> 00:00:29,323
+Có, siro này không cần đơn.
+
+6
+00:00:34,967 --> 00:00:36,166
+Giá bao nhiêu?
+
+7
+00:00:36,700 --> 00:00:38,552
+Nó giá 159 Kč.
+
+8
+00:00:44,200 --> 00:00:46,105
+Tôi phải uống mấy lần một ngày?
+
+9
+00:00:46,667 --> 00:00:48,049
+Uống ba lần một ngày.
+
+10
+00:00:53,700 --> 00:00:55,265
+Trẻ em có uống được không?
+
+11
+00:00:55,800 --> 00:00:59,455
+Có, trẻ từ sáu tuổi, nhưng chỉ nửa liều.
+
+12
+00:01:00,100 --> 00:01:03,206
+Cảm ơn thông tin. Tạm biệt.
+
+13
+00:01:03,867 --> 00:01:05,406
+Chúc anh mau khỏe.
+
+14
+00:01:06,067 --> 00:01:15,129
+Hãy luyện thẻ 23 trên trang Zkouška A2 nanečisto. Đường link ở phần mô tả video. Và hãy đăng ký kênh — mỗi ngày đều có video mới.

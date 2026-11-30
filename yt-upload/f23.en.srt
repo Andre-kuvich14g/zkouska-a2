@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,972
+Writing, task one. Form number 23. You had a small car accident. Fill in the form for the insurance company. Answer in a full sentence, at least ten words.
+
+2
+00:00:13,833 --> 00:00:15,816
+Where and when did the accident happen?
+
+3
+00:00:26,467 --> 00:00:30,513
+The accident happened yesterday afternoon in the car park by the supermarket in Kralupy.
+
+4
+00:00:31,567 --> 00:00:32,714
+What happened?
+
+5
+00:00:43,367 --> 00:00:47,544
+While I was reversing, I hit another car and broke its light.
+
+6
+00:00:48,600 --> 00:00:51,001
+Who was at the accident and was anyone injured?
+
+7
+00:01:01,667 --> 00:01:05,922
+I and the owner of the other car were there, nobody was injured.
+
+8
+00:01:06,967 --> 00:01:16,342
+Fill in form 23 on the Zkouška A2 nanečisto website. The link is in the video description. And subscribe to the channel — there's a new video every day.
