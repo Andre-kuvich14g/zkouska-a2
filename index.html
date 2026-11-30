@@ -460,6 +460,8 @@ body.hide-q .qtext{visibility:hidden}
 .news ul{margin:10px 0 14px;padding-left:20px;display:grid;gap:7px;line-height:1.5}
 .news .nh{margin:12px 0 0;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .news .nh-hot{color:var(--c-speak, var(--accent))}
+.news ul.nclip>li:nth-child(n+7){display:none}
+.news .nmore{margin:6px 0 0;padding:6px 12px;border:1px solid var(--line, #d0d7e2);border-radius:10px;background:transparent;color:inherit;font:inherit;font-size:.85rem;cursor:pointer}
 .appbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:14px}
 .appbar .app-ico{width:40px;height:40px;border-radius:10px;flex:none}
 .appbar .app-t{display:grid;min-width:0;line-height:1.3;flex:1 1 180px}
@@ -880,8 +882,9 @@ a.tile{text-decoration:none;color:inherit}
         </table>
         <p class="small muted" style="margin-top:8px">Щоб скласти: письмова частина мінімум 42 з 70, усна мінімум 24 з 40.</p>
       </div></details>
-        <details class="news" id="news"><summary>🆕 Що нового · оновлено <time id="updDate" datetime="2026-11-29">29.11.2026</time></summary>
-          <p class="nh nh-hot">🔥 Нове цього тижня</p><ul>
+        <details class="news" id="news"><summary>🆕 Що нового · оновлено <time id="updDate" datetime="2026-11-30">30.11.2026</time></summary>
+          <p class="nh nh-hot">🔥 Нове цього тижня</p><ul id="newsHot" class="nclip">
+          <li><b>🎬 Урок 23 і збірка Mluvení 2 (картки 16–20).</b> Повідомлення про шкоду в страхову, e-mail про ремонт пральки, культура, ліки від кашлю в аптеці, повернення взуття, подарунок на новосілля, а також 5 карток 16–20 з діалогами й 12 корисних питань. <a href="https://youtu.be/DgA68oqMgB4" target="_blank" rel="noopener">▶ YouTube</a></li>
           <li><b>🎬 Урок 22 і збірка Mluvení 1 (теми 16–20).</b> Реєстрація в стоматолога, e-mail про замовлення торта, день народження, дзвінок у піцерію, у зубного лікаря, що робити в дощову неділю, а також 5 тем 16–20 по 10 запитань зі зразками відповідей. <a href="https://youtu.be/-pW3IWegk_o" target="_blank" rel="noopener">▶ YouTube</a></li>
           <li><b>🎬 Урок 21 і збірка Psaní 1+2 (завдання 11–15).</b> Заявка в дитячий садок, e-mail колезі про обмін змінами, свята й урочистості, запис на іспит у мовній школі, на пошті, що приготувати на вечерю, а також 5 формулярів і 5 e-mailів зі зразками.</li>
           <li><b>🎬 Урок 20 і збірка Mluvení 4 (ситуації 11–15).</b> Тур у турагенції, e-mail учительці після іспиту, подорожі й відпустка, зоопарк з дітьми, день іспиту, як відсвяткувати іспит, а також усі 5 ситуацій 11–15 з варіантами відповідей.</li>
@@ -901,7 +904,7 @@ a.tile{text-decoration:none;color:inherit}
           <li><b>🧭 Нова головна сторінка.</b> Усе зрозуміло з першого погляду: 1 — пробний іспит, 2 — тренування, 3 — уроки. Кожна кнопка відкриває розділ одним дотиком.</li>
           <li><b>▶ YouTube-канал Zkouška A2 nanečisto.</b> Щодня нові відео з Mluvení і Psaní з тими самими голосами й субтитрами українською, російською, англійською та в'єтнамською.</li>
           <li><b>✅ Виправлення в діалогах.</b> Екзаменаторка тепер говорить у жіночому роді (byla jsem, mám ráda), як на справжньому іспиті.</li>
-          </ul>
+          </ul><button type="button" class="nmore" onclick="document.getElementById('newsHot').classList.remove('nclip');this.remove()">Показати всі новини ↓</button>
           <p class="nh">Уже є на платформі</p><ul>
           <li><b>📲 Застосунок на телефон.</b> Встановіть Zkouška A2 як застосунок: іконка на головному екрані, відкривається на весь екран, без пошуку посилання. Кнопка «Встановити застосунок» — угорі сторінки.</li>
           <li><b>📝 Вчимо Psaní.</b> Письмо — найслабша частина іспиту для більшості кандидатів. Тепер до неї є уроки: формула відповіді, каркас листа, 80 завдань зі зразками, лічильник слів, миттєва перевірка листа й тренування на 25 хвилин.</li>

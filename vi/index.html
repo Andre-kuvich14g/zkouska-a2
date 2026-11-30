@@ -460,6 +460,8 @@ body.hide-q .qtext{visibility:hidden}
 .news ul{margin:10px 0 14px;padding-left:20px;display:grid;gap:7px;line-height:1.5}
 .news .nh{margin:12px 0 0;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .news .nh-hot{color:var(--c-speak, var(--accent))}
+.news ul.nclip>li:nth-child(n+7){display:none}
+.news .nmore{margin:6px 0 0;padding:6px 12px;border:1px solid var(--line, #d0d7e2);border-radius:10px;background:transparent;color:inherit;font:inherit;font-size:.85rem;cursor:pointer}
 .appbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:14px}
 .appbar .app-ico{width:40px;height:40px;border-radius:10px;flex:none}
 .appbar .app-t{display:grid;min-width:0;line-height:1.3;flex:1 1 180px}
@@ -880,8 +882,9 @@ a.tile{text-decoration:none;color:inherit}
         </table>
         <p class="small muted" style="margin-top:8px">Để đỗ: phần viết tối thiểu 42/70, phần nói tối thiểu 24/40.</p>
       </div></details>
-        <details class="news" id="news"><summary>🆕 Có gì mới · cập nhật <time id="updDate" datetime="2026-11-29">29.11.2026</time></summary>
-          <p class="nh nh-hot">🔥 Mới trong tuần này</p><ul>
+        <details class="news" id="news"><summary>🆕 Có gì mới · cập nhật <time id="updDate" datetime="2026-11-30">30.11.2026</time></summary>
+          <p class="nh nh-hot">🔥 Mới trong tuần này</p><ul id="newsHot" class="nclip">
+          <li><b>🎬 Bài 23 và video ôn Mluvení 2 (thẻ 16–20).</b> Báo cáo thiệt hại cho công ty bảo hiểm, e-mail về sửa máy giặt, văn hóa, mua thuốc ho ở hiệu thuốc, đổi trả giày, quà tân gia, cùng 5 thẻ 16–20 có hội thoại và 12 câu hỏi hữu ích. <a href="https://youtu.be/DgA68oqMgB4" target="_blank" rel="noopener">▶ YouTube</a></li>
           <li><b>🎬 Bài 22 và video ôn Mluvení 1 (chủ đề 16–20).</b> Đăng ký ở phòng khám nha khoa, e-mail đặt bánh sinh nhật, sinh nhật, gọi điện đến tiệm pizza, ở nha sĩ, làm gì vào Chủ nhật mưa, cùng 5 chủ đề 16–20, mỗi chủ đề 10 câu hỏi có câu trả lời mẫu. <a href="https://youtu.be/-pW3IWegk_o" target="_blank" rel="noopener">▶ YouTube</a></li>
           <li><b>🎬 Bài 21 và video ôn Psaní 1+2 (bài 11–15).</b> Đơn xin vào mẫu giáo, e-mail cho đồng nghiệp về đổi ca, ngày lễ và lễ kỷ niệm, đăng ký thi ở trường ngôn ngữ, ở bưu điện, nấu gì cho bữa tối, cùng 5 mẫu đơn và 5 e-mail có bài mẫu.</li>
           <li><b>🎬 Bài 20 và video ôn Mluvení 4 (tình huống 11–15).</b> Đặt tour ở công ty du lịch, e-mail gửi cô giáo sau kỳ thi, du lịch và kỳ nghỉ, sở thú cùng các con, ngày thi, ăn mừng kỳ thi thế nào, cùng cả 5 tình huống 11–15 với các phương án trả lời.</li>
@@ -901,7 +904,7 @@ a.tile{text-decoration:none;color:inherit}
           <li><b>🧭 Trang chủ mới.</b> Rõ ràng ngay từ cái nhìn đầu tiên: 1 — thi thử, 2 — luyện tập, 3 — bài học. Mỗi nút mở phần tương ứng chỉ bằng một chạm.</li>
           <li><b>▶ Kênh YouTube Zkouška A2 nanečisto.</b> Mỗi ngày có video mới về Mluvení và Psaní, cùng giọng đọc và phụ đề tiếng Ukraina, Nga, Anh và Việt.</li>
           <li><b>✅ Sửa lỗi trong hội thoại.</b> Giám khảo giờ nói ở dạng giống cái (byla jsem, mám ráda), như trong kỳ thi thật.</li>
-          </ul>
+          </ul><button type="button" class="nmore" onclick="document.getElementById('newsHot').classList.remove('nclip');this.remove()">Xem tất cả tin tức ↓</button>
           <p class="nh">Đã có trên nền tảng</p><ul>
           <li><b>📲 Ứng dụng trên điện thoại.</b> Cài Zkouška A2 như một ứng dụng: biểu tượng trên màn hình chính, mở toàn màn hình, không cần tìm lại đường link. Nút “Cài ứng dụng” ở đầu trang.</li>
           <li><b>📝 Học Psaní.</b> Viết là phần yếu nhất của kỳ thi với hầu hết thí sinh. Giờ đã có bài học: công thức trả lời, khung e-mail, 80 bài có bài mẫu, bộ đếm từ, kiểm tra e-mail ngay và bài luyện 25 phút.</li>

@@ -460,6 +460,8 @@ body.hide-q .qtext{visibility:hidden}
 .news ul{margin:10px 0 14px;padding-left:20px;display:grid;gap:7px;line-height:1.5}
 .news .nh{margin:12px 0 0;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .news .nh-hot{color:var(--c-speak, var(--accent))}
+.news ul.nclip>li:nth-child(n+7){display:none}
+.news .nmore{margin:6px 0 0;padding:6px 12px;border:1px solid var(--line, #d0d7e2);border-radius:10px;background:transparent;color:inherit;font:inherit;font-size:.85rem;cursor:pointer}
 .appbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:14px}
 .appbar .app-ico{width:40px;height:40px;border-radius:10px;flex:none}
 .appbar .app-t{display:grid;min-width:0;line-height:1.3;flex:1 1 180px}
@@ -880,8 +882,9 @@ a.tile{text-decoration:none;color:inherit}
         </table>
         <p class="small muted" style="margin-top:8px">To pass: written part at least 42 of 70, oral part at least 24 of 40.</p>
       </div></details>
-        <details class="news" id="news"><summary>🆕 What’s new · updated <time id="updDate" datetime="2026-11-29">29.11.2026</time></summary>
-          <p class="nh nh-hot">🔥 New this week</p><ul>
+        <details class="news" id="news"><summary>🆕 What’s new · updated <time id="updDate" datetime="2026-11-30">30.11.2026</time></summary>
+          <p class="nh nh-hot">🔥 New this week</p><ul id="newsHot" class="nclip">
+          <li><b>🎬 Lesson 23 and a Mluvení 2 review (cards 16–20).</b> Reporting damage to an insurance company, an e-mail about a washing machine repair, culture, cough medicine at the pharmacy, returning shoes, a housewarming gift, plus 5 cards 16–20 with dialogues and 12 useful questions. <a href="https://youtu.be/DgA68oqMgB4" target="_blank" rel="noopener">▶ YouTube</a></li>
           <li><b>🎬 Lesson 22 and a Mluvení 1 review (topics 16–20).</b> Registering at the dentist, an e-mail ordering a cake, birthdays, a phone call to a pizzeria, at the dentist, what to do on a rainy Sunday, plus 5 topics 16–20 with 10 questions each and model answers. <a href="https://youtu.be/-pW3IWegk_o" target="_blank" rel="noopener">▶ YouTube</a></li>
           <li><b>🎬 Lesson 21 and a Psaní 1+2 review (tasks 11–15).</b> A nursery school application, an e-mail to a colleague about swapping a shift, holidays and celebrations, registering for the exam at a language school, at the post office, what to cook for dinner, plus 5 forms and 5 e-mails with model answers.</li>
           <li><b>🎬 Lesson 20 and a Mluvení 4 review (situations 11–15).</b> Booking a holiday at a travel agency, an e-mail to the teacher after the exam, travel and holidays, the zoo with children, exam day, how to celebrate the exam, plus all 5 situations 11–15 with answer options.</li>
@@ -901,7 +904,7 @@ a.tile{text-decoration:none;color:inherit}
           <li><b>🧭 New home page.</b> Clear at first glance: 1 — mock exam, 2 — practice, 3 — lessons. Every button opens its section with one tap.</li>
           <li><b>▶ YouTube channel Zkouška A2 nanečisto.</b> New Mluvení and Psaní videos every day, with the same voices and subtitles in Ukrainian, Russian, English and Vietnamese.</li>
           <li><b>✅ Fixes in the dialogues.</b> The examiner now speaks in the feminine form (byla jsem, mám ráda), as in the real exam.</li>
-          </ul>
+          </ul><button type="button" class="nmore" onclick="document.getElementById('newsHot').classList.remove('nclip');this.remove()">Show all news ↓</button>
           <p class="nh">Already on the platform</p><ul>
           <li><b>📲 Phone app.</b> Install Zkouška A2 as an app: an icon on your home screen, opens full screen, no need to look for the link. The “Install the app” button is at the top of the page.</li>
           <li><b>📝 Learn Psaní.</b> Writing is the weakest part of the exam for most candidates. Now it has lessons: an answer formula, an e-mail frame, 80 tasks with samples, a word counter, an instant e-mail check and a 25-minute training.</li>

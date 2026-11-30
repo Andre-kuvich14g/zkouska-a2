@@ -825,3 +825,10 @@ T += [
 ("🎬 Урок 22 і збірка Mluvení 1 (теми 16–20).", "🎬 Lesson 22 and a Mluvení 1 review (topics 16–20).", "🎬 Урок 22 и подборка Mluvení 1 (темы 16–20).", "🎬 Bài 22 và video ôn Mluvení 1 (chủ đề 16–20)."),
 ("Реєстрація в стоматолога, e-mail про замовлення торта, день народження, дзвінок у піцерію, у зубного лікаря, що робити в дощову неділю, а також 5 тем 16–20 по 10 запитань зі зразками відповідей.", "Registering at the dentist, an e-mail ordering a cake, birthdays, a phone call to a pizzeria, at the dentist, what to do on a rainy Sunday, plus 5 topics 16–20 with 10 questions each and model answers.", "Регистрация у стоматолога, e-mail о заказе торта, день рождения, звонок в пиццерию, у зубного врача, что делать в дождливое воскресенье, а также 5 тем 16–20 по 10 вопросов с образцами ответов.", "Đăng ký ở phòng khám nha khoa, e-mail đặt bánh sinh nhật, sinh nhật, gọi điện đến tiệm pizza, ở nha sĩ, làm gì vào Chủ nhật mưa, cùng 5 chủ đề 16–20, mỗi chủ đề 10 câu hỏi có câu trả lời mẫu."),
 ]
+T += [
+("🎬 Урок 23 і збірка Mluvení 2 (картки 16–20).", "🎬 Lesson 23 and a Mluvení 2 review (cards 16–20).", "🎬 Урок 23 и подборка Mluvení 2 (карточки 16–20).", "🎬 Bài 23 và video ôn Mluvení 2 (thẻ 16–20)."),
+("Повідомлення про шкоду в страхову, e-mail про ремонт пральки, культура, ліки від кашлю в аптеці, повернення взуття, подарунок на новосілля, а також 5 карток 16–20 з діалогами й 12 корисних питань.", "Reporting damage to an insurance company, an e-mail about a washing machine repair, culture, cough medicine at the pharmacy, returning shoes, a housewarming gift, plus 5 cards 16–20 with dialogues and 12 useful questions.", "Заявление о ущербе в страховую, e-mail о ремонте стиральной машины, культура, лекарство от кашля в аптеке, возврат обуви, подарок на новоселье, а также 5 карточек 16–20 с диалогами и 12 полезных вопросов.", "Báo cáo thiệt hại cho công ty bảo hiểm, e-mail về sửa máy giặt, văn hóa, mua thuốc ho ở hiệu thuốc, đổi trả giày, quà tân gia, cùng 5 thẻ 16–20 có hội thoại và 12 câu hỏi hữu ích."),
+]
+T += [
+("Показати всі новини ↓", "Show all news ↓", "Показать все новости ↓", "Xem tất cả tin tức ↓"),
+]
