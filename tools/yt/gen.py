@@ -10,6 +10,7 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(ROOT, 'tools', 'learn'))
 import voice
 from voice import EL_M, EL_F
+from tts_cs import say_cs
 
 OUT = os.environ.get('YT_OUT', '/home/claude/yt/out')
 SCN = os.path.join(HERE, 'scenes')
@@ -82,7 +83,7 @@ class Plan:
         sd = side if side is not None else self.side
         if sd: sl['side'] = sd
         if text:
-            t = spoken(text); path, d = voice.say(v, t)
+            t = spoken(text); path, d = voice.say(v, say_cs(t))  # 1.12: числа/дати словами лише для голосу, субтитри — з цифрами
             self.segs.append(dict(slide=sl, dur=dur or fr(d + pad + 0.2), audio=path, adur=d, sub=t))
         else:
             self.segs.append(dict(slide=sl, dur=dur or 1.0, audio=None, sub=None))
