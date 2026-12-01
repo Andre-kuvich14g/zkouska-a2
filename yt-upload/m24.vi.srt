@@ -1,0 +1,87 @@
+1
+00:00:00,200 --> 00:00:10,307
+Nói, bài một. Chủ đề 24: Truyền hình và internet. Mười câu hỏi. Hãy nghe câu hỏi và trả lời thành tiếng.
+
+2
+00:00:11,167 --> 00:00:12,732
+Bạn có xem tivi không?
+
+3
+00:00:18,367 --> 00:00:20,820
+Tôi xem tivi buổi tối khoảng một tiếng.
+
+4
+00:00:21,667 --> 00:00:23,336
+Bạn xem chương trình gì?
+
+5
+00:00:29,000 --> 00:00:32,106
+Tôi xem tin tức, thể thao và chương trình nấu ăn.
+
+6
+00:00:32,967 --> 00:00:34,924
+Bạn dùng internet thường xuyên không?
+
+7
+00:00:40,567 --> 00:00:43,020
+Tôi dùng internet hằng ngày trên điện thoại.
+
+8
+00:00:43,867 --> 00:00:45,719
+Bạn dùng internet để làm gì?
+
+9
+00:00:51,367 --> 00:00:54,891
+Trên internet tôi đọc tin tức, nhắn tin cho gia đình và mua sắm.
+
+10
+00:00:55,733 --> 00:00:57,586
+Bạn có dùng mạng xã hội không?
+
+11
+00:01:03,233 --> 00:01:07,045
+Có, tôi dùng Facebook và Viber để nói chuyện với gia đình.
+
+12
+00:01:07,900 --> 00:01:09,857
+Bạn dành bao nhiêu thời gian cho điện thoại?
+
+13
+00:01:15,500 --> 00:01:18,841
+Tôi dùng điện thoại khoảng hai tiếng mỗi ngày, như vậy là nhiều.
+
+14
+00:01:19,700 --> 00:01:21,970
+Lần gần nhất bạn tìm gì trên internet?
+
+15
+00:01:27,633 --> 00:01:30,635
+Lần gần nhất tôi tìm thông tin về kỳ thi tiếng Séc.
+
+16
+00:01:31,500 --> 00:01:33,535
+Bộ phim truyền hình gần nhất bạn xem là gì?
+
+17
+00:01:39,200 --> 00:01:42,019
+Gần nhất tôi xem một bộ phim Séc về bệnh viện.
+
+18
+00:01:42,867 --> 00:01:45,085
+Hôm nay bạn có xem tivi không?
+
+19
+00:01:50,733 --> 00:01:52,899
+Tối nay tôi sẽ xem bóng đá.
+
+20
+00:01:53,733 --> 00:01:55,586
+Bạn có thể sống thiếu internet không?
+
+21
+00:02:01,233 --> 00:02:04,340
+Tôi có thể sống thiếu internet, nhưng sẽ rất khó.
+
+22
+00:02:05,200 --> 00:02:16,012
+Tuyệt vời! Hãy luyện chủ đề 24 trên trang Zkouška A2 nanečisto, đường link ở phần mô tả video. Và hãy đăng ký kênh — mỗi ngày đều có video mới.

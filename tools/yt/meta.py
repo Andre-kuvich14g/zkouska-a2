@@ -48,6 +48,14 @@ def run(n, date):
         tr[new] = t
         print(new, '|', x['title'], '|', t['uk']['title'])
     json.dump(meta, open(mp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    # 1.12: YouTube приймає назву ≤100 символів — інакше переклад назви мовчки не зберігається
+    for k in tr:
+        for l, v in tr[k].items():
+            t0 = v.get('title', '')
+            for a, b in ((' (permanent residence)', ''), (' (trvalý pobyt)', ''), (' (ПМЖ)', ''), (' (thường trú)', '')):
+                if len(v.get('title', '')) > 100: v['title'] = v['title'].replace(a, b)
+            if len(v.get('title', '')) > 100: print('⚠ назва >100:', k, l, len(v['title']), v['title'])
+            elif v.get('title') != t0: print('скорочено:', k, l, v['title'])
     json.dump(tr, open(tp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 

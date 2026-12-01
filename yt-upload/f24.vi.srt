@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,397
+Viết, bài một. Mẫu đơn số 24. Bạn muốn lấy bằng lái xe. Hãy điền đơn đăng ký trường dạy lái xe. Trả lời bằng câu hoàn chỉnh, ít nhất mười từ.
+
+2
+00:00:13,233 --> 00:00:15,190
+Tại sao bạn muốn có bằng lái xe?
+
+3
+00:00:25,833 --> 00:00:30,246
+Tôi muốn có bằng lái vì tôi cần lái xe đi làm và đưa con đi học.
+
+4
+00:00:31,300 --> 00:00:33,205
+Bạn đã bao giờ lái ô tô chưa?
+
+5
+00:00:43,867 --> 00:00:48,279
+Có, tôi đã lái một chút với bố ở quê, nhưng chưa thi lần nào.
+
+6
+00:00:49,333 --> 00:00:51,290
+Khi nào bạn có thể đi học lái?
+
+7
+00:01:01,933 --> 00:01:05,876
+Tôi có thể đi học lái vào buổi chiều sau giờ làm, tốt nhất là thứ Hai và thứ Tư.
+
+8
+00:01:06,933 --> 00:01:16,414
+Hãy điền mẫu đơn 24 trên trang Zkouška A2 nanečisto. Đường link ở phần mô tả video. Và hãy đăng ký kênh — mỗi ngày đều có video mới.

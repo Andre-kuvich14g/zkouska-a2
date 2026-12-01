@@ -12,7 +12,7 @@ L = {
  og='Czech A2 exam for permanent residence: FAQ', ogd='Price, registration, points, documents and results — short answers with links to official sources.',
  back='← Zkouška A2 nanečisto · mock exam', h1='Czech A2 exam for permanent residence: frequently asked questions',
  lead='A short guide to the new exam format (from 11 April 2026), points, price, registration and results. Checked against the official website cestina-pro-cizince.cz (November 2026).',
- b1='▶ Take a free mock exam', b2='📚 Speaking and Writing lessons', b3='🔔 YouTube: a new video every day', b4='▶ Test yourself: A2 mock exam',
+ b1='▶ Take a free mock exam', b2='📚 Speaking and Writing lessons', b3='🔔 YouTube: a new video every day', b4='▶ Test yourself: A2 mock exam', b5='✈ Telegram: 1 exam task a day',
  src='Sources', srcn='Rules may change — check the official website before registering. Unofficial website',
  qa=[
   ('What is the A2 exam for permanent residence (trvalý pobyt)?', 'It is a Czech language exam at level A2. You submit the certificate together with your application for permanent residence in the Czech Republic. Since 11 April 2026 the exam has a <b>new format</b>.'),
@@ -33,7 +33,7 @@ L = {
  og='Kỳ thi A2 để xin thường trú ở Séc: câu hỏi thường gặp', ogd='Lệ phí, đăng ký, điểm, giấy tờ và kết quả — ngắn gọn, có liên kết tới nguồn chính thức.',
  back='← Zkouška A2 nanečisto · thi thử', h1='Kỳ thi tiếng Séc A2 để xin thường trú: câu hỏi thường gặp',
  lead='Tóm tắt về định dạng thi mới (từ 11/4/2026), điểm, lệ phí, đăng ký và kết quả. Đã đối chiếu với trang chính thức cestina-pro-cizince.cz (tháng 11/2026).',
- b1='▶ Thi thử miễn phí', b2='📚 Bài học Nói và Viết', b3='🔔 YouTube: mỗi ngày một video mới', b4='▶ Tự kiểm tra: thi thử A2',
+ b1='▶ Thi thử miễn phí', b2='📚 Bài học Nói và Viết', b3='🔔 YouTube: mỗi ngày một video mới', b4='▶ Tự kiểm tra: thi thử A2', b5='✈ Telegram: mỗi ngày 1 bài',
  src='Nguồn', srcn='Quy định có thể thay đổi — hãy kiểm tra trang chính thức trước khi đăng ký. Trang không chính thức',
  qa=[
   ('Kỳ thi A2 để xin thường trú (trvalý pobyt) là gì?', 'Đây là kỳ thi tiếng Séc trình độ A2. Chứng chỉ được nộp cùng hồ sơ xin thường trú tại Séc. Từ ngày 11/4/2026 kỳ thi có <b>định dạng mới</b>.'),
@@ -83,10 +83,10 @@ for lang, d in L.items():
 <p><a href="/{lang}/">{d["back"]}</a> · {SW(lang)}</p>
 <h1>{d["h1"]}</h1>
 <p class="lead">{d["lead"]}</p>
-<div class="cta"><a class="btn y" href="/{lang}/?utm_source=faq">{d["b1"]}</a><a class="btn" href="/learn/?lang={lang}">{d["b2"]}</a><a class="btn r" href="{YT}" rel="noopener" target="_blank">{d["b3"]}</a></div>
+<div class="cta"><a class="btn y" href="/{lang}/?utm_source=faq">{d["b1"]}</a><a class="btn" href="/learn/?lang={lang}">{d["b2"]}</a><a class="btn r" href="{YT}" rel="noopener" target="_blank">{d["b3"]}</a><a class="btn tg" href="https://t.me/+zNCpFZYhnf45MGNk" rel="noopener" target="_blank">{d["b5"]}</a></div>
 {qa}
 
-<div class="cta"><a class="btn y" href="/{lang}/?utm_source=faq">{d["b4"]}</a></div>
+<div class="cta"><a class="btn y" href="/{lang}/?utm_source=faq">{d["b4"]}</a><a class="btn tg" href="https://t.me/+zNCpFZYhnf45MGNk" rel="noopener" target="_blank">{d["b5"]}</a></div>
 <p class="src">{d["src"]}: <a href="https://cestina-pro-cizince.cz/trvaly-pobyt/a2/" rel="noopener">cestina-pro-cizince.cz/trvaly-pobyt/a2</a> (NPI ČR / MŠMT), <a href="https://cestina-pro-cizince.cz/trvaly-pobyt/a2/informace-ke-zkousce/" rel="noopener">Informace ke zkoušce</a>. {d["srcn"]} · <a href="/ochrana-osobnich-udaju.html">Ochrana osobních údajů</a></p>
 </main>
 </body>

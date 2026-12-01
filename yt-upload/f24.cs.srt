@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,397
+Psaní, úloha jedna. Formulář číslo 24. Chcete si udělat řidičský průkaz. Vyplňte přihlášku do autoškoly. Odpovězte celou větou, minimálně deset slov.
+
+2
+00:00:13,233 --> 00:00:15,190
+Proč chcete řidičský průkaz?
+
+3
+00:00:25,833 --> 00:00:30,246
+Chci řidičský průkaz, protože potřebuju jezdit do práce a vozit děti do školy.
+
+4
+00:00:31,300 --> 00:00:33,205
+Řídil/a jste už někdy auto?
+
+5
+00:00:43,867 --> 00:00:48,279
+Ano, trochu jsem řídil s otcem na vesnici, ale nemám žádnou zkoušku.
+
+6
+00:00:49,333 --> 00:00:51,290
+Kdy můžete chodit na jízdy?
+
+7
+00:01:01,933 --> 00:01:05,876
+Na jízdy můžu chodit odpoledne po práci, nejlépe v pondělí a ve středu.
+
+8
+00:01:06,933 --> 00:01:16,414
+Vyplňte formulář 24 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.

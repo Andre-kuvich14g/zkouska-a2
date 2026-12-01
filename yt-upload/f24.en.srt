@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,397
+Writing, task one. Form number 24. You want to get a driving licence. Fill in the driving school application. Answer in a full sentence, at least ten words.
+
+2
+00:00:13,233 --> 00:00:15,190
+Why do you want a driving licence?
+
+3
+00:00:25,833 --> 00:00:30,246
+I want a driving licence because I need to drive to work and take the children to school.
+
+4
+00:00:31,300 --> 00:00:33,205
+Have you ever driven a car?
+
+5
+00:00:43,867 --> 00:00:48,279
+Yes, I drove a little with my father in the village, but I have no test.
+
+6
+00:00:49,333 --> 00:00:51,290
+When can you come to driving lessons?
+
+7
+00:01:01,933 --> 00:01:05,876
+I can come to lessons in the afternoon after work, ideally on Monday and Wednesday.
+
+8
+00:01:06,933 --> 00:01:16,414
+Fill in form 24 on the Zkouška A2 nanečisto website. The link is in the video description. And subscribe to the channel — there's a new video every day.

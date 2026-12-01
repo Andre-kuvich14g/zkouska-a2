@@ -148,6 +148,12 @@ def build():
         hurl = f'{BASE}temata/{sslug}/'
         inner = f'<p class="bc"><a href="/">Zkouška A2 nanečisto</a> › <a href="/temata/">Témata</a> › {E(cz)}</p><h1>{E(cz)}: všech 40 témat se vzory</h1>'
         inner += f'<p class="lead">{E(d_cz)} <b>{pts} bodů.</b><br>{E(uk)}: {E(d_uk)}</p>'
+        # 1.12 (+2 % сайт): блок «Velké opakování» — усі збірки цієї частини (по 5 тем в одному відео)
+        pre = {'m': 'om1_', 'd': 'om2_', 'v': 'om3_', 'r': 'om4_', 'f': 'sb_p', 'p': 'sb_p'}.get(vl)
+        oms = [(C, IDS[f'{pre}{C}']) for C in range(1, 9) if pre and isinstance(IDS.get(f'{pre}{C}'), str)]
+        if oms:
+            inner += '<h2>📚 Velké opakování – 5 témat v jednom videu</h2><p class="lead">Усі 5 тем блоку в одному відео: вправа, зразки, 12 фраз і 5 типових помилок.</p><ul class="list">' + ''.join(
+                f'<li><a href="https://www.youtube.com/watch?v={v}" rel="noopener">▶ {C}. díl – témata {5 * C - 4}–{5 * C}</a></li>' for C, v in oms) + '</ul>'
         inner += '<ol class="list">' + ''.join(f'<li><a href="{ps}/">{E(it["cz"])}</a>{" · " + E(it["uk"]) if it["uk"] else ""}</li>' for n, it, ps in links) + '</ol>' + cta(lh, 1)
         open(os.path.join(out, sslug, 'index.html'), 'w', encoding='utf-8').write(page(f'{cz}: 40 témat se vzorovými odpověďmi | Zkouška A2 trvalý pobyt',
             f'{cz} – všech 40 témat zkoušky A2 pro trvalý pobyt se vzorovými odpověďmi. {uk}: 40 тем зі зразками.', hurl, '', inner,

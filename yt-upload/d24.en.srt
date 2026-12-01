@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,759
+Speaking, task two. Card number 24. You are in an electronics shop. You want to buy a new laptop. Ask four questions.
+
+2
+00:00:10,600 --> 00:00:14,542
+You are in an electronics shop. You want to buy a new laptop.
+
+3
+00:00:15,400 --> 00:00:17,984
+Good afternoon. What can I do for you?
+
+4
+00:00:23,633 --> 00:00:26,557
+Hello, how much is this laptop?
+
+5
+00:00:27,100 --> 00:00:31,042
+This laptop costs 15,990 crowns.
+
+6
+00:00:36,700 --> 00:00:38,317
+How long is the warranty?
+
+7
+00:00:38,867 --> 00:00:40,197
+The warranty is two years.
+
+8
+00:00:45,833 --> 00:00:47,503
+Can I pay in instalments?
+
+9
+00:00:48,067 --> 00:00:50,233
+Yes, you can pay in instalments.
+
+10
+00:00:55,867 --> 00:00:57,249
+Do you have it in stock?
+
+11
+00:00:57,800 --> 00:01:01,089
+Yes, we have it in stock, you can take it right away.
+
+12
+00:01:01,733 --> 00:01:04,840
+Thank you for the information. Goodbye.
+
+13
+00:01:05,500 --> 00:01:06,987
+Thank you for your purchase.
+
+14
+00:01:07,633 --> 00:01:17,061
+Practise card 24 on the Zkouška A2 nanečisto website. The link is in the video description. And subscribe to the channel — there's a new video every day.

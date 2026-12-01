@@ -17,7 +17,7 @@
  
  
  
- </g><g transform="translate(660,420) rotate(0) scale(0.7)"><rect x="0" y="0" width="400" height="250" rx="18" fill="#1d2433"/><rect x="16" y="16" width="368" height="210" rx="10" fill="#fff"/><path d="M-30 250 h460 l-30 30 h-400Z" fill="#3a4256"/></g><g transform="translate(1100,120) rotate(14) scale(0.9)"><path d="M0 0 h150 l40 40 l-40 40 h-150z" fill="#ffd500" stroke="#1d2433" stroke-width="5"/><circle cx="150" cy="40" r="8" fill="#1d2433"/><text x="72" y="52" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="32" fill="#1d2433">18 990 Kč</text></g><g transform="translate(1000,420) scale(0.9,0.9)">
+ </g><g transform="translate(660,420) rotate(0) scale(0.7)"><rect x="0" y="0" width="400" height="250" rx="18" fill="#1d2433"/><rect x="16" y="16" width="368" height="210" rx="10" fill="#fff"/><path d="M-30 250 h460 l-30 30 h-400Z" fill="#3a4256"/></g><g transform="translate(1100,120) rotate(14) scale(0.9)"><path d="M0 0 h150 l40 40 l-40 40 h-150z" fill="#ffd500" stroke="#1d2433" stroke-width="5"/><circle cx="150" cy="40" r="8" fill="#1d2433"/><text x="72" y="52" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="32" fill="#1d2433">15 990 Kč</text></g><g transform="translate(1000,420) scale(0.9,0.9)">
  <ellipse cx="0" cy="190" rx="70" ry="14" fill="rgba(0,0,0,.16)"/>
  
  <path d="M-55 182 Q-60 70 0 62 Q60 70 55 182 Z" fill="#2bb673"/>
