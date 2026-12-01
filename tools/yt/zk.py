@@ -60,11 +60,10 @@ def score(i, items, bad, good, uk, text):
 # ---------- ІНТРО ----------
 chap('Úvod')
 add(dict(kind='zk-intro', parts=[(nm, what, pts) for _, nm, what, pts in PARTS]),
-    f'Zkouška A2 nanečisto. Varianta {cznum(N)}. Celá ústní zkouška a psaní – přesně tak, jak to bude na skutečné zkoušce pro trvalý pobyt. '
-    'Připravte si papír a tužku. Na konci si spočítáte body a uvidíte, jestli byste zkoušku udělali.', pad=1.0)
-add(dict(kind='zk-how', items=['⏱ Když běží čas – pište nebo mluvte nahlas', '✅ Potom uslyšíte vzorovou odpověď', '🧮 Po každé úloze si dáte body'],
-         uk='Коли йде таймер — пишіть або відповідайте вголос · потім зразок · після кожної частини рахуєте бали'),
-    'Jak to funguje? Když běží čas, pište nebo odpovídejte nahlas. Potom uslyšíte vzorovou odpověď. A po každé úloze si dáte body.', pad=1.0)
+    f'Zkouška A2 nanečisto. Varianta {cznum(N)}. Psaní a celá ústní zkouška – jako na skutečné zkoušce.', pad=0.6)
+add(dict(kind='zk-how', items=['⏱ Když běží čas – odpovídejte nahlas', '⏸ Potřebujete víc času? Zastavte video', '✅ Potom vzorová odpověď a body'],
+         uk='Коли йде таймер — відповідайте вголос · потрібно більше часу — зупиніть відео · потім зразок і бали'),
+    'Když běží čas, odpovídejte nahlas. Potřebujete víc času? Zastavte video. Potom uslyšíte vzorovou odpověď a dáte si body.', pad=0.6)
 
 # ---------- PSANÍ 1 ----------
 t1 = W['t1']
@@ -171,9 +170,9 @@ lines = [['T', t0]]
 for r, t in dl[1:]:
     t2_ = fem(t) if r == 'T' else masc(t)
     if r == 'U':
-        wait(dict(kind='zk-dlg', lines=list(lines[-4:])), 5, 'Teď vy!', 'r', 'Mluvení 4 · Domluva')
+        wait(dict(kind='zk-dlg', lines=list(lines[-3:])), 5, 'Teď vy!', 'r', 'Mluvení 4 · Domluva')
     lines.append([r, t2_])
-    add(dict(kind='r-dialog', lines=list(lines[-5:]), name='Situace'), t2_, v=EL_F if r == 'T' else EL_M, pad=0.3, sec='r', part='Mluvení 4 · Domluva')
+    add(dict(kind='r-dialog', lines=list(lines[-3:]), name='Situace'), t2_, v=EL_F if r == 'T' else EL_M, pad=0.3, sec='r', part='Mluvení 4 · Domluva')
 score(5, ['Navrhněte: Můžeme…', 'Reagujte na zkoušející', 'Vyberte jednu možnost', 'Řekněte proč: protože…'],
       'Květiny.', 'Protože má ráda květiny a udělají jí radost.', 'Пропозиція + реакція + вибір + «protože…» — до 7 балів (+3 за вимову за всю усну частину)',
       'Kolik bodů? Za domluvu je až sedm bodů. A za výslovnost v celé ústní části dostanete ještě až tři body.')
@@ -182,7 +181,7 @@ score(5, ['Navrhněte: Můžeme…', 'Reagujte na zkoušející', 'Vyberte jednu
 chap('Výsledek: kolik máte bodů?')
 add(dict(kind='zk-total', parts=[(nm, what, pts) for _, nm, what, pts in PARTS]),
     'Sečtěte si body. Za Mluvení můžete mít čtyřicet bodů a potřebujete aspoň dvacet čtyři. Za Psaní je dvacet bodů – spolu se čtením a poslechem potřebujete z písemné části aspoň čtyřicet dva bodů ze sedmdesáti.', pad=1.6)
-add(dict(kind='zk-cta'), 'Kolik bodů máte vy? Napište své skóre do komentáře. A jestli vám video pomohlo, odebírejte kanál – další varianta už brzy.', pad=1.8)
+add(dict(kind='zk-cta'), 'Kolik bodů máte? Napište do komentáře. A odebírejte kanál – další varianta už brzy.', pad=1.8)
 chap('Co dál')
 add(dict(kind='zk-outro', nxt=N + 1),
     'Celou zkoušku i se čtením a poslechem si můžete udělat zdarma na webu Zkouška A2 nanečisto. Odkaz je v popisu.', pad=2.5)
