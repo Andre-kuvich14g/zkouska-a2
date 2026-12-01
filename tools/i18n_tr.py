@@ -832,3 +832,7 @@ T += [
 T += [
 ("Показати всі новини ↓", "Show all news ↓", "Показать все новости ↓", "Xem tất cả tin tức ↓"),
 ]
+T += [
+("🎬 Урок 24 і збірка Mluvení 3 (історії 16–20).", "🎬 Lesson 24 and a Mluvení 3 review (stories 16–20).", "🎬 Урок 24 и подборка Mluvení 3 (истории 16–20).", "🎬 Bài 24 và video ôn Mluvení 3 (chuyện 16–20)."),
+("Заявка в автошколу, e-mail учительці з проханням про зустріч, телебачення й інтернет, покупка ноутбука, потяг запізнюється, одноденна поїздка в суботу, а також 5 історій 16–20 у минулому часі.", "A driving school application, an e-mail asking the teacher for a meeting, TV and the internet, buying a laptop, a delayed train, a Saturday day trip, plus 5 stories 16–20 in the past tense.", "Заявка в автошколу, e-mail учительнице с просьбой о встрече, телевидение и интернет, покупка ноутбука, поезд опаздывает, однодневная поездка в субботу, а также 5 историй 16–20 в прошедшем времени.", "Đơn học lái xe, e-mail xin gặp cô giáo, truyền hình và internet, mua máy tính xách tay, tàu bị trễ, chuyến đi trong ngày thứ Bảy, cùng 5 câu chuyện 16–20 ở thì quá khứ."),
+]
