@@ -110,7 +110,7 @@ for ti, tp in enumerate(S['t1'], 1):
     add(dict(kind='zk-topic', i=ti, top=tp['topic']), f"Téma {cznum(ti) if ti > 1 else 'jedna'}: {tp['topic']}.", v=EL_F, pad=0.6, sec='m', part='Mluvení 1 · Otázky')
     for q, a in zip(tp['questions'], tp['answers']):
         qn += 1; q2, a2 = masc(q), clean(masc(a))
-        base = dict(kind='m-q', k=qn, q=q2, cz=tp['topic'])
+        base = dict(kind='m-q', k=qn, tot=8, q=q2, cz=tp['topic'])
         add(base, q2, v=EL_F, pad=0.4, sec='m', part='Mluvení 1 · ' + tp['topic'])
         wait(dict(base, kind='m'), 7, 'Teď vy! Odpovězte nahlas.', 'm', 'Mluvení 1 · ' + tp['topic'])
         add(dict(base, kind='m-a', a=a2), a2, pad=0.6, sec='m', part='Mluvení 1 · ' + tp['topic'])

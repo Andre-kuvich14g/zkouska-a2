@@ -148,17 +148,44 @@ body.hasside .pics{flex-wrap:nowrap !important;gap:14px}body.hasside .pics .pic{
 .intro2{position:absolute;top:110px;bottom:84px;left:0;right:0;display:flex;align-items:center;gap:60px;padding:0 90px}
 .intro2 img{width:900px;border-radius:30px;box-shadow:0 10px 0 rgba(0,0,0,.12)}
 .intro2 .tx{flex:1;text-align:left}
+
+.zt{font-size:44px;font-weight:900;letter-spacing:6px;color:var(--c)}
+.zh{font-size:128px;font-weight:900;line-height:1;margin:14px 0 10px}
+.zv{display:inline-block;font-size:54px;font-weight:900;color:#fff;background:#c4342b;border-radius:18px;padding:8px 30px;transform:rotate(-2deg)}
+.zp{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:46px;width:1700px}
+.zp div{background:#fff;border:3px solid #d9dfea;border-radius:22px;padding:18px 10px;font-size:30px;font-weight:800;line-height:1.2}
+.zp div b{display:block;font-size:56px;color:var(--c)}.zp div i{display:block;font-style:normal;font-size:26px;color:#5b6680;font-weight:700}
+.zsec{display:flex;align-items:center;gap:60px;text-align:left;width:1650px}
+.zsec .n{width:300px;height:300px;border-radius:40px;background:var(--c);color:#fff;display:grid;place-items:center;font-size:200px;font-weight:900;flex:none;box-shadow:0 12px 0 rgba(0,0,0,.15)}
+.zsec .lab{font-size:40px;font-weight:900;color:var(--c);letter-spacing:3px}
+.zsec .nm{font-size:110px;font-weight:900;line-height:1}
+.zsec .su{font-size:42px;color:#5b6680;margin-top:12px;font-weight:700}
+.zch{display:flex;gap:16px;margin-top:26px;flex-wrap:wrap}.zch span{font-size:36px;font-weight:800;background:var(--cs);color:var(--c);border-radius:999px;padding:10px 26px}
+.zch span.pt{background:#ffd500;color:#16203a}
+.zsc{display:flex;gap:50px;width:1700px;text-align:left;align-items:stretch}
+.zsc .l{flex:1}.zsc .l h2{font-size:72px;font-weight:900;margin-bottom:18px}.zsc .l h2 b{color:var(--c)}
+.zsc .l div{font-size:44px;font-weight:700;padding:12px 0;border-bottom:2px solid #e5e9f1}.zsc .l div::before{content:'☐  ';color:var(--c)}
+.zsc .r{width:720px;display:flex;flex-direction:column;gap:22px;justify-content:center}
+.zsc .bx{border-radius:24px;padding:22px 30px;font-size:40px;font-weight:700;line-height:1.3}
+.zsc .bx small{display:block;font-size:26px;font-weight:900;letter-spacing:2px;margin-bottom:8px}
+.zsc .bx.no{background:#fdecec;border:3px solid #c4342b;color:#8b1e17}.zsc .bx.no span{text-decoration:line-through;text-decoration-thickness:4px}
+.zsc .bx.ok{background:#f3fbf5;border:3px solid #15803d;color:#0f4d26}
+.ztab{width:1400px;background:#fff;border:3px solid #d9dfea;border-radius:28px;overflow:hidden;text-align:left}
+.ztab div{display:flex;justify-content:space-between;padding:14px 40px;font-size:42px;font-weight:700;border-bottom:2px solid #eef1f6}
+.ztab div b{font-weight:900;color:#1f4e9c}.ztab div.s{background:#1f4e9c;color:#fff}.ztab div.s b{color:#ffd500}
+.zpass{margin-top:30px;display:flex;gap:30px}.zpass span{font-size:40px;font-weight:900;border-radius:20px;padding:16px 30px;background:#fff8d6;border:3px solid #ffd500}
 `;
 const SEC = {
   m: ['#1f5fbf', '#e4edfb', 'MLUVENÍ · ÚLOHA 1', 'Téma'], p: ['#15803d', '#e3f4e8', 'PSANÍ · ÚLOHA 2', 'E-mail'],
   f: ['#15803d', '#e3f4e8', 'PSANÍ · ÚLOHA 1', 'Formulář'], d: ['#0f766e', '#dcf2ef', 'MLUVENÍ · ÚLOHA 2', 'Karta'],
   v: ['#c2410c', '#fdeadf', 'MLUVENÍ · ÚLOHA 3', 'Příběh'], r: ['#6d3fc0', '#eee6fb', 'MLUVENÍ · ÚLOHA 4', 'Situace'],
-  l: ['#be185d', '#fce7f3', 'POSLECH · CELÝ TEST', 'Test'] };
+  l: ['#be185d', '#fce7f3', 'POSLECH · CELÝ TEST', 'Test'],
+  z: ['#1f4e9c', '#e4ecfa', 'ZKOUŠKA NANEČISTO', 'Varianta'] };
 function frame(p, s, body) {
   const k = s.sec || s.kind[0]; const [c, cs, badge, lab] = SEC[k];
   const nm = s.name || s.cz || s.subj;
-  const left = s.prod ? s.prod : s.sb ? `${s.sbu || 'Mluvení 1'} · <b>Velké opakování ${s.sb}</b> · ${s.sbr || 'témata'} ${5*s.sb-4}–${5*s.sb}` : k === 'l' ? `Poslech · test <b>${s.n}/20</b>${s.u ? ` · úloha <b>${s.u}</b>` : ''}` : `${lab} <b>${s.n}/40</b> · ${esc(nm)}`;
-  const badge2 = s.sb ? `${(s.sbu || 'Mluvení 1').toUpperCase()} · OPAKOVÁNÍ` : k === 'l' && s.u ? `POSLECH · ÚLOHA ${s.u}` : badge;
+  const left = s.zk ? `Zkouška nanečisto · <b>varianta ${s.zk}</b>${s.zpart ? ' · ' + esc(s.zpart) : ''}` : s.prod ? s.prod : s.sb ? `${s.sbu || 'Mluvení 1'} · <b>Velké opakování ${s.sb}</b> · ${s.sbr || 'témata'} ${5*s.sb-4}–${5*s.sb}` : k === 'l' ? `Poslech · test <b>${s.n}/20</b>${s.u ? ` · úloha <b>${s.u}</b>` : ''}` : `${lab} <b>${s.n}/40</b> · ${esc(nm)}`;
+  const badge2 = s.zk ? (k === 'z' ? 'ZKOUŠKA NANEČISTO' : badge) : s.sb ? `${(s.sbu || 'Mluvení 1').toUpperCase()} · OPAKOVÁNÍ` : k === 'l' && s.u ? `POSLECH · ÚLOHA ${s.u}` : badge;
   return `<!doctype html><html><head><meta charset="utf-8"><style>${css}${CSS2} :root{--c:${c};--cs:${cs}}</style></head><body class="${s.side ? 'hasside' : ''}">${s.side ? `<img class="sideimg" src="file://${s.side}">` : ''}
 <div class="hd"><img src="file://${ICON}"><b>Zkouška A2 nanečisto</b><span class="badge">${badge2}</span></div>${body}
 <div class="ft"><span>${left}</span><span style="color:#1f4e9c;font-weight:800">🌐 ${SITE}</span></div></body></html>`;
@@ -177,6 +204,15 @@ function body(p, s) {
 
 
 
+    case 'zk-intro': return `<div class="main"><div class="zt">CELÁ ÚSTNÍ ZKOUŠKA + PSANÍ</div><div class="zh">Zkouška A2 nanečisto</div><span class="zv">VARIANTA ${s.zk}</span><div class="zp">${s.parts.map(([nm, w, pt]) => `<div>${esc(nm)}<i>${esc(w)}</i><b>${pt}</b><i>bodů</i></div>`).join('')}</div><div class="uk">🇺🇦 Пробний іспит: уся усна частина + письмо, як на справжньому іспиті на ПМЖ. Приготуйте папір і ручку</div></div>`;
+    case 'zk-how': return `<div class="main"><div class="title" style="font-size:90px;margin-bottom:30px">Jak to funguje?</div><div class="tns" style="font-size:56px">${s.items.map(x => `<div>${esc(x)}</div>`).join('')}</div><div class="uk">🇺🇦 ${esc(s.uk)}</div></div>`;
+    case 'zk-sec': return `<div class="main"><div class="zsec"><div class="n">${s.i}</div><div><div class="lab">ÚLOHA ${s.i} / 6 · ${esc(s.time)}</div><div class="nm">${esc(s.nm)}</div><div class="su">${esc(s.what)} · ${esc(s.sub)}</div><div class="zch"><span class="pt">${s.pts} bodů</span>${s.crit.map(c => `<span>${esc(c)}</span>`).join('')}</div></div></div><div class="uk">🇺🇦 ${esc(s.uk)}</div></div>`;
+    case 'zk-topic': return `<div class="main"><span class="chip">TÉMA ${s.i} / 2</span><div class="title" style="font-size:150px">${esc(s.top)}</div><div class="sub">4 otázky · 7 sekund na odpověď · pak vzor</div></div>`;
+    case 'zk-score': return `<div class="main"><div class="zsc"><div class="l"><h2>Kolik bodů? <b>max ${s.pts}</b></h2>${s.items.map(x => `<div>${esc(x)}</div>`).join('')}</div><div class="r"><div class="bx no"><small>✗ MÁLO BODŮ</small><span>${esc(s.bad)}</span></div><div class="bx ok"><small>✓ PLNÝ POČET BODŮ</small>${esc(s.good)}</div></div></div><div class="uk">🇺🇦 ${esc(s.uk)}</div></div>`;
+    case 'zk-total': return `<div class="main"><div class="title" style="font-size:80px;margin-bottom:24px">Spočítejte si body</div><div class="ztab">${s.parts.map(([nm, w, pt]) => `<div><span>${esc(nm)} · ${esc(w)}</span><b>___ / ${pt}</b></div>`).join('')}<div><span>Výslovnost (celé Mluvení)</span><b>___ / 3</b></div><div class="s"><span>MLUVENÍ celkem</span><b>___ / 40</b></div></div><div class="zpass"><span>✅ Mluvení: aspoň 24 / 40</span><span>✍️ Psaní + čtení + poslech: aspoň 42 / 70</span></div></div>`;
+    case 'zk-cta': return `<div class="main"><div class="big">💬 🎯</div><div class="title" style="font-size:96px;margin-top:20px">Kolik bodů máte vy?</div><div class="sub">Napište své skóre do komentáře · odebírejte kanál – další varianta brzy</div><div class="uk">🇺🇦 Напишіть у коментарях, скільки балів набрали — і підпишіться 🔔</div></div>`;
+    case 'zk-outro': return `<div class="main"><div class="title" style="font-size:80px">Celou zkoušku i se čtením a poslechem</div><div class="url">${SITE}</div><div class="sub">Odkaz v popisu · zdarma · 20 variant</div><div class="subs">▶ Příště: varianta ${s.nxt}</div></div>`;
+    case 'zk-dlg-wait': return `<div class="chat">${s.lines.slice(-4).map(([r, t]) => `<div class="bub ${r === 'U' ? 'u' : 't'}"><small>${r === 'U' ? 'VY' : 'ZKOUŠEJÍCÍ'}</small>${esc(t)}</div>`).join('')}<div class="wait" style="align-self:flex-end;margin-top:14px"><div class="cd">${s.c}</div>${esc(s.msg)}</div></div>`;
     case 'pr-txt': return `<div class="main"><span class="chip">${esc(s.chip)}</span><div class="title" style="font-size:${s.t.length > 150 ? 46 : s.t.length > 90 ? 56 : s.t.length > 45 ? 68 : 84}px;line-height:1.2;max-width:1600px">${esc(s.t)}</div></div>`;
     case 'pr-hook': return `<div class="main"><div class="big">🎧</div><div class="title" style="font-size:110px;margin-top:20px">${esc(s.t)}</div><div class="sub">${esc(s.sub || '')}</div></div>`;
     case 'pr-block': return `<div class="main"><span class="chip">BLOK ${s.b} / 8</span><div class="title" style="font-size:96px">${esc(s.t)}</div><div class="tns" style="font-size:40px;margin-top:26px;text-align:left">${s.names.map((x, i) => `<div>${s.a + i}. ${esc(x)}</div>`).join('')}</div><div class="dots">${[1,2,3,4,5,6,7,8].map(k => `<i class="${k < s.b ? 'ok' : (k === s.b ? 'on' : '')}"></i>`).join('')}</div></div>`;
@@ -229,8 +265,8 @@ function body(p, s) {
     case 'r-task': case 'r-task-wait': return `<div class="main"><div class="sit">${esc(s.sit)}</div><div class="opts">${s.opts.map(o => o.scn ? `<div class="opt sc"><img src="file://${o.scn}"><span>${esc(o.t)}</span></div>` : `<div class="opt"><img src="file://${OM}${o.om}.svg">${esc(o.t)}</div>`).join('')}</div>${s.kind === 'r-task-wait' ? `<div class="wait"><div class="cd">${s.c}</div>${esc(s.msg)}</div>` : ''}</div>`;
     case 'r-dialog': return `<div class="chat">${s.lines.slice(-5).map(([r, t]) => `<div class="bub ${r === 'U' ? 'u' : 't'}"><small>${r === 'U' ? 'VY' : 'ZKOUŠEJÍCÍ'}</small>${esc(t)}</div>`).join('')}</div>`;
     case 'm-intro': return `<div class="main"><span class="chip">Téma ${s.n} / 40</span><div class="title">${esc(s.cz)}</div><div class="sub">10 otázek · poslouchejte a odpovězte nahlas</div><div class="tr">${esc(p.uk)} · ${esc(p.ru)} · ${esc(p.en)} · ${esc(p.vi)}</div></div>`;
-    case 'm-q': return `<div class="main"><div class="card"><div class="qn">OTÁZKA ${s.k} / 10</div><div class="q">${esc(s.q)}</div></div></div>`;
-    case 'm-wait': return `<div class="main"><div class="card"><div class="qn">OTÁZKA ${s.k} / 10</div><div class="q">${esc(s.q)}</div></div><div class="wait"><div class="cd">${s.c}</div>Teď vy! Odpovězte nahlas.</div></div>`;
+    case 'm-q': return `<div class="main"><div class="card"><div class="qn">OTÁZKA ${s.k} / ${s.tot || 10}</div><div class="q">${esc(s.q)}</div></div></div>`;
+    case 'm-wait': return `<div class="main"><div class="card"><div class="qn">OTÁZKA ${s.k} / ${s.tot || 10}</div><div class="q">${esc(s.q)}</div></div><div class="wait"><div class="cd">${s.c}</div>Teď vy! Odpovězte nahlas.</div></div>`;
     case 'm-a': return `<div class="main"><div class="qs">${s.k}. ${esc(s.q)}</div><div class="card ans"><div class="al">VZOROVÁ ODPOVĚĎ · <span class="hw" style="font-size:24px">slova z otázky</span></div><div class="a">${hl(s.a, s.q)}</div></div></div>`;
     case 'm-outro': return `<div class="main"><div class="title" style="font-size:84px">Procvičte si téma ${s.n} na webu</div><div class="url">${SITE}</div><div class="sub">Odkaz v popisu videa · web poslouchá a kontroluje vaši odpověď · zdarma</div><div class="subs">🔔 Odebírejte kanál – každý den nové video</div>${s.nxt ? `<div class="tr" style="font-size:40px;color:#1f5fbf;font-weight:700">Zítra: Téma ${s.n + 1} – ${esc(s.nxt)}</div>` : ''}</div>`;
     case 'p-intro': return `<div class="main"><span class="chip">E-mail ${s.n} / 40</span><div class="title">${esc(s.subj)}</div><div class="sub">Psaní · úloha 2 · minimálně 35 slov · 12 bodů</div></div>`;
