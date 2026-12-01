@@ -74,7 +74,7 @@ sec_slide(0, f"{t1['form']}", 'Na zkoušce: Psaní 1 + 2 = 25 minut', ['3 otázk
 for k, (q, a) in enumerate(zip(t1['questions'], t1['models']), 1):
     a = clean(masc(a)); base = dict(kind='f-q', sit=t1['form'], k=k, q=q, name=t1['form'])
     add(base, q, pad=0.5, sec='f', part='Psaní 1 · Formulář')
-    wait(base, 15, 'Pište! Celá věta, minimálně 10 slov.', 'f', 'Psaní 1 · Formulář')
+    wait(base, 5, 'Pište! Celá věta, minimálně 10 slov.', 'f', 'Psaní 1 · Formulář')
     add(dict(base, kind='f-a', a=a, wc=words(a)), a, pad=0.9, sec='f', part='Psaní 1 · Formulář')
 q0, a0 = t1['questions'][0], clean(masc(t1['models'][0]))
 score(0, ['Celá věta, ne jedno slovo', 'Minimálně 10 slov', 'Odpovídá přesně na otázku', 'Bez velkých chyb'],
@@ -89,7 +89,7 @@ sec_slide(1, t2['subject'], 'Na zkoušce: Psaní 1 + 2 = 25 minut', ['5 obrázk�
           f"Psaní, úloha dvě. E-mail. {masc(t2['situation'])} Ke každému obrázku napište jednu větu, celkem minimálně třicet pět slov.")
 base = dict(kind='p-task', subj=t2['subject'], sit=masc(t2['situation']), to=t2['to'], pr=pr, sec='p')
 add(base, None, dur=2.0, sec='p', part='Psaní 2 · E-mail')
-wait(base, 30, 'Zastavte video a napište e-mail.', 'p', 'Psaní 2 · E-mail')
+wait(base, 5, 'Zastavte video a napište e-mail.', 'p', 'Psaní 2 · E-mail')
 mod = clean(masc(t2['model'])).replace('Andrij Kovalenko', 'Andrij Kovalenko')
 lines = mod.split('\n'); greet, close = lines[0], '\n'.join(lines[-2:]); body = ' '.join(lines[1:-2])
 sents = [x.strip() for x in re.split(r'(?<=[.!?])(?<![0-9]\.)\s+(?=[A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ])', body) if x.strip()]
@@ -112,7 +112,7 @@ for ti, tp in enumerate(S['t1'], 1):
         qn += 1; q2, a2 = masc(q), clean(masc(a))
         base = dict(kind='m-q', k=qn, tot=8, q=q2, cz=tp['topic'])
         add(base, q2, v=EL_F, pad=0.4, sec='m', part='Mluvení 1 · ' + tp['topic'])
-        wait(dict(base, kind='m'), 7, 'Teď vy! Odpovězte nahlas.', 'm', 'Mluvení 1 · ' + tp['topic'])
+        wait(dict(base, kind='m'), 5, 'Teď vy! Odpovězte nahlas.', 'm', 'Mluvení 1 · ' + tp['topic'])
         add(dict(base, kind='m-a', a=a2), a2, pad=0.6, sec='m', part='Mluvení 1 · ' + tp['topic'])
 score(2, ['1 bod za každou otázku', 'Celá věta – nejlépe dvě', 'Správný čas: byl jsem / budu', 'Konkrétně: kde, kdy, kolik'],
       'Ve skladu.', clean(masc(S['t1'][0]['answers'][0])), 'За кожне питання 1 бал. Одне слово — мало; два повні речення — надійно',
@@ -131,7 +131,7 @@ for ci, cd in enumerate(S['t2'], 1):
     for r, t in dl[1:]:
         if r == 'U' and k < 4:
             k += 1
-            wait(dict(kind='d-cue', sit=sit, goal=goal, cues=cues, k=k, lines=[], name=nm), 6, 'Teď vy! Zeptejte se.', 'd', f'Mluvení 2 · karta {ci}')
+            wait(dict(kind='d-cue', sit=sit, goal=goal, cues=cues, k=k, lines=[], name=nm), 5, 'Teď vy! Zeptejte se.', 'd', f'Mluvení 2 · karta {ci}')
             lines = [['U', masc(t)]]
             add(dict(kind='d-chat', sit=sit, goal=goal, cues=cues, k=k, lines=list(lines), name=nm), masc(t), pad=0.3, sec='d', part=f'Mluvení 2 · karta {ci}')
         else:
@@ -149,8 +149,7 @@ sec_slide(4, t3['title'], 'Na zkoušce: celé Mluvení asi 15 minut', ['4 obráz
           'Mluvení, úloha tři. Vyprávějte příběh podle čtyř obrázků. Vždycky v minulém čase.')
 base = dict(kind='v-pics', q=t3['q'], pics=pics, scn=None, name=t3['title'])
 add(base, t3['q'], v=EL_F, pad=0.5, sec='v', part='Mluvení 3 · Vyprávění')
-wait(base, 15, 'Připravte se – prohlédněte si obrázky.', 'v', 'Mluvení 3 · příprava')
-wait(base, 40, 'Teď vy! Vyprávějte v minulém čase.', 'v', 'Mluvení 3 · vyprávějte')
+wait(base, 5, 'Teď vy! Vyprávějte v minulém čase.', 'v', 'Mluvení 3 · vyprávějte')
 sents = [x.strip() for x in re.split(r'(?<=[.!?])(?<![0-9]\.)\s+(?=[A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ])', clean(masc(t3['model']))) if x.strip()]
 mp = [min(3, i * 4 // len(sents)) for i in range(len(sents))]
 for k, x in enumerate(sents):
@@ -172,7 +171,7 @@ lines = [['T', t0]]
 for r, t in dl[1:]:
     t2_ = fem(t) if r == 'T' else masc(t)
     if r == 'U':
-        wait(dict(kind='zk-dlg', lines=list(lines[-4:])), 6, 'Teď vy!', 'r', 'Mluvení 4 · Domluva')
+        wait(dict(kind='zk-dlg', lines=list(lines[-4:])), 5, 'Teď vy!', 'r', 'Mluvení 4 · Domluva')
     lines.append([r, t2_])
     add(dict(kind='r-dialog', lines=list(lines[-5:]), name='Situace'), t2_, v=EL_F if r == 'T' else EL_M, pad=0.3, sec='r', part='Mluvení 4 · Domluva')
 score(5, ['Navrhněte: Můžeme…', 'Reagujte na zkoušející', 'Vyberte jednu možnost', 'Řekněte proč: protože…'],
