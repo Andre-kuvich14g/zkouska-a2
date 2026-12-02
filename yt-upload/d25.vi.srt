@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,863
+Nói, bài hai. Thẻ số 25. Bạn đang ở bưu điện. Bạn muốn nhận bưu kiện. Hãy đặt bốn câu hỏi.
+
+2
+00:00:10,700 --> 00:00:13,754
+Bạn đang ở bưu điện. Bạn muốn nhận bưu kiện.
+
+3
+00:00:14,600 --> 00:00:17,184
+Xin chào. Tôi có thể giúp gì cho bạn?
+
+4
+00:00:22,833 --> 00:00:25,417
+Xin chào, tôi có thể nhận bưu kiện ở đâu?
+
+5
+00:00:25,967 --> 00:00:28,603
+Bưu kiện được trả ở quầy số 3.
+
+6
+00:00:34,267 --> 00:00:35,597
+Tôi có cần giấy tờ tùy thân không?
+
+7
+00:00:36,133 --> 00:00:38,351
+Có, bạn cần hộ chiếu hoặc thẻ căn cước.
+
+8
+00:00:44,000 --> 00:00:45,748
+Cửa hàng mở đến mấy giờ?
+
+9
+00:00:46,300 --> 00:00:48,936
+Chúng tôi mở cửa đến 18 giờ.
+
+10
+00:00:54,600 --> 00:00:56,635
+Vợ tôi có thể nhận bưu kiện thay không?
+
+11
+00:00:57,200 --> 00:00:59,706
+Có, nhưng cô ấy cần giấy ủy quyền của anh.
+
+12
+00:01:00,367 --> 00:01:03,473
+Cảm ơn thông tin. Tạm biệt.
+
+13
+00:01:04,133 --> 00:01:05,385
+Tạm biệt.
+
+14
+00:01:06,033 --> 00:01:15,096
+Hãy luyện thẻ 25 trên trang Zkouška A2 nanečisto. Đường link có trong phần mô tả. Và hãy đăng ký kênh – mỗi ngày có video mới.

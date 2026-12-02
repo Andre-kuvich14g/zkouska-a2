@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,789
+Psaní, úloha jedna. Formulář číslo 25. Chcete si založit účet v bance. Odpovězte na otázky ve formuláři. Odpovězte celou větou, minimálně deset slov.
+
+2
+00:00:13,633 --> 00:00:15,434
+Proč si chcete založit účet?
+
+3
+00:00:26,100 --> 00:00:30,748
+Chci si založit účet, protože mi zaměstnavatel bude posílat výplatu na účet.
+
+4
+00:00:31,800 --> 00:00:34,253
+Jak budete účet nejčastěji používat?
+
+5
+00:00:44,900 --> 00:00:49,025
+Účet budu nejčastěji používat na placení kartou v obchodě a na nájem.
+
+6
+00:00:50,067 --> 00:00:52,886
+Chcete také internetové bankovnictví a proč?
+
+7
+00:01:03,533 --> 00:01:08,625
+Ano, chci internetové bankovnictví, protože můžu platit z domova a vidět platby.
+
+8
+00:01:09,667 --> 00:01:18,729
+Vyplňte formulář 25 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.

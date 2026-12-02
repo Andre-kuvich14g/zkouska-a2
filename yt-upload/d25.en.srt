@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,863
+Speaking, task two. Card number 25. You are at the post office. You want to pick up a parcel. Ask four questions.
+
+2
+00:00:10,700 --> 00:00:13,754
+You are at the post office. You want to pick up a parcel.
+
+3
+00:00:14,600 --> 00:00:17,184
+Good afternoon. What can I do for you?
+
+4
+00:00:22,833 --> 00:00:25,417
+Hello, where can I pick up a parcel?
+
+5
+00:00:25,967 --> 00:00:28,603
+We hand out parcels at counter number 3.
+
+6
+00:00:34,267 --> 00:00:35,597
+Do I need an ID?
+
+7
+00:00:36,133 --> 00:00:38,351
+Yes, you need a passport or an ID card.
+
+8
+00:00:44,000 --> 00:00:45,748
+What time do you close?
+
+9
+00:00:46,300 --> 00:00:48,936
+We are open until 6 p.m.
+
+10
+00:00:54,600 --> 00:00:56,635
+Can my wife pick up the parcel too?
+
+11
+00:00:57,200 --> 00:00:59,706
+Yes, but she needs your power of attorney.
+
+12
+00:01:00,367 --> 00:01:03,473
+Thank you for the information. Goodbye.
+
+13
+00:01:04,133 --> 00:01:05,385
+Goodbye.
+
+14
+00:01:06,033 --> 00:01:15,096
+Practise card 25 on the Zkouška A2 nanečisto website. The link is in the video description. And subscribe – there's a new video every day.

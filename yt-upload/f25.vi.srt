@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,789
+Viết, bài một. Mẫu đơn số 25. Bạn muốn mở tài khoản ngân hàng. Hãy trả lời các câu hỏi trong mẫu đơn. Trả lời bằng câu hoàn chỉnh, ít nhất mười từ.
+
+2
+00:00:13,633 --> 00:00:15,434
+Tại sao bạn muốn mở tài khoản?
+
+3
+00:00:26,100 --> 00:00:30,748
+Tôi muốn mở tài khoản vì chủ lao động sẽ chuyển lương vào tài khoản.
+
+4
+00:00:31,800 --> 00:00:34,253
+Bạn sẽ dùng tài khoản chủ yếu để làm gì?
+
+5
+00:00:44,900 --> 00:00:49,025
+Tôi sẽ dùng tài khoản chủ yếu để trả bằng thẻ ở cửa hàng và trả tiền thuê nhà.
+
+6
+00:00:50,067 --> 00:00:52,886
+Bạn có muốn dùng ngân hàng trực tuyến không, tại sao?
+
+7
+00:01:03,533 --> 00:01:08,625
+Có, tôi muốn ngân hàng trực tuyến vì có thể thanh toán ở nhà và xem các khoản chi.
+
+8
+00:01:09,667 --> 00:01:18,729
+Hãy điền mẫu đơn 25 trên trang Zkouška A2 nanečisto. Đường link có trong phần mô tả. Và hãy đăng ký kênh – mỗi ngày có video mới.

@@ -15,7 +15,7 @@ const V = {
   <div class="t" style="top:40px"><span class="chip" style="background:#ffd500;color:#0f2a5c">TRVALÝ POBYT · FORMÁT 2026</span></div>
   <div class="t" style="top:118px;font-size:128px;color:#fff">CELÁ<br><span style="color:#ffd500">ZKOUŠKA</span><br>A2</div>
   <div class="t" style="top:525px;font-size:50px;color:#fff;letter-spacing:0">Mluvení <span style="color:#ffd500">+</span> Psaní</div>
-  <div class="stamp" style="right:40px;top:590px;font-size:52px">NANEČISTO · ${N}</div></body>`,
+  <div class="stamp" style="right:40px;top:590px;font-size:52px">VARIANTA ${N}</div></body>`,
   b: `<body style="background:#c4342b"><img class="sc" src="${SRC}"><div class="fade" style="background:linear-gradient(90deg,#c4342b 50%,rgba(196,52,43,0) 70%)"></div>
   <div class="t" style="top:40px"><span class="chip" style="background:#fff;color:#c4342b">ZKOUŠKA A2 · TRVALÝ POBYT</span></div>
   <div class="t" style="top:120px;font-size:112px;color:#fff">PROJDETE?</div>

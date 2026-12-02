@@ -80,6 +80,8 @@ def say_cs(s):
     # дата: 1. září / 15. 3.
     s = re.sub(r'\b(\d{1,2})\.\s*(' + '|'.join(MONTHS) + r')', lambda m: ord_gen(m.group(1)) + ' ' + m.group(2), s)
     s = re.sub(r'\b(\d{1,2})\.\s?(\d{1,2})\.(?!\d)', lambda m: ord_gen(m.group(1)) + ' ' + MONTHS[int(m.group(2)) - 1], s)
+    # «od pátku 20. do neděle 22. září» — порядковий у родовому
+    s = re.sub(r'\b(pátku|soboty|neděle|pondělí|úterý|středy|čtvrtka|od|do)\s+(\d{1,2})\.(?!\d)', lambda m: m.group(1) + ' ' + ord_gen(m.group(2)), s)
     # час: 14:20 / 8:00 / 8.30 hodin
     s = re.sub(r'\b(\d{1,2})[:.](\d{2})\b', lambda m: num(m.group(1), fem=True) + (' ' + (num(m.group(2), fem=True) if m.group(2) != '00' else '')).rstrip(), s)
     # клас «3. B», «z 3. B»

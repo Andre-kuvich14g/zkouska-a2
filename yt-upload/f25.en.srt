@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,789
+Writing, task one. Form number 25. You want to open a bank account. Answer the questions in the form. Answer in a full sentence, at least ten words.
+
+2
+00:00:13,633 --> 00:00:15,434
+Why do you want to open an account?
+
+3
+00:00:26,100 --> 00:00:30,748
+I want to open an account because my employer will send my salary to it.
+
+4
+00:00:31,800 --> 00:00:34,253
+How will you use the account most often?
+
+5
+00:00:44,900 --> 00:00:49,025
+I'll mostly use the account to pay by card in shops and to pay rent.
+
+6
+00:00:50,067 --> 00:00:52,886
+Do you also want internet banking, and why?
+
+7
+00:01:03,533 --> 00:01:08,625
+Yes, I want internet banking because I can pay from home and see my payments.
+
+8
+00:01:09,667 --> 00:01:18,729
+Fill in form 25 on the Zkouška A2 nanečisto website. The link is in the video description. And subscribe – there's a new video every day.
