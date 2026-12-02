@@ -1,0 +1,439 @@
+1
+00:00:00,200 --> 00:00:08,923
+Listening. Practice test number five. You will hear five tasks. You will hear each recording twice. Get paper and a pen ready.
+
+2
+00:00:09,867 --> 00:00:21,228
+Task one. You will hear five short dialogues. For each dialogue choose one correct answer A, B, C or D.
+
+3
+00:00:22,167 --> 00:00:23,366
+Number 1.
+
+4
+00:00:29,800 --> 00:00:31,417
+Hello, have you decided?
+
+5
+00:00:32,033 --> 00:00:36,211
+I wanted a schnitzel, but the doctor told me I can't have fried food.
+
+6
+00:00:36,800 --> 00:00:39,201
+I can recommend soup or pizza.
+
+7
+00:00:39,800 --> 00:00:44,160
+I had soup at home. I'll have a vegetable salad with chicken.
+
+8
+00:00:46,500 --> 00:00:48,117
+Hello, have you decided?
+
+9
+00:00:48,733 --> 00:00:52,911
+I wanted a schnitzel, but the doctor told me I can't have fried food.
+
+10
+00:00:53,500 --> 00:00:55,901
+I can recommend soup or pizza.
+
+11
+00:00:56,500 --> 00:01:00,860
+I had soup at home. I'll have a vegetable salad with chicken.
+
+12
+00:01:16,467 --> 00:01:17,170
+Number 2.
+
+13
+00:01:23,633 --> 00:01:26,452
+Hello, one ticket to Prague, please.
+
+14
+00:01:27,067 --> 00:01:30,486
+A standard one costs ninety-six crowns. Do you have a discount?
+
+15
+00:01:31,100 --> 00:01:32,900
+Yes, I'm a student.
+
+16
+00:01:33,500 --> 00:01:35,300
+Then it's sixty-nine crowns.
+
+17
+00:01:37,667 --> 00:01:40,486
+Hello, one ticket to Prague, please.
+
+18
+00:01:41,100 --> 00:01:44,520
+A standard one costs ninety-six crowns. Do you have a discount?
+
+19
+00:01:45,133 --> 00:01:46,934
+Yes, I'm a student.
+
+20
+00:01:47,533 --> 00:01:49,334
+Then it's sixty-nine crowns.
+
+21
+00:02:03,922 --> 00:02:04,704
+Number 3.
+
+22
+00:02:11,156 --> 00:02:13,948
+Hi, where shall we meet? At the stop?
+
+23
+00:02:14,556 --> 00:02:18,393
+There are lots of people there, I won't see you. How about in front of the shop?
+
+24
+00:02:18,989 --> 00:02:23,715
+The shop is closed today. I'll wait for you by the pharmacy, it's right next door.
+
+25
+00:02:24,322 --> 00:02:25,757
+OK, at the pharmacy then.
+
+26
+00:02:28,122 --> 00:02:30,915
+Hi, where shall we meet? At the stop?
+
+27
+00:02:31,522 --> 00:02:35,360
+There are lots of people there, I won't see you. How about in front of the shop?
+
+28
+00:02:35,956 --> 00:02:40,681
+The shop is closed today. I'll wait for you by the pharmacy, it's right next door.
+
+29
+00:02:41,289 --> 00:02:42,723
+OK, at the pharmacy then.
+
+30
+00:02:58,156 --> 00:02:59,015
+Number 4.
+
+31
+00:03:05,456 --> 00:03:08,457
+What will you give your son for his birthday? A bike?
+
+32
+00:03:09,056 --> 00:03:13,364
+He got a bike from his grandma. He wanted a ball, but his aunt gave him one.
+
+33
+00:03:13,956 --> 00:03:15,077
+What about a book?
+
+34
+00:03:15,689 --> 00:03:19,997
+He doesn't read much. I'll buy him a watch so he comes home on time.
+
+35
+00:03:22,356 --> 00:03:25,357
+What will you give your son for his birthday? A bike?
+
+36
+00:03:25,956 --> 00:03:30,264
+He got a bike from his grandma. He wanted a ball, but his aunt gave him one.
+
+37
+00:03:30,856 --> 00:03:31,977
+What about a book?
+
+38
+00:03:32,589 --> 00:03:36,897
+He doesn't read much. I'll buy him a watch so he comes home on time.
+
+39
+00:03:51,722 --> 00:03:52,530
+Number 5.
+
+40
+00:03:58,989 --> 00:04:02,409
+Hello, boss, I can't come to work today.
+
+41
+00:04:03,022 --> 00:04:04,404
+Are you ill?
+
+42
+00:04:04,989 --> 00:04:12,144
+No, not me. But my daughter has a fever and my wife is on a business trip. I have to stay home with my daughter.
+
+43
+00:04:12,756 --> 00:04:15,914
+OK, I understand. I hope she gets well soon.
+
+44
+00:04:18,256 --> 00:04:21,675
+Hello, boss, I can't come to work today.
+
+45
+00:04:22,289 --> 00:04:23,671
+Are you ill?
+
+46
+00:04:24,256 --> 00:04:31,411
+No, not me. But my daughter has a fever and my wife is on a business trip. I have to stay home with my daughter.
+
+47
+00:04:32,022 --> 00:04:35,181
+OK, I understand. I hope she gets well soon.
+
+48
+00:04:50,922 --> 00:05:02,388
+Task two. You will hear five short announcements. For each one choose one correct answer A, B, C or D.
+
+49
+00:05:03,322 --> 00:05:04,182
+Number 6.
+
+50
+00:05:10,622 --> 00:05:27,286
+Dear passengers, due to track repairs between Kralupy and Prague, trains are not running. Replacement buses are provided. Buses leave from the car park in front of the station, not from the bus station. The bus journey takes twenty minutes longer.
+
+51
+00:05:29,622 --> 00:05:46,286
+Dear passengers, due to track repairs between Kralupy and Prague, trains are not running. Replacement buses are provided. Buses leave from the car park in front of the station, not from the bus station. The bus journey takes twenty minutes longer.
+
+52
+00:06:02,556 --> 00:06:03,468
+Number 7.
+
+53
+00:06:09,922 --> 00:06:25,672
+Dear customers, today in our dairy section you can taste new French cheeses for free. Coffee in our café is half price today. And with every purchase over five hundred crowns you get a cloth bag.
+
+54
+00:06:28,022 --> 00:06:43,772
+Dear customers, today in our dairy section you can taste new French cheeses for free. Coffee in our café is half price today. And with every purchase over five hundred crowns you get a cloth bag.
+
+55
+00:06:59,411 --> 00:07:00,402
+Number 8.
+
+56
+00:07:06,844 --> 00:07:21,001
+Weather forecast for tomorrow. Frost in the morning, down to minus five degrees, and ice on the roads. In the afternoon it will warm up to plus two. Snow in the mountains. On Friday it will be even warmer, up to eight degrees.
+
+57
+00:07:23,344 --> 00:07:37,501
+Weather forecast for tomorrow. Frost in the morning, down to minus five degrees, and ice on the roads. In the afternoon it will warm up to plus two. Snow in the mountains. On Friday it will be even warmer, up to eight degrees.
+
+58
+00:07:52,733 --> 00:07:53,671
+Number 9.
+
+59
+00:08:00,133 --> 00:08:15,648
+Notice for customers of the Kralupy 1 post office. On Wednesday the post office will be closed all day for technical reasons. You can pick up parcels at Kralupy 2. On Monday, Tuesday, Thursday and Friday we are open as usual.
+
+60
+00:08:18,000 --> 00:08:33,514
+Notice for customers of the Kralupy 1 post office. On Wednesday the post office will be closed all day for technical reasons. You can pick up parcels at Kralupy 2. On Monday, Tuesday, Thursday and Friday we are open as usual.
+
+61
+00:08:49,133 --> 00:08:50,071
+Number 10.
+
+62
+00:08:56,533 --> 00:09:13,145
+Dear parents, welcome to our school. This year the opening ceremony will be in the gym because it's raining outside. Please don't go to the playground. After the programme the children will go to their classrooms with their teachers and parents can wait in the canteen.
+
+63
+00:09:15,500 --> 00:09:32,112
+Dear parents, welcome to our school. This year the opening ceremony will be in the gym because it's raining outside. Please don't go to the playground. After the programme the children will go to their classrooms with their teachers and parents can wait in the canteen.
+
+64
+00:09:47,800 --> 00:09:57,359
+Task three. You will hear five short texts. For each text choose the correct option A to G. Two options are extra.
+
+65
+00:09:58,300 --> 00:09:59,317
+Number 11.
+
+66
+00:10:05,767 --> 00:10:14,254
+I'm Viktor. We rented for ten years. This year we took out a mortgage and bought our own three-room flat.
+
+67
+00:10:16,600 --> 00:10:25,088
+I'm Viktor. We rented for ten years. This year we took out a mortgage and bought our own three-room flat.
+
+68
+00:10:38,589 --> 00:10:39,605
+Number 12.
+
+69
+00:10:46,056 --> 00:10:54,230
+I'm Ana. My phone is still fine, but I needed a new computer to work from home. I bought a laptop.
+
+70
+00:10:56,589 --> 00:11:04,763
+I'm Ana. My phone is still fine, but I needed a new computer to work from home. I bought a laptop.
+
+71
+00:11:18,211 --> 00:11:19,280
+Number 13.
+
+72
+00:11:25,744 --> 00:11:33,396
+I'm Hiroshi. I don't want a car, it's expensive. I bought an electric bike and ride it to work.
+
+73
+00:11:35,744 --> 00:11:43,396
+I'm Hiroshi. I don't want a car, it's expensive. I bought an electric bike and ride it to work.
+
+74
+00:11:56,367 --> 00:11:57,462
+Number 14.
+
+75
+00:12:03,900 --> 00:12:15,052
+I'm Natalia. Our old washing machine broke and water ran all over the bathroom. I had to buy a new one straight away.
+
+76
+00:12:17,400 --> 00:12:28,552
+I'm Natalia. Our old washing machine broke and water ran all over the bathroom. I had to buy a new one straight away.
+
+77
+00:12:41,767 --> 00:12:42,862
+Number 15.
+
+78
+00:12:49,300 --> 00:12:56,403
+I'm Mohamed. We have three children and didn't fit in a small car. We bought a big family car.
+
+79
+00:12:58,767 --> 00:13:05,870
+I'm Mohamed. We have three children and didn't fit in a small car. We bought a big family car.
+
+80
+00:13:18,878 --> 00:13:28,802
+Task four. You will hear five short dialogues. For each dialogue choose the correct picture A to F. One picture is extra.
+
+81
+00:13:29,744 --> 00:13:31,022
+Number 16.
+
+82
+00:13:37,478 --> 00:13:41,054
+Sparta are playing today! How do I get to the football?
+
+83
+00:13:41,644 --> 00:13:45,221
+Take tram number one and get off at the stadium.
+
+84
+00:13:47,578 --> 00:13:51,154
+Sparta are playing today! How do I get to the football?
+
+85
+00:13:51,744 --> 00:13:55,321
+Take tram number one and get off at the stadium.
+
+86
+00:14:08,522 --> 00:14:09,513
+Number 17.
+
+87
+00:14:15,956 --> 00:14:20,264
+The kids want to see elephants and monkeys. Which bus shall we take?
+
+88
+00:14:20,856 --> 00:14:24,615
+Bus one hundred and twelve goes all the way to the zoo.
+
+89
+00:14:26,956 --> 00:14:31,264
+The kids want to see elephants and monkeys. Which bus shall we take?
+
+90
+00:14:31,856 --> 00:14:35,615
+Bus one hundred and twelve goes all the way to the zoo.
+
+91
+00:14:49,089 --> 00:14:50,236
+Number 18.
+
+92
+00:14:56,689 --> 00:14:59,978
+I'm looking for the modern painting exhibition. Is it here?
+
+93
+00:15:00,589 --> 00:15:02,807
+Yes, the gallery is on the second floor.
+
+94
+00:15:05,156 --> 00:15:08,445
+I'm looking for the modern painting exhibition. Is it here?
+
+95
+00:15:09,056 --> 00:15:11,274
+Yes, the gallery is on the second floor.
+
+96
+00:15:24,067 --> 00:15:25,162
+Number 19.
+
+97
+00:15:31,600 --> 00:15:34,341
+Excuse me, how long does it take to walk up to the castle?
+
+98
+00:15:34,933 --> 00:15:37,308
+About twenty minutes up the steps.
+
+99
+00:15:39,667 --> 00:15:42,407
+Excuse me, how long does it take to walk up to the castle?
+
+100
+00:15:43,000 --> 00:15:45,375
+About twenty minutes up the steps.
+
+101
+00:15:58,289 --> 00:15:59,070
+Number 20.
+
+102
+00:16:05,522 --> 00:16:10,300
+My son starts first grade in September. Where is the primary school here?
+
+103
+00:16:10,889 --> 00:16:13,212
+Behind the church, a big yellow building.
+
+104
+00:16:15,556 --> 00:16:20,334
+My son starts first grade in September. Where is the primary school here?
+
+105
+00:16:20,922 --> 00:16:23,245
+Behind the church, a big yellow building.
+
+106
+00:16:36,433 --> 00:16:41,159
+Task five. You will hear a voice message. Fill in five pieces of information.
+
+107
+00:16:54,100 --> 00:17:30,408
+Hello, Mr Šapoval, this is Novotný, the landlord. I'm calling about the bathroom repair. The plumber will come on Monday 9 November at ten in the morning, and the repair will take about three hours. Please leave the door open for him or give the key to your neighbour, Mrs Vacková. I'm paying for the repair, you pay nothing. If there's a problem, call me on 733 506 921. Goodbye.
+
+108
+00:17:31,167 --> 00:17:32,601
+Once more.
+
+109
+00:17:33,367 --> 00:18:09,675
+Hello, Mr Šapoval, this is Novotný, the landlord. I'm calling about the bathroom repair. The plumber will come on Monday 9 November at ten in the morning, and the repair will take about three hours. Please leave the door open for him or give the key to your neighbour, Mrs Vacková. I'm paying for the repair, you pay nothing. If there's a problem, call me on 733 506 921. Goodbye.
+
+110
+00:18:28,433 --> 00:18:45,750
+That's the end of the test. Count your points: one point for each correct answer. You can try the whole exam for free on the Zkouška A2 nanečisto website. The link is in the video description. And subscribe – there's a new video every day.

@@ -1,0 +1,439 @@
+1
+00:00:00,200 --> 00:00:08,923
+Nghe. Bài thi thử số năm. Bạn sẽ nghe năm bài. Mỗi đoạn ghi âm nghe hai lần. Hãy chuẩn bị giấy bút.
+
+2
+00:00:09,867 --> 00:00:21,228
+Bài một. Bạn sẽ nghe năm đoạn hội thoại ngắn. Với mỗi đoạn, chọn một đáp án đúng A, B, C hoặc D.
+
+3
+00:00:22,167 --> 00:00:23,366
+Câu 1.
+
+4
+00:00:29,800 --> 00:00:31,417
+Xin chào, anh đã chọn món chưa?
+
+5
+00:00:32,033 --> 00:00:36,211
+Tôi định gọi thịt tẩm bột chiên, nhưng bác sĩ bảo tôi không được ăn đồ chiên.
+
+6
+00:00:36,800 --> 00:00:39,201
+Tôi có thể gợi ý súp hoặc pizza.
+
+7
+00:00:39,800 --> 00:00:44,160
+Súp tôi ăn ở nhà rồi. Tôi lấy salad rau với thịt gà.
+
+8
+00:00:46,500 --> 00:00:48,117
+Xin chào, anh đã chọn món chưa?
+
+9
+00:00:48,733 --> 00:00:52,911
+Tôi định gọi thịt tẩm bột chiên, nhưng bác sĩ bảo tôi không được ăn đồ chiên.
+
+10
+00:00:53,500 --> 00:00:55,901
+Tôi có thể gợi ý súp hoặc pizza.
+
+11
+00:00:56,500 --> 00:01:00,860
+Súp tôi ăn ở nhà rồi. Tôi lấy salad rau với thịt gà.
+
+12
+00:01:16,467 --> 00:01:17,170
+Câu 2.
+
+13
+00:01:23,633 --> 00:01:26,452
+Xin chào, cho tôi một vé đi Praha.
+
+14
+00:01:27,067 --> 00:01:30,486
+Vé thường giá chín mươi sáu korun. Anh có được giảm giá không?
+
+15
+00:01:31,100 --> 00:01:32,900
+Có, tôi là sinh viên.
+
+16
+00:01:33,500 --> 00:01:35,300
+Vậy là sáu mươi chín korun.
+
+17
+00:01:37,667 --> 00:01:40,486
+Xin chào, cho tôi một vé đi Praha.
+
+18
+00:01:41,100 --> 00:01:44,520
+Vé thường giá chín mươi sáu korun. Anh có được giảm giá không?
+
+19
+00:01:45,133 --> 00:01:46,934
+Có, tôi là sinh viên.
+
+20
+00:01:47,533 --> 00:01:49,334
+Vậy là sáu mươi chín korun.
+
+21
+00:02:03,922 --> 00:02:04,704
+Câu 3.
+
+22
+00:02:11,156 --> 00:02:13,948
+Chào, mình gặp nhau ở đâu? Ở trạm xe?
+
+23
+00:02:14,556 --> 00:02:18,393
+Ở đó đông người, mình không thấy cậu đâu. Trước cửa hàng thì sao?
+
+24
+00:02:18,989 --> 00:02:23,715
+Hôm nay cửa hàng đóng cửa. Mình đợi cậu ở hiệu thuốc, ngay bên cạnh.
+
+25
+00:02:24,322 --> 00:02:25,757
+Được, vậy ở hiệu thuốc.
+
+26
+00:02:28,122 --> 00:02:30,915
+Chào, mình gặp nhau ở đâu? Ở trạm xe?
+
+27
+00:02:31,522 --> 00:02:35,360
+Ở đó đông người, mình không thấy cậu đâu. Trước cửa hàng thì sao?
+
+28
+00:02:35,956 --> 00:02:40,681
+Hôm nay cửa hàng đóng cửa. Mình đợi cậu ở hiệu thuốc, ngay bên cạnh.
+
+29
+00:02:41,289 --> 00:02:42,723
+Được, vậy ở hiệu thuốc.
+
+30
+00:02:58,156 --> 00:02:59,015
+Câu 4.
+
+31
+00:03:05,456 --> 00:03:08,457
+Cậu tặng con trai gì vào sinh nhật? Xe đạp à?
+
+32
+00:03:09,056 --> 00:03:13,364
+Xe đạp thì bà tặng rồi. Nó muốn quả bóng, nhưng dì đã tặng rồi.
+
+33
+00:03:13,956 --> 00:03:15,077
+Thế còn sách?
+
+34
+00:03:15,689 --> 00:03:19,997
+Nó ít đọc. Mình sẽ mua đồng hồ để nó về nhà đúng giờ.
+
+35
+00:03:22,356 --> 00:03:25,357
+Cậu tặng con trai gì vào sinh nhật? Xe đạp à?
+
+36
+00:03:25,956 --> 00:03:30,264
+Xe đạp thì bà tặng rồi. Nó muốn quả bóng, nhưng dì đã tặng rồi.
+
+37
+00:03:30,856 --> 00:03:31,977
+Thế còn sách?
+
+38
+00:03:32,589 --> 00:03:36,897
+Nó ít đọc. Mình sẽ mua đồng hồ để nó về nhà đúng giờ.
+
+39
+00:03:51,722 --> 00:03:52,530
+Câu 5.
+
+40
+00:03:58,989 --> 00:04:02,409
+Chào chị trưởng phòng, hôm nay tôi không đi làm được.
+
+41
+00:04:03,022 --> 00:04:04,404
+Anh bị ốm à?
+
+42
+00:04:04,989 --> 00:04:12,144
+Không phải tôi. Nhưng con gái bị sốt mà vợ tôi đi công tác. Tôi phải ở nhà với con.
+
+43
+00:04:12,756 --> 00:04:15,914
+Được, tôi hiểu. Chúc cháu mau khỏe.
+
+44
+00:04:18,256 --> 00:04:21,675
+Chào chị trưởng phòng, hôm nay tôi không đi làm được.
+
+45
+00:04:22,289 --> 00:04:23,671
+Anh bị ốm à?
+
+46
+00:04:24,256 --> 00:04:31,411
+Không phải tôi. Nhưng con gái bị sốt mà vợ tôi đi công tác. Tôi phải ở nhà với con.
+
+47
+00:04:32,022 --> 00:04:35,181
+Được, tôi hiểu. Chúc cháu mau khỏe.
+
+48
+00:04:50,922 --> 00:05:02,388
+Bài hai. Bạn sẽ nghe năm thông báo ngắn. Với mỗi thông báo, chọn một đáp án đúng A, B, C hoặc D.
+
+49
+00:05:03,322 --> 00:05:04,182
+Câu 6.
+
+50
+00:05:10,622 --> 00:05:27,286
+Kính thưa hành khách, do sửa đường ray giữa Kralupy và Praha, tàu không chạy. Có xe buýt thay thế. Xe buýt khởi hành từ bãi đỗ xe trước nhà ga, không phải bến xe buýt. Đi xe buýt lâu hơn hai mươi phút.
+
+51
+00:05:29,622 --> 00:05:46,286
+Kính thưa hành khách, do sửa đường ray giữa Kralupy và Praha, tàu không chạy. Có xe buýt thay thế. Xe buýt khởi hành từ bãi đỗ xe trước nhà ga, không phải bến xe buýt. Đi xe buýt lâu hơn hai mươi phút.
+
+52
+00:06:02,556 --> 00:06:03,468
+Câu 7.
+
+53
+00:06:09,922 --> 00:06:25,672
+Kính thưa quý khách, hôm nay tại quầy sữa quý khách được nếm thử miễn phí các loại phô mai Pháp mới. Cà phê ở quán của chúng tôi hôm nay giảm nửa giá. Mỗi hóa đơn trên năm trăm korun được tặng một túi vải.
+
+54
+00:06:28,022 --> 00:06:43,772
+Kính thưa quý khách, hôm nay tại quầy sữa quý khách được nếm thử miễn phí các loại phô mai Pháp mới. Cà phê ở quán của chúng tôi hôm nay giảm nửa giá. Mỗi hóa đơn trên năm trăm korun được tặng một túi vải.
+
+55
+00:06:59,411 --> 00:07:00,402
+Câu 8.
+
+56
+00:07:06,844 --> 00:07:21,001
+Dự báo thời tiết ngày mai. Buổi sáng có sương giá, đến âm năm độ, đường đóng băng. Buổi chiều ấm lên tới hai độ. Trên núi có tuyết. Thứ Sáu còn ấm hơn, tới tám độ.
+
+57
+00:07:23,344 --> 00:07:37,501
+Dự báo thời tiết ngày mai. Buổi sáng có sương giá, đến âm năm độ, đường đóng băng. Buổi chiều ấm lên tới hai độ. Trên núi có tuyết. Thứ Sáu còn ấm hơn, tới tám độ.
+
+58
+00:07:52,733 --> 00:07:53,671
+Câu 9.
+
+59
+00:08:00,133 --> 00:08:15,648
+Thông báo cho khách hàng bưu điện Kralupy 1. Thứ Tư bưu điện đóng cửa cả ngày vì lý do kỹ thuật. Quý khách có thể nhận bưu kiện ở bưu điện Kralupy 2. Thứ Hai, thứ Ba, thứ Năm và thứ Sáu mở cửa bình thường.
+
+60
+00:08:18,000 --> 00:08:33,514
+Thông báo cho khách hàng bưu điện Kralupy 1. Thứ Tư bưu điện đóng cửa cả ngày vì lý do kỹ thuật. Quý khách có thể nhận bưu kiện ở bưu điện Kralupy 2. Thứ Hai, thứ Ba, thứ Năm và thứ Sáu mở cửa bình thường.
+
+61
+00:08:49,133 --> 00:08:50,071
+Câu 10.
+
+62
+00:08:56,533 --> 00:09:13,145
+Kính thưa quý phụ huynh, chào mừng đến trường. Lễ khai giảng năm nay tổ chức trong nhà thể chất vì trời mưa. Xin đừng ra sân. Sau chương trình, các em sẽ cùng giáo viên vào lớp, phụ huynh có thể chờ ở nhà ăn.
+
+63
+00:09:15,500 --> 00:09:32,112
+Kính thưa quý phụ huynh, chào mừng đến trường. Lễ khai giảng năm nay tổ chức trong nhà thể chất vì trời mưa. Xin đừng ra sân. Sau chương trình, các em sẽ cùng giáo viên vào lớp, phụ huynh có thể chờ ở nhà ăn.
+
+64
+00:09:47,800 --> 00:09:57,359
+Bài ba. Bạn sẽ nghe năm đoạn ngắn. Với mỗi đoạn, chọn phương án đúng từ A đến G. Có hai phương án thừa.
+
+65
+00:09:58,300 --> 00:09:59,317
+Câu 11.
+
+66
+00:10:05,767 --> 00:10:14,254
+Tôi là Viktor. Mười năm chúng tôi ở thuê. Năm nay chúng tôi vay thế chấp và mua căn hộ riêng ba phòng.
+
+67
+00:10:16,600 --> 00:10:25,088
+Tôi là Viktor. Mười năm chúng tôi ở thuê. Năm nay chúng tôi vay thế chấp và mua căn hộ riêng ba phòng.
+
+68
+00:10:38,589 --> 00:10:39,605
+Câu 12.
+
+69
+00:10:46,056 --> 00:10:54,230
+Tôi là Ana. Điện thoại tôi vẫn tốt, nhưng tôi cần máy tính mới để làm việc ở nhà. Tôi đã mua laptop.
+
+70
+00:10:56,589 --> 00:11:04,763
+Tôi là Ana. Điện thoại tôi vẫn tốt, nhưng tôi cần máy tính mới để làm việc ở nhà. Tôi đã mua laptop.
+
+71
+00:11:18,211 --> 00:11:19,280
+Câu 13.
+
+72
+00:11:25,744 --> 00:11:33,396
+Tôi là Hiroshi. Tôi không muốn ô tô, đắt lắm. Tôi mua xe đạp điện và đi làm bằng nó.
+
+73
+00:11:35,744 --> 00:11:43,396
+Tôi là Hiroshi. Tôi không muốn ô tô, đắt lắm. Tôi mua xe đạp điện và đi làm bằng nó.
+
+74
+00:11:56,367 --> 00:11:57,462
+Câu 14.
+
+75
+00:12:03,900 --> 00:12:15,052
+Tôi là Natalia. Máy giặt cũ bị hỏng, nước chảy khắp phòng tắm. Tôi phải mua cái mới ngay.
+
+76
+00:12:17,400 --> 00:12:28,552
+Tôi là Natalia. Máy giặt cũ bị hỏng, nước chảy khắp phòng tắm. Tôi phải mua cái mới ngay.
+
+77
+00:12:41,767 --> 00:12:42,862
+Câu 15.
+
+78
+00:12:49,300 --> 00:12:56,403
+Tôi là Mohamed. Chúng tôi có ba con và không vừa xe nhỏ. Chúng tôi đã mua xe gia đình lớn.
+
+79
+00:12:58,767 --> 00:13:05,870
+Tôi là Mohamed. Chúng tôi có ba con và không vừa xe nhỏ. Chúng tôi đã mua xe gia đình lớn.
+
+80
+00:13:18,878 --> 00:13:28,802
+Bài bốn. Bạn sẽ nghe năm đoạn hội thoại ngắn. Với mỗi đoạn, chọn hình đúng từ A đến F. Có một hình thừa.
+
+81
+00:13:29,744 --> 00:13:31,022
+Câu 16.
+
+82
+00:13:37,478 --> 00:13:41,054
+Hôm nay Sparta đá! Tôi đi xem bóng đá bằng cách nào?
+
+83
+00:13:41,644 --> 00:13:45,221
+Đi xe điện số một, xuống ở sân vận động.
+
+84
+00:13:47,578 --> 00:13:51,154
+Hôm nay Sparta đá! Tôi đi xem bóng đá bằng cách nào?
+
+85
+00:13:51,744 --> 00:13:55,321
+Đi xe điện số một, xuống ở sân vận động.
+
+86
+00:14:08,522 --> 00:14:09,513
+Câu 17.
+
+87
+00:14:15,956 --> 00:14:20,264
+Bọn trẻ muốn xem voi và khỉ. Chúng ta đi xe buýt nào?
+
+88
+00:14:20,856 --> 00:14:24,615
+Xe buýt một trăm mười hai đi thẳng tới vườn thú.
+
+89
+00:14:26,956 --> 00:14:31,264
+Bọn trẻ muốn xem voi và khỉ. Chúng ta đi xe buýt nào?
+
+90
+00:14:31,856 --> 00:14:35,615
+Xe buýt một trăm mười hai đi thẳng tới vườn thú.
+
+91
+00:14:49,089 --> 00:14:50,236
+Câu 18.
+
+92
+00:14:56,689 --> 00:14:59,978
+Tôi tìm triển lãm tranh hiện đại. Có phải ở đây không?
+
+93
+00:15:00,589 --> 00:15:02,807
+Vâng, phòng tranh ở tầng hai.
+
+94
+00:15:05,156 --> 00:15:08,445
+Tôi tìm triển lãm tranh hiện đại. Có phải ở đây không?
+
+95
+00:15:09,056 --> 00:15:11,274
+Vâng, phòng tranh ở tầng hai.
+
+96
+00:15:24,067 --> 00:15:25,162
+Câu 19.
+
+97
+00:15:31,600 --> 00:15:34,341
+Xin lỗi, đi bộ lên lâu đài mất bao lâu?
+
+98
+00:15:34,933 --> 00:15:37,308
+Khoảng hai mươi phút leo bậc thang lên dốc.
+
+99
+00:15:39,667 --> 00:15:42,407
+Xin lỗi, đi bộ lên lâu đài mất bao lâu?
+
+100
+00:15:43,000 --> 00:15:45,375
+Khoảng hai mươi phút leo bậc thang lên dốc.
+
+101
+00:15:58,289 --> 00:15:59,070
+Câu 20.
+
+102
+00:16:05,522 --> 00:16:10,300
+Con trai tôi vào lớp một tháng Chín. Trường tiểu học ở đâu?
+
+103
+00:16:10,889 --> 00:16:13,212
+Phía sau nhà thờ, tòa nhà lớn màu vàng.
+
+104
+00:16:15,556 --> 00:16:20,334
+Con trai tôi vào lớp một tháng Chín. Trường tiểu học ở đâu?
+
+105
+00:16:20,922 --> 00:16:23,245
+Phía sau nhà thờ, tòa nhà lớn màu vàng.
+
+106
+00:16:36,433 --> 00:16:41,159
+Bài năm. Bạn sẽ nghe một tin nhắn thoại. Điền năm thông tin.
+
+107
+00:16:54,100 --> 00:17:30,408
+Chào anh Šapoval, tôi là Novotný, chủ nhà. Tôi gọi về việc sửa phòng tắm. Thợ sửa ống nước sẽ đến thứ Hai ngày 9 tháng Mười Một lúc mười giờ sáng, sửa khoảng ba tiếng. Anh để cửa mở hoặc gửi chìa khóa cho bà hàng xóm Vacková. Tôi trả tiền sửa, anh không phải trả gì. Nếu có vấn đề, gọi tôi số 733 506 921. Chào anh.
+
+108
+00:17:31,167 --> 00:17:32,601
+Nghe lại lần nữa.
+
+109
+00:17:33,367 --> 00:18:09,675
+Chào anh Šapoval, tôi là Novotný, chủ nhà. Tôi gọi về việc sửa phòng tắm. Thợ sửa ống nước sẽ đến thứ Hai ngày 9 tháng Mười Một lúc mười giờ sáng, sửa khoảng ba tiếng. Anh để cửa mở hoặc gửi chìa khóa cho bà hàng xóm Vacková. Tôi trả tiền sửa, anh không phải trả gì. Nếu có vấn đề, gọi tôi số 733 506 921. Chào anh.
+
+110
+00:18:28,433 --> 00:18:45,750
+Bài thi kết thúc. Hãy tính điểm: mỗi câu đúng một điểm. Bạn có thể thử toàn bộ bài thi miễn phí trên trang Zkouška A2 nanečisto. Đường link có trong phần mô tả. Và hãy đăng ký kênh – mỗi ngày có video mới.

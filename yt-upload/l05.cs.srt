@@ -1,0 +1,439 @@
+1
+00:00:00,200 --> 00:00:08,923
+Poslech. Cvičný test číslo pět. Uslyšíte pět úloh. Každou nahrávku uslyšíte dvakrát. Připravte si papír a tužku.
+
+2
+00:00:09,867 --> 00:00:21,228
+Úloha jedna. Uslyšíte pět krátkých dialogů. Ke každému dialogu vyberte jednu správnou odpověď A, B, C nebo D.
+
+3
+00:00:22,167 --> 00:00:23,366
+Číslo 1.
+
+4
+00:00:29,800 --> 00:00:31,417
+Dobrý den, máte vybráno?
+
+5
+00:00:32,033 --> 00:00:36,211
+Chtěl jsem řízek, ale lékař mi řekl, že nesmím smažené jídlo.
+
+6
+00:00:36,800 --> 00:00:39,201
+Můžu vám doporučit polévku nebo pizzu.
+
+7
+00:00:39,800 --> 00:00:44,160
+Polévku jsem měl doma. Dám si zeleninový salát s kuřecím masem.
+
+8
+00:00:46,500 --> 00:00:48,117
+Dobrý den, máte vybráno?
+
+9
+00:00:48,733 --> 00:00:52,911
+Chtěl jsem řízek, ale lékař mi řekl, že nesmím smažené jídlo.
+
+10
+00:00:53,500 --> 00:00:55,901
+Můžu vám doporučit polévku nebo pizzu.
+
+11
+00:00:56,500 --> 00:01:00,860
+Polévku jsem měl doma. Dám si zeleninový salát s kuřecím masem.
+
+12
+00:01:16,467 --> 00:01:17,170
+Číslo 2.
+
+13
+00:01:23,633 --> 00:01:26,452
+Dobrý den, jednu jízdenku do Prahy, prosím.
+
+14
+00:01:27,067 --> 00:01:30,486
+Obyčejná stojí devadesát šest korun. Máte slevu?
+
+15
+00:01:31,100 --> 00:01:32,900
+Ano, jsem student.
+
+16
+00:01:33,500 --> 00:01:35,300
+Tak to je šedesát devět korun.
+
+17
+00:01:37,667 --> 00:01:40,486
+Dobrý den, jednu jízdenku do Prahy, prosím.
+
+18
+00:01:41,100 --> 00:01:44,520
+Obyčejná stojí devadesát šest korun. Máte slevu?
+
+19
+00:01:45,133 --> 00:01:46,934
+Ano, jsem student.
+
+20
+00:01:47,533 --> 00:01:49,334
+Tak to je šedesát devět korun.
+
+21
+00:02:03,922 --> 00:02:04,704
+Číslo 3.
+
+22
+00:02:11,156 --> 00:02:13,948
+Ahoj, kde se potkáme? Na zastávce?
+
+23
+00:02:14,556 --> 00:02:18,393
+Tam je hodně lidí, neuvidím tě. Co třeba před obchodem?
+
+24
+00:02:18,989 --> 00:02:23,715
+Obchod je dnes zavřený. Počkám na tebe u lékárny, ta je hned vedle.
+
+25
+00:02:24,322 --> 00:02:25,757
+Dobře, tak u lékárny.
+
+26
+00:02:28,122 --> 00:02:30,915
+Ahoj, kde se potkáme? Na zastávce?
+
+27
+00:02:31,522 --> 00:02:35,360
+Tam je hodně lidí, neuvidím tě. Co třeba před obchodem?
+
+28
+00:02:35,956 --> 00:02:40,681
+Obchod je dnes zavřený. Počkám na tebe u lékárny, ta je hned vedle.
+
+29
+00:02:41,289 --> 00:02:42,723
+Dobře, tak u lékárny.
+
+30
+00:02:58,156 --> 00:02:59,015
+Číslo 4.
+
+31
+00:03:05,456 --> 00:03:08,457
+Co dáš synovi k narozeninám? Kolo?
+
+32
+00:03:09,056 --> 00:03:13,364
+Kolo dostal od babičky. Chtěl míč, ale ten má od tety.
+
+33
+00:03:13,956 --> 00:03:15,077
+A co knihu?
+
+34
+00:03:15,689 --> 00:03:19,997
+Moc nečte. Koupím mu hodinky, aby chodil domů včas.
+
+35
+00:03:22,356 --> 00:03:25,357
+Co dáš synovi k narozeninám? Kolo?
+
+36
+00:03:25,956 --> 00:03:30,264
+Kolo dostal od babičky. Chtěl míč, ale ten má od tety.
+
+37
+00:03:30,856 --> 00:03:31,977
+A co knihu?
+
+38
+00:03:32,589 --> 00:03:36,897
+Moc nečte. Koupím mu hodinky, aby chodil domů včas.
+
+39
+00:03:51,722 --> 00:03:52,530
+Číslo 5.
+
+40
+00:03:58,989 --> 00:04:02,409
+Dobrý den, paní vedoucí, dnes nemůžu přijít do práce.
+
+41
+00:04:03,022 --> 00:04:04,404
+Jste nemocný?
+
+42
+00:04:04,989 --> 00:04:12,144
+Ne, já ne. Ale dcera má horečku a manželka je na služební cestě. Musím zůstat doma s dcerou.
+
+43
+00:04:12,756 --> 00:04:15,914
+Dobře, rozumím. Ať je brzy zdravá.
+
+44
+00:04:18,256 --> 00:04:21,675
+Dobrý den, paní vedoucí, dnes nemůžu přijít do práce.
+
+45
+00:04:22,289 --> 00:04:23,671
+Jste nemocný?
+
+46
+00:04:24,256 --> 00:04:31,411
+Ne, já ne. Ale dcera má horečku a manželka je na služební cestě. Musím zůstat doma s dcerou.
+
+47
+00:04:32,022 --> 00:04:35,181
+Dobře, rozumím. Ať je brzy zdravá.
+
+48
+00:04:50,922 --> 00:05:02,388
+Úloha dvě. Uslyšíte pět krátkých oznámení. Ke každému vyberte jednu správnou odpověď A, B, C nebo D.
+
+49
+00:05:03,322 --> 00:05:04,182
+Číslo 6.
+
+50
+00:05:10,622 --> 00:05:27,286
+Vážení cestující, z důvodu opravy trati mezi Kralupy a Prahou nejezdí vlaky. Za vlaky je zavedena náhradní autobusová doprava. Autobusy odjíždějí z parkoviště před nádražím, ne z autobusového nádraží. Cesta autobusem trvá o dvacet minut déle.
+
+51
+00:05:29,622 --> 00:05:46,286
+Vážení cestující, z důvodu opravy trati mezi Kralupy a Prahou nejezdí vlaky. Za vlaky je zavedena náhradní autobusová doprava. Autobusy odjíždějí z parkoviště před nádražím, ne z autobusového nádraží. Cesta autobusem trvá o dvacet minut déle.
+
+52
+00:06:02,556 --> 00:06:03,468
+Číslo 7.
+
+53
+00:06:09,922 --> 00:06:25,672
+Vážení zákazníci, dnes u nás v oddělení mléčných výrobků můžete zdarma ochutnat nové francouzské sýry. Káva v naší kavárně je dnes za polovinu ceny. A ke každému nákupu nad pět set korun dostanete látkovou tašku.
+
+54
+00:06:28,022 --> 00:06:43,772
+Vážení zákazníci, dnes u nás v oddělení mléčných výrobků můžete zdarma ochutnat nové francouzské sýry. Káva v naší kavárně je dnes za polovinu ceny. A ke každému nákupu nad pět set korun dostanete látkovou tašku.
+
+55
+00:06:59,411 --> 00:07:00,402
+Číslo 8.
+
+56
+00:07:06,844 --> 00:07:21,001
+Předpověď počasí na zítřek. Ráno bude mráz, až minus pět stupňů, a na silnicích bude led. Odpoledne se oteplí na plus dva stupně. Na horách bude sněžit. V pátek bude ještě tepleji, až osm stupňů.
+
+57
+00:07:23,344 --> 00:07:37,501
+Předpověď počasí na zítřek. Ráno bude mráz, až minus pět stupňů, a na silnicích bude led. Odpoledne se oteplí na plus dva stupně. Na horách bude sněžit. V pátek bude ještě tepleji, až osm stupňů.
+
+58
+00:07:52,733 --> 00:07:53,671
+Číslo 9.
+
+59
+00:08:00,133 --> 00:08:15,648
+Upozornění pro klienty pošty Kralupy jedna. Ve středu bude pošta celý den zavřená z technických důvodů. Balíky si můžete vyzvednout na poště Kralupy dvě. V pondělí, úterý, čtvrtek a pátek máme otevřeno normálně.
+
+60
+00:08:18,000 --> 00:08:33,514
+Upozornění pro klienty pošty Kralupy jedna. Ve středu bude pošta celý den zavřená z technických důvodů. Balíky si můžete vyzvednout na poště Kralupy dvě. V pondělí, úterý, čtvrtek a pátek máme otevřeno normálně.
+
+61
+00:08:49,133 --> 00:08:50,071
+Číslo 10.
+
+62
+00:08:56,533 --> 00:09:13,145
+Vážení rodiče, vítáme vás na škole. Slavnostní začátek školního roku bude letos v tělocvičně, protože venku prší. Na hřiště prosím nechoďte. Po programu půjdou děti s učiteli do tříd a rodiče můžou počkat v jídelně.
+
+63
+00:09:15,500 --> 00:09:32,112
+Vážení rodiče, vítáme vás na škole. Slavnostní začátek školního roku bude letos v tělocvičně, protože venku prší. Na hřiště prosím nechoďte. Po programu půjdou děti s učiteli do tříd a rodiče můžou počkat v jídelně.
+
+64
+00:09:47,800 --> 00:09:57,359
+Úloha tři. Uslyšíte pět krátkých textů. Ke každému textu vyberte správnou možnost A až G. Dvě možnosti jsou navíc.
+
+65
+00:09:58,300 --> 00:09:59,317
+Číslo 11.
+
+66
+00:10:05,767 --> 00:10:14,254
+Jsem Viktor. Deset let jsme bydleli v nájmu. Letos jsme si vzali hypotéku a koupili jsme vlastní byt, tři plus jedna.
+
+67
+00:10:16,600 --> 00:10:25,088
+Jsem Viktor. Deset let jsme bydleli v nájmu. Letos jsme si vzali hypotéku a koupili jsme vlastní byt, tři plus jedna.
+
+68
+00:10:38,589 --> 00:10:39,605
+Číslo 12.
+
+69
+00:10:46,056 --> 00:10:54,230
+Jsem Ana. Telefon mám ještě dobrý, ale potřebovala jsem nový počítač na práci z domova. Koupila jsem si notebook.
+
+70
+00:10:56,589 --> 00:11:04,763
+Jsem Ana. Telefon mám ještě dobrý, ale potřebovala jsem nový počítač na práci z domova. Koupila jsem si notebook.
+
+71
+00:11:18,211 --> 00:11:19,280
+Číslo 13.
+
+72
+00:11:25,744 --> 00:11:33,396
+Jsem Hiroshi. Auto nechci, je drahé. Koupil jsem si elektrické kolo a jezdím na něm do práce.
+
+73
+00:11:35,744 --> 00:11:43,396
+Jsem Hiroshi. Auto nechci, je drahé. Koupil jsem si elektrické kolo a jezdím na něm do práce.
+
+74
+00:11:56,367 --> 00:11:57,462
+Číslo 14.
+
+75
+00:12:03,900 --> 00:12:15,052
+Jsem Natalia. Naše stará pračka se rozbila, voda tekla po celé koupelně. Musela jsem hned koupit novou.
+
+76
+00:12:17,400 --> 00:12:28,552
+Jsem Natalia. Naše stará pračka se rozbila, voda tekla po celé koupelně. Musela jsem hned koupit novou.
+
+77
+00:12:41,767 --> 00:12:42,862
+Číslo 15.
+
+78
+00:12:49,300 --> 00:12:56,403
+Jsem Mohamed. Máme tři děti a do malého auta jsme se nevešli. Koupili jsme velké rodinné auto.
+
+79
+00:12:58,767 --> 00:13:05,870
+Jsem Mohamed. Máme tři děti a do malého auta jsme se nevešli. Koupili jsme velké rodinné auto.
+
+80
+00:13:18,878 --> 00:13:28,802
+Úloha čtyři. Uslyšíte pět krátkých dialogů. Ke každému dialogu vyberte správný obrázek A až F. Jeden obrázek je navíc.
+
+81
+00:13:29,744 --> 00:13:31,022
+Číslo 16.
+
+82
+00:13:37,478 --> 00:13:41,054
+Dneska hraje Sparta! Jak se dostanu na fotbal?
+
+83
+00:13:41,644 --> 00:13:45,221
+Jeďte tramvají číslo jedna, vystupte u stadionu.
+
+84
+00:13:47,578 --> 00:13:51,154
+Dneska hraje Sparta! Jak se dostanu na fotbal?
+
+85
+00:13:51,744 --> 00:13:55,321
+Jeďte tramvají číslo jedna, vystupte u stadionu.
+
+86
+00:14:08,522 --> 00:14:09,513
+Číslo 17.
+
+87
+00:14:15,956 --> 00:14:20,264
+Děti chtějí vidět slony a opice. Jakým autobusem pojedeme?
+
+88
+00:14:20,856 --> 00:14:24,615
+Autobus sto dvanáct jede až k zoologické zahradě.
+
+89
+00:14:26,956 --> 00:14:31,264
+Děti chtějí vidět slony a opice. Jakým autobusem pojedeme?
+
+90
+00:14:31,856 --> 00:14:35,615
+Autobus sto dvanáct jede až k zoologické zahradě.
+
+91
+00:14:49,089 --> 00:14:50,236
+Číslo 18.
+
+92
+00:14:56,689 --> 00:14:59,978
+Hledám výstavu moderních obrazů. Je to tady?
+
+93
+00:15:00,589 --> 00:15:02,807
+Ano, galerie je ve druhém patře.
+
+94
+00:15:05,156 --> 00:15:08,445
+Hledám výstavu moderních obrazů. Je to tady?
+
+95
+00:15:09,056 --> 00:15:11,274
+Ano, galerie je ve druhém patře.
+
+96
+00:15:24,067 --> 00:15:25,162
+Číslo 19.
+
+97
+00:15:31,600 --> 00:15:34,341
+Promiňte, jak dlouho se jde nahoru k hradu?
+
+98
+00:15:34,933 --> 00:15:37,308
+Asi dvacet minut po schodech do kopce.
+
+99
+00:15:39,667 --> 00:15:42,407
+Promiňte, jak dlouho se jde nahoru k hradu?
+
+100
+00:15:43,000 --> 00:15:45,375
+Asi dvacet minut po schodech do kopce.
+
+101
+00:15:58,289 --> 00:15:59,070
+Číslo 20.
+
+102
+00:16:05,522 --> 00:16:10,300
+Můj syn začíná v září první třídu. Kde je tady základní škola?
+
+103
+00:16:10,889 --> 00:16:13,212
+Za kostelem, velká žlutá budova.
+
+104
+00:16:15,556 --> 00:16:20,334
+Můj syn začíná v září první třídu. Kde je tady základní škola?
+
+105
+00:16:20,922 --> 00:16:23,245
+Za kostelem, velká žlutá budova.
+
+106
+00:16:36,433 --> 00:16:41,159
+Úloha pět. Uslyšíte hlasovou zprávu. Doplňte pět informací.
+
+107
+00:16:54,100 --> 00:17:30,408
+Dobrý den, pane Šapovale, tady Novotný, majitel bytu. Volám kvůli opravě v koupelně. Instalatér přijde v pondělí devátého listopadu. Přijde v deset hodin dopoledne a oprava bude trvat asi tři hodiny. Prosím, nechte mu otevřeno, nebo dejte klíč sousedce, paní Vackové. Vacková se píše velké vé á cé ká o vé á dlouhé. Opravu platím já, vy nic neplatíte. Kdybyste měl problém, volejte mi na číslo sedm tři tři, pět nula šest, devět dva jedna. Na shledanou.
+
+108
+00:17:31,167 --> 00:17:32,601
+Ještě jednou.
+
+109
+00:17:33,367 --> 00:18:09,675
+Dobrý den, pane Šapovale, tady Novotný, majitel bytu. Volám kvůli opravě v koupelně. Instalatér přijde v pondělí devátého listopadu. Přijde v deset hodin dopoledne a oprava bude trvat asi tři hodiny. Prosím, nechte mu otevřeno, nebo dejte klíč sousedce, paní Vackové. Vacková se píše velké vé á cé ká o vé á dlouhé. Opravu platím já, vy nic neplatíte. Kdybyste měl problém, volejte mi na číslo sedm tři tři, pět nula šest, devět dva jedna. Na shledanou.
+
+110
+00:18:28,433 --> 00:18:45,750
+To je konec testu. Spočítejte si body. Za každou správnou odpověď máte jeden bod. Celou zkoušku si můžete zdarma vyzkoušet na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.
