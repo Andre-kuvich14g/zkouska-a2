@@ -848,6 +848,7 @@ a.tile{text-decoration:none;color:inherit}
             <button type="button" class="tile" data-go="practice"><span class="t-ico" aria-hidden="true">📘</span><span class="t-tx"><b>Увесь іспит без таймера</b><span>Аудіо скільки завгодно, тексти й пояснення</span></span><span class="t-go" aria-hidden="true">→</span></button>
             <button type="button" class="tile" data-go="trainW"><span class="t-ico" aria-hidden="true">✍️</span><span class="t-tx"><b>Тільки Psaní</b><span>Формуляр і e-mail, оцінка вашого тексту</span></span><span class="t-go" aria-hidden="true">→</span></button>
             <button type="button" class="tile" data-go="trainS"><span class="t-ico" aria-hidden="true">🗣</span><span class="t-tx"><b>Тільки Mluvení</b><span>Питання, діалоги, розповідь, запис голосу</span></span><span class="t-go" aria-hidden="true">→</span></button>
+            <a class="tile" href="https://www.youtube.com/playlist?list=PLOEQOoDD1Kvg" target="_blank" rel="noopener" onclick="try{track('yt_zk')}catch(e){}"><span class="t-ico" aria-hidden="true">🎬</span><span class="t-tx"><b>Пробний іспит у відео</b><span>Psaní + Mluvení з таймером і зразками, 9 хв</span></span><span class="t-go" aria-hidden="true">→</span></a>
           </div>
         </article>
 
@@ -882,8 +883,10 @@ a.tile{text-decoration:none;color:inherit}
         </table>
         <p class="small muted" style="margin-top:8px">Щоб скласти: письмова частина мінімум 42 з 70, усна мінімум 24 з 40.</p>
       </div></details>
-        <details class="news" id="news"><summary>🆕 Що нового · оновлено <time id="updDate" datetime="2026-12-01">01.12.2026</time></summary>
+        <details class="news" id="news"><summary>🆕 Що нового · оновлено <time id="updDate" datetime="2026-12-02">02.12.2026</time></summary>
           <p class="nh nh-hot">🔥 Нове цього тижня</p><ul id="newsHot" class="nclip">
+          <li><b>🆕 Новий формат: пробний іспит A2 у відео + Poslech 5.</b> Варіант 1: письмо й уся усна частина з таймером, зразковими відповідями й підрахунком балів (9 хв). Нові варіанти щосереди й щонеділі. А о 19:00 — прем'єра повного тесту на аудіювання №5. <a href="https://youtu.be/eq4e9M_Vs50" target="_blank" rel="noopener">▶ YouTube</a></li>
+          <li><b>🎬 Урок 25 і збірка Mluvení 4 (ситуації 16–20).</b> Відкриття рахунку в банку, e-mail про оренду дачі, телефон і техніка, забрати посилку на пошті, загублений пес, подарунок дітям на Різдво, а також 5 ситуацій 16–20 з діалогами. <a href="https://youtu.be/ansDUx9LWjI" target="_blank" rel="noopener">▶ YouTube</a></li>
           <li><b>🎬 Урок 24 і збірка Mluvení 3 (історії 16–20).</b> Заявка в автошколу, e-mail учительці з проханням про зустріч, телебачення й інтернет, покупка ноутбука, потяг запізнюється, одноденна поїздка в суботу, а також 5 історій 16–20 у минулому часі. <a href="https://youtu.be/4A4cROUaB60" target="_blank" rel="noopener">▶ YouTube</a></li>
           <li><b>🎬 Урок 23 і збірка Mluvení 2 (картки 16–20).</b> Повідомлення про шкоду в страхову, e-mail про ремонт пральки, культура, ліки від кашлю в аптеці, повернення взуття, подарунок на новосілля, а також 5 карток 16–20 з діалогами й 12 корисних питань. <a href="https://youtu.be/DgA68oqMgB4" target="_blank" rel="noopener">▶ YouTube</a></li>
           <li><b>🎬 Урок 22 і збірка Mluvení 1 (теми 16–20).</b> Реєстрація в стоматолога, e-mail про замовлення торта, день народження, дзвінок у піцерію, у зубного лікаря, що робити в дощову неділю, а також 5 тем 16–20 по 10 запитань зі зразками відповідей. <a href="https://youtu.be/-pW3IWegk_o" target="_blank" rel="noopener">▶ YouTube</a></li>
@@ -1617,6 +1620,7 @@ function analysisHTML(rows, srows, wr, sp, writtenDone, oralDone, overall){
     const VPL = {w1:['PLUQqjJU0hPfs','Psaní 1 · formulář'], w2:['PLEbZM6bcfLsA','Psaní 2 · e-mail'], s1:['PLMPSqjkk5Axw','Mluvení 1'], s2:['PLZ9QkvIdNGFg','Mluvení 2'], s3:['PLQZcneUaebBI','Mluvení 3'], s4:['PLK-4mNG0zlrk','Mluvení 4'], l1:['PLDXeIemVzXw8','Poslech'], l2:['PLDXeIemVzXw8','Poslech'], l3:['PLDXeIemVzXw8','Poslech'], l4:['PLDXeIemVzXw8','Poslech'], l5:['PLDXeIemVzXw8','Poslech']};
     const seen = new Set(); const vids = weak.map(r => VPL[r[1]]).filter(v => v && !seen.has(v[0]) && seen.add(v[0])).slice(0, 3);
     if(!vids.length) vids.push(['PLROyJEw4bAqA', 'Velké opakování']);
+    if(weak.some(r => /^[ws]/.test(r[1]))) vids.push(['PLOEQOoDD1Kvg', 'Zkouška nanečisto · Psaní + Mluvení']);
     h += `<div class="vid-box"><h4>🎬 Розбір на відео</h4><p class="small">Відео-уроки до ваших найслабших завдань — з паузами для відповіді та зразками на повний бал.</p><div class="vid-links">${vids.map(([pl, n]) => `<a class="btn" target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=${pl}" onclick="try{track('yt_review',{pl:'${pl}'})}catch(e){}">▶ ${n}</a>`).join('')}</div><a class="btn primary yt-sub" target="_blank" rel="noopener" href="https://www.youtube.com/channel/UCpkz24CVlceUnyC8PIF9KMA?sub_confirmation=1" onclick="try{track('yt_sub',{from:'result'})}catch(e){}">🔔 Підписатися на YouTube — щодня нове відео</a></div>`;
   }
   h += `<h4>Що робити далі</h4><ul class="an-list">${next.map(x => `<li>${x}</li>`).join('')}</ul></div>`;
