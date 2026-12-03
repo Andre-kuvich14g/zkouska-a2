@@ -1,0 +1,851 @@
+1
+00:00:00,200 --> 00:00:17,412
+Czech A2 in your headphones. Speaking, task one: 10 topics with model answers. Listen to the question, answer out loud, then you'll hear a model answer. Listen at work, in the car or on a walk.
+
+2
+00:00:18,567 --> 00:00:20,942
+Topic 1: About me.
+
+3
+00:00:21,700 --> 00:00:22,743
+What is your name?
+
+4
+00:00:26,300 --> 00:00:29,877
+My name is Oleh Kovalenko. My friends call me Olek.
+
+5
+00:00:30,833 --> 00:00:31,693
+Where are you from?
+
+6
+00:00:35,233 --> 00:00:39,829
+I am from Ukraine, from the city of Kharkiv. It is a big city in the east.
+
+7
+00:00:40,767 --> 00:00:41,835
+Where do you live now?
+
+8
+00:00:45,400 --> 00:00:47,435
+I now live in Mělník with my family.
+
+9
+00:00:48,400 --> 00:00:49,704
+How long have you been in Czechia?
+
+10
+00:00:53,267 --> 00:00:57,862
+I have been in Czechia for five years. I came in 2021.
+
+11
+00:00:58,800 --> 00:00:59,686
+What do you do?
+
+12
+00:01:03,233 --> 00:01:06,470
+I work in a warehouse and in my free time I learn Czech.
+
+13
+00:01:07,433 --> 00:01:09,025
+What languages do you speak?
+
+14
+00:01:12,567 --> 00:01:16,640
+I speak Ukrainian, Russian and a little Czech and English.
+
+15
+00:01:17,600 --> 00:01:18,669
+What kind of person are you?
+
+16
+00:01:22,233 --> 00:01:26,228
+I think I am calm and friendly. I like helping people.
+
+17
+00:01:27,167 --> 00:01:29,045
+What did you do before you came to Czechia?
+
+18
+00:01:32,600 --> 00:01:35,471
+In Ukraine I worked as a shop assistant.
+
+19
+00:01:36,433 --> 00:01:37,737
+Why did you come to Czechia?
+
+20
+00:01:41,300 --> 00:01:44,641
+I came because of work and because my relatives live here.
+
+21
+00:01:45,600 --> 00:01:47,165
+What would you like to do in five years?
+
+22
+00:01:50,700 --> 00:01:54,355
+In five years I would like to have a better job and speak Czech well.
+
+23
+00:01:55,300 --> 00:01:57,388
+Topic 2: Family.
+
+24
+00:01:58,133 --> 00:01:59,568
+How many people are there in your family?
+
+25
+00:02:03,133 --> 00:02:06,710
+There are four of us: my wife, two sons and me.
+
+26
+00:02:07,667 --> 00:02:08,814
+Do you have any brothers or sisters?
+
+27
+00:02:12,367 --> 00:02:17,458
+Yes, I have one brother. He is three years older and lives in Ukraine.
+
+28
+00:02:18,400 --> 00:02:19,730
+Where do your parents live?
+
+29
+00:02:23,267 --> 00:02:26,321
+My parents live in Ukraine in a small town by a river.
+
+30
+00:02:27,267 --> 00:02:29,433
+What does your husband or wife do?
+
+31
+00:02:32,967 --> 00:02:36,386
+My wife works in a hospital as a nurse.
+
+32
+00:02:37,333 --> 00:02:38,689
+How old are your children?
+
+33
+00:02:42,233 --> 00:02:46,776
+My son is nine and my daughter is five. My son is in the third year at school.
+
+34
+00:02:47,733 --> 00:02:49,351
+What do you like doing as a family?
+
+35
+00:02:52,900 --> 00:02:56,555
+As a family we like going for walks and at the weekend we play games.
+
+36
+00:02:57,500 --> 00:02:58,987
+How often do you call your parents?
+
+37
+00:03:02,533 --> 00:03:05,744
+I call my parents almost every evening when they are at home.
+
+38
+00:03:06,700 --> 00:03:08,265
+When did you last see your parents?
+
+39
+00:03:11,800 --> 00:03:15,742
+I last saw my parents last summer when they came to visit.
+
+40
+00:03:16,700 --> 00:03:18,866
+How did you celebrate the last birthday in your family?
+
+41
+00:03:22,400 --> 00:03:26,473
+Last month we had a party at home for our son with a cake and friends.
+
+42
+00:03:27,433 --> 00:03:28,972
+Where will you go with your family next time?
+
+43
+00:03:32,533 --> 00:03:35,457
+Next summer we will go to the sea in Croatia with the family.
+
+44
+00:03:36,400 --> 00:03:38,775
+Topic 3: Friends.
+
+45
+00:03:39,533 --> 00:03:40,942
+Do you have friends in the Czech Republic?
+
+46
+00:03:44,500 --> 00:03:48,808
+Yes, I have several friends here. I know some of them from work.
+
+47
+00:03:49,767 --> 00:03:51,619
+How often do you meet your friends?
+
+48
+00:03:55,167 --> 00:03:58,874
+I meet my friends about once a week, usually on Saturday.
+
+49
+00:03:59,833 --> 00:04:01,607
+What does your best friend look like?
+
+50
+00:04:05,167 --> 00:04:09,631
+My best friend is tall, has short black hair and wears glasses.
+
+51
+00:04:10,567 --> 00:04:12,080
+What is your best friend like?
+
+52
+00:04:15,633 --> 00:04:18,687
+He's cheerful and always helps when I have a problem.
+
+53
+00:04:19,633 --> 00:04:20,885
+What do you do with your friends?
+
+54
+00:04:24,433 --> 00:04:28,245
+We go to a café, play football or have a barbecue.
+
+55
+00:04:29,200 --> 00:04:31,444
+Where did you meet your best friend?
+
+56
+00:04:35,000 --> 00:04:38,472
+I met my best friend at work three years ago.
+
+57
+00:04:39,433 --> 00:04:41,913
+When did you last visit a friend and why?
+
+58
+00:04:45,467 --> 00:04:49,174
+Last Sunday I visited a friend because it was his birthday.
+
+59
+00:04:50,133 --> 00:04:51,437
+Do you have Czech friends?
+
+60
+00:04:55,000 --> 00:04:58,994
+I have one Czech friend. She helps me with Czech.
+
+61
+00:04:59,933 --> 00:05:01,812
+What will you do with your friends at the weekend?
+
+62
+00:05:05,367 --> 00:05:08,003
+At the weekend my friends and I will go on a trip to Prague.
+
+63
+00:05:08,967 --> 00:05:10,349
+Why are friends important?
+
+64
+00:05:13,900 --> 00:05:17,555
+Friends are important because I can talk to them about everything.
+
+65
+00:05:18,500 --> 00:05:21,058
+Topic 4: Housing.
+
+66
+00:05:21,800 --> 00:05:23,731
+Do you live in a flat or a house?
+
+67
+00:05:27,267 --> 00:05:29,720
+I live in a flat in a prefab block on the third floor.
+
+68
+00:05:30,667 --> 00:05:31,892
+How big is your flat?
+
+69
+00:05:35,433 --> 00:05:39,271
+Our flat is a 2+1. It has two rooms and a kitchen.
+
+70
+00:05:40,233 --> 00:05:41,537
+How much do you pay in rent?
+
+71
+00:05:45,100 --> 00:05:48,755
+We pay twelve thousand crowns a month in rent, including utilities.
+
+72
+00:05:49,700 --> 00:05:51,187
+What do you have in your living room?
+
+73
+00:05:54,733 --> 00:05:59,146
+In the living room we have a sofa, a table, a TV and a big wardrobe.
+
+74
+00:06:00,100 --> 00:06:02,344
+What furniture does everyone need and why?
+
+75
+00:06:05,900 --> 00:06:09,607
+Everyone needs a bed because they have to sleep well.
+
+76
+00:06:10,567 --> 00:06:11,975
+Do you like your flat?
+
+77
+00:06:15,533 --> 00:06:19,476
+Yes, I like it because it's bright and there's a park nearby.
+
+78
+00:06:20,433 --> 00:06:22,155
+What was your home like when you were a child?
+
+79
+00:06:25,700 --> 00:06:28,911
+As a child I lived with my parents in a small house with a garden.
+
+80
+00:06:29,867 --> 00:06:31,432
+When did you last move house?
+
+81
+00:06:34,967 --> 00:06:38,308
+I last moved two years ago, to a bigger flat.
+
+82
+00:06:39,267 --> 00:06:40,989
+What would you like to change in your flat?
+
+83
+00:06:44,533 --> 00:06:47,091
+I'd like a new kitchen and a bigger bathroom.
+
+84
+00:06:48,033 --> 00:06:49,886
+What kind of home would you like in ten years?
+
+85
+00:06:53,433 --> 00:06:56,069
+In ten years I'd like my own house with a garden.
+
+86
+00:06:57,033 --> 00:06:59,199
+Topic 5: My town.
+
+87
+00:06:59,933 --> 00:07:01,368
+Which town do you live in?
+
+88
+00:07:04,933 --> 00:07:08,170
+I live in Mělník. It's a small town near Prague.
+
+89
+00:07:09,133 --> 00:07:11,195
+Is your town big or small?
+
+90
+00:07:14,733 --> 00:07:18,153
+My town is small, it has about eighteen thousand inhabitants.
+
+91
+00:07:19,100 --> 00:07:20,587
+What is interesting in your town?
+
+92
+00:07:24,133 --> 00:07:27,475
+The Vltava river and a nice park by the station are interesting.
+
+93
+00:07:28,433 --> 00:07:29,920
+Where do you like going most in town?
+
+94
+00:07:33,467 --> 00:07:36,338
+I like going to the park and walking by the river most.
+
+95
+00:07:37,300 --> 00:07:39,074
+How do you get to work in town?
+
+96
+00:07:42,633 --> 00:07:46,288
+I go to work by bus, the journey takes fifteen minutes.
+
+97
+00:07:47,233 --> 00:07:48,694
+What is missing in your town?
+
+98
+00:07:52,233 --> 00:07:54,922
+There's no cinema and not enough playgrounds for children.
+
+99
+00:07:55,867 --> 00:07:58,268
+What was your town like when you arrived?
+
+100
+00:08:01,833 --> 00:08:05,540
+When I arrived, the town was quiet and I didn't know anyone.
+
+101
+00:08:06,500 --> 00:08:08,823
+What did you do in town last Saturday?
+
+102
+00:08:12,367 --> 00:08:15,943
+Last Saturday I went to the market on the square and bought vegetables.
+
+103
+00:08:16,900 --> 00:08:18,935
+Will you live in this town in the future too?
+
+104
+00:08:22,500 --> 00:08:26,756
+Yes, I think I'll live here in the future too, because I like it here.
+
+105
+00:08:27,700 --> 00:08:29,918
+What would you recommend to a tourist in your town?
+
+106
+00:08:33,467 --> 00:08:37,095
+I'd recommend a walk along the river and a visit to the church.
+
+107
+00:08:38,033 --> 00:08:53,966
+A short break. Here you're hearing the first topics. All 40 topics of every part of the exam, with phrases after every five topics, are available for your headphones, even offline. The link is in the description. Now let's continue.
+
+108
+00:08:55,300 --> 00:08:57,701
+Topic 6: Work.
+
+109
+00:08:58,467 --> 00:08:59,405
+Where do you work?
+
+110
+00:09:02,967 --> 00:09:04,819
+I work in a warehouse in Mělník.
+
+111
+00:09:05,767 --> 00:09:07,280
+What do you do at work every day?
+
+112
+00:09:10,833 --> 00:09:14,540
+Every day I load and unload goods and check boxes.
+
+113
+00:09:15,500 --> 00:09:17,274
+When do you start and finish work?
+
+114
+00:09:20,833 --> 00:09:23,652
+I start at six in the morning and finish at two in the afternoon.
+
+115
+00:09:24,600 --> 00:09:26,217
+How do you get to work?
+
+116
+00:09:29,767 --> 00:09:32,769
+I drive to work, it's about ten minutes.
+
+117
+00:09:33,733 --> 00:09:35,089
+Do you like your job?
+
+118
+00:09:38,633 --> 00:09:42,758
+I like my job because I have good colleagues, but it's quite hard.
+
+119
+00:09:43,700 --> 00:09:44,978
+Do you speak Czech at work?
+
+120
+00:09:48,533 --> 00:09:52,789
+Yes, I speak Czech with my boss and sometimes Ukrainian with colleagues.
+
+121
+00:09:53,733 --> 00:09:55,325
+What job did you do before?
+
+122
+00:09:58,867 --> 00:10:01,189
+I used to work as a taxi driver.
+
+123
+00:10:02,133 --> 00:10:03,646
+How did you find this job?
+
+124
+00:10:07,200 --> 00:10:10,071
+I found this job online through an agency.
+
+125
+00:10:11,033 --> 00:10:12,912
+How many days of holiday will you have this year?
+
+126
+00:10:16,467 --> 00:10:18,842
+This year I'll have twenty days of holiday.
+
+127
+00:10:19,800 --> 00:10:21,783
+What job would you like to do in five years?
+
+128
+00:10:25,333 --> 00:10:28,492
+In five years I'd like to work in an office as an accountant.
+
+129
+00:10:29,433 --> 00:10:32,435
+Topic 7: School and education.
+
+130
+00:10:33,200 --> 00:10:34,530
+What school did you attend?
+
+131
+00:10:38,067 --> 00:10:41,408
+I finished secondary school and then studied economics at university.
+
+132
+00:10:42,367 --> 00:10:43,435
+What did you study?
+
+133
+00:10:47,000 --> 00:10:49,506
+I studied economics and accounting.
+
+134
+00:10:50,467 --> 00:10:52,189
+Which subject did you like at school?
+
+135
+00:10:55,733 --> 00:10:58,605
+At school I liked maths and geography.
+
+136
+00:10:59,567 --> 00:11:01,053
+How long did you go to school?
+
+137
+00:11:04,600 --> 00:11:07,994
+I went to school for eleven years and to university for five.
+
+138
+00:11:08,933 --> 00:11:10,237
+Do your children go to school?
+
+139
+00:11:13,800 --> 00:11:17,794
+Yes, my son goes to primary school, he's in year three.
+
+140
+00:11:18,733 --> 00:11:20,690
+How far is the school from your flat?
+
+141
+00:11:24,233 --> 00:11:26,922
+The school is close, about ten minutes on foot.
+
+142
+00:11:27,867 --> 00:11:28,883
+What are you learning now?
+
+143
+00:11:32,433 --> 00:11:35,723
+I'm learning Czech now, I go to a course twice a week.
+
+144
+00:11:36,667 --> 00:11:38,206
+How do your children learn Czech?
+
+145
+00:11:41,767 --> 00:11:45,160
+The children learn Czech at school and speak Czech with friends.
+
+146
+00:11:46,100 --> 00:11:47,639
+Will you study anything else?
+
+147
+00:11:51,200 --> 00:11:54,411
+Yes, next year I'll do an accounting course.
+
+148
+00:11:55,367 --> 00:11:57,898
+What would you like to study if you had time?
+
+149
+00:12:01,433 --> 00:12:04,958
+If I had time, I would study computers and programming.
+
+150
+00:12:05,900 --> 00:12:08,353
+Topic 8: Czech.
+
+151
+00:12:09,100 --> 00:12:10,900
+How long have you been learning Czech?
+
+152
+00:12:14,467 --> 00:12:16,424
+I've been learning Czech for about two years.
+
+153
+00:12:17,367 --> 00:12:18,906
+How did you learn Czech?
+
+154
+00:12:22,467 --> 00:12:26,696
+I learned on a course, from an app on my phone and from TV.
+
+155
+00:12:27,633 --> 00:12:29,538
+Where do you speak Czech most often?
+
+156
+00:12:33,100 --> 00:12:35,971
+I speak Czech most often at work and in shops.
+
+157
+00:12:36,933 --> 00:12:38,786
+Is Czech difficult for you?
+
+158
+00:12:42,333 --> 00:12:45,988
+Czech is difficult, especially the grammar and the pronunciation of ř.
+
+159
+00:12:46,933 --> 00:12:48,969
+What is the hardest thing in Czech for you?
+
+160
+00:12:52,533 --> 00:12:55,509
+The hardest for me are the cases and long vowels.
+
+161
+00:12:56,467 --> 00:12:57,849
+Do you read in Czech?
+
+162
+00:13:01,400 --> 00:13:05,656
+Yes, I read news online and sometimes short children's books.
+
+163
+00:13:06,600 --> 00:13:08,505
+Do you watch Czech TV?
+
+164
+00:13:12,067 --> 00:13:15,539
+Yes, in the evening I watch Czech news and series.
+
+165
+00:13:16,500 --> 00:13:18,039
+Why are you learning Czech?
+
+166
+00:13:21,600 --> 00:13:25,255
+I'm learning Czech because I live here and want permanent residence.
+
+167
+00:13:26,200 --> 00:13:27,922
+How will you keep learning?
+
+168
+00:13:31,467 --> 00:13:34,469
+I'll go to a course and talk more with Czech colleagues.
+
+169
+00:13:35,433 --> 00:13:38,226
+What would you advise someone who is starting Czech?
+
+170
+00:13:41,767 --> 00:13:44,690
+I'd advise them to speak every day, even if they make mistakes.
+
+171
+00:13:45,633 --> 00:13:48,191
+Topic 9: Daily routine.
+
+172
+00:13:48,933 --> 00:13:50,603
+What time do you get up?
+
+173
+00:13:54,167 --> 00:13:56,751
+On weekdays I get up at five in the morning.
+
+174
+00:13:57,700 --> 00:13:59,030
+What do you do in the morning?
+
+175
+00:14:02,567 --> 00:14:07,057
+In the morning I wash, get dressed, have breakfast and go to work.
+
+176
+00:14:08,000 --> 00:14:09,199
+What do you have for breakfast?
+
+177
+00:14:12,733 --> 00:14:15,552
+For breakfast I eat bread with cheese and drink coffee.
+
+178
+00:14:16,500 --> 00:14:17,804
+Where do you have lunch?
+
+179
+00:14:21,367 --> 00:14:25,257
+I have lunch in the canteen at work, usually soup and a main course.
+
+180
+00:14:26,200 --> 00:14:27,739
+What do you do in the afternoon?
+
+181
+00:14:31,300 --> 00:14:34,041
+In the afternoon I pick up my son from school and do the shopping.
+
+182
+00:14:35,000 --> 00:14:36,382
+What do you do in the evening?
+
+183
+00:14:39,933 --> 00:14:43,771
+In the evening I cook dinner, watch TV and study Czech.
+
+184
+00:14:44,733 --> 00:14:46,481
+What time do you go to bed?
+
+185
+00:14:50,033 --> 00:14:52,408
+I go to bed at about ten in the evening.
+
+186
+00:14:53,367 --> 00:14:55,089
+What did you do yesterday evening?
+
+187
+00:14:58,633 --> 00:15:01,792
+Yesterday evening I cooked soup and then read a book.
+
+188
+00:15:02,733 --> 00:15:04,586
+What will you do tomorrow morning?
+
+189
+00:15:08,133 --> 00:15:11,135
+Tomorrow morning I'll go to the doctor and then to work.
+
+190
+00:15:12,100 --> 00:15:14,005
+How would you like to change your day?
+
+191
+00:15:17,567 --> 00:15:20,124
+I'd like to have more time for sport and for my family.
+
+192
+00:15:21,067 --> 00:15:23,468
+Topic 10: The weekend.
+
+193
+00:15:24,233 --> 00:15:26,086
+What do you usually do at the weekend?
+
+194
+00:15:29,633 --> 00:15:33,288
+At the weekend I rest, tidy up and go out with my family.
+
+195
+00:15:34,233 --> 00:15:36,034
+Do you sometimes work at the weekend?
+
+196
+00:15:39,600 --> 00:15:42,576
+Sometimes I work on Saturday, but I have Sundays off.
+
+197
+00:15:43,533 --> 00:15:45,334
+When do you get up on Saturday?
+
+198
+00:15:48,900 --> 00:15:51,954
+On Saturday I get up later, at about eight.
+
+199
+00:15:52,900 --> 00:15:54,517
+Where do you go at the weekend?
+
+200
+00:15:58,067 --> 00:16:02,427
+At the weekend we go to the park, the swimming pool or the shopping centre.
+
+201
+00:16:03,367 --> 00:16:04,984
+Who do you spend the weekend with?
+
+202
+00:16:08,533 --> 00:16:11,640
+I spend the weekend mostly with my family and sometimes with friends.
+
+203
+00:16:12,600 --> 00:16:14,452
+What did you do last weekend?
+
+204
+00:16:18,000 --> 00:16:21,002
+Last weekend we went on a trip to Karlštejn Castle.
+
+205
+00:16:21,967 --> 00:16:23,924
+What was your best weekend?
+
+206
+00:16:27,467 --> 00:16:31,095
+The best weekend was last summer when we were at a lake.
+
+207
+00:16:32,033 --> 00:16:33,834
+What will you do this weekend?
+
+208
+00:16:37,400 --> 00:16:40,611
+This weekend I'll be at home because I have to clean and cook.
+
+209
+00:16:41,567 --> 00:16:43,367
+Where will you go next weekend?
+
+210
+00:16:46,933 --> 00:16:49,517
+Next weekend we'll go to see friends in Brno.
+
+211
+00:16:50,467 --> 00:16:52,737
+How would you like to spend an ideal weekend?
+
+212
+00:16:56,300 --> 00:16:59,641
+I'd like to spend an ideal weekend in the mountains without a phone.
+
+213
+00:17:00,600 --> 00:17:12,849
+That's the end of today's radio. Try the whole exam for free on the Zkouška A2 nanečisto website, and find all 40 topics for your headphones in the description. Subscribe – the next radio is coming soon.
