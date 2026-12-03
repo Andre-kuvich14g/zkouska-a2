@@ -34,3 +34,5 @@ J = json.dumps(dict(id=KEY, segs=segs, chapters=chapters, duration=round(T, 1)),
 for x, y in [('v Kralupech', 'v Mělníku'), ('Kralupy', 'Mělník'), ('Kralup', 'Mělníka')]: J = J.replace(x, y)  # без реального міста родини (3.12)
 open(f'{OUT}/plan.json', 'w').write(J)
 print(KEY, f'{int(T // 60)}:{int(T % 60):02d}', [c[1] for c in chapters][:3], 'missing', len(gen.voice.MISSING) if hasattr(gen, 'voice') else '?')
+
+n_, c_ = gen.voice.save_missing(os.path.join(gen.ROOT, 'tools', 'el', f'miss_{KEY}.json')); print('missing saved', n_, c_)

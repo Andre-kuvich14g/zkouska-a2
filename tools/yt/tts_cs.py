@@ -91,7 +91,7 @@ def say_cs(s):
     # телефон 777 123 456 — по групах
     s = re.sub(r'\b(\d{3}) (\d{3}) (\d{3})\b', lambda m: ', '.join(num(g) for g in m.groups()), s)
     # родовий після прийменників: do 5 kilogramů → do pěti kilogramů
-    s = re.sub(r'\b(do|od|z|ze|kolem|okolo|asi|u|bez|během|místo|kromě)\s+(\d{1,2})\b(?![.:])', lambda m: m.group(1) + ' ' + num_gen(m.group(2)), s)
+    s = re.sub(r'\b(do|od|z|ze|kolem|okolo|u|bez|během|místo|kromě)\s+(\d{1,2})\b(?![.:])', lambda m: m.group(1) + ' ' + num_gen(m.group(2)), s)
     # решта чисел (з пробілом-розділювачем тисяч)
     s = re.sub(r'\b\d{1,3}(?: \d{3})+\b|\b\d+\b', lambda m: num(m.group(0).replace(' ', '')), s)
     return re.sub(r'\s+', ' ', s).strip()
