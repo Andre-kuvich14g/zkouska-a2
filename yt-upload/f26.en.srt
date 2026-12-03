@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:13,024
+Writing, task one. Form number 26. You are looking for a job. Fill in the questionnaire at the job centre. Answer in a full sentence, at least ten words.
+
+2
+00:00:13,867 --> 00:00:16,320
+What was your last job?
+
+3
+00:00:26,967 --> 00:00:31,013
+My last job was three years as a shop assistant in a clothes shop.
+
+4
+00:00:32,067 --> 00:00:33,815
+What job are you looking for now?
+
+5
+00:00:44,467 --> 00:00:47,677
+Now I'm looking for a full-time job in a warehouse or a kitchen.
+
+6
+00:00:48,733 --> 00:00:50,899
+What can you do and which languages do you speak?
+
+7
+00:01:01,533 --> 00:01:07,618
+I can use a computer, I have a driving licence and I speak Ukrainian, Russian and a little Czech.
+
+8
+00:01:08,667 --> 00:01:19,427
+Fill in form 26 on the Zkouška A2 nanečisto website. The link is in the video description. And subscribe – there's a new video every day.

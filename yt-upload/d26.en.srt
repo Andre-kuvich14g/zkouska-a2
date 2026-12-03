@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,889
+Speaking, task two. Card number 26. You are at a travel agency. You want to go on a seaside holiday. Ask four questions.
+
+2
+00:00:10,733 --> 00:00:14,493
+You are at a travel agency. You want to go on a seaside holiday.
+
+3
+00:00:15,333 --> 00:00:17,917
+Good afternoon. What can I do for you?
+
+4
+00:00:23,567 --> 00:00:25,942
+Hello, when is there a free date?
+
+5
+00:00:26,500 --> 00:00:30,129
+There's a free date from 10 to 17 July.
+
+6
+00:00:35,767 --> 00:00:37,306
+How much does the holiday cost?
+
+7
+00:00:37,867 --> 00:00:40,921
+The holiday costs 15,000 crowns per person.
+
+8
+00:00:46,567 --> 00:00:47,949
+What are the meals like?
+
+9
+00:00:48,500 --> 00:00:49,830
+It's all inclusive.
+
+10
+00:00:55,467 --> 00:00:56,953
+Is the flight included in the price?
+
+11
+00:00:57,500 --> 00:00:59,901
+Yes, the flight and the transfer are included.
+
+12
+00:01:00,567 --> 00:01:03,673
+Thank you for the information. Goodbye.
+
+13
+00:01:04,333 --> 00:01:05,820
+Have a lovely holiday.
+
+14
+00:01:06,467 --> 00:01:15,555
+Practise card 26 on the Zkouška A2 nanečisto website. The link is in the description. And subscribe – there's a new video every day.

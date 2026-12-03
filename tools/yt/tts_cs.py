@@ -30,14 +30,14 @@ def num(n, fem=False):
         return U[n]
     if n < 100:
         t, u = divmod(n, 10)
-        return T[t] + (' ' + num(u, fem) if u else '')
+        return T[t] + (' ' + ('jedna' if u == 1 else num(u, fem)) if u else '')
     if n < 1000:
         h, r = divmod(n, 100)
         return H[h] + (' ' + num(r, fem) if r else '')
     if n < 1_000_000:
         th, r = divmod(n, 1000)
         if th == 1: a = 'tisíc'
-        elif th < 5: a = num(th, fem=True if th == 2 else False) + ' tisíce'
+        elif th < 5: a = num(th) + ' tisíce'
         else: a = num(th) + ' tisíc'
         a = a.replace('jeden tisíce', 'tisíc')
         return a + (' ' + num(r, fem) if r else '')

@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,889
+Nói, bài hai. Thẻ số 26. Bạn ở công ty du lịch. Bạn muốn đi tour biển. Hãy đặt bốn câu hỏi.
+
+2
+00:00:10,733 --> 00:00:14,493
+Bạn ở công ty du lịch. Bạn muốn đi tour biển.
+
+3
+00:00:15,333 --> 00:00:17,917
+Xin chào. Tôi có thể giúp gì cho bạn?
+
+4
+00:00:23,567 --> 00:00:25,942
+Xin chào, khi nào còn ngày trống?
+
+5
+00:00:26,500 --> 00:00:30,129
+Còn trống từ ngày 10 đến 17 tháng Bảy.
+
+6
+00:00:35,767 --> 00:00:37,306
+Tour giá bao nhiêu?
+
+7
+00:00:37,867 --> 00:00:40,921
+Tour giá 15 000 korun mỗi người.
+
+8
+00:00:46,567 --> 00:00:47,949
+Ăn uống thế nào?
+
+9
+00:00:48,500 --> 00:00:49,830
+Ăn uống trọn gói (all inclusive).
+
+10
+00:00:55,467 --> 00:00:56,953
+Giá đã gồm vé máy bay chưa?
+
+11
+00:00:57,500 --> 00:00:59,901
+Có, vé máy bay và đưa đón đã gồm trong giá.
+
+12
+00:01:00,567 --> 00:01:03,673
+Cảm ơn thông tin. Tạm biệt.
+
+13
+00:01:04,333 --> 00:01:05,820
+Chúc kỳ nghỉ vui vẻ.
+
+14
+00:01:06,467 --> 00:01:15,555
+Hãy luyện thẻ 26 trên trang Zkouška A2 nanečisto. Link ở phần mô tả. Và hãy đăng ký kênh – mỗi ngày có video mới.

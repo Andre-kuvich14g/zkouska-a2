@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:13,024
+Psaní, úloha jedna. Formulář číslo 26. Hledáte práci. Vyplňte dotazník na úřadu práce. Odpovězte celou větou, minimálně deset slov.
+
+2
+00:00:13,867 --> 00:00:16,320
+Jakou práci jste dělal/a naposledy?
+
+3
+00:00:26,967 --> 00:00:31,013
+Naposledy jsem pracoval tři roky jako prodavač v obchodě s oblečením.
+
+4
+00:00:32,067 --> 00:00:33,815
+Jakou práci teď hledáte?
+
+5
+00:00:44,467 --> 00:00:47,677
+Teď hledám práci ve skladu nebo v kuchyni na plný úvazek.
+
+6
+00:00:48,733 --> 00:00:50,899
+Co umíte a jaké jazyky znáte?
+
+7
+00:01:01,533 --> 00:01:07,618
+Umím pracovat s počítačem, mám řidičský průkaz a mluvím ukrajinsky, rusky a trochu česky.
+
+8
+00:01:08,667 --> 00:01:19,427
+Vyplňte formulář 26 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.

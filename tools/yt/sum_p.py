@@ -30,5 +30,7 @@ for kind, names, fn in (('f', FN, gen.FN['f']), ('p', PN, gen.FN['p'])):
             if k == 'x-outro' and not keep_outro: continue
             sl = dict(s['slide'], **FR); segs.append(dict(s, slide=sl))
 T = sum(s['dur'] for s in segs)
-json.dump(dict(id=KEY, segs=segs, chapters=chapters, duration=round(T, 1)), open(f'{OUT}/plan.json', 'w'), ensure_ascii=False)
+J = json.dumps(dict(id=KEY, segs=segs, chapters=chapters, duration=round(T, 1)), ensure_ascii=False)
+for x, y in [('v Kralupech', 'v Mělníku'), ('Kralupy', 'Mělník'), ('Kralup', 'Mělníka')]: J = J.replace(x, y)  # без реального міста родини (3.12)
+open(f'{OUT}/plan.json', 'w').write(J)
 print(KEY, f'{int(T // 60)}:{int(T % 60):02d}', [c[1] for c in chapters][:3], 'missing', len(gen.voice.MISSING) if hasattr(gen, 'voice') else '?')

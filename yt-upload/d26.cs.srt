@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,889
+Mluvení, úloha dvě. Karta číslo 26. Jste v cestovní kanceláři. Chcete jet na zájezd k moři. Položte čtyři otázky.
+
+2
+00:00:10,733 --> 00:00:14,493
+Jste v cestovní kanceláři. Chcete jet na zájezd k moři.
+
+3
+00:00:15,333 --> 00:00:17,917
+Dobrý den. Co pro vás můžu udělat?
+
+4
+00:00:23,567 --> 00:00:25,942
+Dobrý den, kdy je volný termín?
+
+5
+00:00:26,500 --> 00:00:30,129
+Volný termín je od 10. do 17. července.
+
+6
+00:00:35,767 --> 00:00:37,306
+Kolik stojí zájezd?
+
+7
+00:00:37,867 --> 00:00:40,921
+Zájezd stojí 15 000 Kč na osobu.
+
+8
+00:00:46,567 --> 00:00:47,949
+Jaká je strava?
+
+9
+00:00:48,500 --> 00:00:49,830
+Strava je all inclusive.
+
+10
+00:00:55,467 --> 00:00:56,953
+Je v ceně letenka?
+
+11
+00:00:57,500 --> 00:00:59,901
+Ano, letenka i transfer jsou v ceně.
+
+12
+00:01:00,567 --> 00:01:03,673
+Děkuju za informace. Na shledanou.
+
+13
+00:01:04,333 --> 00:01:05,820
+Krásnou dovolenou.
+
+14
+00:01:06,467 --> 00:01:15,555
+Procvičte si kartu 26 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.
