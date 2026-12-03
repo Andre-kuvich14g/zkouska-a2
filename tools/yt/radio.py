@@ -26,6 +26,8 @@ def chap(t): chapters.append((round(sum(s['dur'] for s in P.segs), 2), t))
 def still(slide, dur): P.segs.append(dict(slide=dict(slide, sec='m', n=1), dur=dur, audio=None, sub=None))
 
 N = B - A + 1
+# як в опублікованих уроках (мовець — чоловік, Daniel)
+RADFIX = [('Jmenuju se Olena Kovalenko. Přátelé mi říkají Lena.', 'Jmenuju se Oleh Kovalenko. Přátelé mi říkají Olek.'), ('manžela, dva syny', 'manželku, dva syny'), ('o víkendu vaří manžel.', 'o víkendu vaří manželka.'), ('spolu s manželem, on nosí tašky', 'spolu s manželkou, já nosím tašky')]
 PRIV = [('v Kralupech nad Vltavou', 'v Mělníku'), ('v Kralupech', 'v Mělníku'), ('Kralupy', 'Mělník'), ('Kralup', 'Mělníka'), ('Lobečská', 'Nádražní')]  # без реального міста родини
 chap('Úvod – jak poslouchat')
 P.add(dict(kind='x-intro', chip='ČEŠTINA A2 DO SLUCHÁTEK', title=f'Mluvení 1 · {N} témat', sub='poslouchejte otázku · odpovězte nahlas · potom vzorová odpověď', tag='🎧 Rádio pro zkoušku A2 · trvalý pobyt', cz='Rádio'),
@@ -39,7 +41,7 @@ for i, n in enumerate(range(A, B + 1), 1):
     for k, (q, a) in enumerate(qa, 1):
         q, a = masc(q), masc(a)
         for x, y in FIX.get(f'm{n:02d}', []): a = a.replace(x, y)
-        for x, y in PRIV: q, a = q.replace(x, y), a.replace(x, y)
+        for x, y in PRIV + RADFIX: q, a = q.replace(x, y), a.replace(x, y)
         base = dict(kind='m-q', k=k, q=q, cz=cz)
         P.add(base, q, pad=0.4)
         still(base, 3.0)
