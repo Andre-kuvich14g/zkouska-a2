@@ -5,6 +5,8 @@ python3 tools/yt/meta.py 19 2026-11-26
 tr.json ЗЛИВАЄТЬСЯ з наявним (нічого не перезаписує, крім ключів цього дня).
 """
 import json, os, re, sys
+import re as _re
+_ONE = _re.compile(r'(?<![\w/.:])([^\W\d]+)/[^\W\d]+(?![\w/.])')  # «byl/a» → «byl»: у публікаціях лише чоловічий рід
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 ROOT = os.path.dirname(os.path.dirname(HERE))
 import gen
@@ -47,6 +49,7 @@ def run(n, date):
             t[lang]['desc'] = renum(t[lang]['desc'], n - 1, n)
         tr[new] = t
         print(new, '|', x['title'], '|', t['uk']['title'])
+    meta = json.loads(_ONE.sub(lambda m: m.group(1), json.dumps(meta, ensure_ascii=False)))  # один рід (Андре 3.12)
     json.dump(meta, open(mp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     # 1.12: YouTube приймає назву ≤100 символів — інакше переклад назви мовчки не зберігається
     for k in tr:
@@ -56,6 +59,7 @@ def run(n, date):
                 if len(v.get('title', '')) > 100: v['title'] = v['title'].replace(a, b)
             if len(v.get('title', '')) > 100: print('⚠ назва >100:', k, l, len(v['title']), v['title'])
             elif v.get('title') != t0: print('скорочено:', k, l, v['title'])
+    tr = json.loads(_ONE.sub(lambda m: m.group(1), json.dumps(tr, ensure_ascii=False)))
     json.dump(tr, open(tp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 

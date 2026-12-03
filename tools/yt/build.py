@@ -6,6 +6,18 @@ python3 tools/yt/build.py f19 p19 ...      (спершу node tools/yt/slides.js
 """
 import json, os, shutil, subprocess, sys, wave
 import numpy as np
+import re as _re
+
+# Андре 3.12: у тому, що публікуємо, — ОДИН рід, без «ztratil/a». Беремо чоловічий (ведучий/кандидат — Daniel).
+_SL = _re.compile(r'([^\W\d]+)/([^\W\d]+)')
+def _m(s):
+    s = s.replace('manžel/ka', 'manželka').replace('Manžel/ka', 'Manželka')
+    return _SL.sub(lambda m: m.group(1), s)
+def one_gender(o, k=None):
+    if isinstance(o, dict): return {kk: one_gender(v, kk) for kk, v in o.items()}
+    if isinstance(o, list): return [one_gender(v, k) for v in o]
+    if isinstance(o, str) and k not in ('audio', 'img', 'side', 'bg', 'path') and not o.startswith(('/', 'http', 'data:')): return _m(o)
+    return o
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -29,7 +41,7 @@ def ts(x):
 
 
 def build(id, copy=False):
-    d = f'{OUT}/{id}'; p = json.load(open(f'{d}/plan.json'))
+    d = f'{OUT}/{id}'; p = one_gender(json.load(open(f'{d}/plan.json')))
     segs = p['segs']; total = sum(s['dur'] for s in segs)
     audio = np.zeros(int(total * SR) + SR, np.float32)
     srt = []; t = 0.0; lst = []
