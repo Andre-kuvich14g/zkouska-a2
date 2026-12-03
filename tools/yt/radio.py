@@ -1,6 +1,6 @@
 """«Čeština A2 do sluchátek» — радіо-випуски з уже опублікованих уроків (3.12.2026).
 
-python3 tools/yt/radio.py m1 [від] [до]   -> $YT_OUT/rad_m1/plan.json (Mluvení 1, теми 1–25 за замовчуванням)
+python3 tools/yt/radio.py m1 [від] [до]   -> $YT_OUT/rad_m1/plan.json (Mluvení 1, теми 1–10 за замовчуванням (Андре 3.12: у радіо лише 10 з 40))
 
 Правило (план монетизації 2.12): радіо = безкоштовний шматок і реклама аудіокурсу, не його копія:
 лише опубліковані уроки тем 1–25, без 12 фраз курсу, без блоків курсу; заклик до курсу — в середині й наприкінці.
@@ -15,11 +15,11 @@ from voice import EL_M, EL_F
 
 PART = sys.argv[1] if len(sys.argv) > 1 else 'm1'
 A = int(sys.argv[2]) if len(sys.argv) > 2 else 1
-B = int(sys.argv[3]) if len(sys.argv) > 3 else 25
+B = int(sys.argv[3]) if len(sys.argv) > 3 else 10  # Андре 3.12: лише 10 тем з 40 у кожній частині — більше ні
 D = gen.data()
 assert PART == 'm1', 'поки що лише Mluvení 1'
 
-P = Plan('m01'); P.id = f'rad_{PART}' if (A, B) == (1, 25) else f'rad_{PART}_{A}_{B}'
+P = Plan('m01'); P.id = f'rad_{PART}' if (A, B) == (1, 10) else f'rad_{PART}_{A}_{B}'
 P.side = gen.scene('radio') or P.side
 chapters = []
 def chap(t): chapters.append((round(sum(s['dur'] for s in P.segs), 2), t))
