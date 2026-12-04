@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:11,613
+Psaní, úloha jedna. Formulář číslo 27. Nakoupil jste v e-shopu. Vyplňte dotazník spokojenosti. Odpovězte celou větou, minimálně deset slov.
+
+2
+00:00:12,467 --> 00:00:14,319
+Co jste u nás koupil?
+
+3
+00:00:24,967 --> 00:00:28,804
+U vás jsem koupil nový vysavač a dvě lampy do obývacího pokoje.
+
+4
+00:00:29,867 --> 00:00:32,869
+Byl jste spokojený s doručením?
+
+5
+00:00:43,533 --> 00:00:47,763
+S doručením jsem byl spokojený, balík přišel za dva dny a byl v pořádku.
+
+6
+00:00:48,800 --> 00:00:50,417
+Co bychom měli zlepšit?
+
+7
+00:01:01,067 --> 00:01:05,192
+Měli byste mít víc informací o zboží v jiných jazycích a levnější dopravu.
+
+8
+00:01:06,233 --> 00:01:16,131
+Vyplňte formulář 27 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.

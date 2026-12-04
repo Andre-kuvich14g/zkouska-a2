@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:08,870
+Speaking, task two. Card number 27. You are at the library. You want to sign up. Ask four questions.
+
+2
+00:00:09,733 --> 00:00:13,023
+You are at the library. You want to sign up.
+
+3
+00:00:13,867 --> 00:00:16,451
+Good afternoon. What can I do for you?
+
+4
+00:00:22,100 --> 00:00:24,658
+Hello, how much is registration?
+
+5
+00:00:25,200 --> 00:00:27,470
+Registration costs 100 crowns a year.
+
+6
+00:00:33,133 --> 00:00:35,169
+How many books can I borrow?
+
+7
+00:00:35,733 --> 00:00:37,586
+You can borrow 10 books.
+
+8
+00:00:43,233 --> 00:00:44,433
+For how long?
+
+9
+00:00:44,967 --> 00:00:46,584
+You borrow books for a month.
+
+10
+00:00:52,233 --> 00:00:54,190
+Do you also have books in Ukrainian?
+
+11
+00:00:54,733 --> 00:00:57,552
+Yes, we have a small section of Ukrainian books.
+
+12
+00:00:58,200 --> 00:01:01,306
+Thank you for the information. Goodbye.
+
+13
+00:01:01,967 --> 00:01:03,088
+Happy reading.
+
+14
+00:01:03,733 --> 00:01:12,926
+Practise card 27 on the Zkouška A2 nanečisto website. The link is in the description. And subscribe – there's a new video every day.

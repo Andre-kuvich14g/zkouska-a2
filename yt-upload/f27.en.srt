@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:11,613
+Writing, task one. Form number 27. You bought something in an online shop. Fill in the satisfaction questionnaire. Answer in a full sentence, at least ten words.
+
+2
+00:00:12,467 --> 00:00:14,319
+What did you buy from us?
+
+3
+00:00:24,967 --> 00:00:28,804
+I bought a new vacuum cleaner and two lamps for the living room from you.
+
+4
+00:00:29,867 --> 00:00:32,869
+Were you happy with the delivery?
+
+5
+00:00:43,533 --> 00:00:47,763
+I was happy with the delivery, the parcel arrived in two days and was fine.
+
+6
+00:00:48,800 --> 00:00:50,417
+What should we improve?
+
+7
+00:01:01,067 --> 00:01:05,192
+You should have more product information in other languages and cheaper delivery.
+
+8
+00:01:06,233 --> 00:01:16,131
+Fill in form 27 on the Zkouška A2 nanečisto website. The link is in the description. And subscribe – there's a new video every day.

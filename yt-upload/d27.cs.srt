@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:08,870
+Mluvení, úloha dvě. Karta číslo 27. Jste v knihovně. Chcete se zaregistrovat. Položte čtyři otázky.
+
+2
+00:00:09,733 --> 00:00:13,023
+Jste v knihovně. Chcete se zaregistrovat.
+
+3
+00:00:13,867 --> 00:00:16,451
+Dobrý den. Co pro vás můžu udělat?
+
+4
+00:00:22,100 --> 00:00:24,658
+Dobrý den, kolik stojí registrace?
+
+5
+00:00:25,200 --> 00:00:27,470
+Registrace stojí 100 Kč na rok.
+
+6
+00:00:33,133 --> 00:00:35,169
+Kolik knih si můžu půjčit?
+
+7
+00:00:35,733 --> 00:00:37,586
+Můžete si půjčit 10 knih.
+
+8
+00:00:43,233 --> 00:00:44,433
+Na jak dlouho?
+
+9
+00:00:44,967 --> 00:00:46,584
+Knihy si půjčíte na měsíc.
+
+10
+00:00:52,233 --> 00:00:54,190
+Máte i knihy v ukrajinštině?
+
+11
+00:00:54,733 --> 00:00:57,552
+Ano, máme malé oddělení ukrajinských knih.
+
+12
+00:00:58,200 --> 00:01:01,306
+Děkuju za informace. Na shledanou.
+
+13
+00:01:01,967 --> 00:01:03,088
+Hezké čtení.
+
+14
+00:01:03,733 --> 00:01:12,926
+Procvičte si kartu 27 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.

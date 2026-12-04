@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:08,870
+Nói, bài hai. Thẻ số 27. Bạn ở thư viện. Bạn muốn đăng ký. Hãy đặt bốn câu hỏi.
+
+2
+00:00:09,733 --> 00:00:13,023
+Bạn ở thư viện. Bạn muốn đăng ký.
+
+3
+00:00:13,867 --> 00:00:16,451
+Xin chào. Tôi có thể giúp gì cho bạn?
+
+4
+00:00:22,100 --> 00:00:24,658
+Xin chào, đăng ký giá bao nhiêu?
+
+5
+00:00:25,200 --> 00:00:27,470
+Đăng ký giá 100 korun một năm.
+
+6
+00:00:33,133 --> 00:00:35,169
+Tôi được mượn bao nhiêu cuốn sách?
+
+7
+00:00:35,733 --> 00:00:37,586
+Bạn được mượn 10 cuốn.
+
+8
+00:00:43,233 --> 00:00:44,433
+Trong bao lâu?
+
+9
+00:00:44,967 --> 00:00:46,584
+Bạn mượn sách trong một tháng.
+
+10
+00:00:52,233 --> 00:00:54,190
+Ở đây có sách tiếng Ukraina không?
+
+11
+00:00:54,733 --> 00:00:57,552
+Có, chúng tôi có một khu nhỏ sách tiếng Ukraina.
+
+12
+00:00:58,200 --> 00:01:01,306
+Cảm ơn thông tin. Tạm biệt.
+
+13
+00:01:01,967 --> 00:01:03,088
+Chúc bạn đọc sách vui.
+
+14
+00:01:03,733 --> 00:01:12,926
+Hãy luyện thẻ 27 trên trang Zkouška A2 nanečisto. Link ở phần mô tả. Và hãy đăng ký kênh – mỗi ngày có video mới.

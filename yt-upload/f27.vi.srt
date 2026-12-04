@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:11,613
+Viết, bài một. Mẫu đơn số 27. Bạn đã mua hàng ở cửa hàng trực tuyến. Hãy điền phiếu khảo sát mức độ hài lòng. Trả lời bằng câu hoàn chỉnh, ít nhất mười từ.
+
+2
+00:00:12,467 --> 00:00:14,319
+Bạn đã mua gì ở chỗ chúng tôi?
+
+3
+00:00:24,967 --> 00:00:28,804
+Tôi đã mua một máy hút bụi mới và hai cái đèn cho phòng khách.
+
+4
+00:00:29,867 --> 00:00:32,869
+Bạn có hài lòng với việc giao hàng không?
+
+5
+00:00:43,533 --> 00:00:47,763
+Tôi hài lòng với việc giao hàng, gói hàng đến sau hai ngày và còn nguyên vẹn.
+
+6
+00:00:48,800 --> 00:00:50,417
+Chúng tôi nên cải thiện điều gì?
+
+7
+00:01:01,067 --> 00:01:05,192
+Các bạn nên có thêm thông tin về hàng hóa bằng ngôn ngữ khác và phí giao hàng rẻ hơn.
+
+8
+00:01:06,233 --> 00:01:16,131
+Hãy điền mẫu đơn 27 trên trang Zkouška A2 nanečisto. Link ở phần mô tả. Và hãy đăng ký kênh – mỗi ngày có video mới.
