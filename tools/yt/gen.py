@@ -24,13 +24,14 @@ NUM = {1: 'jedna', 2: 'dvě', 3: 'tři', 4: 'čtyři', 5: 'pět', 6: 'šest', 7:
 def cznum(n):
     if n in NUM: return NUM[n]
     t = {2: 'dvacet', 3: 'třicet', 4: 'čtyřicet'}[n // 10]
-    return t + (' ' + NUM[n % 10] if n % 10 else '')
+    return t + (' ' + ('dva' if n % 10 == 2 else NUM[n % 10]) if n % 10 else '')  # «dvacet dva», не «dvacet dvě»
 
 
 def fr(x): return round(x * FPS) / FPS
 
 
 FIX = {  # ручні правки тексту для чоловічого голосу / без справжніх імен родини
+    'p27': [('chtěla bych', 'chtěl bych'), ('Natalija Kovalčuk', 'Taras Kovalčuk')],
     'p18': [('jsem včera nepřišla', 'jsem včera nepřišel'), ('Musela jsem', 'Musel jsem'), ('Nezavolala jsem', 'Nezavolal jsem'), ('Tvoje Olena', 'Tvůj Andrij')],
     'm22': [('od manžela', 'od manželky')],
     'm16': [('černé šaty a nové boty', 'černý oblek a nové boty')],
