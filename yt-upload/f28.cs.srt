@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,972
+Psaní, úloha jedna. Formulář číslo 28. Chcete přihlásit syna na kurz plavání. Vyplňte přihlášku. Odpovězte celou větou, minimálně deset slov.
+
+2
+00:00:13,833 --> 00:00:15,686
+Umí vaše dítě trochu plavat?
+
+3
+00:00:26,333 --> 00:00:30,276
+Můj syn trochu plave, ale bojí se vody, když nemá nohy na zemi.
+
+4
+00:00:31,333 --> 00:00:33,499
+Proč chcete dítě přihlásit na kurz?
+
+5
+00:00:44,133 --> 00:00:48,676
+Chci ho přihlásit na kurz, protože v létě jedeme k moři a chci, aby byl v bezpečí.
+
+6
+00:00:49,733 --> 00:00:51,481
+Který den mu kurz vyhovuje?
+
+7
+00:01:02,133 --> 00:01:05,344
+Kurz mu vyhovuje ve středu nebo v pátek odpoledne po škole.
+
+8
+00:01:06,400 --> 00:01:15,358
+Vyplňte formulář 28 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.
