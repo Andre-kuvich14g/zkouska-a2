@@ -14,7 +14,7 @@ from voice import EL_M, EL_F
 
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 1
 ROOT = gen.ROOT
-V = json.load(open(os.path.join(ROOT, 'data-variants.json'), encoding='utf-8'))['variants'][N - 1]
+V = json.load(open(os.environ['BONUS'], encoding='utf-8')) if os.environ.get('BONUS') else json.load(open(os.path.join(ROOT, 'data-variants.json'), encoding='utf-8'))['variants'][N - 1]  # BONUS=<json>: sváteční zkouška (5.12)
 W, S = V['writing'], V['speaking']
 PRIV = [('v Kralupech', 'v Mělníku'), ('Kralupy', 'Mělník'), ('Kralup', 'Mělníka')]  # без реального міста родини
 

@@ -1,0 +1,439 @@
+1
+00:00:00,200 --> 00:00:08,557
+Poslech. Cvičný test číslo šest. Uslyšíte pět úloh. Každou nahrávku uslyšíte dvakrát. Připravte si papír a tužku.
+
+2
+00:00:09,500 --> 00:00:20,861
+Úloha jedna. Uslyšíte pět krátkých dialogů. Ke každému dialogu vyberte jednu správnou odpověď A, B, C nebo D.
+
+3
+00:00:21,800 --> 00:00:22,999
+Číslo 1.
+
+4
+00:00:29,433 --> 00:00:32,958
+Kam letos pojedeš na dovolenou? Zase do Chorvatska?
+
+5
+00:00:33,567 --> 00:00:37,796
+Ne, tam jsme byli třikrát. Chtěli jsme do Itálie, ale je to drahé.
+
+6
+00:00:38,400 --> 00:00:39,547
+A co Šumava?
+
+7
+00:00:40,133 --> 00:00:44,729
+Tam pojedeme na podzim. Teď letíme do Řecka, máme levné letenky.
+
+8
+00:00:47,067 --> 00:00:50,591
+Kam letos pojedeš na dovolenou? Zase do Chorvatska?
+
+9
+00:00:51,200 --> 00:00:55,430
+Ne, tam jsme byli třikrát. Chtěli jsme do Itálie, ale je to drahé.
+
+10
+00:00:56,033 --> 00:00:57,180
+A co Šumava?
+
+11
+00:00:57,767 --> 00:01:02,362
+Tam pojedeme na podzim. Teď letíme do Řecka, máme levné letenky.
+
+12
+00:01:18,122 --> 00:01:18,825
+Číslo 2.
+
+13
+00:01:25,289 --> 00:01:27,925
+Prosím vás, kdy jede autobus do Mělníka?
+
+14
+00:01:28,522 --> 00:01:32,752
+Ten v šest deset už odjel. Další jede v šest čtyřicet.
+
+15
+00:01:33,356 --> 00:01:34,424
+A potom?
+
+16
+00:01:35,022 --> 00:01:36,979
+Potom až v sedm čtyřicet.
+
+17
+00:01:39,322 --> 00:01:41,958
+Prosím vás, kdy jede autobus do Mělníka?
+
+18
+00:01:42,556 --> 00:01:46,785
+Ten v šest deset už odjel. Další jede v šest čtyřicet.
+
+19
+00:01:47,389 --> 00:01:48,458
+A potom?
+
+20
+00:01:49,056 --> 00:01:51,012
+Potom až v sedm čtyřicet.
+
+21
+00:02:05,311 --> 00:02:06,093
+Číslo 3.
+
+22
+00:02:12,544 --> 00:02:16,957
+Dobrý den, potřebuju nový řidičský průkaz, starý jsem ztratil.
+
+23
+00:02:17,544 --> 00:02:19,945
+Máte s sebou pas nebo povolení k pobytu?
+
+24
+00:02:20,544 --> 00:02:22,397
+Ano, mám pas.
+
+25
+00:02:23,011 --> 00:02:25,099
+Dobře, vyplňte tento formulář.
+
+26
+00:02:27,444 --> 00:02:31,857
+Dobrý den, potřebuju nový řidičský průkaz, starý jsem ztratil.
+
+27
+00:02:32,444 --> 00:02:34,845
+Máte s sebou pas nebo povolení k pobytu?
+
+28
+00:02:35,444 --> 00:02:37,297
+Ano, mám pas.
+
+29
+00:02:37,911 --> 00:02:39,999
+Dobře, vyplňte tento formulář.
+
+30
+00:02:54,700 --> 00:02:55,560
+Číslo 4.
+
+31
+00:03:02,000 --> 00:03:03,565
+Pojedeme zítra na kole?
+
+32
+00:03:04,167 --> 00:03:09,467
+Asi ne. Dnes je sice slunečno, ale v rádiu říkali, že zítra bude sněžit.
+
+33
+00:03:10,067 --> 00:03:11,449
+Sníh v říjnu?
+
+34
+00:03:12,033 --> 00:03:15,087
+Ano, na horách určitě a možná i u nás.
+
+35
+00:03:17,433 --> 00:03:18,998
+Pojedeme zítra na kole?
+
+36
+00:03:19,600 --> 00:03:24,901
+Asi ne. Dnes je sice slunečno, ale v rádiu říkali, že zítra bude sněžit.
+
+37
+00:03:25,500 --> 00:03:26,882
+Sníh v říjnu?
+
+38
+00:03:27,467 --> 00:03:30,521
+Ano, na horách určitě a možná i u nás.
+
+39
+00:03:45,244 --> 00:03:46,052
+Číslo 5.
+
+40
+00:03:52,511 --> 00:03:54,364
+Tak co, jaký je ten nový byt?
+
+41
+00:03:54,978 --> 00:03:59,207
+Je super. Má tři pokoje, kuchyň a velký balkon.
+
+42
+00:03:59,811 --> 00:04:02,264
+Tři pokoje? Starý byt měl jen dva.
+
+43
+00:04:02,878 --> 00:04:05,853
+Ano, teď má syn konečně vlastní pokoj.
+
+44
+00:04:08,211 --> 00:04:10,064
+Tak co, jaký je ten nový byt?
+
+45
+00:04:10,678 --> 00:04:14,907
+Je super. Má tři pokoje, kuchyň a velký balkon.
+
+46
+00:04:15,511 --> 00:04:17,964
+Tři pokoje? Starý byt měl jen dva.
+
+47
+00:04:18,578 --> 00:04:21,553
+Ano, teď má syn konečně vlastní pokoj.
+
+48
+00:04:36,333 --> 00:04:47,799
+Úloha dvě. Uslyšíte pět krátkých oznámení. Ke každému vyberte jednu správnou odpověď A, B, C nebo D.
+
+49
+00:04:48,733 --> 00:04:49,593
+Číslo 6.
+
+50
+00:04:56,033 --> 00:05:10,189
+Upozornění: o svátcích je lékárna na náměstí zavřená. Pohotovostní lékárna je otevřená v budově nemocnice, nonstop. Lékárna v obchodním centru otevře až v pondělí.
+
+51
+00:05:12,533 --> 00:05:26,689
+Upozornění: o svátcích je lékárna na náměstí zavřená. Pohotovostní lékárna je otevřená v budově nemocnice, nonstop. Lékárna v obchodním centru otevře až v pondělí.
+
+52
+00:05:41,233 --> 00:05:42,145
+Číslo 7.
+
+53
+00:05:48,600 --> 00:05:59,099
+Víkendová akce v obchodě Sport Plus! Všechny boty jsou o třicet procent levnější. Bundy a trička máme v nové kolekci za normální ceny. Přijďte v sobotu a v neděli.
+
+54
+00:06:01,433 --> 00:06:11,932
+Víkendová akce v obchodě Sport Plus! Všechny boty jsou o třicet procent levnější. Bundy a trička máme v nové kolekci za normální ceny. Přijďte v sobotu a v neděli.
+
+55
+00:06:26,444 --> 00:06:27,435
+Číslo 8.
+
+56
+00:06:33,878 --> 00:06:44,690
+Vážení cestující, tento týden nejezdí tramvaj číslo tři, protože se opravují koleje v ulici Vodičkova. Jezdí za ni autobus X tři. Ostatní tramvaje jezdí normálně.
+
+57
+00:06:47,044 --> 00:06:57,857
+Vážení cestující, tento týden nejezdí tramvaj číslo tři, protože se opravují koleje v ulici Vodičkova. Jezdí za ni autobus X tři. Ostatní tramvaje jezdí normálně.
+
+58
+00:07:12,389 --> 00:07:13,327
+Číslo 9.
+
+59
+00:07:19,789 --> 00:07:33,449
+Plavecká škola Rybka zve děti na nový kurz plavání. Kurz začíná prvního října a trvá do prosince. Přihlášky můžete posílat už teď, nejpozději do konce září. Další kurz začne v lednu.
+
+60
+00:07:35,789 --> 00:07:49,449
+Plavecká škola Rybka zve děti na nový kurz plavání. Kurz začíná prvního října a trvá do prosince. Přihlášky můžete posílat už teď, nejpozději do konce září. Další kurz začne v lednu.
+
+61
+00:08:04,389 --> 00:08:05,327
+Číslo 10.
+
+62
+00:08:11,789 --> 00:08:27,251
+Vážení návštěvníci, prohlídka jeskyně začíná za deset minut. V jeskyni je jen osm stupňů, proto si vezměte teplé oblečení. Jídlo a pití do jeskyně nenoste. Prohlídka trvá jednu hodinu.
+
+63
+00:08:29,589 --> 00:08:45,051
+Vážení návštěvníci, prohlídka jeskyně začíná za deset minut. V jeskyni je jen osm stupňů, proto si vezměte teplé oblečení. Jídlo a pití do jeskyně nenoste. Prohlídka trvá jednu hodinu.
+
+64
+00:09:00,056 --> 00:09:09,614
+Úloha tři. Uslyšíte pět krátkých textů. Ke každému textu vyberte správnou možnost A až G. Dvě možnosti jsou navíc.
+
+65
+00:09:10,556 --> 00:09:11,572
+Číslo 11.
+
+66
+00:09:18,022 --> 00:09:27,502
+Jsem Iryna. Doma v Ukrajině jsem jedla hodně polévek. Ale teď mám nejraději palačinky s marmeládou, dělám je každou neděli.
+
+67
+00:09:29,856 --> 00:09:39,336
+Jsem Iryna. Doma v Ukrajině jsem jedla hodně polévek. Ale teď mám nejraději palačinky s marmeládou, dělám je každou neděli.
+
+68
+00:09:53,000 --> 00:09:54,017
+Číslo 12.
+
+69
+00:10:00,467 --> 00:10:08,484
+Jsem Carlos. Pizzu jím doma v Itálii, tady chci jíst česká jídla. Nejvíc mi chutná svíčková s knedlíkem.
+
+70
+00:10:10,833 --> 00:10:18,851
+Jsem Carlos. Pizzu jím doma v Itálii, tady chci jíst česká jídla. Nejvíc mi chutná svíčková s knedlíkem.
+
+71
+00:10:32,067 --> 00:10:33,135
+Číslo 13.
+
+72
+00:10:39,600 --> 00:10:46,572
+Jsem Mei. Maso moc nejím. Mám ráda ryby, hlavně pečeného lososa s rýží.
+
+73
+00:10:48,933 --> 00:10:55,906
+Jsem Mei. Maso moc nejím. Mám ráda ryby, hlavně pečeného lososa s rýží.
+
+74
+00:11:08,422 --> 00:11:09,517
+Číslo 14.
+
+75
+00:11:15,956 --> 00:11:24,365
+Jsem Arman. Dřív jsem jedl hodně pizzy, ale teď držím dietu. Každý den jím saláty se zeleninou a sýrem.
+
+76
+00:11:26,722 --> 00:11:35,131
+Jsem Arman. Dřív jsem jedl hodně pizzy, ale teď držím dietu. Každý den jím saláty se zeleninou a sýrem.
+
+77
+00:11:48,333 --> 00:11:49,428
+Číslo 15.
+
+78
+00:11:55,867 --> 00:12:04,302
+Jsem Lucie z Francie. Česká jídla jsou pro mě moc těžká. Nejraději mám pizzu, nejlépe se šunkou a houbami.
+
+79
+00:12:06,667 --> 00:12:15,102
+Jsem Lucie z Francie. Česká jídla jsou pro mě moc těžká. Nejraději mám pizzu, nejlépe se šunkou a houbami.
+
+80
+00:12:28,400 --> 00:12:38,324
+Úloha čtyři. Uslyšíte pět krátkých dialogů. Ke každému dialogu vyberte správný obrázek A až F. Jeden obrázek je navíc.
+
+81
+00:12:39,267 --> 00:12:40,544
+Číslo 16.
+
+82
+00:12:47,000 --> 00:12:50,707
+Promiňte, kde je tady nejbližší stanice metra?
+
+83
+00:12:51,300 --> 00:12:54,955
+Pojďte se mnou, je to hned za rohem, stanice Muzeum.
+
+84
+00:12:57,300 --> 00:13:01,007
+Promiňte, kde je tady nejbližší stanice metra?
+
+85
+00:13:01,600 --> 00:13:05,255
+Pojďte se mnou, je to hned za rohem, stanice Muzeum.
+
+86
+00:13:18,533 --> 00:13:19,524
+Číslo 17.
+
+87
+00:13:25,967 --> 00:13:29,857
+Chceme jet lodí po Vltavě. Odkud lodě odjíždějí?
+
+88
+00:13:30,467 --> 00:13:32,972
+Jděte dolů k řece, lodě kotví u mostu.
+
+89
+00:13:35,333 --> 00:13:39,223
+Chceme jet lodí po Vltavě. Odkud lodě odjíždějí?
+
+90
+00:13:39,833 --> 00:13:42,339
+Jděte dolů k řece, lodě kotví u mostu.
+
+91
+00:13:55,367 --> 00:13:56,514
+Číslo 18.
+
+92
+00:14:02,967 --> 00:14:06,177
+Chtěla bych si na den půjčit kolo. Kde to jde?
+
+93
+00:14:06,767 --> 00:14:08,724
+Na konci ulice, vedle hotelu.
+
+94
+00:14:11,067 --> 00:14:14,277
+Chtěla bych si na den půjčit kolo. Kde to jde?
+
+95
+00:14:14,867 --> 00:14:16,824
+Na konci ulice, vedle hotelu.
+
+96
+00:14:29,589 --> 00:14:30,684
+Číslo 19.
+
+97
+00:14:37,122 --> 00:14:40,542
+Mám těžký kufr a spěchám. Kde stojí taxíky?
+
+98
+00:14:41,156 --> 00:14:43,478
+Před hlavním vchodem, vpravo.
+
+99
+00:14:45,822 --> 00:14:49,242
+Mám těžký kufr a spěchám. Kde stojí taxíky?
+
+100
+00:14:49,856 --> 00:14:52,178
+Před hlavním vchodem, vpravo.
+
+101
+00:15:04,878 --> 00:15:05,659
+Číslo 20.
+
+102
+00:15:12,111 --> 00:15:16,001
+Letím za dvě hodiny do Kyjeva. Jak se dostanu na letiště?
+
+103
+00:15:16,611 --> 00:15:20,031
+Jeďte autobusem sto devatenáct, jede přímo k terminálu.
+
+104
+00:15:22,378 --> 00:15:26,268
+Letím za dvě hodiny do Kyjeva. Jak se dostanu na letiště?
+
+105
+00:15:26,878 --> 00:15:30,298
+Jeďte autobusem sto devatenáct, jede přímo k terminálu.
+
+106
+00:15:43,889 --> 00:15:48,615
+Úloha pět. Uslyšíte hlasovou zprávu. Doplňte pět informací.
+
+107
+00:16:01,556 --> 00:16:34,624
+Ahoj Tarasi, tady Pavel z práce. Mám pro tebe informaci o školení. Školení bezpečnosti práce bude ve středu osmnáctého listopadu. Začíná v devět hodin a skončí ve dvanáct. Bude v zasedací místnosti ve třetím patře. Musíš si přinést osobní číslo zaměstnance a propisku. Školení vede pan Kubíček. Kubíček se píše velké ká u bé í dlouhé čé s háčkem e ká. Kdybys nemohl přijít, zavolej mi na číslo sedm sedm jedna, nula tři osm, dva dva devět. Ahoj.
+
+108
+00:16:35,389 --> 00:16:36,823
+Ještě jednou.
+
+109
+00:16:37,589 --> 00:17:10,658
+Ahoj Tarasi, tady Pavel z práce. Mám pro tebe informaci o školení. Školení bezpečnosti práce bude ve středu osmnáctého listopadu. Začíná v devět hodin a skončí ve dvanáct. Bude v zasedací místnosti ve třetím patře. Musíš si přinést osobní číslo zaměstnance a propisku. Školení vede pan Kubíček. Kubíček se píše velké ká u bé í dlouhé čé s háčkem e ká. Kdybys nemohl přijít, zavolej mi na číslo sedm sedm jedna, nula tři osm, dva dva devět. Ahoj.
+
+110
+00:17:29,422 --> 00:17:46,739
+To je konec testu. Spočítejte si body. Za každou správnou odpověď máte jeden bod. Celou zkoušku si můžete zdarma vyzkoušet na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.

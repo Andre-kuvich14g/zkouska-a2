@@ -17,7 +17,7 @@ EL_P = 'eqq8WgtBRP5bj6X669PV'
 ROOT = gen.ROOT
 N = int(sys.argv[1])
 READ, WAIT, ANS, GAP = 6, 4, 6.0, 1.6
-V = json.load(open(os.path.join(ROOT, 'data-variants.json')))['variants'][N - 1]['listening']
+V = (json.load(open(os.environ['BONUS'])) if os.environ.get('BONUS') else json.load(open(os.path.join(ROOT, 'data-variants.json')))['variants'][N - 1])['listening']  # BONUS=<json>: sváteční zkouška
 
 P = Plan(f'l{N:02d}')
 chapters = []
