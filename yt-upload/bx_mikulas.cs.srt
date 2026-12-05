@@ -1,0 +1,799 @@
+1
+00:00:00,200 --> 00:00:11,430
+Mikulášská zkouška A2. Celý test jako na zkoušce na trvalý pobyt: poslech, psaní a celá ústní zkouška. Všechno o Mikulášovi. Připravte si papír a tužku.
+
+2
+00:00:12,567 --> 00:00:23,928
+Úloha jedna. Uslyšíte pět krátkých dialogů. Ke každému dialogu vyberte jednu správnou odpověď A, B, C nebo D.
+
+3
+00:00:24,867 --> 00:00:26,066
+Číslo 1.
+
+4
+00:00:32,500 --> 00:00:38,297
+Pavle, víš, kdy přijde Mikuláš do školky? Myslela jsem, že v sobotu.
+
+5
+00:00:38,900 --> 00:00:43,783
+Ne, v sobotu je školka zavřená. Paní učitelka psala, že Mikuláš přijde v pátek.
+
+6
+00:00:44,367 --> 00:00:45,331
+Ráno?
+
+7
+00:00:45,933 --> 00:00:50,816
+Ráno mají děti cvičení, takže Mikuláš přijde až odpoledne, ve tři hodiny.
+
+8
+00:00:53,167 --> 00:00:58,964
+Pavle, víš, kdy přijde Mikuláš do školky? Myslela jsem, že v sobotu.
+
+9
+00:00:59,567 --> 00:01:04,449
+Ne, v sobotu je školka zavřená. Paní učitelka psala, že Mikuláš přijde v pátek.
+
+10
+00:01:05,033 --> 00:01:05,998
+Ráno?
+
+11
+00:01:06,600 --> 00:01:11,483
+Ráno mají děti cvičení, takže Mikuláš přijde až odpoledne, ve tři hodiny.
+
+12
+00:01:27,967 --> 00:01:28,670
+Číslo 2.
+
+13
+00:01:35,133 --> 00:01:37,717
+Co dáš Tomášovi do balíčku? Čokoládu?
+
+14
+00:01:38,333 --> 00:01:44,183
+Čokolády má od babičky dost. A bonbony mu nechci dávat, má špatné zuby.
+
+15
+00:01:44,767 --> 00:01:47,089
+A co nějakou hračku, třeba malé auto?
+
+16
+00:01:47,700 --> 00:01:53,001
+Hračku dostane až na Vánoce. Do balíčku mu dám mandarinky a ořechy.
+
+17
+00:01:55,367 --> 00:01:57,951
+Co dáš Tomášovi do balíčku? Čokoládu?
+
+18
+00:01:58,567 --> 00:02:04,416
+Čokolády má od babičky dost. A bonbony mu nechci dávat, má špatné zuby.
+
+19
+00:02:05,000 --> 00:02:07,323
+A co nějakou hračku, třeba malé auto?
+
+20
+00:02:07,933 --> 00:02:13,234
+Hračku dostane až na Vánoce. Do balíčku mu dám mandarinky a ořechy.
+
+21
+00:02:29,444 --> 00:02:30,226
+Číslo 3.
+
+22
+00:02:36,678 --> 00:02:39,262
+Dobrý den, kolik stojí ten kostým čerta?
+
+23
+00:02:39,878 --> 00:02:44,969
+Normálně stojí čtyři sta padesát korun, ale dnes je ve slevě za tři sta padesát.
+
+24
+00:02:45,578 --> 00:02:46,908
+A kostým anděla?
+
+25
+00:02:47,511 --> 00:02:50,095
+Kostým anděla stojí dvě stě padesát korun.
+
+26
+00:02:52,444 --> 00:02:55,028
+Dobrý den, kolik stojí ten kostým čerta?
+
+27
+00:02:55,644 --> 00:03:00,736
+Normálně stojí čtyři sta padesát korun, ale dnes je ve slevě za tři sta padesát.
+
+28
+00:03:01,344 --> 00:03:02,674
+A kostým anděla?
+
+29
+00:03:03,278 --> 00:03:05,862
+Kostým anděla stojí dvě stě padesát korun.
+
+30
+00:03:21,300 --> 00:03:22,160
+Číslo 4.
+
+31
+00:03:28,600 --> 00:03:32,777
+Ahoj, jdeme večer s dětmi na Mikuláše na náměstí. Půjdete s námi?
+
+32
+00:03:33,367 --> 00:03:35,768
+Jo, rádi. Kde se sejdeme? U kostela?
+
+33
+00:03:36,367 --> 00:03:41,249
+U kostela bude moc lidí. Sejdeme se u vánočního stromu na náměstí.
+
+34
+00:03:41,833 --> 00:03:43,686
+Dobře, v pět hodin u stromu.
+
+35
+00:03:46,033 --> 00:03:50,211
+Ahoj, jdeme večer s dětmi na Mikuláše na náměstí. Půjdete s námi?
+
+36
+00:03:50,800 --> 00:03:53,201
+Jo, rádi. Kde se sejdeme? U kostela?
+
+37
+00:03:53,800 --> 00:03:58,683
+U kostela bude moc lidí. Sejdeme se u vánočního stromu na náměstí.
+
+38
+00:03:59,267 --> 00:04:01,119
+Dobře, v pět hodin u stromu.
+
+39
+00:04:16,933 --> 00:04:17,741
+Číslo 5.
+
+40
+00:04:24,200 --> 00:04:27,777
+Kdo u nás letos bude dělat čerta? Zase tatínek?
+
+41
+00:04:28,367 --> 00:04:33,981
+Ne, tatínek bude Mikuláš. Čerta chtěl hrát strýc Karel, ale je nemocný.
+
+42
+00:04:34,567 --> 00:04:35,635
+Tak kdo?
+
+43
+00:04:36,233 --> 00:04:40,045
+Zeptal jsem se souseda, pana Dvořáka. On bude čert.
+
+44
+00:04:42,400 --> 00:04:45,977
+Kdo u nás letos bude dělat čerta? Zase tatínek?
+
+45
+00:04:46,567 --> 00:04:52,181
+Ne, tatínek bude Mikuláš. Čerta chtěl hrát strýc Karel, ale je nemocný.
+
+46
+00:04:52,767 --> 00:04:53,835
+Tak kdo?
+
+47
+00:04:54,433 --> 00:04:58,245
+Zeptal jsem se souseda, pana Dvořáka. On bude čert.
+
+48
+00:05:13,667 --> 00:05:25,132
+Úloha dvě. Uslyšíte pět krátkých oznámení. Ke každému vyberte jednu správnou odpověď A, B, C nebo D.
+
+49
+00:05:26,067 --> 00:05:26,926
+Číslo 6.
+
+50
+00:05:33,367 --> 00:05:50,083
+Milí rodiče a děti, město Mělník vás zve na Mikulášskou nadílku na náměstí. Program začíná v pět hodin odpoledne. Už od čtyř hodin můžete nakupovat na vánočním trhu. Mikuláš, anděl a čerti přijdou v půl šesté.
+
+51
+00:05:52,433 --> 00:06:09,149
+Milí rodiče a děti, město Mělník vás zve na Mikulášskou nadílku na náměstí. Program začíná v pět hodin odpoledne. Už od čtyř hodin můžete nakupovat na vánočním trhu. Mikuláš, anděl a čerti přijdou v půl šesté.
+
+52
+00:06:24,722 --> 00:06:25,634
+Číslo 7.
+
+53
+00:06:32,089 --> 00:06:46,245
+Pozor, pozor! Dnes v obchodním centru chodí Mikuláš s andělem. Každé dítě, které řekne básničku, dostane zdarma perníkového čerta. Rodiče si mohou koupit horký čaj nebo punč v kavárně v prvním patře.
+
+54
+00:06:48,589 --> 00:07:02,745
+Pozor, pozor! Dnes v obchodním centru chodí Mikuláš s andělem. Každé dítě, které řekne básničku, dostane zdarma perníkového čerta. Rodiče si mohou koupit horký čaj nebo punč v kavárně v prvním patře.
+
+55
+00:07:18,067 --> 00:07:19,057
+Číslo 8.
+
+56
+00:07:25,500 --> 00:07:38,507
+Vážení zákazníci, v sobotu pátého prosince je náš obchod otevřený jen do šesti hodin večer. Normálně máme otevřeno do osmi. V neděli je obchod otevřený od devíti do šesti. Děkujeme.
+
+57
+00:07:40,867 --> 00:07:53,873
+Vážení zákazníci, v sobotu pátého prosince je náš obchod otevřený jen do šesti hodin večer. Normálně máme otevřeno do osmi. V neděli je obchod otevřený od devíti do šesti. Děkujeme.
+
+58
+00:08:08,833 --> 00:08:09,771
+Číslo 9.
+
+59
+00:08:16,233 --> 00:08:29,736
+Jen tento týden v supermarketu Bobr: všechny čokoládové figurky Mikuláše a čerta jsou o třicet procent levnější. Mandarinky a ořechy najdete v oddělení ovoce a zeleniny. Vánoční cukroví bude ve slevě až příští týden.
+
+60
+00:08:32,100 --> 00:08:45,603
+Jen tento týden v supermarketu Bobr: všechny čokoládové figurky Mikuláše a čerta jsou o třicet procent levnější. Mandarinky a ořechy najdete v oddělení ovoce a zeleniny. Vánoční cukroví bude ve slevě až příští týden.
+
+61
+00:09:01,322 --> 00:09:02,260
+Číslo 10.
+
+62
+00:09:08,722 --> 00:09:23,531
+Milí rodiče, v pátek bude ve škole Mikulášská besídka. Děti nemusí mít kostým, ale mohou. Prosíme, dejte dětem s sebou bačkory, protože budeme v tělocvičně. Svačinu dostanou děti ve škole.
+
+63
+00:09:25,889 --> 00:09:40,698
+Milí rodiče, v pátek bude ve škole Mikulášská besídka. Děti nemusí mít kostým, ale mohou. Prosíme, dejte dětem s sebou bačkory, protože budeme v tělocvičně. Svačinu dostanou děti ve škole.
+
+64
+00:09:55,811 --> 00:10:05,370
+Úloha tři. Uslyšíte pět krátkých textů. Ke každému textu vyberte správnou možnost A až G. Dvě možnosti jsou navíc.
+
+65
+00:10:06,311 --> 00:10:07,328
+Číslo 11.
+
+66
+00:10:13,778 --> 00:10:26,549
+Jsem Jana. Na Mikuláše jsem chtěla jít s dětmi na náměstí, ale musela jsem pracovat. Jsem prodavačka a v prosinci máme v obchodě moc práce. Domů jsem přišla až v osm.
+
+67
+00:10:28,911 --> 00:10:41,683
+Jsem Jana. Na Mikuláše jsem chtěla jít s dětmi na náměstí, ale musela jsem pracovat. Jsem prodavačka a v prosinci máme v obchodě moc práce. Domů jsem přišla až v osm.
+
+68
+00:10:56,311 --> 00:10:57,328
+Číslo 12.
+
+69
+00:11:03,778 --> 00:11:12,971
+Jmenuju se Petr. Každý rok chodím po vesnici jako čert. Mám černý kostým, rohy a řetěz. Děti se mě trochu bojí, ale nakonec se smějí.
+
+70
+00:11:15,311 --> 00:11:24,504
+Jmenuju se Petr. Každý rok chodím po vesnici jako čert. Mám černý kostým, rohy a řetěz. Děti se mě trochu bojí, ale nakonec se smějí.
+
+71
+00:11:38,356 --> 00:11:39,424
+Číslo 13.
+
+72
+00:11:45,889 --> 00:11:57,302
+Jsem Olena z Ukrajiny. Na Mikuláše jsme byli s rodinou poprvé na vánočním trhu v Praze. Pili jsme punč a koupili jsme dětem perníky.
+
+73
+00:11:59,656 --> 00:12:11,069
+Jsem Olena z Ukrajiny. Na Mikuláše jsme byli s rodinou poprvé na vánočním trhu v Praze. Pili jsme punč a koupili jsme dětem perníky.
+
+74
+00:12:24,933 --> 00:12:26,028
+Číslo 14.
+
+75
+00:12:32,467 --> 00:12:43,802
+Jsem Marek. Večer jsme byli doma. Děti chtěly péct cukroví, ale nebyl čas. Tak jsme se všichni dívali v televizi na českou pohádku o čertech.
+
+76
+00:12:46,167 --> 00:12:57,502
+Jsem Marek. Večer jsme byli doma. Děti chtěly péct cukroví, ale nebyl čas. Tak jsme se všichni dívali v televizi na českou pohádku o čertech.
+
+77
+00:13:11,556 --> 00:13:12,650
+Číslo 15.
+
+78
+00:13:19,089 --> 00:13:28,412
+Jsem Lucie. S babičkou jsme celé odpoledne pekly vanilkové rohlíčky a linecké cukroví. Celý byt krásně voněl.
+
+79
+00:13:30,756 --> 00:13:40,079
+Jsem Lucie. S babičkou jsme celé odpoledne pekly vanilkové rohlíčky a linecké cukroví. Celý byt krásně voněl.
+
+80
+00:13:53,422 --> 00:14:03,347
+Úloha čtyři. Uslyšíte pět krátkých dialogů. Ke každému dialogu vyberte správný obrázek A až F. Jeden obrázek je navíc.
+
+81
+00:14:04,289 --> 00:14:05,567
+Číslo 16.
+
+82
+00:14:12,022 --> 00:14:13,169
+Kam jdeš?
+
+83
+00:14:13,756 --> 00:14:18,064
+Musím poslat balík s čokoládou dětem na Ukrajinu, aby to stihl do Mikuláše.
+
+84
+00:14:20,422 --> 00:14:21,569
+Kam jdeš?
+
+85
+00:14:22,156 --> 00:14:26,464
+Musím poslat balík s čokoládou dětem na Ukrajinu, aby to stihl do Mikuláše.
+
+86
+00:14:39,444 --> 00:14:40,435
+Číslo 17.
+
+87
+00:14:46,878 --> 00:14:48,129
+Ahoj, kam spěcháš?
+
+88
+00:14:48,744 --> 00:14:53,653
+Jdu koupit dort, protože večer k nám přijde Mikuláš a potom budeme slavit.
+
+89
+00:14:56,011 --> 00:14:57,263
+Ahoj, kam spěcháš?
+
+90
+00:14:57,878 --> 00:15:02,787
+Jdu koupit dort, protože večer k nám přijde Mikuláš a potom budeme slavit.
+
+91
+00:15:15,944 --> 00:15:17,092
+Číslo 18.
+
+92
+00:15:23,544 --> 00:15:25,083
+Kam jdete s dětmi?
+
+93
+00:15:25,678 --> 00:15:30,142
+Na náměstí. Rozsvěcují tam vánoční strom a přijde i Mikuláš.
+
+94
+00:15:32,478 --> 00:15:34,017
+Kam jdete s dětmi?
+
+95
+00:15:34,611 --> 00:15:39,076
+Na náměstí. Rozsvěcují tam vánoční strom a přijde i Mikuláš.
+
+96
+00:15:51,900 --> 00:15:52,995
+Číslo 19.
+
+97
+00:15:59,433 --> 00:16:00,868
+Kam jdeš tak brzy?
+
+98
+00:16:01,467 --> 00:16:05,722
+Syn má dnes ve třídě besídku a já pomáhám paní učitelce.
+
+99
+00:16:08,067 --> 00:16:09,501
+Kam jdeš tak brzy?
+
+100
+00:16:10,100 --> 00:16:14,356
+Syn má dnes ve třídě besídku a já pomáhám paní učitelce.
+
+101
+00:16:27,100 --> 00:16:27,881
+Číslo 20.
+
+102
+00:16:34,333 --> 00:16:35,480
+Kam jdeš?
+
+103
+00:16:36,067 --> 00:16:40,061
+Jdu koupit synovi malé auto do balíčku. Bonbony už má.
+
+104
+00:16:42,400 --> 00:16:43,547
+Kam jdeš?
+
+105
+00:16:44,133 --> 00:16:48,128
+Jdu koupit synovi malé auto do balíčku. Bonbony už má.
+
+106
+00:17:00,622 --> 00:17:05,348
+Úloha pět. Uslyšíte hlasovou zprávu. Doplňte pět informací.
+
+107
+00:17:18,289 --> 00:17:52,742
+Dobrý den, pane Kovale, tady Marta Nováková, třídní učitelka vašeho syna. Volám kvůli Mikulášské besídce. Besídka nebude ve čtvrtek, ale v pátek čtvrtého prosince. Začínáme v deset hodin třicet minut v tělocvičně. Prosím, dejte synovi s sebou malý balíček, maximálně za sto korun. Mikuláš ho dá dětem. Na besídku můžete přijít i vy, sejdeme se u šaten. Kdybyste měl otázky, napište mi na e-mail: marta tečka novakova, zavináč, skola tečka cz. Na shledanou.
+
+108
+00:17:53,489 --> 00:17:54,923
+Ještě jednou.
+
+109
+00:17:55,689 --> 00:18:30,142
+Dobrý den, pane Kovale, tady Marta Nováková, třídní učitelka vašeho syna. Volám kvůli Mikulášské besídce. Besídka nebude ve čtvrtek, ale v pátek čtvrtého prosince. Začínáme v deset hodin třicet minut v tělocvičně. Prosím, dejte synovi s sebou malý balíček, maximálně za sto korun. Mikuláš ho dá dětem. Na besídku můžete přijít i vy, sejdeme se u šaten. Kdybyste měl otázky, napište mi na e-mail: marta tečka novakova, zavináč, skola tečka cz. Na shledanou.
+
+110
+00:18:48,889 --> 00:18:57,011
+Konec poslechu. Spočítejte si body: za každou správnou odpověď máte jeden bod. Teď přijde psaní a ústní zkouška.
+
+111
+00:18:58,356 --> 00:19:07,418
+Když běží čas, odpovídejte nahlas. Potřebujete víc času? Zastavte video. Potom uslyšíte vzorovou odpověď a dáte si body.
+
+112
+00:19:08,156 --> 00:19:21,580
+Psaní, úloha jedna. Formulář. Chcete přihlásit syna na Mikulášskou besídku ve škole. Vyplňte přihlášku. Na každou otázku odpovězte celou větou, minimálně deset slov.
+
+113
+00:19:22,722 --> 00:19:24,888
+Co bude vaše dítě dělat na besídce?
+
+114
+00:19:30,522 --> 00:19:34,935
+Můj syn řekne Mikulášovi básničku a zazpívá s kamarády českou písničku.
+
+115
+00:19:35,989 --> 00:19:37,789
+Co vaše dítě nesmí jíst?
+
+116
+00:19:43,456 --> 00:19:48,129
+Můj syn nesmí jíst ořechy, protože má alergii, ale čokoládu jíst může.
+
+117
+00:19:49,189 --> 00:19:51,094
+Kdo přijde s dítětem na besídku?
+
+118
+00:19:56,756 --> 00:20:00,646
+Na besídku přijdu já a možná také babička, pokud bude mít volno.
+
+119
+00:20:01,689 --> 00:20:11,352
+Kolik bodů? Celé věty s deseti slovy, které odpovídají na otázku, vám dají až osm bodů. Jedno slovo, například „Běhám“, nestačí.
+
+120
+00:20:13,089 --> 00:20:26,096
+Psaní, úloha dvě. E-mail. V sobotu chcete udělat Mikuláše pro děti z domu. Napište e-mail sousedům. Ke každému obrázku napište jednu větu, celkem minimálně třicet pět slov.
+
+121
+00:20:34,256 --> 00:20:35,559
+Milí sousedé,
+
+122
+00:20:35,822 --> 00:20:38,929
+v sobotu chceme pro děti z našeho domu udělat Mikuláše.
+
+123
+00:20:39,189 --> 00:20:43,183
+Mikuláš, anděl a čert přijdou v sobotu v pět hodin odpoledne.
+
+124
+00:20:43,422 --> 00:20:46,999
+Sejdeme se na dvoře za domem, a když bude pršet, tak ve sklepě.
+
+125
+00:20:47,256 --> 00:20:50,231
+Prosím, přineste pro své děti malý balíček se jménem.
+
+126
+00:20:50,489 --> 00:20:53,177
+Čerta bude hrát pan Dvořák ze třetího patra.
+
+127
+00:20:53,422 --> 00:20:55,170
+Děkuju a těším se.
+
+128
+00:20:55,422 --> 00:21:06,000
+Kolik bodů? Za e-mail je až dvanáct bodů. Pozor: když má e-mail méně než třicet pět slov, máte nula bodů. Ke každému obrázku napište celou větu.
+
+129
+00:21:07,756 --> 00:21:15,459
+Mluvení, úloha jedna. Zkoušející vám položí osm otázek ke dvěma tématům. Odpovídejte celou větou.
+
+130
+00:21:16,622 --> 00:21:18,187
+Téma jedna: Mikuláš.
+
+131
+00:21:18,922 --> 00:21:20,905
+Slavíte v rodině Mikuláše?
+
+132
+00:21:26,456 --> 00:21:31,756
+Ano, slavíme. Pátého prosince večer k nám přijde Mikuláš s andělem a čertem.
+
+133
+00:21:32,522 --> 00:21:34,923
+Co dostávají děti od Mikuláše?
+
+134
+00:21:40,489 --> 00:21:44,065
+Děti dostávají balíček s ovocem, ořechy a čokoládou.
+
+135
+00:21:44,822 --> 00:21:46,779
+Jak jste slavil Mikuláše loni?
+
+136
+00:21:52,322 --> 00:21:56,160
+Loni jsme byli s dětmi na náměstí a syn řekl Mikulášovi básničku.
+
+137
+00:21:56,922 --> 00:21:59,140
+Co budete dělat letos na Mikuláše?
+
+138
+00:22:04,689 --> 00:22:08,318
+Letos půjdeme na vánoční trh a večer budeme doma péct cukroví.
+
+139
+00:22:09,056 --> 00:22:11,430
+Téma dvě: Zima a Vánoce.
+
+140
+00:22:12,189 --> 00:22:13,493
+Máte rád zimu?
+
+141
+00:22:19,056 --> 00:22:22,867
+Zimu mám rád, hlavně když sněží a můžeme jít s dětmi bobovat.
+
+142
+00:22:23,622 --> 00:22:25,240
+Co děláte o Vánocích?
+
+143
+00:22:30,789 --> 00:22:35,097
+O Vánocích zdobíme stromeček, vaříme dobré jídlo a dáváme si dárky.
+
+144
+00:22:35,856 --> 00:22:37,760
+Kde jste byl loni na Vánoce?
+
+145
+00:22:43,322 --> 00:22:46,716
+Loni na Vánoce jsme byli doma v Česku a přijeli k nám rodiče.
+
+146
+00:22:47,456 --> 00:22:49,726
+Co byste chtěl dostat k Vánocům?
+
+147
+00:22:55,289 --> 00:22:58,761
+K Vánocům bych chtěl dostat nové teplé boty a dobrou knihu.
+
+148
+00:22:59,522 --> 00:23:08,846
+Kolik bodů? Za každou otázku máte jeden bod, celkem osm. Jedno slovo nestačí – odpovězte celou větou, nejlépe dvěma.
+
+149
+00:23:10,589 --> 00:23:20,017
+Mluvení, úloha dvě. Dostanete dvě karty. Na každé kartě položíte čtyři otázky: tři podle nápovědy a jednu vlastní.
+
+150
+00:23:21,156 --> 00:23:26,482
+Karta jedna. Jste v cukrárně. Chcete koupit sladkosti do mikulášského balíčku.
+
+151
+00:23:27,222 --> 00:23:28,787
+Dobrý den, co si přejete?
+
+152
+00:23:34,322 --> 00:23:38,134
+Dobrý den, máte čokoládové figurky Mikuláše a čerta?
+
+153
+00:23:38,589 --> 00:23:40,624
+Ano, máme velké i malé figurky.
+
+154
+00:23:46,189 --> 00:23:48,172
+Kolik stojí jedna velká figurka?
+
+155
+00:23:48,622 --> 00:23:51,624
+Velká figurka stojí 59 Kč.
+
+156
+00:23:57,189 --> 00:23:59,172
+Můžete mi to zabalit jako dárek?
+
+157
+00:23:59,622 --> 00:24:01,997
+Ano, zabalíme to do červeného papíru.
+
+158
+00:24:07,556 --> 00:24:09,277
+Máte také perníčky?
+
+159
+00:24:09,722 --> 00:24:13,769
+Ano, perníčky máme tady vpravo, jeden stojí 25 Kč.
+
+160
+00:24:14,322 --> 00:24:17,794
+Děkuju, vezmu si tři figurky a pět perníčků.
+
+161
+00:24:18,356 --> 00:24:19,790
+Dobře. Na shledanou.
+
+162
+00:24:20,356 --> 00:24:27,328
+Karta dvě. Voláte do agentury Veselý Mikuláš. Chcete objednat Mikuláše, anděla a čerta k vám domů.
+
+163
+00:24:28,089 --> 00:24:30,725
+Agentura Veselý Mikuláš, dobrý den.
+
+164
+00:24:36,289 --> 00:24:39,500
+Dobrý den, můžete k nám přijít pátého prosince večer?
+
+165
+00:24:39,956 --> 00:24:43,950
+Ano, pátého prosince máme volno od šesti do osmi hodin.
+
+166
+00:24:49,489 --> 00:24:50,741
+Kolik to stojí?
+
+167
+00:24:51,189 --> 00:24:54,243
+Mikuláš, anděl a čert stojí 800 Kč.
+
+168
+00:24:59,789 --> 00:25:01,458
+Jak dlouho u nás budete?
+
+169
+00:25:01,922 --> 00:25:04,193
+Budeme u vás asi patnáct minut.
+
+170
+00:25:09,756 --> 00:25:11,921
+Můžu vám dát balíčky pro děti předem?
+
+171
+00:25:12,356 --> 00:25:16,010
+Ano, balíčky nám dejte za dveřmi před návštěvou.
+
+172
+00:25:16,556 --> 00:25:19,897
+Děkuju, tak v šest hodin. Na shledanou.
+
+173
+00:25:20,456 --> 00:25:21,707
+Na shledanou.
+
+174
+00:25:22,256 --> 00:25:29,855
+Kolik bodů? Za obě karty je až dvanáct bodů. Nečtěte jen slovo z karty – udělejte z něj celou zdvořilou otázku.
+
+175
+00:25:31,589 --> 00:25:37,673
+Mluvení, úloha tři. Vyprávějte příběh podle čtyř obrázků. Vždycky v minulém čase.
+
+176
+00:25:38,822 --> 00:25:41,328
+Co se stalo včera večer u Tomáše?
+
+177
+00:25:46,989 --> 00:25:49,222
+Včera večer byl Tomáš doma s rodiči.
+
+178
+00:25:49,422 --> 00:25:53,189
+Najednou někdo zazvonil a do bytu přišel Mikuláš, anděl a čert.
+
+179
+00:25:53,389 --> 00:25:57,222
+Mikuláš měl velkou knihu a četl z ní, co Tomáš celý rok dělal.
+
+180
+00:25:57,422 --> 00:26:00,422
+Řekl, že Tomáš je hodný, ale někdy neuklízí pokoj.
+
+181
+00:26:00,622 --> 00:26:03,689
+Čert řinčel řetězem a Tomáš se trochu bál.
+
+182
+00:26:03,889 --> 00:26:07,122
+Potom Tomáš zazpíval písničku a řekl básničku.
+
+183
+00:26:07,322 --> 00:26:10,256
+Anděl mu dal velký balíček s ovocem a čokoládou.
+
+184
+00:26:10,456 --> 00:26:12,856
+Tomáš slíbil, že bude uklízet.
+
+185
+00:26:13,056 --> 00:26:16,522
+Nakonec se všichni smáli a Tomáš snědl čokoládového čerta.
+
+186
+00:26:16,722 --> 00:26:23,590
+Kolik bodů? Za příběh je až deset bodů. Nejdůležitější je minulý čas a všechny čtyři obrázky.
+
+187
+00:26:25,356 --> 00:26:33,425
+Mluvení, úloha čtyři. Domluvte se se zkoušející. Tady si tykáte. Vyberte jednu možnost a řekněte proč.
+
+188
+00:26:34,589 --> 00:26:44,435
+Chceme dát dětem do mikulášského balíčku jednu věc navíc. Co jim dáme? Máš nějaký nápad? Můžeš vybírat z těchto možností.
+
+189
+00:26:50,089 --> 00:26:51,889
+Můžeme jim dát čokoládu.
+
+190
+00:26:52,356 --> 00:26:55,749
+Čokolády mají od babičky hodně, to není zdravé.
+
+191
+00:27:01,189 --> 00:27:02,911
+Tak jim dáme malou hračku.
+
+192
+00:27:03,356 --> 00:27:05,809
+Hračky dostanou za tři týdny na Vánoce.
+
+193
+00:27:11,256 --> 00:27:15,198
+Dobře, tak jim dáme ovoce, třeba mandarinky a jablka.
+
+194
+00:27:15,656 --> 00:27:17,691
+A proč myslíš, že je to nejlepší?
+
+195
+00:27:23,156 --> 00:27:27,228
+Protože ovoce je zdravé, děti ho mají rády a k Mikuláši patří.
+
+196
+00:27:27,689 --> 00:27:29,541
+Máš pravdu, dáme jim ovoce.
+
+197
+00:27:29,989 --> 00:27:37,092
+Kolik bodů? Za domluvu je až sedm bodů. A za výslovnost v celé ústní části dostanete ještě až tři body.
+
+198
+00:27:38,856 --> 00:27:52,359
+Sečtěte si body. Za Mluvení můžete mít čtyřicet bodů a potřebujete aspoň dvacet čtyři. Za Psaní je dvacet bodů – spolu se čtením a poslechem potřebujete z písemné části aspoň čtyřicet dva bodů ze sedmdesáti.
+
+199
+00:27:54,122 --> 00:28:00,860
+Kolik bodů máte? Napište do komentáře. A odebírejte kanál – další varianta už brzy.
+
+200
+00:28:02,822 --> 00:28:09,220
+Celou zkoušku i se čtením a poslechem si můžete udělat zdarma na webu Zkouška A2 nanečisto. Odkaz je v popisu.

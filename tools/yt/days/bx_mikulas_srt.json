@@ -1,0 +1,686 @@
+{
+"Mikulášská zkouška A2. Celý test jako na zkoušce na trvalý pobyt: poslech, psaní a celá ústní zkouška. Všechno o Mikulášovi. Připravte si papír a tužku.": {
+"uk": "Миколаївський іспит A2. Увесь тест, як на іспиті на ПМЖ: аудіювання, письмо й уся усна частина. Усе про Миколая. Приготуйте папір і ручку.",
+"ru": "Николаевский экзамен A2. Весь тест, как на экзамене на ПМЖ: аудирование, письмо и вся устная часть. Всё о святом Николае. Приготовьте бумагу и ручку.",
+"en": "St Nicholas A2 exam. A full test just like the permanent residence exam: listening, writing and the whole speaking part. All about St Nicholas. Get paper and a pen ready.",
+"vi": "Bài thi A2 dịp lễ Thánh Nicôla. Cả bài thi như kỳ thi thường trú: nghe, viết và toàn bộ phần nói. Tất cả về Thánh Nicôla. Hãy chuẩn bị giấy và bút."
+},
+"Pavle, víš, kdy přijde Mikuláš do školky? Myslela jsem, že v sobotu.": {
+"uk": "Павле, ти знаєш, коли Миколай прийде в садочок? Я думала, що в суботу.",
+"ru": "Павел, ты знаешь, когда Николай придёт в садик? Я думала, что в субботу.",
+"en": "Pavel, do you know when St Nicholas is coming to the nursery? I thought it was Saturday.",
+"vi": "Pavel, anh có biết khi nào Thánh Nicôla đến trường mẫu giáo không? Em tưởng là thứ Bảy."
+},
+"Ne, v sobotu je školka zavřená. Paní učitelka psala, že Mikuláš přijde v pátek.": {
+"uk": "Ні, у суботу садочок зачинений. Вихователька писала, що Миколай прийде в п'ятницю.",
+"ru": "Нет, в субботу садик закрыт. Воспитательница писала, что Николай придёт в пятницу.",
+"en": "No, the nursery is closed on Saturday. The teacher wrote that he's coming on Friday.",
+"vi": "Không, thứ Bảy trường đóng cửa. Cô giáo viết là Thánh Nicôla đến vào thứ Sáu."
+},
+"Ráno?": {
+"uk": "Зранку?",
+"ru": "Утром?",
+"en": "In the morning?",
+"vi": "Buổi sáng à?"
+},
+"Ráno mají děti cvičení, takže Mikuláš přijde až odpoledne, ve tři hodiny.": {
+"uk": "Зранку в дітей зарядка, тож Миколай прийде аж після обіду, о третій.",
+"ru": "Утром у детей зарядка, так что Николай придёт только после обеда, в три.",
+"en": "In the morning the children have exercise, so he'll come in the afternoon, at three.",
+"vi": "Buổi sáng các cháu tập thể dục, nên Thánh Nicôla đến buổi chiều, lúc ba giờ."
+},
+"Co dáš Tomášovi do balíčku? Čokoládu?": {
+"uk": "Що ти покладеш Томашеві в пакунок? Шоколад?",
+"ru": "Что ты положишь Томашу в подарок? Шоколад?",
+"en": "What will you put in Tomáš's bag of treats? Chocolate?",
+"vi": "Em sẽ cho gì vào túi quà của Tomáš? Sô-cô-la à?"
+},
+"Čokolády má od babičky dost. A bonbony mu nechci dávat, má špatné zuby.": {
+"uk": "Шоколаду в нього від бабусі досить. А цукерки я йому давати не хочу, у нього погані зуби.",
+"ru": "Шоколада у него от бабушки хватает. А конфеты я ему давать не хочу, у него плохие зубы.",
+"en": "He has enough chocolate from his grandma. And I don't want to give him sweets, he has bad teeth.",
+"vi": "Bà đã cho cháu đủ sô-cô-la rồi. Còn kẹo thì em không muốn cho, răng cháu không tốt."
+},
+"A co nějakou hračku, třeba malé auto?": {
+"uk": "А якусь іграшку, наприклад маленьку машинку?",
+"ru": "А какую-нибудь игрушку, например маленькую машинку?",
+"en": "What about a toy, like a little car?",
+"vi": "Thế còn đồ chơi, ví dụ một chiếc ô tô nhỏ?"
+},
+"Hračku dostane až na Vánoce. Do balíčku mu dám mandarinky a ořechy.": {
+"uk": "Іграшку отримає аж на Різдво. У пакунок я покладу мандарини й горіхи.",
+"ru": "Игрушку получит только на Рождество. В подарок я положу мандарины и орехи.",
+"en": "He'll get a toy at Christmas. I'll put tangerines and nuts in the bag.",
+"vi": "Đồ chơi thì đến Giáng sinh mới có. Em sẽ cho quýt và hạt vào túi."
+},
+"Dobrý den, kolik stojí ten kostým čerta?": {
+"uk": "Добрий день, скільки коштує цей костюм чорта?",
+"ru": "Добрый день, сколько стоит этот костюм чёрта?",
+"en": "Hello, how much is this devil costume?",
+"vi": "Xin chào, bộ trang phục quỷ này giá bao nhiêu?"
+},
+"Normálně stojí čtyři sta padesát korun, ale dnes je ve slevě za tři sta padesát.": {
+"uk": "Зазвичай він коштує чотириста п'ятдесят крон, але сьогодні зі знижкою за триста п'ятдесят.",
+"ru": "Обычно он стоит четыреста пятьдесят крон, но сегодня со скидкой за триста пятьдесят.",
+"en": "It's normally four hundred and fifty crowns, but today it's on sale for three hundred and fifty.",
+"vi": "Bình thường giá bốn trăm năm mươi cua-ron, nhưng hôm nay giảm còn ba trăm năm mươi."
+},
+"A kostým anděla?": {
+"uk": "А костюм янгола?",
+"ru": "А костюм ангела?",
+"en": "And the angel costume?",
+"vi": "Còn bộ trang phục thiên thần?"
+},
+"Kostým anděla stojí dvě stě padesát korun.": {
+"uk": "Костюм янгола коштує двісті п'ятдесят крон.",
+"ru": "Костюм ангела стоит двести пятьдесят крон.",
+"en": "The angel costume costs two hundred and fifty crowns.",
+"vi": "Bộ thiên thần giá hai trăm năm mươi cua-ron."
+},
+"Ahoj, jdeme večer s dětmi na Mikuláše na náměstí. Půjdete s námi?": {
+"uk": "Привіт, ми ввечері йдемо з дітьми на Миколая на площу. Підете з нами?",
+"ru": "Привет, мы вечером идём с детьми на Николая на площадь. Пойдёте с нами?",
+"en": "Hi, we're going to the square with the kids tonight for St Nicholas. Will you come with us?",
+"vi": "Chào, tối nay chúng mình đưa các cháu ra quảng trường đón Thánh Nicôla. Các bạn đi cùng không?"
+},
+"Jo, rádi. Kde se sejdeme? U kostela?": {
+"uk": "Так, залюбки. Де зустрінемося? Біля костелу?",
+"ru": "Да, с удовольствием. Где встретимся? У костёла?",
+"en": "Yes, gladly. Where shall we meet? By the church?",
+"vi": "Ừ, rất vui. Gặp nhau ở đâu? Ở nhà thờ à?"
+},
+"U kostela bude moc lidí. Sejdeme se u vánočního stromu na náměstí.": {
+"uk": "Біля костелу буде багато людей. Зустрінемося біля ялинки на площі.",
+"ru": "У костёла будет много людей. Встретимся у ёлки на площади.",
+"en": "There'll be a lot of people by the church. Let's meet by the Christmas tree on the square.",
+"vi": "Ở nhà thờ sẽ đông người. Gặp nhau ở cây thông Noel trên quảng trường nhé."
+},
+"Dobře, v pět hodin u stromu.": {
+"uk": "Добре, о п'ятій біля ялинки.",
+"ru": "Хорошо, в пять у ёлки.",
+"en": "OK, at five by the tree.",
+"vi": "Được, năm giờ ở cây thông."
+},
+"Kdo u nás letos bude dělat čerta? Zase tatínek?": {
+"uk": "Хто в нас цього року буде чортом? Знову тато?",
+"ru": "Кто у нас в этом году будет чёртом? Опять папа?",
+"en": "Who's going to be the devil this year? Dad again?",
+"vi": "Năm nay ai đóng vai quỷ? Lại là bố à?"
+},
+"Ne, tatínek bude Mikuláš. Čerta chtěl hrát strýc Karel, ale je nemocný.": {
+"uk": "Ні, тато буде Миколаєм. Чорта хотів грати дядько Карел, але він хворий.",
+"ru": "Нет, папа будет Николаем. Чёрта хотел играть дядя Карел, но он болеет.",
+"en": "No, Dad will be St Nicholas. Uncle Karel wanted to play the devil, but he's ill.",
+"vi": "Không, bố sẽ là Thánh Nicôla. Chú Karel muốn đóng quỷ nhưng chú bị ốm."
+},
+"Tak kdo?": {
+"uk": "То хто?",
+"ru": "Так кто?",
+"en": "So who?",
+"vi": "Thế thì ai?"
+},
+"Zeptal jsem se souseda, pana Dvořáka. On bude čert.": {
+"uk": "Я запитав сусіда, пана Дворжака. Він буде чортом.",
+"ru": "Я спросил соседа, пана Дворжака. Он будет чёртом.",
+"en": "I asked our neighbour, Mr Dvořák. He'll be the devil.",
+"vi": "Anh đã hỏi hàng xóm, ông Dvořák. Ông ấy sẽ đóng quỷ."
+},
+"Milí rodiče a děti, město Mělník vás zve na Mikulášskou nadílku na náměstí. Program začíná v pět hodin odpoledne. Už od čtyř hodin můžete nakupovat na vánočním trhu. Mikuláš, anděl a čerti přijdou v půl šesté.": {
+"uk": "Шановні батьки й діти, місто Мельник запрошує вас на Миколаївські подарунки на площі. Програма починається о п'ятій вечора. Уже з четвертої можна робити покупки на різдвяному ярмарку. Миколай, янгол і чорти прийдуть о пів на шосту.",
+"ru": "Уважаемые родители и дети, город Мельник приглашает вас на Николаевскую раздачу подарков на площади. Программа начинается в пять вечера. Уже с четырёх можно делать покупки на рождественской ярмарке. Николай, ангел и черти придут в половине шестого.",
+"en": "Dear parents and children, the town of Mělník invites you to the St Nicholas celebration on the square. The programme starts at five p.m. From four o'clock you can shop at the Christmas market. St Nicholas, the angel and the devils arrive at half past five.",
+"vi": "Kính gửi phụ huynh và các em, thị trấn Mělník mời mọi người dự lễ phát quà Thánh Nicôla ở quảng trường. Chương trình bắt đầu lúc năm giờ chiều. Từ bốn giờ đã có thể mua sắm ở chợ Giáng sinh. Thánh Nicôla, thiên thần và quỷ đến lúc năm rưỡi."
+},
+"Pozor, pozor! Dnes v obchodním centru chodí Mikuláš s andělem. Každé dítě, které řekne básničku, dostane zdarma perníkového čerta. Rodiče si mohou koupit horký čaj nebo punč v kavárně v prvním patře.": {
+"uk": "Увага, увага! Сьогодні торговим центром ходить Миколай з янголом. Кожна дитина, яка розкаже віршик, отримає безкоштовно пряникового чорта. Батьки можуть купити гарячий чай або пунш у кав'ярні на першому поверсі.",
+"ru": "Внимание, внимание! Сегодня по торговому центру ходит Николай с ангелом. Каждый ребёнок, который расскажет стишок, получит бесплатно пряничного чёрта. Родители могут купить горячий чай или пунш в кафе на втором этаже.",
+"en": "Attention please! Today St Nicholas and an angel are walking around the shopping centre. Every child who says a poem gets a free gingerbread devil. Parents can buy hot tea or punch in the café on the first floor.",
+"vi": "Chú ý, chú ý! Hôm nay Thánh Nicôla và thiên thần đi dạo trong trung tâm thương mại. Mỗi em đọc một bài thơ sẽ được tặng miễn phí một con quỷ bánh gừng. Phụ huynh có thể mua trà nóng hoặc rượu punch ở quán cà phê tầng một."
+},
+"Vážení zákazníci, v sobotu pátého prosince je náš obchod otevřený jen do šesti hodin večer. Normálně máme otevřeno do osmi. V neděli je obchod otevřený od devíti do šesti. Děkujeme.": {
+"uk": "Шановні покупці, у суботу п'ятого грудня наш магазин відчинений лише до шостої вечора. Зазвичай ми працюємо до восьмої. У неділю магазин відчинений з дев'ятої до шостої. Дякуємо.",
+"ru": "Уважаемые покупатели, в субботу пятого декабря наш магазин открыт только до шести вечера. Обычно мы работаем до восьми. В воскресенье магазин открыт с девяти до шести. Спасибо.",
+"en": "Dear customers, on Saturday the fifth of December our shop is open only until six p.m. We're normally open until eight. On Sunday the shop is open from nine to six. Thank you.",
+"vi": "Kính gửi quý khách, thứ Bảy ngày năm tháng Mười hai cửa hàng chỉ mở đến sáu giờ tối. Bình thường chúng tôi mở đến tám giờ. Chủ nhật cửa hàng mở từ chín giờ đến sáu giờ. Xin cảm ơn."
+},
+"Jen tento týden v supermarketu Bobr: všechny čokoládové figurky Mikuláše a čerta jsou o třicet procent levnější. Mandarinky a ořechy najdete v oddělení ovoce a zeleniny. Vánoční cukroví bude ve slevě až příští týden.": {
+"uk": "Лише цього тижня в супермаркеті «Бобр»: усі шоколадні фігурки Миколая й чорта на тридцять відсотків дешевші. Мандарини й горіхи — у відділі овочів і фруктів. Різдвяне печиво буде зі знижкою аж наступного тижня.",
+"ru": "Только на этой неделе в супермаркете «Бобр»: все шоколадные фигурки Николая и чёрта на тридцать процентов дешевле. Мандарины и орехи — в отделе овощей и фруктов. Рождественское печенье будет со скидкой только на следующей неделе.",
+"en": "This week only at Bobr supermarket: all chocolate figures of St Nicholas and the devil are thirty per cent cheaper. Tangerines and nuts are in the fruit and vegetable section. Christmas biscuits will be on sale next week.",
+"vi": "Chỉ tuần này ở siêu thị Bobr: tất cả tượng sô-cô-la Thánh Nicôla và quỷ giảm ba mươi phần trăm. Quýt và hạt ở quầy rau quả. Bánh quy Giáng sinh sẽ giảm giá vào tuần sau."
+},
+"Milí rodiče, v pátek bude ve škole Mikulášská besídka. Děti nemusí mít kostým, ale mohou. Prosíme, dejte dětem s sebou bačkory, protože budeme v tělocvičně. Svačinu dostanou děti ve škole.": {
+"uk": "Шановні батьки, у п'ятницю в школі буде Миколаївське свято. Діти не мусять мати костюм, але можуть. Просимо, дайте дітям із собою змінне взуття, бо ми будемо в спортзалі. Перекус діти отримають у школі.",
+"ru": "Уважаемые родители, в пятницу в школе будет Николаевский утренник. Дети не обязаны быть в костюме, но могут. Просим дать детям с собой сменную обувь, потому что мы будем в спортзале. Перекус дети получат в школе.",
+"en": "Dear parents, on Friday there will be a St Nicholas party at school. Children don't need a costume, but they can wear one. Please give them slippers, because we'll be in the gym. Children will get a snack at school.",
+"vi": "Kính gửi phụ huynh, thứ Sáu ở trường có buổi lễ Thánh Nicôla. Các em không bắt buộc mặc trang phục nhưng có thể mặc. Xin cho các em mang dép đi trong nhà vì chúng ta ở phòng thể dục. Đồ ăn nhẹ các em sẽ nhận ở trường."
+},
+"Jsem Jana. Na Mikuláše jsem chtěla jít s dětmi na náměstí, ale musela jsem pracovat. Jsem prodavačka a v prosinci máme v obchodě moc práce. Domů jsem přišla až v osm.": {
+"uk": "Я Яна. На Миколая я хотіла піти з дітьми на площу, але мусила працювати. Я продавчиня, і в грудні в магазині дуже багато роботи. Додому я прийшла аж о восьмій.",
+"ru": "Я Яна. На Николая я хотела пойти с детьми на площадь, но должна была работать. Я продавщица, и в декабре в магазине очень много работы. Домой я пришла только в восемь.",
+"en": "I'm Jana. I wanted to go to the square with my kids on St Nicholas' Day, but I had to work. I'm a shop assistant and in December there's a lot of work. I got home at eight.",
+"vi": "Tôi là Jana. Ngày Thánh Nicôla tôi muốn đưa các con ra quảng trường nhưng phải đi làm. Tôi là nhân viên bán hàng, tháng Mười hai cửa hàng rất nhiều việc. Tám giờ tôi mới về nhà."
+},
+"Jmenuju se Petr. Každý rok chodím po vesnici jako čert. Mám černý kostým, rohy a řetěz. Děti se mě trochu bojí, ale nakonec se smějí.": {
+"uk": "Мене звати Петр. Щороку я ходжу селом як чорт. У мене чорний костюм, роги й ланцюг. Діти мене трохи бояться, але врешті сміються.",
+"ru": "Меня зовут Петр. Каждый год я хожу по деревне как чёрт. У меня чёрный костюм, рога и цепь. Дети меня немного боятся, но в конце смеются.",
+"en": "My name is Petr. Every year I walk around the village as a devil. I have a black costume, horns and a chain. The kids are a bit scared of me, but in the end they laugh.",
+"vi": "Tôi tên là Petr. Năm nào tôi cũng đi khắp làng trong vai quỷ. Tôi có bộ đồ đen, sừng và dây xích. Trẻ con hơi sợ tôi nhưng cuối cùng lại cười."
+},
+"Jsem Olena z Ukrajiny. Na Mikuláše jsme byli s rodinou poprvé na vánočním trhu v Praze. Pili jsme punč a koupili jsme dětem perníky.": {
+"uk": "Я Олена з України. На Миколая ми з родиною вперше були на різдвяному ярмарку в Празі. Пили пунш і купили дітям пряники.",
+"ru": "Я Олена из Украины. На Николая мы с семьёй впервые были на рождественской ярмарке в Праге. Пили пунш и купили детям пряники.",
+"en": "I'm Olena from Ukraine. On St Nicholas' Day my family and I went to the Christmas market in Prague for the first time. We drank punch and bought the kids gingerbread.",
+"vi": "Tôi là Olena đến từ Ukraina. Ngày Thánh Nicôla gia đình tôi lần đầu đi chợ Giáng sinh ở Praha. Chúng tôi uống punch và mua bánh gừng cho các con."
+},
+"Jsem Marek. Večer jsme byli doma. Děti chtěly péct cukroví, ale nebyl čas. Tak jsme se všichni dívali v televizi na českou pohádku o čertech.": {
+"uk": "Я Марек. Увечері ми були вдома. Діти хотіли пекти печиво, але не було часу. Тож ми всі дивилися по телевізору чеську казку про чортів.",
+"ru": "Я Марек. Вечером мы были дома. Дети хотели печь печенье, но не было времени. Так что мы все смотрели по телевизору чешскую сказку о чертях.",
+"en": "I'm Marek. In the evening we were at home. The kids wanted to bake biscuits, but there wasn't time. So we all watched a Czech fairy tale about devils on TV.",
+"vi": "Tôi là Marek. Buổi tối chúng tôi ở nhà. Bọn trẻ muốn nướng bánh quy nhưng không có thời gian. Thế là cả nhà xem truyện cổ tích Séc về quỷ trên ti vi."
+},
+"Jsem Lucie. S babičkou jsme celé odpoledne pekly vanilkové rohlíčky a linecké cukroví. Celý byt krásně voněl.": {
+"uk": "Я Люціє. Ми з бабусею цілий день пекли ванільні рогалики й лінцьке печиво. Уся квартира чудово пахла.",
+"ru": "Я Луция. Мы с бабушкой весь день пекли ванильные рогалики и линцское печенье. Вся квартира чудесно пахла.",
+"en": "I'm Lucie. My grandma and I spent the whole afternoon baking vanilla crescents and Linzer biscuits. The whole flat smelled lovely.",
+"vi": "Tôi là Lucie. Tôi và bà nướng bánh sừng bò vani và bánh quy Linz cả buổi chiều. Cả căn hộ thơm phức."
+},
+"Kam jdeš?": {
+"uk": "Куди ти йдеш?",
+"ru": "Куда ты идёшь?",
+"en": "Where are you going?",
+"vi": "Bạn đi đâu đấy?"
+},
+"Musím poslat balík s čokoládou dětem na Ukrajinu, aby to stihl do Mikuláše.": {
+"uk": "Мушу відправити посилку з шоколадом дітям в Україну, щоб вона встигла до Миколая.",
+"ru": "Мне нужно отправить посылку с шоколадом детям в Украину, чтобы она успела к Николаю.",
+"en": "I need to send a parcel of chocolate to the kids in Ukraine so it arrives before St Nicholas' Day.",
+"vi": "Tôi phải gửi gói sô-cô-la cho các cháu ở Ukraina để kịp ngày Thánh Nicôla."
+},
+"Ahoj, kam spěcháš?": {
+"uk": "Привіт, куди поспішаєш?",
+"ru": "Привет, куда спешишь?",
+"en": "Hi, where are you rushing off to?",
+"vi": "Chào, bạn vội đi đâu thế?"
+},
+"Jdu koupit dort, protože večer k nám přijde Mikuláš a potom budeme slavit.": {
+"uk": "Іду купити торт, бо ввечері до нас прийде Миколай, а потім будемо святкувати.",
+"ru": "Иду купить торт, потому что вечером к нам придёт Николай, а потом будем праздновать.",
+"en": "I'm going to buy a cake, because St Nicholas is coming to us tonight and then we'll celebrate.",
+"vi": "Tôi đi mua bánh kem, vì tối nay Thánh Nicôla đến nhà và sau đó chúng tôi sẽ ăn mừng."
+},
+"Kam jdete s dětmi?": {
+"uk": "Куди ви йдете з дітьми?",
+"ru": "Куда вы идёте с детьми?",
+"en": "Where are you going with the kids?",
+"vi": "Anh đưa các cháu đi đâu vậy?"
+},
+"Na náměstí. Rozsvěcují tam vánoční strom a přijde i Mikuláš.": {
+"uk": "На площу. Там запалюють різдвяну ялинку, і прийде навіть Миколай.",
+"ru": "На площадь. Там зажигают рождественскую ёлку, и придёт даже Николай.",
+"en": "To the square. They're lighting the Christmas tree and St Nicholas is coming too.",
+"vi": "Ra quảng trường. Ở đó thắp đèn cây thông Noel và Thánh Nicôla cũng đến."
+},
+"Kam jdeš tak brzy?": {
+"uk": "Куди ти так рано?",
+"ru": "Куда ты так рано?",
+"en": "Where are you going so early?",
+"vi": "Bạn đi đâu sớm thế?"
+},
+"Syn má dnes ve třídě besídku a já pomáhám paní učitelce.": {
+"uk": "У сина сьогодні в класі свято, і я допомагаю вчительці.",
+"ru": "У сына сегодня в классе утренник, и я помогаю учительнице.",
+"en": "My son has a party in his class today and I'm helping the teacher.",
+"vi": "Hôm nay lớp con trai tôi có buổi lễ và tôi giúp cô giáo."
+},
+"Jdu koupit synovi malé auto do balíčku. Bonbony už má.": {
+"uk": "Іду купити синові маленьку машинку в пакунок. Цукерки в нього вже є.",
+"ru": "Иду купить сыну маленькую машинку в подарок. Конфеты у него уже есть.",
+"en": "I'm going to buy my son a little car for his bag. He already has sweets.",
+"vi": "Tôi đi mua cho con trai một chiếc ô tô nhỏ để vào túi quà. Kẹo thì cháu có rồi."
+},
+"Dobrý den, pane Kovale, tady Marta Nováková, třídní učitelka vašeho syna. Volám kvůli Mikulášské besídce. Besídka nebude ve čtvrtek, ale v pátek čtvrtého prosince. Začínáme v deset hodin třicet minut v tělocvičně. Prosím, dejte synovi s sebou malý balíček, maximálně za sto korun. Mikuláš ho dá dětem. Na besídku můžete přijít i vy, sejdeme se u šaten. Kdybyste měl otázky, napište mi na e-mail: marta tečka novakova, zavináč, skola tečka cz. Na shledanou.": {
+"uk": "Добрий день, пане Коваль, це Марта Новакова, класна керівниця вашого сина. Телефоную щодо Миколаївського свята. Свято буде не в четвер, а в п'ятницю, четвертого грудня. Починаємо о десятій тридцять у спортзалі. Будь ласка, дайте синові з собою маленький пакунок, максимум за сто крон. Миколай роздасть їх дітям. На свято можете прийти й ви, зустрінемося біля роздягальні. Якщо матимете запитання, напишіть мені на e-mail: marta.novakova@skola.cz. До побачення.",
+"ru": "Добрый день, пан Коваль, это Марта Новакова, классный руководитель вашего сына. Звоню по поводу Николаевского утренника. Утренник будет не в четверг, а в пятницу, четвёртого декабря. Начинаем в десять тридцать в спортзале. Пожалуйста, дайте сыну с собой маленький подарок, максимум за сто крон. Николай раздаст их детям. На утренник можете прийти и вы, встретимся у раздевалки. Если будут вопросы, напишите мне на e-mail: marta.novakova@skola.cz. До свидания.",
+"en": "Hello Mr Koval, this is Marta Nováková, your son's class teacher. I'm calling about the St Nicholas party. It won't be on Thursday but on Friday the fourth of December. We start at ten thirty in the gym. Please give your son a small gift bag, costing at most one hundred crowns. St Nicholas will hand them out. You're welcome to come too, we'll meet by the cloakrooms. If you have questions, e-mail me at marta.novakova@skola.cz. Goodbye.",
+"vi": "Xin chào anh Koval, tôi là Marta Nováková, giáo viên chủ nhiệm của con anh. Tôi gọi về buổi lễ Thánh Nicôla. Buổi lễ không phải thứ Năm mà là thứ Sáu ngày bốn tháng Mười hai. Bắt đầu lúc mười giờ ba mươi ở phòng thể dục. Anh cho cháu mang một túi quà nhỏ, tối đa một trăm cua-ron. Thánh Nicôla sẽ phát cho các em. Anh cũng có thể đến, chúng ta gặp nhau ở phòng gửi đồ. Nếu có câu hỏi, anh viết e-mail cho tôi: marta.novakova@skola.cz. Chào anh."
+},
+"Konec poslechu. Spočítejte si body: za každou správnou odpověď máte jeden bod. Teď přijde psaní a ústní zkouška.": {
+"uk": "Кінець аудіювання. Порахуйте бали: за кожну правильну відповідь — один бал. Тепер письмо й усна частина.",
+"ru": "Конец аудирования. Посчитайте баллы: за каждый правильный ответ — один балл. Теперь письмо и устная часть.",
+"en": "End of the listening. Count your points: one point for each correct answer. Now the writing and speaking parts.",
+"vi": "Hết phần nghe. Hãy tính điểm: mỗi câu đúng được một điểm. Bây giờ là phần viết và phần nói."
+},
+"Psaní, úloha jedna. Formulář. Chcete přihlásit syna na Mikulášskou besídku ve škole. Vyplňte přihlášku. Na každou otázku odpovězte celou větou, minimálně deset slov.": {
+"uk": "Письмо, завдання перше. Формуляр. Ви хочете записати сина на Миколаївське свято в школі. Заповніть заявку. На кожне питання відповідайте повним реченням, мінімум десять слів.",
+"ru": "Письмо, задание первое. Анкета. Вы хотите записать сына на Николаевский утренник в школе. Заполните заявку. На каждый вопрос отвечайте полным предложением, минимум десять слов.",
+"en": "Writing, task one. A form. You want to sign your son up for the St Nicholas party at school. Fill in the form. Answer each question in a full sentence, at least ten words.",
+"vi": "Viết, bài một. Mẫu đơn. Bạn muốn đăng ký cho con trai dự lễ Thánh Nicôla ở trường. Hãy điền đơn. Mỗi câu hỏi trả lời bằng câu hoàn chỉnh, ít nhất mười từ."
+},
+"Co bude vaše dítě dělat na besídce?": {
+"uk": "Що ваша дитина робитиме на святі?",
+"ru": "Что ваш ребёнок будет делать на утреннике?",
+"en": "What will your child do at the party?",
+"vi": "Con bạn sẽ làm gì ở buổi lễ?"
+},
+"Můj syn řekne Mikulášovi básničku a zazpívá s kamarády českou písničku.": {
+"uk": "Мій син розкаже Миколаєві віршик і заспіває з друзями чеську пісеньку.",
+"ru": "Мой сын расскажет Николаю стишок и споёт с друзьями чешскую песенку.",
+"en": "My son will say a poem to St Nicholas and sing a Czech song with his friends.",
+"vi": "Con trai tôi sẽ đọc thơ cho Thánh Nicôla và hát một bài hát Séc với các bạn."
+},
+"Co vaše dítě nesmí jíst?": {
+"uk": "Що вашій дитині не можна їсти?",
+"ru": "Что вашему ребёнку нельзя есть?",
+"en": "What can't your child eat?",
+"vi": "Con bạn không được ăn gì?"
+},
+"Můj syn nesmí jíst ořechy, protože má alergii, ale čokoládu jíst může.": {
+"uk": "Моєму синові не можна їсти горіхи, бо в нього алергія, але шоколад їсти можна.",
+"ru": "Моему сыну нельзя есть орехи, потому что у него аллергия, но шоколад можно.",
+"en": "My son can't eat nuts because he's allergic, but he can eat chocolate.",
+"vi": "Con trai tôi không được ăn hạt vì bị dị ứng, nhưng ăn sô-cô-la thì được."
+},
+"Kdo přijde s dítětem na besídku?": {
+"uk": "Хто прийде з дитиною на свято?",
+"ru": "Кто придёт с ребёнком на утренник?",
+"en": "Who will come to the party with the child?",
+"vi": "Ai sẽ đi cùng cháu đến buổi lễ?"
+},
+"Na besídku přijdu já a možná také babička, pokud bude mít volno.": {
+"uk": "На свято прийду я і, можливо, також бабуся, якщо матиме вільний час.",
+"ru": "На утренник приду я и, возможно, бабушка, если будет свободна.",
+"en": "I'll come, and maybe Grandma too if she's free.",
+"vi": "Tôi sẽ đến, và có thể cả bà nếu bà rảnh."
+},
+"Psaní, úloha dvě. E-mail. V sobotu chcete udělat Mikuláše pro děti z domu. Napište e-mail sousedům. Ke každému obrázku napište jednu větu, celkem minimálně třicet pět slov.": {
+"uk": "Письмо, завдання друге. E-mail. У суботу ви хочете влаштувати Миколая для дітей з будинку. Напишіть e-mail сусідам. До кожної картинки напишіть одне речення, загалом мінімум тридцять п'ять слів.",
+"ru": "Письмо, задание второе. E-mail. В субботу вы хотите устроить Николая для детей из дома. Напишите e-mail соседям. К каждой картинке напишите одно предложение, всего минимум тридцать пять слов.",
+"en": "Writing, task two. An e-mail. On Saturday you want to organise St Nicholas for the children in your building. Write an e-mail to your neighbours. One sentence for each picture, at least thirty-five words in total.",
+"vi": "Viết, bài hai. E-mail. Thứ Bảy bạn muốn tổ chức lễ Thánh Nicôla cho trẻ em trong tòa nhà. Hãy viết e-mail cho hàng xóm. Mỗi hình một câu, tổng cộng ít nhất ba mươi lăm từ."
+},
+"v sobotu chceme pro děti z našeho domu udělat Mikuláše.": {
+"uk": "у суботу ми хочемо влаштувати Миколая для дітей з нашого будинку.",
+"ru": "в субботу мы хотим устроить Николая для детей из нашего дома.",
+"en": "on Saturday we want to organise St Nicholas for the children in our building.",
+"vi": "thứ Bảy chúng tôi muốn tổ chức lễ Thánh Nicôla cho trẻ em trong tòa nhà."
+},
+"Mikuláš, anděl a čert přijdou v sobotu v pět hodin odpoledne.": {
+"uk": "Миколай, янгол і чорт прийдуть у суботу о п'ятій вечора.",
+"ru": "Николай, ангел и чёрт придут в субботу в пять вечера.",
+"en": "St Nicholas, the angel and the devil will come on Saturday at five p.m.",
+"vi": "Thánh Nicôla, thiên thần và quỷ sẽ đến lúc năm giờ chiều thứ Bảy."
+},
+"Sejdeme se na dvoře za domem, a když bude pršet, tak ve sklepě.": {
+"uk": "Зустрінемося у дворі за будинком, а якщо буде дощ — у підвалі.",
+"ru": "Встретимся во дворе за домом, а если будет дождь — в подвале.",
+"en": "We'll meet in the yard behind the building, and if it rains, in the basement.",
+"vi": "Chúng ta gặp nhau ở sân sau nhà, nếu trời mưa thì ở tầng hầm."
+},
+"Prosím, přineste pro své děti malý balíček se jménem.": {
+"uk": "Будь ласка, принесіть для своїх дітей маленький пакунок з іменем.",
+"ru": "Пожалуйста, принесите для своих детей маленький подарок с именем.",
+"en": "Please bring a small gift bag with your child's name on it.",
+"vi": "Xin mang cho con mình một túi quà nhỏ có ghi tên."
+},
+"Čerta bude hrát pan Dvořák ze třetího patra.": {
+"uk": "Чорта гратиме пан Дворжак з третього поверху.",
+"ru": "Чёрта будет играть пан Дворжак с третьего этажа.",
+"en": "Mr Dvořák from the third floor will play the devil.",
+"vi": "Ông Dvořák ở tầng ba sẽ đóng vai quỷ."
+},
+"Děkuju a těším se.": {
+"uk": "Дякую і чекаю з нетерпінням.",
+"ru": "Спасибо, жду с нетерпением.",
+"en": "Thank you, I'm looking forward to it.",
+"vi": "Cảm ơn và mong gặp mọi người."
+},
+"Téma jedna: Mikuláš.": {
+"uk": "Тема перша: Миколай.",
+"ru": "Тема первая: Николай.",
+"en": "Topic one: St Nicholas.",
+"vi": "Chủ đề một: Thánh Nicôla."
+},
+"Slavíte v rodině Mikuláše?": {
+"uk": "Ви святкуєте в родині Миколая?",
+"ru": "Вы празднуете в семье Николая?",
+"en": "Do you celebrate St Nicholas in your family?",
+"vi": "Gia đình bạn có đón lễ Thánh Nicôla không?"
+},
+"Ano, slavíme. Pátého prosince večer k nám přijde Mikuláš s andělem a čertem.": {
+"uk": "Так, святкуємо. П'ятого грудня ввечері до нас приходить Миколай з янголом і чортом.",
+"ru": "Да, празднуем. Пятого декабря вечером к нам приходит Николай с ангелом и чёртом.",
+"en": "Yes, we do. On the evening of the fifth of December St Nicholas comes to us with an angel and a devil.",
+"vi": "Có. Tối ngày năm tháng Mười hai Thánh Nicôla cùng thiên thần và quỷ đến nhà chúng tôi."
+},
+"Co dostávají děti od Mikuláše?": {
+"uk": "Що діти отримують від Миколая?",
+"ru": "Что дети получают от Николая?",
+"en": "What do children get from St Nicholas?",
+"vi": "Trẻ em nhận được gì từ Thánh Nicôla?"
+},
+"Děti dostávají balíček s ovocem, ořechy a čokoládou.": {
+"uk": "Діти отримують пакунок з фруктами, горіхами й шоколадом.",
+"ru": "Дети получают подарок с фруктами, орехами и шоколадом.",
+"en": "Children get a bag with fruit, nuts and chocolate.",
+"vi": "Trẻ em nhận túi quà có trái cây, hạt và sô-cô-la."
+},
+"Jak jste slavil Mikuláše loni?": {
+"uk": "Як ви святкували Миколая торік?",
+"ru": "Как вы праздновали Николая в прошлом году?",
+"en": "How did you celebrate St Nicholas last year?",
+"vi": "Năm ngoái bạn đón lễ Thánh Nicôla thế nào?"
+},
+"Loni jsme byli s dětmi na náměstí a syn řekl Mikulášovi básničku.": {
+"uk": "Торік ми були з дітьми на площі, і син розказав Миколаєві віршик.",
+"ru": "В прошлом году мы были с детьми на площади, и сын рассказал Николаю стишок.",
+"en": "Last year we went to the square with the kids and my son said a poem to St Nicholas.",
+"vi": "Năm ngoái chúng tôi đưa các con ra quảng trường và con trai đọc thơ cho Thánh Nicôla."
+},
+"Co budete dělat letos na Mikuláše?": {
+"uk": "Що ви робитимете цього року на Миколая?",
+"ru": "Что вы будете делать в этом году на Николая?",
+"en": "What will you do for St Nicholas this year?",
+"vi": "Năm nay bạn sẽ làm gì vào ngày Thánh Nicôla?"
+},
+"Letos půjdeme na vánoční trh a večer budeme doma péct cukroví.": {
+"uk": "Цього року підемо на різдвяний ярмарок, а ввечері будемо вдома пекти печиво.",
+"ru": "В этом году пойдём на рождественскую ярмарку, а вечером будем дома печь печенье.",
+"en": "This year we'll go to the Christmas market and in the evening we'll bake biscuits at home.",
+"vi": "Năm nay chúng tôi sẽ đi chợ Giáng sinh và buổi tối nướng bánh quy ở nhà."
+},
+"Téma dvě: Zima a Vánoce.": {
+"uk": "Тема друга: зима й Різдво.",
+"ru": "Тема вторая: зима и Рождество.",
+"en": "Topic two: Winter and Christmas.",
+"vi": "Chủ đề hai: Mùa đông và Giáng sinh."
+},
+"Máte rád zimu?": {
+"uk": "Ви любите зиму?",
+"ru": "Вы любите зиму?",
+"en": "Do you like winter?",
+"vi": "Bạn có thích mùa đông không?"
+},
+"Zimu mám rád, hlavně když sněží a můžeme jít s dětmi bobovat.": {
+"uk": "Зиму я люблю, особливо коли йде сніг і можна піти з дітьми кататися на санчатах.",
+"ru": "Зиму я люблю, особенно когда идёт снег и можно пойти с детьми кататься на санках.",
+"en": "I like winter, especially when it snows and we can go sledging with the kids.",
+"vi": "Tôi thích mùa đông, nhất là khi tuyết rơi và có thể đi trượt xe trượt tuyết với các con."
+},
+"Co děláte o Vánocích?": {
+"uk": "Що ви робите на Різдво?",
+"ru": "Что вы делаете на Рождество?",
+"en": "What do you do at Christmas?",
+"vi": "Bạn làm gì vào dịp Giáng sinh?"
+},
+"O Vánocích zdobíme stromeček, vaříme dobré jídlo a dáváme si dárky.": {
+"uk": "На Різдво ми прикрашаємо ялинку, готуємо смачну їжу й даруємо подарунки.",
+"ru": "На Рождество мы украшаем ёлку, готовим вкусную еду и дарим подарки.",
+"en": "At Christmas we decorate the tree, cook good food and give each other presents.",
+"vi": "Giáng sinh chúng tôi trang trí cây thông, nấu món ngon và tặng quà cho nhau."
+},
+"Kde jste byl loni na Vánoce?": {
+"uk": "Де ви були торік на Різдво?",
+"ru": "Где вы были в прошлом году на Рождество?",
+"en": "Where were you last Christmas?",
+"vi": "Giáng sinh năm ngoái bạn ở đâu?"
+},
+"Loni na Vánoce jsme byli doma v Česku a přijeli k nám rodiče.": {
+"uk": "Торік на Різдво ми були вдома в Чехії, і до нас приїхали батьки.",
+"ru": "В прошлом году на Рождество мы были дома в Чехии, и к нам приехали родители.",
+"en": "Last Christmas we were at home in Czechia and my parents came to visit.",
+"vi": "Giáng sinh năm ngoái chúng tôi ở nhà tại Séc và bố mẹ đến thăm."
+},
+"Co byste chtěl dostat k Vánocům?": {
+"uk": "Що б ви хотіли отримати на Різдво?",
+"ru": "Что бы вы хотели получить на Рождество?",
+"en": "What would you like to get for Christmas?",
+"vi": "Bạn muốn nhận quà gì vào Giáng sinh?"
+},
+"K Vánocům bych chtěl dostat nové teplé boty a dobrou knihu.": {
+"uk": "На Різдво я хотів би отримати нові теплі черевики й гарну книжку.",
+"ru": "На Рождество я хотел бы получить новые тёплые ботинки и хорошую книгу.",
+"en": "For Christmas I'd like new warm boots and a good book.",
+"vi": "Giáng sinh tôi muốn được tặng đôi giày ấm mới và một cuốn sách hay."
+},
+"Karta jedna. Jste v cukrárně. Chcete koupit sladkosti do mikulášského balíčku.": {
+"uk": "Картка перша. Ви в кондитерській. Хочете купити солодощі в миколаївський пакунок.",
+"ru": "Карточка первая. Вы в кондитерской. Хотите купить сладости в николаевский подарок.",
+"en": "Card one. You're in a sweet shop. You want to buy sweets for a St Nicholas bag.",
+"vi": "Thẻ một. Bạn ở tiệm bánh ngọt. Bạn muốn mua đồ ngọt cho túi quà Thánh Nicôla."
+},
+"Dobrý den, co si přejete?": {
+"uk": "Добрий день, що бажаєте?",
+"ru": "Добрый день, что желаете?",
+"en": "Hello, what would you like?",
+"vi": "Xin chào, anh cần gì ạ?"
+},
+"Dobrý den, máte čokoládové figurky Mikuláše a čerta?": {
+"uk": "Добрий день, у вас є шоколадні фігурки Миколая й чорта?",
+"ru": "Добрый день, у вас есть шоколадные фигурки Николая и чёрта?",
+"en": "Hello, do you have chocolate figures of St Nicholas and the devil?",
+"vi": "Xin chào, chị có tượng sô-cô-la Thánh Nicôla và quỷ không?"
+},
+"Ano, máme velké i malé figurky.": {
+"uk": "Так, є великі й маленькі фігурки.",
+"ru": "Да, есть большие и маленькие фигурки.",
+"en": "Yes, we have big and small ones.",
+"vi": "Có, chúng tôi có loại to và loại nhỏ."
+},
+"Kolik stojí jedna velká figurka?": {
+"uk": "Скільки коштує одна велика фігурка?",
+"ru": "Сколько стоит одна большая фигурка?",
+"en": "How much is one big figure?",
+"vi": "Một tượng to giá bao nhiêu?"
+},
+"Velká figurka stojí 59 Kč.": {
+"uk": "Велика фігурка коштує 59 крон.",
+"ru": "Большая фигурка стоит 59 крон.",
+"en": "A big figure costs 59 crowns.",
+"vi": "Tượng to giá 59 cua-ron."
+},
+"Můžete mi to zabalit jako dárek?": {
+"uk": "Можете мені це запакувати як подарунок?",
+"ru": "Можете упаковать мне это как подарок?",
+"en": "Can you gift-wrap it for me?",
+"vi": "Chị gói thành quà giúp tôi được không?"
+},
+"Ano, zabalíme to do červeného papíru.": {
+"uk": "Так, запакуємо в червоний папір.",
+"ru": "Да, упакуем в красную бумагу.",
+"en": "Yes, we'll wrap it in red paper.",
+"vi": "Được, chúng tôi gói bằng giấy đỏ."
+},
+"Máte také perníčky?": {
+"uk": "У вас є також пряники?",
+"ru": "У вас есть также пряники?",
+"en": "Do you also have gingerbread?",
+"vi": "Chị có cả bánh gừng không?"
+},
+"Ano, perníčky máme tady vpravo, jeden stojí 25 Kč.": {
+"uk": "Так, пряники тут праворуч, один коштує 25 крон.",
+"ru": "Да, пряники здесь справа, один стоит 25 крон.",
+"en": "Yes, the gingerbread is here on the right, 25 crowns each.",
+"vi": "Có, bánh gừng ở bên phải, mỗi cái 25 cua-ron."
+},
+"Děkuju, vezmu si tři figurky a pět perníčků.": {
+"uk": "Дякую, візьму три фігурки й п'ять пряників.",
+"ru": "Спасибо, возьму три фигурки и пять пряников.",
+"en": "Thanks, I'll take three figures and five gingerbreads.",
+"vi": "Cảm ơn, tôi lấy ba tượng và năm bánh gừng."
+},
+"Dobře. Na shledanou.": {
+"uk": "Добре. До побачення.",
+"ru": "Хорошо. До свидания.",
+"en": "Fine. Goodbye.",
+"vi": "Vâng. Chào anh."
+},
+"Karta dvě. Voláte do agentury Veselý Mikuláš. Chcete objednat Mikuláše, anděla a čerta k vám domů.": {
+"uk": "Картка друга. Ви телефонуєте в агенцію «Веселий Миколай». Хочете замовити Миколая, янгола й чорта додому.",
+"ru": "Карточка вторая. Вы звоните в агентство «Весёлый Николай». Хотите заказать Николая, ангела и чёрта домой.",
+"en": "Card two. You're calling the 'Happy St Nicholas' agency. You want to book St Nicholas, an angel and a devil to visit your home.",
+"vi": "Thẻ hai. Bạn gọi đến công ty 'Thánh Nicôla Vui Vẻ'. Bạn muốn đặt Thánh Nicôla, thiên thần và quỷ đến nhà."
+},
+"Agentura Veselý Mikuláš, dobrý den.": {
+"uk": "Агенція «Веселий Миколай», добрий день.",
+"ru": "Агентство «Весёлый Николай», добрый день.",
+"en": "Happy St Nicholas agency, good afternoon.",
+"vi": "Công ty Thánh Nicôla Vui Vẻ, xin chào."
+},
+"Dobrý den, můžete k nám přijít pátého prosince večer?": {
+"uk": "Добрий день, можете прийти до нас п'ятого грудня ввечері?",
+"ru": "Добрый день, можете прийти к нам пятого декабря вечером?",
+"en": "Hello, can you come to us on the evening of the fifth of December?",
+"vi": "Xin chào, các anh chị có thể đến nhà tôi tối ngày năm tháng Mười hai không?"
+},
+"Ano, pátého prosince máme volno od šesti do osmi hodin.": {
+"uk": "Так, п'ятого грудня ми вільні з шостої до восьмої.",
+"ru": "Да, пятого декабря мы свободны с шести до восьми.",
+"en": "Yes, on the fifth of December we're free from six to eight.",
+"vi": "Có, ngày năm tháng Mười hai chúng tôi rảnh từ sáu đến tám giờ."
+},
+"Mikuláš, anděl a čert stojí 800 Kč.": {
+"uk": "Миколай, янгол і чорт коштують 800 крон.",
+"ru": "Николай, ангел и чёрт стоят 800 крон.",
+"en": "St Nicholas, an angel and a devil cost 800 crowns.",
+"vi": "Thánh Nicôla, thiên thần và quỷ giá 800 cua-ron."
+},
+"Jak dlouho u nás budete?": {
+"uk": "Як довго ви в нас будете?",
+"ru": "Как долго вы у нас пробудете?",
+"en": "How long will you stay?",
+"vi": "Các anh chị ở lại bao lâu?"
+},
+"Budeme u vás asi patnáct minut.": {
+"uk": "Будемо у вас приблизно п'ятнадцять хвилин.",
+"ru": "Пробудем у вас примерно пятнадцать минут.",
+"en": "We'll be with you for about fifteen minutes.",
+"vi": "Chúng tôi ở khoảng mười lăm phút."
+},
+"Můžu vám dát balíčky pro děti předem?": {
+"uk": "Можна дати вам пакунки для дітей заздалегідь?",
+"ru": "Можно дать вам подарки для детей заранее?",
+"en": "Can I give you the bags for the children in advance?",
+"vi": "Tôi có thể đưa trước túi quà cho các cháu không?"
+},
+"Ano, balíčky nám dejte za dveřmi před návštěvou.": {
+"uk": "Так, пакунки дайте нам за дверима перед візитом.",
+"ru": "Да, подарки отдайте нам за дверью перед визитом.",
+"en": "Yes, give us the bags outside the door before the visit.",
+"vi": "Được, anh đưa túi quà cho chúng tôi ngoài cửa trước khi vào."
+},
+"Děkuju, tak v šest hodin. Na shledanou.": {
+"uk": "Дякую, тоді о шостій. До побачення.",
+"ru": "Спасибо, тогда в шесть. До свидания.",
+"en": "Thanks, six o'clock then. Goodbye.",
+"vi": "Cảm ơn, vậy sáu giờ nhé. Chào chị."
+},
+"Co se stalo včera večer u Tomáše?": {
+"uk": "Що сталося вчора ввечері в Томаша?",
+"ru": "Что случилось вчера вечером у Томаша?",
+"en": "What happened at Tomáš's house last night?",
+"vi": "Tối qua ở nhà Tomáš đã xảy ra chuyện gì?"
+},
+"Včera večer byl Tomáš doma s rodiči.": {
+"uk": "Учора ввечері Томаш був удома з батьками.",
+"ru": "Вчера вечером Томаш был дома с родителями.",
+"en": "Last night Tomáš was at home with his parents.",
+"vi": "Tối qua Tomáš ở nhà với bố mẹ."
+},
+"Najednou někdo zazvonil a do bytu přišel Mikuláš, anděl a čert.": {
+"uk": "Раптом хтось подзвонив, і до квартири зайшли Миколай, янгол і чорт.",
+"ru": "Вдруг кто-то позвонил, и в квартиру вошли Николай, ангел и чёрт.",
+"en": "Suddenly the doorbell rang and St Nicholas, an angel and a devil came into the flat.",
+"vi": "Bỗng có người bấm chuông và Thánh Nicôla, thiên thần và quỷ bước vào căn hộ."
+},
+"Mikuláš měl velkou knihu a četl z ní, co Tomáš celý rok dělal.": {
+"uk": "Миколай мав велику книгу й читав з неї, що Томаш робив цілий рік.",
+"ru": "У Николая была большая книга, и он читал из неё, что Томаш делал весь год.",
+"en": "St Nicholas had a big book and read from it what Tomáš had done all year.",
+"vi": "Thánh Nicôla có một cuốn sách lớn và đọc những việc Tomáš đã làm cả năm."
+},
+"Řekl, že Tomáš je hodný, ale někdy neuklízí pokoj.": {
+"uk": "Він сказав, що Томаш чемний, але іноді не прибирає в кімнаті.",
+"ru": "Он сказал, что Томаш послушный, но иногда не убирает в комнате.",
+"en": "He said Tomáš was good, but sometimes didn't tidy his room.",
+"vi": "Ông nói Tomáš ngoan nhưng đôi khi không dọn phòng."
+},
+"Čert řinčel řetězem a Tomáš se trochu bál.": {
+"uk": "Чорт брязкав ланцюгом, і Томаш трохи злякався.",
+"ru": "Чёрт звенел цепью, и Томаш немного испугался.",
+"en": "The devil rattled his chain and Tomáš was a bit scared.",
+"vi": "Con quỷ rung dây xích và Tomáš hơi sợ."
+},
+"Potom Tomáš zazpíval písničku a řekl básničku.": {
+"uk": "Потім Томаш заспівав пісеньку й розказав віршик.",
+"ru": "Потом Томаш спел песенку и рассказал стишок.",
+"en": "Then Tomáš sang a song and said a poem.",
+"vi": "Sau đó Tomáš hát một bài và đọc thơ."
+},
+"Anděl mu dal velký balíček s ovocem a čokoládou.": {
+"uk": "Янгол дав йому великий пакунок із фруктами й шоколадом.",
+"ru": "Ангел дал ему большой подарок с фруктами и шоколадом.",
+"en": "The angel gave him a big bag with fruit and chocolate.",
+"vi": "Thiên thần tặng cậu một túi quà lớn có trái cây và sô-cô-la."
+},
+"Tomáš slíbil, že bude uklízet.": {
+"uk": "Томаш пообіцяв, що прибиратиме.",
+"ru": "Томаш пообещал, что будет убирать.",
+"en": "Tomáš promised to tidy up.",
+"vi": "Tomáš hứa sẽ dọn dẹp."
+},
+"Nakonec se všichni smáli a Tomáš snědl čokoládového čerta.": {
+"uk": "Нарешті всі сміялися, а Томаш з'їв шоколадного чорта.",
+"ru": "В конце все смеялись, а Томаш съел шоколадного чёрта.",
+"en": "In the end everyone laughed and Tomáš ate the chocolate devil.",
+"vi": "Cuối cùng mọi người cùng cười và Tomáš ăn con quỷ sô-cô-la."
+},
+"Chceme dát dětem do mikulášského balíčku jednu věc navíc. Co jim dáme? Máš nějaký nápad? Můžeš vybírat z těchto možností.": {
+"uk": "Хочемо покласти дітям у миколаївський пакунок одну річ додатково. Що їм дамо? Маєш якусь ідею? Можеш вибирати з цих варіантів.",
+"ru": "Хотим положить детям в николаевский подарок ещё одну вещь. Что им дадим? Есть идея? Можешь выбирать из этих вариантов.",
+"en": "We want to put one extra thing in the children's St Nicholas bags. What shall we give them? Any ideas? You can choose from these options.",
+"vi": "Chúng ta muốn thêm một món vào túi quà Thánh Nicôla cho các cháu. Cho gì đây? Bạn có ý gì không? Bạn có thể chọn từ những phương án này."
+},
+"Můžeme jim dát čokoládu.": {
+"uk": "Можемо дати їм шоколад.",
+"ru": "Можем дать им шоколад.",
+"en": "We can give them chocolate.",
+"vi": "Chúng ta có thể cho sô-cô-la."
+},
+"Čokolády mají od babičky hodně, to není zdravé.": {
+"uk": "Шоколаду в них від бабусі багато, це нездорово.",
+"ru": "Шоколада у них от бабушки много, это вредно.",
+"en": "They have lots of chocolate from Grandma, it's not healthy.",
+"vi": "Bà cho các cháu nhiều sô-cô-la rồi, không tốt cho sức khỏe."
+},
+"Tak jim dáme malou hračku.": {
+"uk": "Тоді дамо їм маленьку іграшку.",
+"ru": "Тогда дадим им маленькую игрушку.",
+"en": "Then let's give them a small toy.",
+"vi": "Vậy cho các cháu một món đồ chơi nhỏ."
+},
+"Hračky dostanou za tři týdny na Vánoce.": {
+"uk": "Іграшки вони отримають за три тижні на Різдво.",
+"ru": "Игрушки они получат через три недели на Рождество.",
+"en": "They'll get toys in three weeks at Christmas.",
+"vi": "Ba tuần nữa đến Giáng sinh các cháu sẽ có đồ chơi."
+},
+"Dobře, tak jim dáme ovoce, třeba mandarinky a jablka.": {
+"uk": "Гаразд, тоді дамо їм фрукти, наприклад мандарини й яблука.",
+"ru": "Ладно, тогда дадим им фрукты, например мандарины и яблоки.",
+"en": "OK, then let's give them fruit, like tangerines and apples.",
+"vi": "Được, vậy cho các cháu trái cây, ví dụ quýt và táo."
+},
+"Protože ovoce je zdravé, děti ho mají rády a k Mikuláši patří.": {
+"uk": "Бо фрукти корисні, діти їх люблять, і вони пасують до Миколая.",
+"ru": "Потому что фрукты полезные, дети их любят, и они подходят к Николаю.",
+"en": "Because fruit is healthy, kids love it and it belongs to St Nicholas.",
+"vi": "Vì trái cây tốt cho sức khỏe, trẻ con thích và hợp với ngày Thánh Nicôla."
+},
+"Máš pravdu, dáme jim ovoce.": {
+"uk": "Маєш рацію, дамо їм фрукти.",
+"ru": "Ты прав, дадим им фрукты.",
+"en": "You're right, we'll give them fruit.",
+"vi": "Bạn nói đúng, mình cho các cháu trái cây."
+}
+}
