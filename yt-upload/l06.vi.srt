@@ -1,0 +1,439 @@
+1
+00:00:00,200 --> 00:00:08,557
+Nghe. Bài thi thử số sáu. Bạn sẽ nghe năm bài. Mỗi đoạn ghi âm nghe hai lần. Hãy chuẩn bị giấy và bút.
+
+2
+00:00:09,500 --> 00:00:20,861
+Bài một. Bạn sẽ nghe năm đoạn hội thoại ngắn. Với mỗi đoạn, chọn một đáp án đúng A, B, C hoặc D.
+
+3
+00:00:21,800 --> 00:00:22,999
+Câu 1.
+
+4
+00:00:29,433 --> 00:00:32,958
+Năm nay bạn đi nghỉ ở đâu? Lại Croatia à?
+
+5
+00:00:33,567 --> 00:00:37,796
+Không, chúng tôi đã đến đó ba lần. Muốn đi Ý nhưng đắt quá.
+
+6
+00:00:38,400 --> 00:00:39,547
+Còn Šumava thì sao?
+
+7
+00:00:40,133 --> 00:00:44,729
+Mùa thu chúng tôi sẽ đến đó. Giờ chúng tôi bay đi Hy Lạp, có vé rẻ.
+
+8
+00:00:47,067 --> 00:00:50,591
+Năm nay bạn đi nghỉ ở đâu? Lại Croatia à?
+
+9
+00:00:51,200 --> 00:00:55,430
+Không, chúng tôi đã đến đó ba lần. Muốn đi Ý nhưng đắt quá.
+
+10
+00:00:56,033 --> 00:00:57,180
+Còn Šumava thì sao?
+
+11
+00:00:57,767 --> 00:01:02,362
+Mùa thu chúng tôi sẽ đến đó. Giờ chúng tôi bay đi Hy Lạp, có vé rẻ.
+
+12
+00:01:18,122 --> 00:01:18,825
+Câu 2.
+
+13
+00:01:25,289 --> 00:01:27,925
+Xin lỗi, khi nào có xe buýt đi Mělník?
+
+14
+00:01:28,522 --> 00:01:32,752
+Chuyến sáu giờ mười đã đi rồi. Chuyến tiếp theo lúc sáu giờ bốn mươi.
+
+15
+00:01:33,356 --> 00:01:34,424
+Còn sau đó?
+
+16
+00:01:35,022 --> 00:01:36,979
+Sau đó phải đến bảy giờ bốn mươi.
+
+17
+00:01:39,322 --> 00:01:41,958
+Xin lỗi, khi nào có xe buýt đi Mělník?
+
+18
+00:01:42,556 --> 00:01:46,785
+Chuyến sáu giờ mười đã đi rồi. Chuyến tiếp theo lúc sáu giờ bốn mươi.
+
+19
+00:01:47,389 --> 00:01:48,458
+Còn sau đó?
+
+20
+00:01:49,056 --> 00:01:51,012
+Sau đó phải đến bảy giờ bốn mươi.
+
+21
+00:02:05,311 --> 00:02:06,093
+Câu 3.
+
+22
+00:02:12,544 --> 00:02:16,957
+Xin chào, tôi cần bằng lái mới, tôi làm mất bằng cũ.
+
+23
+00:02:17,544 --> 00:02:19,945
+Anh có mang hộ chiếu hoặc giấy phép cư trú không?
+
+24
+00:02:20,544 --> 00:02:22,397
+Có, tôi có hộ chiếu.
+
+25
+00:02:23,011 --> 00:02:25,099
+Được, anh điền mẫu đơn này.
+
+26
+00:02:27,444 --> 00:02:31,857
+Xin chào, tôi cần bằng lái mới, tôi làm mất bằng cũ.
+
+27
+00:02:32,444 --> 00:02:34,845
+Anh có mang hộ chiếu hoặc giấy phép cư trú không?
+
+28
+00:02:35,444 --> 00:02:37,297
+Có, tôi có hộ chiếu.
+
+29
+00:02:37,911 --> 00:02:39,999
+Được, anh điền mẫu đơn này.
+
+30
+00:02:54,700 --> 00:02:55,560
+Câu 4.
+
+31
+00:03:02,000 --> 00:03:03,565
+Mai mình đạp xe nhé?
+
+32
+00:03:04,167 --> 00:03:09,467
+Chắc là không. Hôm nay nắng nhưng đài nói mai có tuyết.
+
+33
+00:03:10,067 --> 00:03:11,449
+Tuyết vào tháng Mười à?
+
+34
+00:03:12,033 --> 00:03:15,087
+Ừ, trên núi chắc chắn, có khi cả ở đây.
+
+35
+00:03:17,433 --> 00:03:18,998
+Mai mình đạp xe nhé?
+
+36
+00:03:19,600 --> 00:03:24,901
+Chắc là không. Hôm nay nắng nhưng đài nói mai có tuyết.
+
+37
+00:03:25,500 --> 00:03:26,882
+Tuyết vào tháng Mười à?
+
+38
+00:03:27,467 --> 00:03:30,521
+Ừ, trên núi chắc chắn, có khi cả ở đây.
+
+39
+00:03:45,244 --> 00:03:46,052
+Câu 5.
+
+40
+00:03:52,511 --> 00:03:54,364
+Thế căn hộ mới thế nào?
+
+41
+00:03:54,978 --> 00:03:59,207
+Tuyệt lắm. Có ba phòng, bếp và ban công lớn.
+
+42
+00:03:59,811 --> 00:04:02,264
+Ba phòng à? Căn cũ chỉ có hai.
+
+43
+00:04:02,878 --> 00:04:05,853
+Ừ, giờ con trai cuối cùng cũng có phòng riêng.
+
+44
+00:04:08,211 --> 00:04:10,064
+Thế căn hộ mới thế nào?
+
+45
+00:04:10,678 --> 00:04:14,907
+Tuyệt lắm. Có ba phòng, bếp và ban công lớn.
+
+46
+00:04:15,511 --> 00:04:17,964
+Ba phòng à? Căn cũ chỉ có hai.
+
+47
+00:04:18,578 --> 00:04:21,553
+Ừ, giờ con trai cuối cùng cũng có phòng riêng.
+
+48
+00:04:36,333 --> 00:04:47,799
+Bài hai. Bạn sẽ nghe năm thông báo ngắn. Với mỗi thông báo, chọn một đáp án đúng A, B, C hoặc D.
+
+49
+00:04:48,733 --> 00:04:49,593
+Câu 6.
+
+50
+00:04:56,033 --> 00:05:10,189
+Thông báo: dịp lễ hiệu thuốc ở quảng trường đóng cửa. Hiệu thuốc trực trong tòa nhà bệnh viện mở cửa suốt ngày đêm. Hiệu thuốc ở trung tâm thương mại thứ Hai mới mở.
+
+51
+00:05:12,533 --> 00:05:26,689
+Thông báo: dịp lễ hiệu thuốc ở quảng trường đóng cửa. Hiệu thuốc trực trong tòa nhà bệnh viện mở cửa suốt ngày đêm. Hiệu thuốc ở trung tâm thương mại thứ Hai mới mở.
+
+52
+00:05:41,233 --> 00:05:42,145
+Câu 7.
+
+53
+00:05:48,600 --> 00:05:59,099
+Khuyến mãi cuối tuần ở Sport Plus! Tất cả giày giảm ba mươi phần trăm. Áo khoác và áo phông bộ sưu tập mới giá bình thường. Mời đến vào thứ Bảy và Chủ nhật.
+
+54
+00:06:01,433 --> 00:06:11,932
+Khuyến mãi cuối tuần ở Sport Plus! Tất cả giày giảm ba mươi phần trăm. Áo khoác và áo phông bộ sưu tập mới giá bình thường. Mời đến vào thứ Bảy và Chủ nhật.
+
+55
+00:06:26,444 --> 00:06:27,435
+Câu 8.
+
+56
+00:06:33,878 --> 00:06:44,690
+Kính gửi hành khách, tuần này tàu điện số ba không chạy vì đang sửa đường ray phố Vodičkova. Thay vào đó có xe buýt X3. Các tuyến tàu điện khác chạy bình thường.
+
+57
+00:06:47,044 --> 00:06:57,857
+Kính gửi hành khách, tuần này tàu điện số ba không chạy vì đang sửa đường ray phố Vodičkova. Thay vào đó có xe buýt X3. Các tuyến tàu điện khác chạy bình thường.
+
+58
+00:07:12,389 --> 00:07:13,327
+Câu 9.
+
+59
+00:07:19,789 --> 00:07:33,449
+Trường bơi Rybka mời các em tham gia khóa bơi mới. Khóa học bắt đầu ngày một tháng Mười đến tháng Mười hai. Có thể gửi đơn ngay bây giờ, chậm nhất cuối tháng Chín. Khóa tiếp theo bắt đầu vào tháng Một.
+
+60
+00:07:35,789 --> 00:07:49,449
+Trường bơi Rybka mời các em tham gia khóa bơi mới. Khóa học bắt đầu ngày một tháng Mười đến tháng Mười hai. Có thể gửi đơn ngay bây giờ, chậm nhất cuối tháng Chín. Khóa tiếp theo bắt đầu vào tháng Một.
+
+61
+00:08:04,389 --> 00:08:05,327
+Câu 10.
+
+62
+00:08:11,789 --> 00:08:27,251
+Kính gửi du khách, chuyến tham quan hang bắt đầu sau mười phút. Trong hang chỉ tám độ nên hãy mang áo ấm. Không mang đồ ăn thức uống vào hang. Chuyến tham quan kéo dài một giờ.
+
+63
+00:08:29,589 --> 00:08:45,051
+Kính gửi du khách, chuyến tham quan hang bắt đầu sau mười phút. Trong hang chỉ tám độ nên hãy mang áo ấm. Không mang đồ ăn thức uống vào hang. Chuyến tham quan kéo dài một giờ.
+
+64
+00:09:00,056 --> 00:09:09,614
+Bài ba. Bạn sẽ nghe năm đoạn ngắn. Với mỗi đoạn, chọn phương án đúng từ A đến G. Có hai phương án thừa.
+
+65
+00:09:10,556 --> 00:09:11,572
+Câu 11.
+
+66
+00:09:18,022 --> 00:09:27,502
+Tôi là Iryna. Ở quê Ukraina tôi ăn nhiều súp. Nhưng giờ tôi thích nhất bánh kếp với mứt, Chủ nhật nào cũng làm.
+
+67
+00:09:29,856 --> 00:09:39,336
+Tôi là Iryna. Ở quê Ukraina tôi ăn nhiều súp. Nhưng giờ tôi thích nhất bánh kếp với mứt, Chủ nhật nào cũng làm.
+
+68
+00:09:53,000 --> 00:09:54,017
+Câu 12.
+
+69
+00:10:00,467 --> 00:10:08,484
+Tôi là Carlos. Pizza thì tôi ăn ở quê Ý, ở đây tôi muốn ăn món Séc. Tôi thích nhất món svíčková với bánh knedlík.
+
+70
+00:10:10,833 --> 00:10:18,851
+Tôi là Carlos. Pizza thì tôi ăn ở quê Ý, ở đây tôi muốn ăn món Séc. Tôi thích nhất món svíčková với bánh knedlík.
+
+71
+00:10:32,067 --> 00:10:33,135
+Câu 13.
+
+72
+00:10:39,600 --> 00:10:46,572
+Tôi là Mei. Tôi ít ăn thịt. Tôi thích cá, nhất là cá hồi nướng với cơm.
+
+73
+00:10:48,933 --> 00:10:55,906
+Tôi là Mei. Tôi ít ăn thịt. Tôi thích cá, nhất là cá hồi nướng với cơm.
+
+74
+00:11:08,422 --> 00:11:09,517
+Câu 14.
+
+75
+00:11:15,956 --> 00:11:24,365
+Tôi là Arman. Trước tôi ăn nhiều pizza nhưng giờ đang ăn kiêng. Ngày nào tôi cũng ăn salad rau và phô mai.
+
+76
+00:11:26,722 --> 00:11:35,131
+Tôi là Arman. Trước tôi ăn nhiều pizza nhưng giờ đang ăn kiêng. Ngày nào tôi cũng ăn salad rau và phô mai.
+
+77
+00:11:48,333 --> 00:11:49,428
+Câu 15.
+
+78
+00:11:55,867 --> 00:12:04,302
+Tôi là Lucie đến từ Pháp. Món Séc quá nặng với tôi. Tôi thích nhất pizza, ngon nhất là với giăm bông và nấm.
+
+79
+00:12:06,667 --> 00:12:15,102
+Tôi là Lucie đến từ Pháp. Món Séc quá nặng với tôi. Tôi thích nhất pizza, ngon nhất là với giăm bông và nấm.
+
+80
+00:12:28,400 --> 00:12:38,324
+Bài bốn. Bạn sẽ nghe năm đoạn hội thoại ngắn. Với mỗi đoạn, chọn hình đúng từ A đến F. Có một hình thừa.
+
+81
+00:12:39,267 --> 00:12:40,544
+Câu 16.
+
+82
+00:12:47,000 --> 00:12:50,707
+Xin lỗi, ga tàu điện ngầm gần nhất ở đâu?
+
+83
+00:12:51,300 --> 00:12:54,955
+Đi cùng tôi, ngay góc phố thôi, ga Muzeum.
+
+84
+00:12:57,300 --> 00:13:01,007
+Xin lỗi, ga tàu điện ngầm gần nhất ở đâu?
+
+85
+00:13:01,600 --> 00:13:05,255
+Đi cùng tôi, ngay góc phố thôi, ga Muzeum.
+
+86
+00:13:18,533 --> 00:13:19,524
+Câu 17.
+
+87
+00:13:25,967 --> 00:13:29,857
+Chúng tôi muốn đi thuyền trên sông Vltava. Thuyền xuất phát ở đâu?
+
+88
+00:13:30,467 --> 00:13:32,972
+Đi xuống sông, thuyền đậu cạnh cây cầu.
+
+89
+00:13:35,333 --> 00:13:39,223
+Chúng tôi muốn đi thuyền trên sông Vltava. Thuyền xuất phát ở đâu?
+
+90
+00:13:39,833 --> 00:13:42,339
+Đi xuống sông, thuyền đậu cạnh cây cầu.
+
+91
+00:13:55,367 --> 00:13:56,514
+Câu 18.
+
+92
+00:14:02,967 --> 00:14:06,177
+Tôi muốn thuê xe đạp một ngày. Thuê ở đâu được?
+
+93
+00:14:06,767 --> 00:14:08,724
+Ở cuối phố, cạnh khách sạn.
+
+94
+00:14:11,067 --> 00:14:14,277
+Tôi muốn thuê xe đạp một ngày. Thuê ở đâu được?
+
+95
+00:14:14,867 --> 00:14:16,824
+Ở cuối phố, cạnh khách sạn.
+
+96
+00:14:29,589 --> 00:14:30,684
+Câu 19.
+
+97
+00:14:37,122 --> 00:14:40,542
+Tôi có vali nặng và đang vội. Taxi đỗ ở đâu?
+
+98
+00:14:41,156 --> 00:14:43,478
+Trước lối vào chính, bên phải.
+
+99
+00:14:45,822 --> 00:14:49,242
+Tôi có vali nặng và đang vội. Taxi đỗ ở đâu?
+
+100
+00:14:49,856 --> 00:14:52,178
+Trước lối vào chính, bên phải.
+
+101
+00:15:04,878 --> 00:15:05,659
+Câu 20.
+
+102
+00:15:12,111 --> 00:15:16,001
+Hai tiếng nữa tôi bay đi Kyiv. Đến sân bay bằng cách nào?
+
+103
+00:15:16,611 --> 00:15:20,031
+Đi xe buýt một trăm mười chín, xe đến thẳng nhà ga.
+
+104
+00:15:22,378 --> 00:15:26,268
+Hai tiếng nữa tôi bay đi Kyiv. Đến sân bay bằng cách nào?
+
+105
+00:15:26,878 --> 00:15:30,298
+Đi xe buýt một trăm mười chín, xe đến thẳng nhà ga.
+
+106
+00:15:43,889 --> 00:15:48,615
+Bài năm. Bạn sẽ nghe một tin nhắn thoại. Điền năm thông tin.
+
+107
+00:16:01,556 --> 00:16:34,624
+Chào Taras, mình là Pavel ở chỗ làm. Mình có thông tin về khóa đào tạo. Đào tạo an toàn lao động vào thứ Tư ngày mười tám tháng Mười một. Bắt đầu lúc chín giờ và kết thúc lúc mười hai giờ. Ở phòng họp tầng ba. Bạn cần mang mã số nhân viên và bút. Ông Kubíček phụ trách. Kubíček viết là K-u-b-í-č-e-k. Nếu không đến được, gọi mình số 771 038 229. Chào nhé.
+
+108
+00:16:35,389 --> 00:16:36,823
+Nghe lại lần nữa.
+
+109
+00:16:37,589 --> 00:17:10,658
+Chào Taras, mình là Pavel ở chỗ làm. Mình có thông tin về khóa đào tạo. Đào tạo an toàn lao động vào thứ Tư ngày mười tám tháng Mười một. Bắt đầu lúc chín giờ và kết thúc lúc mười hai giờ. Ở phòng họp tầng ba. Bạn cần mang mã số nhân viên và bút. Ông Kubíček phụ trách. Kubíček viết là K-u-b-í-č-e-k. Nếu không đến được, gọi mình số 771 038 229. Chào nhé.
+
+110
+00:17:29,422 --> 00:17:46,739
+Bài thi kết thúc. Hãy tính điểm: mỗi câu đúng một điểm. Bạn có thể thử toàn bộ bài thi miễn phí trên trang Zkouška A2 nanečisto. Đường link có trong phần mô tả. Và hãy đăng ký kênh – mỗi ngày có video mới.

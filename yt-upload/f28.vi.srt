@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,972
+Viết, bài một. Mẫu đơn số 28. Bạn muốn đăng ký cho con trai học bơi. Hãy điền đơn. Trả lời bằng câu hoàn chỉnh, ít nhất mười từ.
+
+2
+00:00:13,833 --> 00:00:15,686
+Con bạn có biết bơi một chút không?
+
+3
+00:00:26,333 --> 00:00:30,276
+Con trai tôi bơi được một chút nhưng sợ nước khi chân không chạm đáy.
+
+4
+00:00:31,333 --> 00:00:33,499
+Tại sao bạn muốn cho con học khóa này?
+
+5
+00:00:44,133 --> 00:00:48,676
+Tôi muốn cho cháu học vì mùa hè chúng tôi đi biển và tôi muốn cháu được an toàn.
+
+6
+00:00:49,733 --> 00:00:51,481
+Ngày nào phù hợp với cháu?
+
+7
+00:01:02,133 --> 00:01:05,344
+Thứ Tư hoặc thứ Sáu buổi chiều sau giờ học là phù hợp.
+
+8
+00:01:06,400 --> 00:01:15,358
+Hãy điền mẫu đơn 28 trên trang Zkouška A2 nanečisto. Link ở phần mô tả. Và hãy đăng ký kênh – mỗi ngày có video mới.

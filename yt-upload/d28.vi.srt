@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,680
+Nói, bài hai. Thẻ số 28. Bạn ở cửa hàng thực phẩm. Bạn muốn mua đồ ăn cho bữa tiệc. Hãy đặt bốn câu hỏi.
+
+2
+00:00:10,533 --> 00:00:14,371
+Bạn ở cửa hàng thực phẩm. Bạn muốn mua đồ ăn cho bữa tiệc.
+
+3
+00:00:15,233 --> 00:00:16,851
+Xin chào. Anh cần gì ạ?
+
+4
+00:00:22,500 --> 00:00:25,371
+Xin chào, chị có làm bánh mì kẹp theo đơn đặt không?
+
+5
+00:00:25,933 --> 00:00:28,308
+Có, chúng tôi làm bánh mì kẹp theo đơn.
+
+6
+00:00:33,967 --> 00:00:35,349
+Một cái giá bao nhiêu?
+
+7
+00:00:35,900 --> 00:00:38,275
+Một cái giá 35 cua-ron.
+
+8
+00:00:43,933 --> 00:00:45,420
+Khi nào thì xong?
+
+9
+00:00:45,967 --> 00:00:48,472
+Ngày mai lúc 10 giờ sẽ xong.
+
+10
+00:00:54,133 --> 00:00:55,516
+Chị gói lại giúp được không?
+
+11
+00:00:56,067 --> 00:00:57,815
+Được, chúng tôi cho vào hộp.
+
+12
+00:00:58,467 --> 00:01:01,573
+Cảm ơn thông tin. Tạm biệt.
+
+13
+00:01:02,233 --> 00:01:03,485
+Tạm biệt.
+
+14
+00:01:04,133 --> 00:01:13,091
+Hãy luyện thẻ 28 trên trang Zkouška A2 nanečisto. Link ở phần mô tả. Và hãy đăng ký kênh – mỗi ngày có video mới.

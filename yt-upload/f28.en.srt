@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,972
+Writing, task one. Form number 28. You want to sign your son up for a swimming course. Fill in the application. Answer in a full sentence, at least ten words.
+
+2
+00:00:13,833 --> 00:00:15,686
+Can your child swim a little?
+
+3
+00:00:26,333 --> 00:00:30,276
+My son can swim a bit, but he's afraid of the water when he can't touch the bottom.
+
+4
+00:00:31,333 --> 00:00:33,499
+Why do you want to sign your child up for the course?
+
+5
+00:00:44,133 --> 00:00:48,676
+I want to sign him up because we're going to the seaside in summer and I want him to be safe.
+
+6
+00:00:49,733 --> 00:00:51,481
+Which day suits him for the course?
+
+7
+00:01:02,133 --> 00:01:05,344
+Wednesday or Friday afternoon after school suits him.
+
+8
+00:01:06,400 --> 00:01:15,358
+Fill in form 28 on the Zkouška A2 nanečisto website. The link is in the description. And subscribe – there's a new video every day.
