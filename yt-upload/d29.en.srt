@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:08,923
+Speaking, task two. Card number 29. You're at a nursery school. You want to enrol your child. Ask four questions.
+
+2
+00:00:09,767 --> 00:00:12,769
+You're at a nursery school. You want to enrol your child.
+
+3
+00:00:13,633 --> 00:00:16,217
+Good afternoon. What can I do for you?
+
+4
+00:00:21,867 --> 00:00:24,869
+Hello, do you have a free place for my daughter?
+
+5
+00:00:25,433 --> 00:00:27,887
+Yes, we have a place from September.
+
+6
+00:00:33,533 --> 00:00:35,151
+How much is it per month?
+
+7
+00:00:35,700 --> 00:00:38,284
+The fee is 800 crowns a month.
+
+8
+00:00:43,933 --> 00:00:45,786
+When is the nursery open?
+
+9
+00:00:46,333 --> 00:00:50,276
+The nursery is open from 6:30 to 16:30.
+
+10
+00:00:55,933 --> 00:00:57,498
+Do the children get lunch too?
+
+11
+00:00:58,033 --> 00:01:00,434
+Yes, the children get a snack and a hot lunch.
+
+12
+00:01:01,100 --> 00:01:04,206
+Thank you for the information. Goodbye.
+
+13
+00:01:04,867 --> 00:01:06,118
+Goodbye.
+
+14
+00:01:06,767 --> 00:01:16,247
+Practise card 29 on the Zkouška A2 nanečisto website. The link is in the description. And subscribe – there's a new video every day.

@@ -1,0 +1,19 @@
+1
+00:00:00,200 --> 00:00:06,937
+Writing, task two. E-mail number 29: Our dog is lost.
+
+2
+00:00:07,800 --> 00:00:16,706
+Your dog is lost. Write an e-mail to your neighbours, at least thirty-five words. One sentence for each picture.
+
+3
+00:00:25,567 --> 00:00:27,289
+Hello, dear neighbours,
+
+4
+00:00:27,533 --> 00:00:35,002
+This e-mail has 51 words. One sentence for each picture. Don't forget the greeting at the start and the end.
+
+5
+00:00:36,067 --> 00:00:44,424
+Write your own e-mail on the Zkouška A2 nanečisto website, the link is in the video description. And subscribe — a new video every day.

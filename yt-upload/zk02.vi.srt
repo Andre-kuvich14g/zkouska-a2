@@ -1,0 +1,363 @@
+1
+00:00:00,200 --> 00:00:08,191
+Thi thử A2. Đề hai. Viết và toàn bộ phần nói – như kỳ thi thật.
+
+2
+00:00:08,933 --> 00:00:17,996
+Khi đồng hồ chạy, hãy trả lời thành tiếng. Cần thêm thời gian? Hãy dừng video. Sau đó bạn nghe câu trả lời mẫu và tự chấm điểm.
+
+3
+00:00:18,733 --> 00:00:29,911
+Viết, bài một. Mẫu đơn. Bạn muốn đăng ký thư viện thành phố. Hãy trả lời các câu hỏi bằng câu hoàn chỉnh, ít nhất mười từ.
+
+4
+00:00:31,067 --> 00:00:33,860
+Bạn thích đọc sách hay tạp chí nào?
+
+5
+00:00:39,500 --> 00:00:44,330
+Tôi thích đọc truyện trinh thám và tiểu thuyết lịch sử, đôi khi đọc cả tạp chí nấu ăn.
+
+6
+00:00:45,367 --> 00:00:47,454
+Tại sao bạn muốn đăng ký thư viện của chúng tôi?
+
+7
+00:00:53,100 --> 00:00:57,512
+Tôi muốn đăng ký vì sách đắt và tôi muốn đọc tiếng Séc nhiều hơn.
+
+8
+00:00:58,567 --> 00:01:00,158
+Khi nào bạn có thời gian đến thư viện?
+
+9
+00:01:05,800 --> 00:01:10,160
+Tôi có thể đến thư viện vào chiều thứ Ba, thứ Năm hoặc sáng thứ Bảy.
+
+10
+00:01:11,200 --> 00:01:20,863
+Bao nhiêu điểm? Câu hoàn chỉnh mười từ trả lời đúng câu hỏi cho bạn tối đa tám điểm. Một từ, ví dụ „Tôi chạy“, là không đủ.
+
+11
+00:01:22,600 --> 00:01:35,633
+Viết, bài hai. E-mail. Bạn bị ốm và không thể đi làm. Hãy viết cho quản lý. Mỗi hình một câu, tổng cộng ít nhất ba mươi lăm từ.
+
+12
+00:01:43,767 --> 00:01:45,175
+Kính chào ông Dvořák,
+
+13
+00:01:45,433 --> 00:01:47,887
+xin lỗi, hôm nay tôi không thể đi làm.
+
+14
+00:01:48,133 --> 00:01:50,169
+Tôi bị sốt cao và đau họng.
+
+15
+00:01:50,433 --> 00:01:52,834
+Bác sĩ nói tôi phải ở nhà một tuần.
+
+16
+00:01:53,100 --> 00:01:57,512
+Có lẽ tôi sẽ quay lại vào thứ Hai ngày 10 tháng 2. Đồng nghiệp Petr có thể làm thay việc của tôi.
+
+17
+00:01:57,767 --> 00:02:03,146
+Ông có thể gọi cho tôi theo số 605 123 456.
+
+18
+00:02:03,400 --> 00:02:13,977
+Bao nhiêu điểm? E-mail tối đa mười hai điểm. Chú ý: dưới ba mươi lăm từ là không điểm. Mỗi hình viết một câu hoàn chỉnh.
+
+19
+00:02:15,733 --> 00:02:23,437
+Nói, bài một. Giám khảo sẽ hỏi bạn tám câu về hai chủ đề. Hãy trả lời bằng câu hoàn chỉnh.
+
+20
+00:02:24,600 --> 00:02:26,217
+Chủ đề một: Gia đình.
+
+21
+00:02:26,967 --> 00:02:29,002
+Gia đình bạn có mấy người?
+
+22
+00:02:34,567 --> 00:02:38,509
+Gia đình tôi có ba người: tôi, vợ và con trai.
+
+23
+00:02:39,267 --> 00:02:40,649
+Bạn thích làm gì cùng gia đình?
+
+24
+00:02:46,200 --> 00:02:49,411
+Tôi thích đi dạo và đi dã ngoại cùng gia đình.
+
+25
+00:02:50,167 --> 00:02:52,489
+Mùa hè năm ngoái bạn đi đâu cùng gia đình?
+
+26
+00:02:58,033 --> 00:03:01,035
+Mùa hè năm ngoái chúng tôi đi biển ở Croatia.
+
+27
+00:03:01,800 --> 00:03:04,541
+Ai trong gia đình sẽ đến thăm bạn lần tới?
+
+28
+00:03:10,100 --> 00:03:12,606
+Lần tới mẹ tôi từ Ukraina sẽ đến thăm.
+
+29
+00:03:13,367 --> 00:03:15,271
+Chủ đề hai: Thời gian rảnh.
+
+30
+00:03:16,033 --> 00:03:17,598
+Lúc rảnh bạn làm gì?
+
+31
+00:03:23,133 --> 00:03:25,926
+Lúc rảnh tôi đọc sách và đi dạo.
+
+32
+00:03:26,667 --> 00:03:28,336
+Bạn thích môn thể thao nào và tại sao?
+
+33
+00:03:33,900 --> 00:03:37,529
+Tôi thích bóng đá vì vui và tôi chơi cùng bạn bè.
+
+34
+00:03:38,267 --> 00:03:40,171
+Thứ Bảy tuần trước bạn đã làm gì?
+
+35
+00:03:45,733 --> 00:03:49,023
+Thứ Bảy tuần trước tôi dọn nhà rồi đi xem phim.
+
+36
+00:03:49,767 --> 00:03:51,489
+Bạn sẽ đi nghỉ ở đâu?
+
+37
+00:03:57,033 --> 00:03:59,669
+Mùa hè chúng tôi sẽ đi nghỉ ở vùng núi Šumava.
+
+38
+00:04:00,433 --> 00:04:09,757
+Bao nhiêu điểm? Mỗi câu một điểm, tổng tám. Một từ là không đủ – hãy trả lời bằng câu hoàn chỉnh, tốt nhất là hai câu.
+
+39
+00:04:11,500 --> 00:04:20,928
+Nói, bài hai. Bạn nhận hai thẻ. Mỗi thẻ bạn đặt bốn câu hỏi: ba theo gợi ý và một câu của bạn.
+
+40
+00:04:22,067 --> 00:04:27,446
+Thẻ một. Bạn ở quầy lễ tân phòng khám. Bạn muốn đặt lịch khám.
+
+41
+00:04:28,200 --> 00:04:30,784
+Xin chào. Tôi có thể giúp gì cho bạn?
+
+42
+00:04:36,333 --> 00:04:38,969
+Xin chào, chị còn lịch trống để khám không?
+
+43
+00:04:39,433 --> 00:04:41,704
+Chúng tôi có lịch trống vào thứ Năm.
+
+44
+00:04:47,267 --> 00:04:48,936
+Tôi có thể đến lúc mấy giờ?
+
+45
+00:04:49,400 --> 00:04:51,435
+Bạn có thể đến lúc mười giờ.
+
+46
+00:04:57,000 --> 00:04:58,487
+Tôi cần mang theo gì?
+
+47
+00:04:58,933 --> 00:05:00,969
+Hãy mang theo thẻ bảo hiểm y tế.
+
+48
+00:05:06,533 --> 00:05:08,203
+Tôi có phải nhịn ăn khi đến không?
+
+49
+00:05:08,667 --> 00:05:12,060
+Không, bạn không cần nhịn ăn, có thể ăn sáng bình thường.
+
+50
+00:05:12,600 --> 00:05:15,706
+Cảm ơn thông tin. Tạm biệt.
+
+51
+00:05:16,267 --> 00:05:18,067
+Không có gì. Tạm biệt.
+
+52
+00:05:18,633 --> 00:05:23,960
+Thẻ hai. Bạn ở quầy vé nhà ga. Bạn muốn đi tàu đến Brno.
+
+53
+00:05:24,700 --> 00:05:27,284
+Xin chào. Tôi có thể giúp gì cho bạn?
+
+54
+00:05:32,833 --> 00:05:35,287
+Xin chào, khi nào có tàu đi Brno?
+
+55
+00:05:35,733 --> 00:05:38,422
+Chuyến tàu gần nhất khởi hành lúc 10:15.
+
+56
+00:05:43,967 --> 00:05:45,584
+Vé giá bao nhiêu?
+
+57
+00:05:46,033 --> 00:05:48,487
+Vé giá 320 korun.
+
+58
+00:05:54,033 --> 00:05:55,572
+Tôi có phải đổi tàu không?
+
+59
+00:05:56,033 --> 00:05:57,572
+Không, tàu chạy thẳng.
+
+60
+00:06:03,133 --> 00:06:05,116
+Tàu chạy từ sân ga nào?
+
+61
+00:06:05,567 --> 00:06:07,837
+Tàu chạy từ sân ga số 3.
+
+62
+00:06:08,400 --> 00:06:11,506
+Cảm ơn thông tin. Tạm biệt.
+
+63
+00:06:12,067 --> 00:06:13,449
+Chúc thượng lộ bình an.
+
+64
+00:06:14,000 --> 00:06:21,599
+Bao nhiêu điểm? Hai thẻ tối đa mười hai điểm. Đừng chỉ đọc từ trên thẻ – hãy biến nó thành câu hỏi lịch sự hoàn chỉnh.
+
+65
+00:06:23,333 --> 00:06:29,418
+Nói, bài ba. Kể chuyện theo bốn bức tranh. Luôn dùng thì quá khứ.
+
+66
+00:06:30,567 --> 00:06:32,889
+Thứ Bảy Petr và Jana đã làm gì?
+
+67
+00:06:38,533 --> 00:06:41,000
+Thứ Bảy Petr và Jana đi chơi núi.
+
+68
+00:06:41,200 --> 00:06:43,900
+Buổi sáng họ ngồi trên tàu và nhìn ra cửa sổ.
+
+69
+00:06:44,100 --> 00:06:46,567
+Bên ngoài trời đẹp và nắng chiếu.
+
+70
+00:06:46,767 --> 00:06:49,300
+Sau đó họ đi bộ theo đường mòn lên đồi.
+
+71
+00:06:49,500 --> 00:06:52,600
+Đường dài nhưng thiên nhiên rất đẹp.
+
+72
+00:06:52,800 --> 00:06:54,367
+Đột nhiên trời đổ mưa.
+
+73
+00:06:54,567 --> 00:06:58,267
+Petr và Jana không có ô nên bị ướt hết.
+
+74
+00:06:58,467 --> 00:07:00,167
+Cuối cùng họ tìm thấy một căn nhà gỗ nhỏ.
+
+75
+00:07:00,367 --> 00:07:02,867
+Họ ngồi vào bàn và uống trà nóng.
+
+76
+00:07:03,067 --> 00:07:05,667
+Họ nghỉ ngơi và chờ tạnh mưa.
+
+77
+00:07:05,867 --> 00:07:12,735
+Bao nhiêu điểm? Câu chuyện tối đa mười điểm. Quan trọng nhất là thì quá khứ và cả bốn bức tranh.
+
+78
+00:07:14,500 --> 00:07:22,570
+Nói, bài bốn. Thỏa thuận với giám khảo. Ở đây hai bên xưng hô thân mật. Chọn một phương án và nói lý do.
+
+79
+00:07:23,733 --> 00:07:30,366
+Tối thứ Bảy chúng ta muốn cùng đi chơi. Đi đâu đây? Bạn có ý tưởng gì không? Bạn có thể chọn trong các phương án này.
+
+80
+00:07:36,000 --> 00:07:37,670
+Hay là chúng ta đi xem phim?
+
+81
+00:07:38,133 --> 00:07:40,691
+Mình không muốn đi xem phim, hôm qua mình đi rồi.
+
+82
+00:07:46,133 --> 00:07:47,751
+Vậy chúng ta có thể đi xem kịch.
+
+83
+00:07:48,200 --> 00:07:49,817
+Xem kịch đắt quá.
+
+84
+00:07:55,267 --> 00:07:57,015
+Vậy chúng ta đi nhà hàng.
+
+85
+00:07:57,467 --> 00:07:59,032
+Tại sao lại ở đó?
+
+86
+00:08:04,467 --> 00:08:07,469
+Vì chúng ta đói và ở đó có thể trò chuyện thoải mái.
+
+87
+00:08:07,933 --> 00:08:11,562
+Được, ý hay đấy. Chúng ta đi nhà hàng.
+
+88
+00:08:12,000 --> 00:08:19,103
+Bao nhiêu điểm? Phần thỏa thuận tối đa bảy điểm. Phát âm trong toàn bộ phần nói được thêm tối đa ba điểm.
+
+89
+00:08:20,867 --> 00:08:34,370
+Hãy cộng điểm. Phần nói tối đa bốn mươi điểm, cần ít nhất hai mươi bốn. Phần viết hai mươi điểm – cùng với đọc và nghe, phần viết cần ít nhất bốn mươi hai trên bảy mươi.
+
+90
+00:08:36,133 --> 00:08:42,871
+Bạn được bao nhiêu điểm? Hãy viết trong bình luận. Và đăng ký kênh – đề tiếp theo sắp ra.
+
+91
+00:08:44,833 --> 00:08:51,231
+Bạn có thể làm toàn bộ bài thi, cả đọc và nghe, miễn phí trên trang Zkouška A2 nanečisto. Đường link có trong phần mô tả.

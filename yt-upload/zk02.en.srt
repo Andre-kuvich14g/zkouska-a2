@@ -1,0 +1,363 @@
+1
+00:00:00,200 --> 00:00:08,191
+A2 mock exam. Version two. Writing and the whole speaking part – just like the real exam.
+
+2
+00:00:08,933 --> 00:00:17,996
+When the timer runs, answer out loud. Need more time? Pause the video. Then you'll hear a model answer and score yourself.
+
+3
+00:00:18,733 --> 00:00:29,911
+Writing, task one. A form. You want to register at the city library. Answer the registration questions in full sentences, at least ten words each.
+
+4
+00:00:31,067 --> 00:00:33,860
+What books or magazines do you like to read?
+
+5
+00:00:39,500 --> 00:00:44,330
+I like reading detective stories and historical novels, sometimes also a cooking magazine.
+
+6
+00:00:45,367 --> 00:00:47,454
+Why do you want to register at our library?
+
+7
+00:00:53,100 --> 00:00:57,512
+I want to register because books are expensive and I want to read more in Czech.
+
+8
+00:00:58,567 --> 00:01:00,158
+When do you have time to go to the library?
+
+9
+00:01:05,800 --> 00:01:10,160
+I can go to the library on Tuesday and Thursday afternoons or on Saturday morning.
+
+10
+00:01:11,200 --> 00:01:20,863
+How many points? Full ten-word sentences that answer the question give you up to eight points. One word, like 'I run', is not enough.
+
+11
+00:01:22,600 --> 00:01:35,633
+Writing, task two. An e-mail. You're ill and can't come to work. Write to your manager. One sentence per picture, at least thirty-five words in total.
+
+12
+00:01:43,767 --> 00:01:45,175
+Dear Mr Dvořák,
+
+13
+00:01:45,433 --> 00:01:47,887
+I am sorry, but I can't come to work today.
+
+14
+00:01:48,133 --> 00:01:50,169
+I have a high temperature and a sore throat.
+
+15
+00:01:50,433 --> 00:01:52,834
+The doctor told me I must stay at home for a week.
+
+16
+00:01:53,100 --> 00:01:57,512
+I will probably be back on Monday 10 February. My colleague Petr can do my work.
+
+17
+00:01:57,767 --> 00:02:03,146
+You can call me on 605 123 456.
+
+18
+00:02:03,400 --> 00:02:13,977
+How many points? The e-mail is worth up to twelve points. Careful: under thirty-five words means zero points. Write a full sentence for each picture.
+
+19
+00:02:15,733 --> 00:02:23,437
+Speaking, task one. The examiner will ask you eight questions on two topics. Answer in full sentences.
+
+20
+00:02:24,600 --> 00:02:26,217
+Topic one: Family.
+
+21
+00:02:26,967 --> 00:02:29,002
+How many people are in your family?
+
+22
+00:02:34,567 --> 00:02:38,509
+There are three of us: me, my wife and my son.
+
+23
+00:02:39,267 --> 00:02:40,649
+What do you like doing with your family?
+
+24
+00:02:46,200 --> 00:02:49,411
+I like going for walks and trips with my family.
+
+25
+00:02:50,167 --> 00:02:52,489
+Where were you with your family last summer?
+
+26
+00:02:58,033 --> 00:03:01,035
+Last summer we went to the seaside in Croatia.
+
+27
+00:03:01,800 --> 00:03:04,541
+Who in your family will visit you next?
+
+28
+00:03:10,100 --> 00:03:12,606
+Next time my mum from Ukraine will visit us.
+
+29
+00:03:13,367 --> 00:03:15,271
+Topic two: Free time.
+
+30
+00:03:16,033 --> 00:03:17,598
+What do you do in your free time?
+
+31
+00:03:23,133 --> 00:03:25,926
+In my free time I read books and go for walks.
+
+32
+00:03:26,667 --> 00:03:28,336
+Which sport do you like and why?
+
+33
+00:03:33,900 --> 00:03:37,529
+I like football because it's fun and I play it with friends.
+
+34
+00:03:38,267 --> 00:03:40,171
+What did you do last Saturday?
+
+35
+00:03:45,733 --> 00:03:49,023
+Last Saturday I cleaned the flat and then went to the cinema.
+
+36
+00:03:49,767 --> 00:03:51,489
+Where will you go on holiday?
+
+37
+00:03:57,033 --> 00:03:59,669
+In summer we'll go to the Šumava mountains on holiday.
+
+38
+00:04:00,433 --> 00:04:09,757
+How many points? One point per question, eight in total. One word isn't enough – answer in a full sentence, ideally two.
+
+39
+00:04:11,500 --> 00:04:20,928
+Speaking, task two. You get two cards. For each card you ask four questions: three from the prompts and one of your own.
+
+40
+00:04:22,067 --> 00:04:27,446
+Card one. You're at the doctor's reception. You want to book a check-up.
+
+41
+00:04:28,200 --> 00:04:30,784
+Good afternoon. What can I do for you?
+
+42
+00:04:36,333 --> 00:04:38,969
+Hello, do you have a free slot for a check-up?
+
+43
+00:04:39,433 --> 00:04:41,704
+We have a free slot on Thursday.
+
+44
+00:04:47,267 --> 00:04:48,936
+What time can I come?
+
+45
+00:04:49,400 --> 00:04:51,435
+You can come at ten.
+
+46
+00:04:57,000 --> 00:04:58,487
+What should I bring?
+
+47
+00:04:58,933 --> 00:05:00,969
+Bring your health insurance card.
+
+48
+00:05:06,533 --> 00:05:08,203
+Do I have to come on an empty stomach?
+
+49
+00:05:08,667 --> 00:05:12,060
+No, you don't, you can have breakfast as usual.
+
+50
+00:05:12,600 --> 00:05:15,706
+Thank you for the information. Goodbye.
+
+51
+00:05:16,267 --> 00:05:18,067
+You're welcome. Goodbye.
+
+52
+00:05:18,633 --> 00:05:23,960
+Card two. You're at the station ticket office. You want to take a train to Brno.
+
+53
+00:05:24,700 --> 00:05:27,284
+Good afternoon. What can I do for you?
+
+54
+00:05:32,833 --> 00:05:35,287
+Hello, when is the train to Brno?
+
+55
+00:05:35,733 --> 00:05:38,422
+The next train leaves at 10:15.
+
+56
+00:05:43,967 --> 00:05:45,584
+How much is the ticket?
+
+57
+00:05:46,033 --> 00:05:48,487
+The ticket costs 320 crowns.
+
+58
+00:05:54,033 --> 00:05:55,572
+Do I have to change trains?
+
+59
+00:05:56,033 --> 00:05:57,572
+No, the train is direct.
+
+60
+00:06:03,133 --> 00:06:05,116
+Which platform does the train leave from?
+
+61
+00:06:05,567 --> 00:06:07,837
+The train leaves from platform 3.
+
+62
+00:06:08,400 --> 00:06:11,506
+Thank you for the information. Goodbye.
+
+63
+00:06:12,067 --> 00:06:13,449
+Have a nice trip.
+
+64
+00:06:14,000 --> 00:06:21,599
+How many points? Both cards are worth up to twelve points. Don't just read the word on the card – turn it into a full polite question.
+
+65
+00:06:23,333 --> 00:06:29,418
+Speaking, task three. Tell a story from four pictures. Always in the past tense.
+
+66
+00:06:30,567 --> 00:06:32,889
+What did Petr and Jana do on Saturday?
+
+67
+00:06:38,533 --> 00:06:41,000
+On Saturday Petr and Jana went on a trip to the mountains.
+
+68
+00:06:41,200 --> 00:06:43,900
+In the morning they sat on the train and looked out of the window.
+
+69
+00:06:44,100 --> 00:06:46,567
+It was nice outside and the sun was shining.
+
+70
+00:06:46,767 --> 00:06:49,300
+Then they walked up the path to the top of the hill.
+
+71
+00:06:49,500 --> 00:06:52,600
+The way was long, but the nature was beautiful.
+
+72
+00:06:52,800 --> 00:06:54,367
+Suddenly it started to rain.
+
+73
+00:06:54,567 --> 00:06:58,267
+Petr and Jana had no umbrella, so they got completely wet.
+
+74
+00:06:58,467 --> 00:07:00,167
+Finally they found a small hut.
+
+75
+00:07:00,367 --> 00:07:02,867
+They sat down at the table and drank hot tea.
+
+76
+00:07:03,067 --> 00:07:05,667
+They rested and waited for the rain to stop.
+
+77
+00:07:05,867 --> 00:07:12,735
+How many points? The story is worth up to ten points. The key is the past tense and all four pictures.
+
+78
+00:07:14,500 --> 00:07:22,570
+Speaking, task four. Agree with the examiner. Here you use the informal 'ty'. Choose one option and say why.
+
+79
+00:07:23,733 --> 00:07:30,366
+On Saturday evening we want to go out together. Where shall we go? Any ideas? You can choose from these options.
+
+80
+00:07:36,000 --> 00:07:37,670
+How about going to the cinema?
+
+81
+00:07:38,133 --> 00:07:40,691
+I don't feel like the cinema, I was there yesterday.
+
+82
+00:07:46,133 --> 00:07:47,751
+Then we can go to the theatre.
+
+83
+00:07:48,200 --> 00:07:49,817
+The theatre is too expensive.
+
+84
+00:07:55,267 --> 00:07:57,015
+Then let's go to a restaurant.
+
+85
+00:07:57,467 --> 00:07:59,032
+And why there?
+
+86
+00:08:04,467 --> 00:08:07,469
+Because we are hungry and we can talk there in peace.
+
+87
+00:08:07,933 --> 00:08:11,562
+OK, that's a good idea. Let's go to a restaurant.
+
+88
+00:08:12,000 --> 00:08:19,103
+How many points? The agreement task is worth up to seven points. And pronunciation across the whole speaking part gives up to three more.
+
+89
+00:08:20,867 --> 00:08:34,370
+Add up your points. Speaking gives up to forty points and you need at least twenty-four. Writing gives twenty – together with reading and listening you need at least forty-two of seventy in the written part.
+
+90
+00:08:36,133 --> 00:08:42,871
+How many points did you get? Write it in the comments. And subscribe – the next version is coming soon.
+
+91
+00:08:44,833 --> 00:08:51,231
+You can take the whole exam, including reading and listening, for free on the Zkouška A2 nanečisto website. The link is in the description.

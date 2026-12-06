@@ -1,0 +1,560 @@
+{
+"Psaní, úloha jedna. Formulář číslo 29. Chcete poslat dítě na letní tábor. Odpovězte na otázky. Odpovězte celou větou, minimálně deset slov.": {
+"uk": "Письмо, завдання перше. Формуляр номер 29. Ви хочете відправити дитину в літній табір. Дайте відповіді на запитання. Відповідайте повним реченням, мінімум десять слів.",
+"ru": "Письмо, задание первое. Анкета номер 29. Вы хотите отправить ребёнка в летний лагерь. Ответьте на вопросы. Отвечайте полным предложением, минимум десять слов.",
+"en": "Writing, task one. Form number 29. You want to send your child to a summer camp. Answer the questions in full sentences, at least ten words.",
+"vi": "Viết, bài một. Mẫu đơn số 29. Bạn muốn cho con đi trại hè. Hãy trả lời câu hỏi bằng câu hoàn chỉnh, ít nhất mười từ."
+},
+"Co vaše dítě rádo dělá?": {
+"uk": "Що ваша дитина любить робити?",
+"ru": "Что ваш ребёнок любит делать?",
+"en": "What does your child like doing?",
+"vi": "Con bạn thích làm gì?"
+},
+"Moje dítě rádo hraje fotbal, plave a chodí na výlety do přírody.": {
+"uk": "Моя дитина любить грати у футбол, плавати й ходити в походи на природу.",
+"ru": "Мой ребёнок любит играть в футбол, плавать и ходить в походы на природу.",
+"en": "My child likes playing football, swimming and going on nature trips.",
+"vi": "Con tôi thích đá bóng, bơi và đi dã ngoại."
+},
+"Má dítě nějakou alergii nebo bere léky?": {
+"uk": "Дитина має якусь алергію або приймає ліки?",
+"ru": "У ребёнка есть аллергия или он принимает лекарства?",
+"en": "Does the child have any allergies or take any medicine?",
+"vi": "Cháu có bị dị ứng hay uống thuốc gì không?"
+},
+"Dítě má alergii na ořechy, jinak je zdravé a nebere žádné léky.": {
+"uk": "У дитини алергія на горіхи, в іншому вона здорова й не приймає жодних ліків.",
+"ru": "У ребёнка аллергия на орехи, в остальном он здоров и не принимает лекарств.",
+"en": "The child is allergic to nuts, otherwise healthy and takes no medicine.",
+"vi": "Cháu dị ứng với các loại hạt, ngoài ra khỏe mạnh và không uống thuốc."
+},
+"Jak se s vámi můžeme spojit?": {
+"uk": "Як ми можемо з вами зв'язатися?",
+"ru": "Как мы можем с вами связаться?",
+"en": "How can we contact you?",
+"vi": "Chúng tôi liên hệ với bạn bằng cách nào?"
+},
+"Můžete mi volat na telefon nebo psát na e-mail, odpovídám každý den.": {
+"uk": "Можете дзвонити мені на телефон або писати на e-mail, я відповідаю щодня.",
+"ru": "Можете звонить мне на телефон или писать на e-mail, я отвечаю каждый день.",
+"en": "You can call me or e-mail me, I reply every day.",
+"vi": "Bạn có thể gọi điện hoặc gửi e-mail, tôi trả lời mỗi ngày."
+},
+"Vyplňte formulář 29 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.": {
+"uk": "Заповніть формуляр 29 на сайті Zkouška A2 nanečisto. Посилання — в описі відео. І підписуйтеся на канал: тут щодня нове відео.",
+"ru": "Заполните анкету 29 на сайте Zkouška A2 nanečisto. Ссылка — в описании видео. И подписывайтесь на канал: здесь каждый день новое видео.",
+"en": "Fill in form 29 on the Zkouška A2 nanečisto website. The link is in the description. And subscribe – there's a new video every day.",
+"vi": "Hãy điền mẫu đơn 29 trên trang Zkouška A2 nanečisto. Link ở phần mô tả. Và hãy đăng ký kênh – mỗi ngày có video mới."
+},
+"Psaní, úloha dvě. E-mail číslo 29: Ztratil se pes.": {
+"uk": "Письмо, завдання друге. E-mail номер 29: загубився пес.",
+"ru": "Письмо, задание второе. E-mail номер 29: потерялась собака.",
+"en": "Writing, task two. E-mail number 29: Our dog is lost.",
+"vi": "Viết, bài hai. E-mail số 29: Chó bị lạc."
+},
+"Ztratil se vám pes. Napište e-mail sousedům. Napište e-mail, minimálně třicet pět slov. Ke každému obrázku napište jednu větu.": {
+"uk": "У вас загубився пес. Напишіть e-mail сусідам. Напишіть e-mail, мінімум тридцять п'ять слів. До кожної картинки напишіть одне речення.",
+"ru": "У вас потерялась собака. Напишите e-mail соседям. Напишите e-mail, минимум тридцать пять слов. К каждой картинке напишите одно предложение.",
+"en": "Your dog is lost. Write an e-mail to your neighbours, at least thirty-five words. One sentence for each picture.",
+"vi": "Chó của bạn bị lạc. Hãy viết e-mail cho hàng xóm, ít nhất ba mươi lăm từ. Mỗi hình một câu."
+},
+"Dobrý den, milí sousedé,": {
+"uk": "Добрий день, шановні сусіди,",
+"ru": "Добрый день, уважаемые соседи,",
+"en": "Hello, dear neighbours,",
+"vi": "Xin chào các hàng xóm thân mến,"
+},
+"Tento e-mail má 51 slov. Na každý obrázek je jedna věta. Nezapomeňte na pozdrav na začátku a na konci.": {
+"uk": "У цьому e-mailі 51 слово. До кожної картинки — одне речення. Не забудьте привітання на початку й у кінці.",
+"ru": "В этом e-mail 51 слово. К каждой картинке — одно предложение. Не забудьте приветствие в начале и в конце.",
+"en": "This e-mail has 51 words. One sentence for each picture. Don't forget the greeting at the start and the end.",
+"vi": "E-mail này có 51 từ. Mỗi hình một câu. Đừng quên lời chào ở đầu và cuối."
+},
+"Mluvení, úloha jedna. Téma 29: Příroda a výlety. Deset otázek. Poslouchejte otázku a odpovězte nahlas.": {
+"uk": "Мовлення, завдання перше. Тема 29: природа й прогулянки. Десять запитань. Слухайте запитання і відповідайте вголос.",
+"ru": "Говорение, задание первое. Тема 29: природа и прогулки. Десять вопросов. Слушайте вопрос и отвечайте вслух.",
+"en": "Speaking, task one. Topic 29: Nature and trips. Ten questions. Listen and answer out loud.",
+"vi": "Nói, bài một. Chủ đề 29: Thiên nhiên và dã ngoại. Mười câu hỏi. Hãy nghe và trả lời thành tiếng."
+},
+"Máte rád přírodu?": {
+"uk": "Ви любите природу?",
+"ru": "Вы любите природу?",
+"en": "Do you like nature?",
+"vi": "Bạn có thích thiên nhiên không?"
+},
+"Ano, přírodu mám moc rád, uklidňuje mě.": {
+"uk": "Так, природу я дуже люблю, вона мене заспокоює.",
+"ru": "Да, природу я очень люблю, она меня успокаивает.",
+"en": "Yes, I love nature, it calms me down.",
+"vi": "Có, tôi rất thích thiên nhiên, nó giúp tôi thư giãn."
+},
+"Kam chodíte do přírody?": {
+"uk": "Куди ви ходите на природу?",
+"ru": "Куда вы ходите на природу?",
+"en": "Where do you go to enjoy nature?",
+"vi": "Bạn đi đâu để gần thiên nhiên?"
+},
+"Chodím do lesa za městem a k řece.": {
+"uk": "Ходжу в ліс за містом і до річки.",
+"ru": "Хожу в лес за городом и к реке.",
+"en": "I go to the woods outside town and to the river.",
+"vi": "Tôi đi vào rừng ngoài thị trấn và ra sông."
+},
+"Jezdíte na výlety?": {
+"uk": "Ви їздите на екскурсії?",
+"ru": "Вы ездите на экскурсии?",
+"en": "Do you go on trips?",
+"vi": "Bạn có đi dã ngoại không?"
+},
+"Na výlety jezdíme skoro každý měsíc.": {
+"uk": "На екскурсії ми їздимо майже щомісяця.",
+"ru": "На экскурсии мы ездим почти каждый месяц.",
+"en": "We go on trips almost every month.",
+"vi": "Hầu như tháng nào chúng tôi cũng đi dã ngoại."
+},
+"Co si berete na výlet?": {
+"uk": "Що ви берете з собою в похід?",
+"ru": "Что вы берёте с собой в поход?",
+"en": "What do you take on a trip?",
+"vi": "Bạn mang gì khi đi dã ngoại?"
+},
+"Na výlet si beru vodu, svačinu, mapu a deštník.": {
+"uk": "У похід я беру воду, перекус, карту й парасольку.",
+"ru": "В поход я беру воду, перекус, карту и зонтик.",
+"en": "I take water, a snack, a map and an umbrella.",
+"vi": "Tôi mang nước, đồ ăn nhẹ, bản đồ và ô."
+},
+"Jaké místo v Česku se vám líbí?": {
+"uk": "Яке місце в Чехії вам подобається?",
+"ru": "Какое место в Чехии вам нравится?",
+"en": "Which place in Czechia do you like?",
+"vi": "Bạn thích nơi nào ở Séc?"
+},
+"Líbí se mi Český ráj, jsou tam krásné skály.": {
+"uk": "Мені подобається Чеський рай, там гарні скелі.",
+"ru": "Мне нравится Чешский рай, там красивые скалы.",
+"en": "I like Bohemian Paradise, it has beautiful rocks.",
+"vi": "Tôi thích Thiên đường Bohemia, ở đó có những vách đá đẹp."
+},
+"Kde jste byl na posledním výletě?": {
+"uk": "Де ви були на останній екскурсії?",
+"ru": "Где вы были на последней экскурсии?",
+"en": "Where did you go on your last trip?",
+"vi": "Chuyến dã ngoại gần nhất bạn đi đâu?"
+},
+"Na posledním výletě jsme byli na Šumavě.": {
+"uk": "На останній екскурсії ми були на Шумаві.",
+"ru": "На последней экскурсии мы были на Шумаве.",
+"en": "On our last trip we went to Šumava.",
+"vi": "Chuyến gần nhất chúng tôi đến Šumava."
+},
+"Co jste tam viděl?": {
+"uk": "Що ви там бачили?",
+"ru": "Что вы там видели?",
+"en": "What did you see there?",
+"vi": "Bạn đã thấy gì ở đó?"
+},
+"Viděl jsem jezero, velké lesy a jelena.": {
+"uk": "Я бачив озеро, великі ліси й оленя.",
+"ru": "Я видел озеро, большие леса и оленя.",
+"en": "I saw a lake, big forests and a deer.",
+"vi": "Tôi thấy hồ, rừng lớn và một con hươu."
+},
+"Sbíráte houby?": {
+"uk": "Ви збираєте гриби?",
+"ru": "Вы собираете грибы?",
+"en": "Do you pick mushrooms?",
+"vi": "Bạn có hái nấm không?"
+},
+"Ano, na podzim sbíráme houby, loni jsme jich našli hodně.": {
+"uk": "Так, восени ми збираємо гриби, торік знайшли їх багато.",
+"ru": "Да, осенью мы собираем грибы, в прошлом году нашли много.",
+"en": "Yes, we pick mushrooms in autumn; last year we found a lot.",
+"vi": "Có, mùa thu chúng tôi hái nấm, năm ngoái hái được nhiều."
+},
+"Kam pojedete na příští výlet?": {
+"uk": "Куди ви поїдете наступного разу?",
+"ru": "Куда вы поедете в следующий раз?",
+"en": "Where will you go on your next trip?",
+"vi": "Chuyến tới bạn sẽ đi đâu?"
+},
+"Na příští výlet pojedeme do Krkonoš.": {
+"uk": "Наступного разу поїдемо в Крконоше.",
+"ru": "В следующий раз поедем в Крконоше.",
+"en": "Next time we'll go to the Krkonoše mountains.",
+"vi": "Chuyến tới chúng tôi sẽ đi Krkonoše."
+},
+"Kde byste chtěl strávit týden v přírodě?": {
+"uk": "Де б ви хотіли провести тиждень на природі?",
+"ru": "Где бы вы хотели провести неделю на природе?",
+"en": "Where would you like to spend a week in nature?",
+"vi": "Bạn muốn ở một tuần giữa thiên nhiên ở đâu?"
+},
+"Týden bych chtěl strávit na horách ve stanu.": {
+"uk": "Тиждень я хотів би провести в горах у наметі.",
+"ru": "Неделю я хотел бы провести в горах в палатке.",
+"en": "I'd like to spend a week in the mountains in a tent.",
+"vi": "Tôi muốn ở một tuần trên núi trong lều."
+},
+"Výborně! Procvičte si téma 29 na webu Zkouška A2 nanečisto, odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.": {
+"uk": "Чудово! Потренуйте тему 29 на сайті Zkouška A2 nanečisto, посилання — в описі відео. І підписуйтеся на канал: тут щодня нове відео.",
+"ru": "Отлично! Потренируйте тему 29 на сайте Zkouška A2 nanečisto, ссылка — в описании видео. И подписывайтесь на канал: здесь каждый день новое видео.",
+"en": "Excellent! Practise topic 29 on the Zkouška A2 nanečisto website, the link is in the description. And subscribe – there's a new video every day.",
+"vi": "Tuyệt vời! Hãy luyện chủ đề 29 trên trang Zkouška A2 nanečisto, link ở phần mô tả. Và hãy đăng ký kênh – mỗi ngày có video mới."
+},
+"Mluvení, úloha dvě. Karta číslo 29. Jste ve školce. Chcete přihlásit dítě. Položte čtyři otázky.": {
+"uk": "Мовлення, завдання друге. Картка номер 29. Ви в дитячому садку. Хочете записати дитину. Поставте чотири запитання.",
+"ru": "Говорение, задание второе. Карточка номер 29. Вы в детском саду. Хотите записать ребёнка. Задайте четыре вопроса.",
+"en": "Speaking, task two. Card number 29. You're at a nursery school. You want to enrol your child. Ask four questions.",
+"vi": "Nói, bài hai. Thẻ số 29. Bạn ở trường mẫu giáo. Bạn muốn đăng ký cho con. Hãy đặt bốn câu hỏi."
+},
+"Jste ve školce. Chcete přihlásit dítě.": {
+"uk": "Ви в дитячому садку. Хочете записати дитину.",
+"ru": "Вы в детском саду. Хотите записать ребёнка.",
+"en": "You're at a nursery school. You want to enrol your child.",
+"vi": "Bạn ở trường mẫu giáo. Bạn muốn đăng ký cho con."
+},
+"Dobrý den, máte volné místo pro mou dceru?": {
+"uk": "Добрий день, у вас є вільне місце для моєї доньки?",
+"ru": "Добрый день, у вас есть свободное место для моей дочки?",
+"en": "Hello, do you have a free place for my daughter?",
+"vi": "Xin chào, trường còn chỗ cho con gái tôi không?"
+},
+"Ano, od září máme volné místo.": {
+"uk": "Так, з вересня в нас є вільне місце.",
+"ru": "Да, с сентября у нас есть свободное место.",
+"en": "Yes, we have a place from September.",
+"vi": "Có, từ tháng Chín chúng tôi còn chỗ."
+},
+"Kolik to stojí měsíčně?": {
+"uk": "Скільки це коштує на місяць?",
+"ru": "Сколько это стоит в месяц?",
+"en": "How much is it per month?",
+"vi": "Mỗi tháng bao nhiêu tiền?"
+},
+"Školné je 800 Kč měsíčně.": {
+"uk": "Оплата — 800 крон на місяць.",
+"ru": "Оплата — 800 крон в месяц.",
+"en": "The fee is 800 crowns a month.",
+"vi": "Học phí 800 cua-ron mỗi tháng."
+},
+"Kdy je školka otevřená?": {
+"uk": "Коли відкритий садочок?",
+"ru": "Когда открыт детский сад?",
+"en": "When is the nursery open?",
+"vi": "Trường mở cửa lúc nào?"
+},
+"Školka je otevřená od 6:30 do 16:30.": {
+"uk": "Садочок відкритий з 6:30 до 16:30.",
+"ru": "Детский сад открыт с 6:30 до 16:30.",
+"en": "The nursery is open from 6:30 to 16:30.",
+"vi": "Trường mở từ 6:30 đến 16:30."
+},
+"Mají děti i oběd?": {
+"uk": "Діти там і обідають?",
+"ru": "Дети там и обедают?",
+"en": "Do the children get lunch too?",
+"vi": "Các cháu có ăn trưa ở đó không?"
+},
+"Ano, děti mají svačinu a teplý oběd.": {
+"uk": "Так, діти мають перекус і гарячий обід.",
+"ru": "Да, у детей есть перекус и горячий обед.",
+"en": "Yes, the children get a snack and a hot lunch.",
+"vi": "Có, các cháu có bữa phụ và bữa trưa nóng."
+},
+"Procvičte si kartu 29 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.": {
+"uk": "Потренуйте картку 29 на сайті Zkouška A2 nanečisto. Посилання — в описі відео. І підписуйтеся на канал: тут щодня нове відео.",
+"ru": "Потренируйте карточку 29 на сайте Zkouška A2 nanečisto. Ссылка — в описании видео. И подписывайтесь на канал: здесь каждый день новое видео.",
+"en": "Practise card 29 on the Zkouška A2 nanečisto website. The link is in the description. And subscribe – there's a new video every day.",
+"vi": "Hãy luyện thẻ 29 trên trang Zkouška A2 nanečisto. Link ở phần mô tả. Và hãy đăng ký kênh – mỗi ngày có video mới."
+},
+"Mluvení, úloha tři. Příběh číslo 29: V kině. Jak strávili pátek večer Petr a Jana? Vyprávějte podle obrázků v minulém čase.": {
+"uk": "Мовлення, завдання третє. Історія номер 29: у кіно. Як провели вечір п'ятниці Петр і Яна? Розкажіть за картинками в минулому часі.",
+"ru": "Говорение, задание третье. История номер 29: в кино. Как провели вечер пятницы Петр и Яна? Расскажите по картинкам в прошедшем времени.",
+"en": "Speaking, task three. Story number 29: At the cinema. How did Petr and Jana spend Friday evening? Tell the story in the past tense.",
+"vi": "Nói, bài ba. Câu chuyện số 29: Ở rạp chiếu phim. Petr và Jana đã trải qua tối thứ Sáu thế nào? Hãy kể ở thì quá khứ."
+},
+"Jak strávili pátek večer Petr a Jana?": {
+"uk": "Як провели вечір п'ятниці Петр і Яна?",
+"ru": "Как провели вечер пятницы Петр и Яна?",
+"en": "How did Petr and Jana spend Friday evening?",
+"vi": "Petr và Jana đã trải qua tối thứ Sáu thế nào?"
+},
+"V pátek odpoledne koupil Petr na internetu dva lístky do kina na novou komedii.": {
+"uk": "У п'ятницю по обіді Петр купив в інтернеті два квитки в кіно на нову комедію.",
+"ru": "В пятницу днём Петр купил в интернете два билета в кино на новую комедию.",
+"en": "On Friday afternoon Petr bought two cinema tickets online for a new comedy.",
+"vi": "Chiều thứ Sáu Petr mua hai vé xem phim hài mới trên mạng."
+},
+"Večer se s Janou sešli před kinem.": {
+"uk": "Увечері вони з Яною зустрілися перед кінотеатром.",
+"ru": "Вечером они с Яной встретились перед кинотеатром.",
+"en": "In the evening he and Jana met in front of the cinema.",
+"vi": "Buổi tối anh và Jana gặp nhau trước rạp."
+},
+"Koupili si popcorn a sedli si.": {
+"uk": "Купили попкорн і сіли.",
+"ru": "Купили попкорн и сели.",
+"en": "They bought popcorn and sat down.",
+"vi": "Họ mua bỏng ngô và ngồi xuống."
+},
+"Film byl vtipný a oba se hodně smáli.": {
+"uk": "Фільм був смішний, і обоє багато сміялися.",
+"ru": "Фильм был смешной, и оба много смеялись.",
+"en": "The film was funny and they both laughed a lot.",
+"vi": "Bộ phim rất vui và cả hai cười nhiều."
+},
+"Ale vedle nich seděl muž, který pořád mluvil do telefonu.": {
+"uk": "Але поруч сидів чоловік, який весь час говорив по телефону.",
+"ru": "Но рядом сидел мужчина, который всё время говорил по телефону.",
+"en": "But a man next to them kept talking on the phone.",
+"vi": "Nhưng bên cạnh có một người đàn ông cứ nói chuyện điện thoại."
+},
+"Jana ho požádala, aby byl potichu.": {
+"uk": "Яна попросила його бути тихіше.",
+"ru": "Яна попросила его вести себя тише.",
+"en": "Jana asked him to be quiet.",
+"vi": "Jana nhờ ông ấy giữ im lặng."
+},
+"Po filmu šli na večeři do restaurace a povídali si o filmu.": {
+"uk": "Після фільму вони пішли на вечерю в ресторан і говорили про фільм.",
+"ru": "После фильма они пошли ужинать в ресторан и говорили о фильме.",
+"en": "After the film they went to a restaurant for dinner and talked about it.",
+"vi": "Sau phim họ đi ăn tối ở nhà hàng và nói chuyện về bộ phim."
+},
+"Vyprávějte příběh 29 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.": {
+"uk": "Розкажіть історію 29 на сайті Zkouška A2 nanečisto. Посилання — в описі відео. І підписуйтеся на канал: тут щодня нове відео.",
+"ru": "Расскажите историю 29 на сайте Zkouška A2 nanečisto. Ссылка — в описании видео. И подписывайтесь на канал: здесь каждый день новое видео.",
+"en": "Tell story 29 on the Zkouška A2 nanečisto website. The link is in the description. And subscribe – there's a new video every day.",
+"vi": "Hãy kể câu chuyện 29 trên trang Zkouška A2 nanečisto. Link ở phần mô tả. Và hãy đăng ký kênh – mỗi ngày có video mới."
+},
+"Mluvení, úloha čtyři. Situace číslo 29. Zkoušející vám řekne situaci. Domluvte se s ní, vyberte jednu možnost a řekněte proč.": {
+"uk": "Мовлення, завдання четверте. Ситуація номер 29. Екзаменаторка опише ситуацію. Домовтеся з нею, виберіть один варіант і скажіть чому.",
+"ru": "Говорение, задание четвёртое. Ситуация номер 29. Экзаменатор опишет ситуацию. Договоритесь с ней, выберите один вариант и скажите почему.",
+"en": "Speaking, task four. Situation number 29. The examiner describes a situation. Agree with her, choose one option and say why.",
+"vi": "Nói, bài bốn. Tình huống số 29. Giám khảo nêu tình huống. Hãy thỏa thuận, chọn một phương án và nói lý do."
+},
+"Mamince bude svátek. Co jí koupíme? Máš nějaký nápad? Můžeš vybírat z těchto možností.": {
+"uk": "У мами будуть іменини. Що їй купимо? Маєш якусь ідею? Можеш вибирати з цих варіантів.",
+"ru": "У мамы будут именины. Что ей купим? Есть идея? Можешь выбирать из этих вариантов.",
+"en": "It's Mum's name day soon. What shall we buy her? Any ideas? You can choose from these options.",
+"vi": "Sắp đến ngày lễ tên của mẹ. Mua gì cho mẹ đây? Bạn có ý gì không? Bạn có thể chọn từ những phương án này."
+},
+"Můžeme jí koupit parfém.": {
+"uk": "Можемо купити їй парфуми.",
+"ru": "Можем купить ей духи.",
+"en": "We can buy her perfume.",
+"vi": "Chúng ta có thể mua nước hoa."
+},
+"Parfém jsme jí dali minule.": {
+"uk": "Парфуми ми їй дарували минулого разу.",
+"ru": "Духи мы ей дарили в прошлый раз.",
+"en": "We gave her perfume last time.",
+"vi": "Lần trước mình tặng nước hoa rồi."
+},
+"Tak jí koupíme kabelku.": {
+"uk": "Тоді купимо їй сумочку.",
+"ru": "Тогда купим ей сумочку.",
+"en": "Then let's buy her a handbag.",
+"vi": "Vậy mua cho mẹ một chiếc túi xách."
+},
+"Kabelku si vybírá sama, je náročná.": {
+"uk": "Сумочку вона вибирає сама, вона вибаглива.",
+"ru": "Сумочку она выбирает сама, она привередливая.",
+"en": "She chooses handbags herself, she's picky.",
+"vi": "Túi xách thì mẹ tự chọn, mẹ khó tính lắm."
+},
+"Tak jí upečeme dort.": {
+"uk": "Тоді спечемо їй торт.",
+"ru": "Тогда испечём ей торт.",
+"en": "Then let's bake her a cake.",
+"vi": "Vậy mình nướng bánh kem cho mẹ."
+},
+"Protože má ráda sladké a dárek od nás ji potěší.": {
+"uk": "Бо вона любить солодке, і подарунок від нас її потішить.",
+"ru": "Потому что она любит сладкое, и подарок от нас её порадует.",
+"en": "Because she loves sweets and a gift from us will make her happy.",
+"vi": "Vì mẹ thích đồ ngọt và quà của chúng ta sẽ làm mẹ vui."
+},
+"To je krásný nápad. Upečeme čokoládový dort.": {
+"uk": "Чудова ідея. Спечемо шоколадний торт.",
+"ru": "Прекрасная идея. Испечём шоколадный торт.",
+"en": "Lovely idea. Let's bake a chocolate cake.",
+"vi": "Ý hay đấy. Mình nướng bánh sô-cô-la nhé."
+},
+"Procvičte si situaci 29 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.": {
+"uk": "Потренуйте ситуацію 29 на сайті Zkouška A2 nanečisto. Посилання — в описі відео. І підписуйтеся на канал: тут щодня нове відео.",
+"ru": "Потренируйте ситуацию 29 на сайте Zkouška A2 nanečisto. Ссылка — в описании видео. И подписывайтесь на канал: здесь каждый день новое видео.",
+"en": "Practise situation 29 on the Zkouška A2 nanečisto website. The link is in the description. And subscribe – there's a new video every day.",
+"vi": "Hãy luyện tình huống 29 trên trang Zkouška A2 nanečisto. Link ở phần mô tả. Và hãy đăng ký kênh – mỗi ngày có video mới."
+},
+"Všech pět příběhů z lekcí dvacet jedna až dvacet pět – vždy čtyři obrázky a celé vzorové vyprávění v minulém čase. A navíc dvanáct frází, se kterými zvládnete každý příběh, a pět chyb, kvůli kterým lidé ztrácejí body. Připravte se a vyprávějte nahlas!": {
+"uk": "Усі п'ять історій з уроків двадцять один — двадцять п'ять: щоразу чотири картинки й повна зразкова розповідь у минулому часі. А ще дванадцять фраз, з якими впораєтеся з будь-якою історією, і п'ять помилок, через які втрачають бали. Приготуйтеся й розповідайте вголос!",
+"ru": "Все пять историй из уроков двадцать один — двадцать пять: каждый раз четыре картинки и полный образцовый рассказ в прошедшем времени. А ещё двенадцать фраз, с которыми справитесь с любой историей, и пять ошибок, из-за которых теряют баллы. Готовьтесь и рассказывайте вслух!",
+"en": "All five stories from lessons twenty-one to twenty-five – four pictures each and a full model story in the past tense. Plus twelve phrases for any story and five mistakes that cost points. Get ready and tell them out loud!",
+"vi": "Cả năm câu chuyện từ bài hai mươi mốt đến hai mươi lăm – mỗi chuyện bốn tranh và bài kể mẫu ở thì quá khứ. Thêm mười hai câu dùng cho mọi câu chuyện và năm lỗi khiến mất điểm. Hãy chuẩn bị và kể thành tiếng!"
+},
+"Příběh dvacet jedna: Na poště.": {
+"uk": "Історія двадцять один: на пошті.",
+"ru": "История двадцать один: на почте.",
+"en": "Story twenty-one: At the post office.",
+"vi": "Câu chuyện hai mươi mốt: Ở bưu điện."
+},
+"Příběh dvacet dva: U zubaře.": {
+"uk": "Історія двадцять два: у стоматолога.",
+"ru": "История двадцать два: у стоматолога.",
+"en": "Story twenty-two: At the dentist.",
+"vi": "Câu chuyện hai mươi hai: Ở nha sĩ."
+},
+"Příběh dvacet tři: Reklamace bot.": {
+"uk": "Історія двадцять три: повернення взуття.",
+"ru": "История двадцать три: возврат обуви.",
+"en": "Story twenty-three: Returning shoes.",
+"vi": "Câu chuyện hai mươi ba: Trả lại giày."
+},
+"Příběh dvacet čtyři: Zpožděný vlak.": {
+"uk": "Історія двадцять чотири: потяг запізнюється.",
+"ru": "История двадцать четыре: поезд опаздывает.",
+"en": "Story twenty-four: A delayed train.",
+"vi": "Câu chuyện hai mươi tư: Tàu bị trễ."
+},
+"Příběh dvacet pět: Ztracený pes.": {
+"uk": "Історія двадцять п'ять: загублений пес.",
+"ru": "История двадцать пять: потерянная собака.",
+"en": "Story twenty-five: A lost dog.",
+"vi": "Câu chuyện hai mươi lăm: Con chó bị lạc."
+},
+"Zkouška A2 nanečisto. Varianta dvě. Psaní a celá ústní zkouška – jako na skutečné zkoušce.": {
+"uk": "Пробний іспит A2. Варіант другий. Письмо й уся усна частина — як на справжньому іспиті.",
+"ru": "Пробный экзамен A2. Вариант второй. Письмо и вся устная часть — как на настоящем экзамене.",
+"en": "A2 mock exam. Version two. Writing and the whole speaking part – just like the real exam.",
+"vi": "Thi thử A2. Đề hai. Viết và toàn bộ phần nói – như kỳ thi thật."
+},
+"Psaní, úloha jedna. Formulář. Chcete se zaregistrovat do městské knihovny. Odpovězte na otázky v registraci. Na každou otázku odpovězte celou větou, minimálně deset slov.": {
+"uk": "Письмо, завдання перше. Формуляр. Ви хочете зареєструватися в міській бібліотеці. Дайте відповіді на запитання в реєстрації. На кожне відповідайте повним реченням, мінімум десять слів.",
+"ru": "Письмо, задание первое. Анкета. Вы хотите зарегистрироваться в городской библиотеке. Ответьте на вопросы регистрации. На каждый отвечайте полным предложением, минимум десять слов.",
+"en": "Writing, task one. A form. You want to register at the city library. Answer the registration questions in full sentences, at least ten words each.",
+"vi": "Viết, bài một. Mẫu đơn. Bạn muốn đăng ký thư viện thành phố. Hãy trả lời các câu hỏi bằng câu hoàn chỉnh, ít nhất mười từ."
+},
+"Psaní, úloha dvě. E-mail. Jste nemocný a nemůžete přijít do práce. Napište e-mail vedoucímu. Ke každému obrázku napište jednu větu, celkem minimálně třicet pět slov.": {
+"uk": "Письмо, завдання друге. E-mail. Ви захворіли й не можете прийти на роботу. Напишіть e-mail керівникові. До кожної картинки одне речення, загалом мінімум тридцять п'ять слів.",
+"ru": "Письмо, задание второе. E-mail. Вы заболели и не можете прийти на работу. Напишите e-mail руководителю. К каждой картинке одно предложение, всего минимум тридцать пять слов.",
+"en": "Writing, task two. An e-mail. You're ill and can't come to work. Write to your manager. One sentence per picture, at least thirty-five words in total.",
+"vi": "Viết, bài hai. E-mail. Bạn bị ốm và không thể đi làm. Hãy viết cho quản lý. Mỗi hình một câu, tổng cộng ít nhất ba mươi lăm từ."
+},
+"Téma jedna: Rodina.": {
+"uk": "Тема перша: родина.",
+"ru": "Тема первая: семья.",
+"en": "Topic one: Family.",
+"vi": "Chủ đề một: Gia đình."
+},
+"Kolik lidí je ve vaší rodině?": {
+"uk": "Скільки людей у вашій родині?",
+"ru": "Сколько человек в вашей семье?",
+"en": "How many people are in your family?",
+"vi": "Gia đình bạn có mấy người?"
+},
+"V mojí rodině jsou tři lidé: já, manželka a syn.": {
+"uk": "У моїй родині троє людей: я, дружина й син.",
+"ru": "В моей семье три человека: я, жена и сын.",
+"en": "There are three of us: me, my wife and my son.",
+"vi": "Gia đình tôi có ba người: tôi, vợ và con trai."
+},
+"Co rád děláte s rodinou?": {
+"uk": "Що ви любите робити з родиною?",
+"ru": "Что вы любите делать с семьёй?",
+"en": "What do you like doing with your family?",
+"vi": "Bạn thích làm gì cùng gia đình?"
+},
+"S rodinou rád chodím na procházky a jezdím na výlety.": {
+"uk": "З родиною я люблю гуляти й їздити на екскурсії.",
+"ru": "С семьёй я люблю гулять и ездить на экскурсии.",
+"en": "I like going for walks and trips with my family.",
+"vi": "Tôi thích đi dạo và đi dã ngoại cùng gia đình."
+},
+"Kde jste byl s rodinou minulé léto?": {
+"uk": "Де ви були з родиною минулого літа?",
+"ru": "Где вы были с семьёй прошлым летом?",
+"en": "Where were you with your family last summer?",
+"vi": "Mùa hè năm ngoái bạn đi đâu cùng gia đình?"
+},
+"Minulé léto jsme byli s rodinou u moře v Chorvatsku.": {
+"uk": "Минулого літа ми з родиною були на морі в Хорватії.",
+"ru": "Прошлым летом мы с семьёй были на море в Хорватии.",
+"en": "Last summer we went to the seaside in Croatia.",
+"vi": "Mùa hè năm ngoái chúng tôi đi biển ở Croatia."
+},
+"Kdo z vaší rodiny vás navštíví příště?": {
+"uk": "Хто з вашої родини відвідає вас наступним?",
+"ru": "Кто из вашей семьи навестит вас следующим?",
+"en": "Who in your family will visit you next?",
+"vi": "Ai trong gia đình sẽ đến thăm bạn lần tới?"
+},
+"Příště nás navštíví moje maminka z Ukrajiny.": {
+"uk": "Наступного разу до нас приїде моя мама з України.",
+"ru": "В следующий раз к нам приедет моя мама из Украины.",
+"en": "Next time my mum from Ukraine will visit us.",
+"vi": "Lần tới mẹ tôi từ Ukraina sẽ đến thăm."
+},
+"Téma dvě: Volný čas.": {
+"uk": "Тема друга: вільний час.",
+"ru": "Тема вторая: свободное время.",
+"en": "Topic two: Free time.",
+"vi": "Chủ đề hai: Thời gian rảnh."
+},
+"Ve volném čase čtu knihy a chodím na procházky.": {
+"uk": "У вільний час я читаю книжки й гуляю.",
+"ru": "В свободное время я читаю книги и гуляю.",
+"en": "In my free time I read books and go for walks.",
+"vi": "Lúc rảnh tôi đọc sách và đi dạo."
+},
+"Jaký sport máte rád a proč?": {
+"uk": "Який спорт ви любите і чому?",
+"ru": "Какой спорт вы любите и почему?",
+"en": "Which sport do you like and why?",
+"vi": "Bạn thích môn thể thao nào và tại sao?"
+},
+"Mám rád fotbal, protože je to zábava a hraju ho s kamarády.": {
+"uk": "Я люблю футбол, бо це весело, і я граю в нього з друзями.",
+"ru": "Я люблю футбол, потому что это весело, и я играю в него с друзьями.",
+"en": "I like football because it's fun and I play it with friends.",
+"vi": "Tôi thích bóng đá vì vui và tôi chơi cùng bạn bè."
+},
+"Co jste dělal minulou sobotu?": {
+"uk": "Що ви робили минулої суботи?",
+"ru": "Что вы делали в прошлую субботу?",
+"en": "What did you do last Saturday?",
+"vi": "Thứ Bảy tuần trước bạn đã làm gì?"
+},
+"Minulou sobotu jsem uklízel byt a potom jsem byl v kině.": {
+"uk": "Минулої суботи я прибирав квартиру, а потім був у кіно.",
+"ru": "В прошлую субботу я убирал квартиру, а потом был в кино.",
+"en": "Last Saturday I cleaned the flat and then went to the cinema.",
+"vi": "Thứ Bảy tuần trước tôi dọn nhà rồi đi xem phim."
+},
+"Kam pojedete na dovolenou?": {
+"uk": "Куди ви поїдете у відпустку?",
+"ru": "Куда вы поедете в отпуск?",
+"en": "Where will you go on holiday?",
+"vi": "Bạn sẽ đi nghỉ ở đâu?"
+},
+"Na dovolenou pojedeme v létě na hory na Šumavu.": {
+"uk": "У відпустку поїдемо влітку в гори на Шумаву.",
+"ru": "В отпуск поедем летом в горы на Шумаву.",
+"en": "In summer we'll go to the Šumava mountains on holiday.",
+"vi": "Mùa hè chúng tôi sẽ đi nghỉ ở vùng núi Šumava."
+},
+"Karta jedna. Jste na recepci u lékaře. Chcete se objednat na prohlídku.": {
+"uk": "Картка перша. Ви в реєстратурі в лікаря. Хочете записатися на огляд.",
+"ru": "Карточка первая. Вы в регистратуре у врача. Хотите записаться на осмотр.",
+"en": "Card one. You're at the doctor's reception. You want to book a check-up.",
+"vi": "Thẻ một. Bạn ở quầy lễ tân phòng khám. Bạn muốn đặt lịch khám."
+},
+"Karta dvě. Jste na nádraží u pokladny. Chcete jet vlakem do Brna.": {
+"uk": "Картка друга. Ви на вокзалі біля каси. Хочете поїхати потягом до Брно.",
+"ru": "Карточка вторая. Вы на вокзале у кассы. Хотите поехать поездом в Брно.",
+"en": "Card two. You're at the station ticket office. You want to take a train to Brno.",
+"vi": "Thẻ hai. Bạn ở quầy vé nhà ga. Bạn muốn đi tàu đến Brno."
+}
+}

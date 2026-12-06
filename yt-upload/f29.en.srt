@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,684
+Writing, task one. Form number 29. You want to send your child to a summer camp. Answer the questions in full sentences, at least ten words.
+
+2
+00:00:13,533 --> 00:00:15,203
+What does your child like doing?
+
+3
+00:00:25,867 --> 00:00:29,992
+My child likes playing football, swimming and going on nature trips.
+
+4
+00:00:31,033 --> 00:00:33,487
+Does the child have any allergies or take any medicine?
+
+5
+00:00:44,133 --> 00:00:48,441
+The child is allergic to nuts, otherwise healthy and takes no medicine.
+
+6
+00:00:49,500 --> 00:00:51,248
+How can we contact you?
+
+7
+00:01:01,900 --> 00:01:06,025
+You can call me or e-mail me, I reply every day.
+
+8
+00:01:07,067 --> 00:01:16,312
+Fill in form 29 on the Zkouška A2 nanečisto website. The link is in the description. And subscribe – there's a new video every day.

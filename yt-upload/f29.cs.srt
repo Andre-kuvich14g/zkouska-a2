@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,684
+Psaní, úloha jedna. Formulář číslo 29. Chcete poslat dítě na letní tábor. Odpovězte na otázky. Odpovězte celou větou, minimálně deset slov.
+
+2
+00:00:13,533 --> 00:00:15,203
+Co vaše dítě rádo dělá?
+
+3
+00:00:25,867 --> 00:00:29,992
+Moje dítě rádo hraje fotbal, plave a chodí na výlety do přírody.
+
+4
+00:00:31,033 --> 00:00:33,487
+Má dítě nějakou alergii nebo bere léky?
+
+5
+00:00:44,133 --> 00:00:48,441
+Dítě má alergii na ořechy, jinak je zdravé a nebere žádné léky.
+
+6
+00:00:49,500 --> 00:00:51,248
+Jak se s vámi můžeme spojit?
+
+7
+00:01:01,900 --> 00:01:06,025
+Můžete mi volat na telefon nebo psát na e-mail, odpovídám každý den.
+
+8
+00:01:07,067 --> 00:01:16,312
+Vyplňte formulář 29 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.
