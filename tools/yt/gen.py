@@ -128,7 +128,8 @@ def p_lesson(D, n):
     pr = [dict(q=masc(x['q']), om=x['om']) for x in e['prompts']]
     P.add(dict(kind='x-intro', chip=f'E-mail {n} / 40', title=subj, sub='Psaní · úloha 2 · minimálně 35 slov · 12 bodů', tag=INTRO_TAG, subj=subj),
           f'Psaní, úloha dvě. E-mail číslo {n}: {subj}.', pad=0.7)
-    base = dict(kind='p-task', subj=subj, sit=sit, to=e['to'], pr=pr)
+    to = e['to'].replace('lobecska', 'nadrazni').replace('kralupy', 'melnik')  # без реальної вулиці/міста родини (6.12)
+    base = dict(kind='p-task', subj=subj, sit=sit, to=to, pr=pr)
     P.add(base, f'{sit} Napište e-mail, minimálně třicet pět slov. Ke každému obrázku napište jednu větu.', pad=0.7)
     P.wait(base, 8, 'Zastavte video a napište e-mail.')
     mod = e['model']
@@ -137,7 +138,7 @@ def p_lesson(D, n):
     greet, close = lines[0], '\n'.join(lines[-2:])
     body = ' '.join(lines[1:-2])
     sents = [s.strip() for s in re.split(r'(?<=[.!?])(?<![0-9]\.)\s+(?=[A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ])', body) if s.strip()]
-    mb = dict(kind='p-model', subj=subj, to=e['to'], greet=greet, sents=sents, close=close, pr=pr)
+    mb = dict(kind='p-model', subj=subj, to=to, greet=greet, sents=sents, close=close, pr=pr)
     P.add(dict(mb, hi=-1), greet, pad=0.1, side='')
     for k, s in enumerate(sents):
         P.add(dict(mb, hi=k), s, pad=0.1, side='')
