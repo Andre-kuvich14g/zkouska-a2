@@ -1,1 +1,9 @@
 __pycache__/
+
+# платний контент курсу — не публікуємо (7.12)
+tools/yt/bonus/kurz*.py
+tools/yt/bonus/kurz*.json
+tools/yt/fraze200.py
+tools/el/miss_kurz*.json
+tools/el/miss_bx_kurz*.json
+tools/el/miss_fraze200.json
