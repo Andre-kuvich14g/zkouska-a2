@@ -27,16 +27,16 @@ INTRO = {
 }
 HOW = {
     'm1': 'Jak s kurzem pracovat? Zkoušející se zeptá. Pak máte pár sekund na vlastní odpověď – mluvte nahlas a celou větou. Potom uslyšíte vzorovou odpověď na plný počet bodů.',
-    'm2': 'Jak s kurzem pracovat? Uslyšíte situaci a nápovědu. Pak máte pár sekund – zeptejte se celou otázkou a vykejte. Potom uslyšíte vzorovou otázku a odpověď zkoušející.',
-    'm3': 'Jak s kurzem pracovat? Uslyšíte otázku a popis čtyř obrázků. Pak máte dvacet sekund – vyprávějte příběh nahlas v minulém čase. Potom uslyšíte vzorové vyprávění.',
+    'm2': 'Jak s kurzem pracovat? Uslyšíte situaci. Pak máte pár sekund – zeptejte se celou otázkou a vykejte. Potom uslyšíte vzorovou otázku a odpověď zkoušející. Na konci karty zazní všechny otázky ještě jednou.',
+    'm3': 'Jak s kurzem pracovat? Uslyšíte otázku a popis čtyř obrázků. Pak máte krátkou pauzu – když potřebujete víc času, zastavte si nahrávku. Vyprávějte příběh nahlas v minulém čase. Potom uslyšíte vzorové vyprávění.',
     'm4': 'Jak s kurzem pracovat? Zkoušející řekne situaci a tři možnosti. Pak máte pár sekund – navrhněte jednu možnost. Potom uslyšíte celý vzorový dialog.',
     'p1': 'Jak s kurzem pracovat? Uslyšíte otázku z formuláře. Zastavte si nahrávku a napište odpověď, minimálně deset slov. Potom uslyšíte vzor na plný počet bodů.',
     'p2': 'Jak s kurzem pracovat? Uslyšíte zadání e-mailu. Zastavte si nahrávku a napište vlastní e-mail, minimálně třicet pět slov. Potom uslyšíte vzorový e-mail.',
 }
 HOW_UK = {
     'm1': 'Питання екзаменатора → пауза: відповідайте вголос цілим реченням → зразок на повний бал.',
-    'm2': 'Ситуація й підказка → пауза: запитайте цілим реченням на «ви» → зразок питання й відповідь.',
-    'm3': 'Питання й 4 картинки → 20 секунд: розкажіть історію в минулому часі → зразок.',
+    'm2': 'Ситуація → пауза: запитайте цілим реченням на «ви» → зразок питання й відповідь → наприкінці всі питання картки ще раз.',
+    'm3': 'Питання й 4 картинки → коротка пауза (потрібно більше — зупиніть запис): розкажіть історію в минулому часі → зразок.',
     'm4': 'Ситуація й 3 варіанти → пауза: запропонуйте один → увесь зразковий діалог.',
     'p1': 'Питання з формуляра → зупиніть запис і напишіть відповідь (мін. 10 слів) → зразок.',
     'p2': 'Завдання e-mailу → зупиніть запис і напишіть e-mail (мін. 35 слів) → зразковий e-mail.',
@@ -63,7 +63,9 @@ MOT = ['Výborně! První blok máte za sebou.', 'Skvělé, dva bloky hotové. J
        'Polovina je hotová! Udělejte si krátkou pauzu a pokračujte.', 'Pět bloků za vámi. Vaše čeština je každým dnem lepší.',
        'Šest bloků hotovo. Už jste blízko cíle.', 'Ještě poslední blok. Do toho!']
 FINAL = 'To je celý kurz. Opakujte jeden blok denně a za osm dní budete mít všechno zopakované. Další části kurzu a cvičné zkoušky zdarma najdete na webu Zkouška A2 nanečisto. Hodně štěstí u zkoušky!'
-PREVIEW_FROM = [1, 13, 27]  # уроки, з яких беремо 3 приклади для прев'ю
+PREVIEW_FROM = [1, 13, 27]
+MAX_WAIT = 5  # с, Андре 7.12
+RECAP_Q = 'Ještě jednou všechny otázky z této karty.'  # уроки, з яких беремо 3 приклади для прев'ю
 
 
 def build(part):
@@ -109,17 +111,16 @@ def build(part):
                 t = f"Možnosti: {', '.join(o[:-1])}, nebo {o[-1]}."
                 a, d = say(EL_F, t)
                 out.append(dict(slide=s['slide'], dur=fr(d + 0.5), audio=a, adur=d, sub=t))
-        if k == 'd':  # підказка вголос перед кожною паузою «Teď vy! Zeptejte se.»
-            res = []; seen = set()
-            for s in out:
-                sl = s['slide']
-                if sl['kind'] == 'd-cue-wait' and sl['k'] not in seen:
-                    seen.add(sl['k']); cue = sl['cues'][sl['k'] - 1]
-                    t = 'Vaše vlastní otázka.' if '(' in cue else cue
-                    a, d = say(EL_F, t)
-                    res.append(dict(slide=dict(sl, kind='d-chat', lines=[]), dur=fr(d + 0.4), audio=a, adur=d, sub=t))
-                res.append(s)
-            out = res
+        if k == 'd':  # 7.12 (Андре): без озвученої підказки — лише ситуація → пауза → питання → відповідь
+            for s_ in out:  # покращення 1: природний темп діалогу (без довгих пауз між питанням і відповіддю)
+                if s_['slide']['kind'] == 'd-chat' and s_.get('adur'): s_['dur'] = fr(s_['adur'] + 0.45)
+            qs = [s_ for s_ in out if s_['slide']['kind'] == 'd-chat' and s_.get('audio') and s_['slide'].get('lines') and s_['slide']['lines'][-1][0] == 'U' and s_.get('sub', '').endswith('?')]
+            if len(qs) >= 3:  # покращення 2: «ще раз усі 4 питання» підряд — закріпити зразкові питання
+                a, d = say(EL_F, RECAP_Q)
+                last = out[-1]['slide']
+                out.append(dict(slide=dict(last, kind='d-chat', lines=[]), dur=fr(d + 0.4), audio=a, adur=d, sub=RECAP_Q))
+                for q in qs:
+                    out.append(dict(q, slide=dict(q['slide'], lines=[q['slide']['lines'][-1]]), dur=fr(q['adur'] + 0.6)))
         # Psaní 2: якщо речення e-mailу не озвучені — один сегмент з повним e-mailом (озвучка сайту)
         if k == 'p' and any(s['slide']['kind'] == 'p-model' and not s['audio'] for s in out):
             e = D['p'][n - 1]; full = gen.masc(e['model']).strip()
@@ -190,6 +191,8 @@ def build(part):
     chap('Konec')
     add(dict(kind='sb-outro', t='Zkouška A2 do sluchátek', next='Další části kurzu a cvičné zkoušky zdarma na webu'), FINAL, pad=2.5)
 
+    # 7.12 (Андре): пауза з відліком — не довше 5 секунд у всьому курсі
+    segs = [x for x in segs if not (x['slide']['kind'].endswith(('-w', '-wait')) and x['slide'].get('c', 0) > MAX_WAIT)]
     # прогрес-смуга по розділах блоків
     T = sum(s['dur'] for s in segs)
     out = f'{gen.OUT}/prod_{part}'; os.makedirs(out, exist_ok=True)
