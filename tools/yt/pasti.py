@@ -9,6 +9,7 @@ from voice import EL_M, EL_F
 PARTS = {1: dict(
     title='15 slov, která Ukrajinci chápou špatně',
     next='Příští pondělí: Pomalá čeština – poslouchejte a rozumějte',
+    syn=['opatrně', 'nový, dnešní', 'skvělý', 'smrad', 'krásně cítit', 'chtít najít', 'jablka a hrušky', 'místnost pod domem', 'inteligentní', 'problém', 'červené sladké plody', 'místnost v bytě', 'prodejna', 'všechno, co žijeme', 'sportovní utkání'],
     words=[
         ('pozor', 'позор', 'позор = ганьба', 'pozor = увага, обережно!', 'Pozor není ostuda. Pozor znamená: buďte opatrní.', 'Pozor, schod!', 'Обережно, сходинка!', 'обережно'),
         ('čerstvý', 'черствий', 'черствий хліб', 'čerstvý = свіжий', 'Čerstvý není tvrdý a starý. Čerstvý znamená nový, dnešní.', 'Ten chleba je čerstvý, je z dnešního rána.', 'Цей хліб свіжий, сьогоднішній.', 'свіжий'),
@@ -48,9 +49,9 @@ def build(n):
     items = [[w[0], w[7]] for w in W]
     P.add(dict(base, kind='pt-recap', items=items, hi=-1), 'A teď rychlé opakování. Poslouchejte a opakujte.', pad=0.6)
     for j, w in enumerate(W):
-        P.add(dict(base, kind='pt-recap', items=items, hi=j), w[0] + '.', pad=1.6)
+        P.add(dict(base, kind='pt-recap', items=items, hi=j), f"{w[0].capitalize()} {'znamenají' if w[0] == 'jahody' else 'znamená'} {D['syn'][j]}.", pad=1.4)
     t = sum(s['dur'] for s in P.segs); ch.append([t, 'Kolik jste uhodli?'])
-    P.add(dict(base, kind='pt-score'), f'Kolik slov jste uhodli z {gen.cznum(tot)}? Napište číslo do komentáře. A napište, jaké české slovo vás někdy překvapilo.', pad=1.2)
+    P.add(dict(base, kind='pt-score'), 'Kolik slov jste uhodli z patnácti? Napište číslo do komentáře. A napište, jaké české slovo vás někdy překvapilo.', pad=1.2)
     P.add(dict(base, kind='pt-outro', next=D['next']), 'Celou cvičnou zkoušku A2 k trvalému pobytu najdete zdarma na webu Zkouška A2 nanečisto, odkaz je v popisu videa. A odebírejte kanál!', pad=2.0)
     p = P.dump(dict(chapters=ch, name=D['title']))
     return p

@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:08,975
+Speaking, task 2. Card no. 30. You are at the cinema. You want to buy tickets. Ask four questions.
+
+2
+00:00:09,833 --> 00:00:13,123
+You are at the cinema. You want to buy tickets.
+
+3
+00:00:13,967 --> 00:00:15,584
+Hello. What would you like?
+
+4
+00:00:21,233 --> 00:00:23,687
+Hello, which film are you showing today?
+
+5
+00:00:24,233 --> 00:00:27,575
+Today we're showing a new comedy at 7 pm.
+
+6
+00:00:33,233 --> 00:00:34,668
+How much is a ticket?
+
+7
+00:00:35,233 --> 00:00:37,791
+A ticket costs 180 crowns.
+
+8
+00:00:43,433 --> 00:00:44,920
+Is the film dubbed?
+
+9
+00:00:45,467 --> 00:00:47,136
+The film is dubbed into Czech.
+
+10
+00:00:52,800 --> 00:00:54,182
+How long does it take?
+
+11
+00:00:54,733 --> 00:00:56,298
+The film is an hour and a half long.
+
+12
+00:00:56,933 --> 00:01:00,040
+Thank you for the information. Goodbye.
+
+13
+00:01:00,700 --> 00:01:02,239
+Enjoy the film.
+
+14
+00:01:02,900 --> 00:01:11,675
+Practise card 30 on the Zkouška A2 nanečisto website. The link is in the video description. And subscribe — there's a new video every day.

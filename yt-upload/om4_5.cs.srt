@@ -1,0 +1,299 @@
+1
+00:00:00,200 --> 00:00:16,550
+Všech pět situací z lekcí dvacet jedna až dvacet pět – vždy tři možnosti a celý vzorový dialog se zkoušející. A navíc dvanáct frází, se kterými se domluvíte v každé situaci, a pět chyb, kvůli kterým lidé ztrácejí body. Připravte se a mluvte nahlas!
+
+2
+00:00:17,900 --> 00:00:34,642
+Jak úloha čtyři funguje? Zkoušející vám řekne situaci a ukáže tři možnosti. Vy navrhnete jednu. Ona většinou řekne, že se jí to nelíbí – a vy navrhnete jinou. Nakonec se dohodnete a řeknete proč. Za tuto úlohu můžete dostat sedm bodů.
+
+3
+00:00:36,000 --> 00:00:52,141
+Dialog má jednoduchý plán. Navrhnete jednu možnost. Zkoušející řekne, proč ne. Vy klidně navrhnete jinou možnost. A když se zeptá proč, odpovíte: protože. Teď si projdeme všech pět situací. Nejdřív mluvte sami, pak uslyšíte vzor.
+
+4
+00:00:53,500 --> 00:00:57,547
+Situace dvacet jedna: Dnes večer spolu vaříme večeři.
+
+5
+00:00:58,300 --> 00:01:06,370
+Dnes večer spolu vaříme večeři. Co uvaříme? Máš nějaký nápad? Můžeš vybírat z těchto možností.
+
+6
+00:01:19,033 --> 00:01:20,598
+Můžeme udělat pizzu.
+
+7
+00:01:21,033 --> 00:01:23,774
+Pizzu jsme měli včera, chci něco jiného.
+
+8
+00:01:24,233 --> 00:01:25,668
+Tak co polévku?
+
+9
+00:01:26,133 --> 00:01:28,926
+Polévka trvá dlouho a já mám velký hlad.
+
+10
+00:01:29,367 --> 00:01:31,637
+Dobře, tak uděláme salát.
+
+11
+00:01:32,100 --> 00:01:34,135
+A proč myslíš, že je to nejlepší?
+
+12
+00:01:34,600 --> 00:01:37,811
+Protože je rychlý, zdravý a máme doma zeleninu.
+
+13
+00:01:38,267 --> 00:01:41,608
+Máš pravdu, salát je dobrý nápad. Jdeme na to.
+
+14
+00:01:42,067 --> 00:01:46,113
+Situace dvacet dva: V neděli odpoledne bude pršet.
+
+15
+00:01:46,867 --> 00:01:53,735
+V neděli odpoledne bude pršet. Co budeme dělat? Máš nějaký nápad? Můžeš vybírat z těchto možností.
+
+16
+00:02:06,400 --> 00:02:07,834
+Můžeme jít do kina.
+
+17
+00:02:08,300 --> 00:02:11,772
+Do kina se mi nechce, v kině jsem byla minulý týden.
+
+18
+00:02:12,233 --> 00:02:13,537
+Tak co bowling?
+
+19
+00:02:14,000 --> 00:02:16,401
+Bowling je drahý a já nemám moc peněz.
+
+20
+00:02:16,867 --> 00:02:18,406
+Tak pojďme do muzea.
+
+21
+00:02:18,867 --> 00:02:20,902
+A proč myslíš, že je to nejlepší?
+
+22
+00:02:21,367 --> 00:02:24,839
+Protože je tam nová výstava a v neděli je vstup levnější.
+
+23
+00:02:25,300 --> 00:02:28,041
+Dobře, muzeum je fajn. Půjdeme tam ve dvě.
+
+24
+00:02:28,500 --> 00:02:32,730
+Situace dvacet tři: Kamarád se nastěhoval do nového bytu.
+
+25
+00:02:33,467 --> 00:02:42,555
+Kamarád se nastěhoval do nového bytu. Co mu koupíme do bytu? Máš nějaký nápad? Můžeš vybírat z těchto možností.
+
+26
+00:02:55,200 --> 00:02:56,922
+Můžeme mu koupit lampu.
+
+27
+00:02:57,367 --> 00:02:59,872
+Lampu už má, koupil si ji minulý týden.
+
+28
+00:03:00,333 --> 00:03:01,951
+Tak mu koupíme obraz.
+
+29
+00:03:02,400 --> 00:03:05,376
+Obraz je těžké vybrat, nevím, co se mu líbí.
+
+30
+00:03:05,833 --> 00:03:07,451
+Tak mu koupíme květinu.
+
+31
+00:03:07,900 --> 00:03:09,935
+A proč myslíš, že je to nejlepší?
+
+32
+00:03:10,400 --> 00:03:13,323
+Protože květina je hezká a udělá byt veselejší.
+
+33
+00:03:13,767 --> 00:03:16,742
+Dobře, koupíme mu velkou květinu do obýváku.
+
+34
+00:03:17,200 --> 00:03:22,814
+Situace dvacet čtyři: V sobotu chceme jet na jednodenní výlet.
+
+35
+00:03:23,567 --> 00:03:30,487
+V sobotu chceme jet na jednodenní výlet. Kam pojedeme? Máš nějaký nápad? Můžeš vybírat z těchto možností.
+
+36
+00:03:43,133 --> 00:03:44,463
+Pojedeme na hrad.
+
+37
+00:03:44,900 --> 00:03:46,622
+Na hradě jsme byli minule.
+
+38
+00:03:47,067 --> 00:03:48,266
+Tak co na hory?
+
+39
+00:03:48,700 --> 00:03:51,153
+Na hory je to moc daleko na jeden den.
+
+40
+00:03:51,600 --> 00:03:53,139
+Tak pojedeme k jezeru.
+
+41
+00:03:53,600 --> 00:03:55,635
+A proč myslíš, že je to nejlepší?
+
+42
+00:03:56,100 --> 00:03:58,684
+Protože bude teplo a můžeme se tam koupat.
+
+43
+00:03:59,133 --> 00:04:02,057
+Super, k jezeru pojedeme. Vezmu plavky.
+
+44
+00:04:02,500 --> 00:04:06,808
+Situace dvacet pět: Chceme dětem koupit dárek k Vánocům.
+
+45
+00:04:07,567 --> 00:04:15,218
+Chceme dětem koupit dárek k Vánocům. Co jim koupíme? Máš nějaký nápad? Můžeš vybírat z těchto možností.
+
+46
+00:04:27,867 --> 00:04:30,033
+Můžeme jim koupit plyšového medvěda.
+
+47
+00:04:30,467 --> 00:04:31,901
+Plyšáků mají doma moc.
+
+48
+00:04:32,367 --> 00:04:33,984
+Tak jim koupíme kolo.
+
+49
+00:04:34,433 --> 00:04:36,887
+Kolo je drahé a v zimě nejezdí.
+
+50
+00:04:37,333 --> 00:04:39,003
+Tak jim koupíme knížky.
+
+51
+00:04:39,467 --> 00:04:41,502
+A proč myslíš, že je to nejlepší?
+
+52
+00:04:41,967 --> 00:04:44,890
+Protože rády čtou a knížky jsou užitečné.
+
+53
+00:04:45,333 --> 00:04:49,223
+Dobře, knížky jsou dobrý dárek. Vybereme pohádky.
+
+54
+00:04:49,667 --> 00:04:55,281
+Teď dvanáct frází, se kterými se domluvíte v každé situaci. Poslouchejte a opakujte nahlas.
+
+55
+00:04:56,433 --> 00:04:57,868
+Můžeme jít do kina.
+
+56
+00:05:01,533 --> 00:05:02,759
+Co kdybychom jeli na hory?
+
+57
+00:05:06,400 --> 00:05:07,495
+A co třeba pizza?
+
+58
+00:05:11,133 --> 00:05:12,881
+Tak půjdeme do restaurace.
+
+59
+00:05:16,533 --> 00:05:18,334
+Dobře, tak uvaříme guláš.
+
+60
+00:05:22,000 --> 00:05:24,166
+Máš pravdu, divadlo je drahé.
+
+61
+00:05:27,800 --> 00:05:29,208
+To je škoda, ale nevadí.
+
+62
+00:05:32,867 --> 00:05:34,353
+Já bych radši jel k moři.
+
+63
+00:05:38,000 --> 00:05:39,356
+Protože plavání je zdravé.
+
+64
+00:05:43,000 --> 00:05:44,643
+Kino je levné a je blízko.
+
+65
+00:05:48,300 --> 00:05:50,701
+Souhlasím, to je dobrý nápad.
+
+66
+00:05:54,367 --> 00:05:55,383
+Bude to legrace.
+
+67
+00:05:59,033 --> 00:06:01,878
+Pět typických chyb, kvůli kterým lidé ztrácejí body.
+
+68
+00:06:05,533 --> 00:06:12,767
+Správně: Co kdybychom šli do kina? Navrhujte celou větou: Můžeme…, Co kdybychom…
+
+69
+00:06:16,933 --> 00:06:23,958
+Správně: Dobře, tak půjdeme do divadla. Když zkoušející nesouhlasí, navrhněte jinou možnost.
+
+70
+00:06:28,100 --> 00:06:35,151
+Správně: Protože plavání je zdravé a bazén je blízko. Na konci řekněte konkrétní důvod: protože…
+
+71
+00:06:39,300 --> 00:06:47,526
+Správně: Chceš jet na hory? V úloze 4 mluvíte s kamarádkou: tykejte – máš, chceš, můžeš.
+
+72
+00:06:51,667 --> 00:06:58,613
+Správně: Půjdeme do kina. Po do je 2. pád: do kina, do divadla, do restaurace.
+
+73
+00:07:00,267 --> 00:07:17,975
+Shrnutí. Za prvé: navrhujte celou větou. Za druhé: když zkoušející nesouhlasí, navrhněte jinou možnost. Za třetí: na konci řekněte důvod – protože. A za čtvrté: s kamarádkou si tykáte.
+
+74
+00:07:19,633 --> 00:07:33,424
+A co vy? Která situace z dnešního videa je pro vás nejtěžší? Napište do komentáře celou větou, co byste navrhli, a řekněte proč. A jestli vám video pomáhá, odebírejte kanál – každý den je tu nové video.
+
+75
+00:07:35,067 --> 00:07:51,156
+Na webu Zkouška A2 nanečisto si můžete všechny situace procvičit zdarma – web hraje roli zkoušející. Odkaz je v popisu. Zítra: velké opakování Psaní, formulář i e-mail. Odebírejte kanál, ať vám nic neuteče.

@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:08,975
+Mluvení, úloha dvě. Karta číslo 30. Jste v kině. Chcete koupit lístky. Položte čtyři otázky.
+
+2
+00:00:09,833 --> 00:00:13,123
+Jste v kině. Chcete koupit lístky.
+
+3
+00:00:13,967 --> 00:00:15,584
+Dobrý den. Co si přejete?
+
+4
+00:00:21,233 --> 00:00:23,687
+Dobrý den, jaký film dnes hrajete?
+
+5
+00:00:24,233 --> 00:00:27,575
+Dnes hrajeme novou komedii v 19 hodin.
+
+6
+00:00:33,233 --> 00:00:34,668
+Kolik stojí lístek?
+
+7
+00:00:35,233 --> 00:00:37,791
+Lístek stojí 180 Kč.
+
+8
+00:00:43,433 --> 00:00:44,920
+Je film dabovaný?
+
+9
+00:00:45,467 --> 00:00:47,136
+Film je s českým dabingem.
+
+10
+00:00:52,800 --> 00:00:54,182
+Jak dlouho trvá?
+
+11
+00:00:54,733 --> 00:00:56,298
+Film trvá hodinu a půl.
+
+12
+00:00:56,933 --> 00:01:00,040
+Děkuju za informace. Na shledanou.
+
+13
+00:01:00,700 --> 00:01:02,239
+Příjemnou zábavu.
+
+14
+00:01:02,900 --> 00:01:11,675
+Procvičte si kartu 30 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.

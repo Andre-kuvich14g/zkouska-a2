@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:08,975
+Nói, bài 2. Thẻ số 30. Bạn đang ở rạp chiếu phim. Bạn muốn mua vé. Hãy đặt bốn câu hỏi.
+
+2
+00:00:09,833 --> 00:00:13,123
+Bạn đang ở rạp chiếu phim. Bạn muốn mua vé.
+
+3
+00:00:13,967 --> 00:00:15,584
+Xin chào. Anh cần gì ạ?
+
+4
+00:00:21,233 --> 00:00:23,687
+Xin chào, hôm nay rạp chiếu phim gì?
+
+5
+00:00:24,233 --> 00:00:27,575
+Hôm nay chúng tôi chiếu một bộ phim hài mới lúc 19 giờ.
+
+6
+00:00:33,233 --> 00:00:34,668
+Vé giá bao nhiêu?
+
+7
+00:00:35,233 --> 00:00:37,791
+Vé giá 180 koruna.
+
+8
+00:00:43,433 --> 00:00:44,920
+Phim có lồng tiếng không?
+
+9
+00:00:45,467 --> 00:00:47,136
+Phim được lồng tiếng Séc.
+
+10
+00:00:52,800 --> 00:00:54,182
+Kéo dài bao lâu?
+
+11
+00:00:54,733 --> 00:00:56,298
+Phim dài một tiếng rưỡi.
+
+12
+00:00:56,933 --> 00:01:00,040
+Cảm ơn thông tin. Tạm biệt.
+
+13
+00:01:00,700 --> 00:01:02,239
+Chúc xem phim vui vẻ.
+
+14
+00:01:02,900 --> 00:01:11,675
+Hãy luyện thẻ 30 trên trang Zkouška A2 nanečisto. Link ở phần mô tả video. Và hãy đăng ký kênh — mỗi ngày có video mới.

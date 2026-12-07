@@ -1,0 +1,43 @@
+1
+00:00:00,200 --> 00:00:05,344
+Viết, bài 2. E-mail số 30: Mượn ô tô.
+
+2
+00:00:06,200 --> 00:00:16,281
+Bạn muốn mượn ô tô của một người bạn. Hãy viết cho anh ấy một e-mail, ít nhất 35 từ. Viết một câu cho mỗi bức tranh.
+
+3
+00:00:25,133 --> 00:00:26,463
+Chào Tomáš,
+
+4
+00:00:26,700 --> 00:00:28,161
+mình mượn ô tô của bạn được không?
+
+5
+00:00:28,400 --> 00:00:31,977
+Xe của mình đang ở xưởng sửa, mà mình phải đưa mẹ đi khám bác sĩ.
+
+6
+00:00:32,233 --> 00:00:35,052
+Mình chỉ cần một ngày, vào thứ Năm.
+
+7
+00:00:35,300 --> 00:00:37,623
+Mình sẽ đi đến bệnh viện ở Praha rồi về.
+
+8
+00:00:37,867 --> 00:00:40,555
+Tất nhiên mình sẽ trả tiền xăng và rửa xe.
+
+9
+00:00:40,800 --> 00:00:42,835
+Mình sẽ trả xe cho bạn vào tối thứ Năm.
+
+10
+00:00:43,100 --> 00:00:50,334
+E-mail này có 49 từ. Mỗi hình một câu. Đừng quên lời chào ở đầu và cuối thư.
+
+11
+00:00:51,400 --> 00:00:59,757
+Hãy viết e-mail của bạn trên trang Zkouška A2 nanečisto, đường link ở phần mô tả video. Và hãy đăng ký kênh — mỗi ngày có video mới.

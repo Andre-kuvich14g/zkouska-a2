@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:10,960
+Viết, bài 1. Mẫu đơn số 30. Bạn muốn thuê một căn hộ. Hãy điền đơn cho chủ nhà. Trả lời bằng câu đầy đủ, ít nhất 10 từ.
+
+2
+00:00:11,800 --> 00:00:13,417
+Ai sẽ sống trong căn hộ?
+
+3
+00:00:24,067 --> 00:00:28,557
+Trong căn hộ sẽ có tôi, vợ tôi và con gái chúng tôi, bé bảy tuổi.
+
+4
+00:00:29,600 --> 00:00:30,538
+Bạn làm việc ở đâu?
+
+5
+00:00:41,200 --> 00:00:44,777
+Tôi làm đầu bếp ở một khách sạn tại Praha, còn vợ tôi làm ở kho hàng.
+
+6
+00:00:45,833 --> 00:00:47,451
+Tại sao bạn muốn chuyển nhà?
+
+7
+00:00:58,100 --> 00:01:02,826
+Chúng tôi muốn chuyển vì căn hộ của chúng tôi nhỏ và xa trường học.
+
+8
+00:01:03,867 --> 00:01:13,425
+Hãy điền mẫu đơn 30 trên trang Zkouška A2 nanečisto. Đường link ở phần mô tả video. Và hãy đăng ký kênh — mỗi ngày có video mới.

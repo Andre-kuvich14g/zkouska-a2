@@ -1,0 +1,43 @@
+1
+00:00:00,200 --> 00:00:05,344
+Psaní, úloha dvě. E-mail číslo 30: Půjčení auta.
+
+2
+00:00:06,200 --> 00:00:16,281
+Chcete si půjčit auto od kamaráda. Napište mu e-mail. Napište e-mail, minimálně třicet pět slov. Ke každému obrázku napište jednu větu.
+
+3
+00:00:25,133 --> 00:00:26,463
+Ahoj Tomáši,
+
+4
+00:00:26,700 --> 00:00:28,161
+můžu si půjčit tvoje auto?
+
+5
+00:00:28,400 --> 00:00:31,977
+Moje auto je v servisu a já musím odvézt maminku k lékaři.
+
+6
+00:00:32,233 --> 00:00:35,052
+Potřebuju ho jen na jeden den, ve čtvrtek.
+
+7
+00:00:35,300 --> 00:00:37,623
+Pojedu do nemocnice v Praze a zpátky.
+
+8
+00:00:37,867 --> 00:00:40,555
+Samozřejmě zaplatím benzín a umyju auto.
+
+9
+00:00:40,800 --> 00:00:42,835
+Vrátím ti ho ve čtvrtek večer.
+
+10
+00:00:43,100 --> 00:00:50,334
+Tento e-mail má 49 slov. Na každý obrázek je jedna věta. Nezapomeňte na pozdrav na začátku a na konci.
+
+11
+00:00:51,400 --> 00:00:59,757
+Napište svůj e-mail na webu Zkouška A2 nanečisto, odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.

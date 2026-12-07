@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:10,960
+Writing, task 1. Form no. 30. You want to rent a flat. Fill in the application for the owner. Answer in a full sentence, at least 10 words.
+
+2
+00:00:11,800 --> 00:00:13,417
+Who will live in the flat?
+
+3
+00:00:24,067 --> 00:00:28,557
+I will live in the flat with my wife and our daughter, who is seven.
+
+4
+00:00:29,600 --> 00:00:30,538
+Where do you work?
+
+5
+00:00:41,200 --> 00:00:44,777
+I work as a cook in a hotel in Prague and my wife works in a warehouse.
+
+6
+00:00:45,833 --> 00:00:47,451
+Why do you want to move?
+
+7
+00:00:58,100 --> 00:01:02,826
+We want to move because our flat is small and far from the school.
+
+8
+00:01:03,867 --> 00:01:13,425
+Fill in form 30 on the Zkouška A2 nanečisto website. The link is in the video description. And subscribe — there's a new video every day.
