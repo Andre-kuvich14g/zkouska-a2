@@ -11,6 +11,7 @@ import gen
 from voice import EL_M, EL_F
 
 KEY, LABEL = sys.argv[1], sys.argv[2]
+EX = len(sys.argv) > 3 and sys.argv[3] == 'kurz'  # 7.12: ексклюзивні іспити лише для покупців курсу
 OUT = gen.OUT; ID = f'bx_{KEY}'
 SRC = os.path.join(HERE, 'bonus', f'{KEY}.json')
 env = dict(os.environ, BONUS=SRC)
@@ -19,7 +20,9 @@ for scr in ('gen_poslech.py', 'zk.py'):
 L = json.load(open(f'{OUT}/l40/plan.json')); Z = json.load(open(f'{OUT}/zk40/plan.json'))
 
 P = gen.Plan('z40')
-P.add(dict(kind='bx-intro', label=LABEL), f'{LABEL}. Celý test jako na zkoušce na trvalý pobyt: poslech, psaní a celá ústní zkouška. Všechno o Mikulášovi. Připravte si papír a tužku.', v=EL_M, pad=1.0, side='')
+INTRO = (f'{LABEL}. Celý test jako na zkoušce na trvalý pobyt: poslech, psaní a celá ústní zkouška. Tuto zkoušku najdete jen v kurzu Zkouška A2 do sluchátek. Připravte si papír a tužku.' if EX else
+         f'{LABEL}. Celý test jako na zkoušce na trvalý pobyt: poslech, psaní a celá ústní zkouška. Všechno o Mikulášovi. Připravte si papír a tužku.')
+P.add(dict(kind='bx-intro', label=LABEL, ex=int(EX)), INTRO, v=EL_M, pad=1.0, side='')
 intro = P.segs[:]; P.segs = []
 P.add(dict(kind='bx-bridge'), 'Konec poslechu. Spočítejte si body: za každou správnou odpověď máte jeden bod. Teď přijde psaní a ústní zkouška.', v=EL_M, pad=1.2, side='')
 bridge = P.segs[:]
@@ -29,6 +32,7 @@ zs = [s for s in Z['segs'] if s['slide']['kind'] != 'zk-intro']
 segs = intro + ls + bridge + zs
 for s in segs:
     s['slide']['bonus'] = LABEL
+    if EX: s['slide']['ex'] = 1
     s['slide'].pop('side', None)
 
 def dur(x): return sum(s['dur'] for s in x)

@@ -40,7 +40,7 @@ def ts(x):
     return f'{h:02d}:{m:02d}:{s:06.3f}'.replace('.', ',')
 
 
-def build(id, copy=False):
+def build(id, copy=False, audio_only=False):
     d = f'{OUT}/{id}'; p = one_gender(json.load(open(f'{d}/plan.json')))
     segs = p['segs']; total = sum(s['dur'] for s in segs)
     audio = np.zeros(int(total * SR) + SR, np.float32)
@@ -57,15 +57,17 @@ def build(id, copy=False):
             audio[i0:i0 + len(TICK)] += TICK * 0.9
         if sl.get('ding') or (sl.get('c') == 1 and str(sl.get('kind', '')).endswith(('-wait', '-w'))):
             j = i0 + int(0.55 * SR); audio[j:j + len(DING)] += DING
-        lst.append(f"file '{s['img']}'\nduration {s['dur']:.4f}")
+        if not audio_only: lst.append(f"file '{s['img']}'\nduration {s['dur']:.4f}")
         t += s['dur']
-    lst.append(f"file '{segs[-1]['img']}'")
-    open(f'{d}/list.txt', 'w').write('\n'.join(lst) + '\n')
+    if not audio_only:
+        lst.append(f"file '{segs[-1]['img']}'")
+        open(f'{d}/list.txt', 'w').write('\n'.join(lst) + '\n')
     pk = np.abs(audio).max()
     if pk > 0.98: audio *= 0.98 / pk
     w = wave.open(f'{d}/audio.wav', 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
     w.writeframes((audio[:int(total * SR)] * 32767).astype(np.int16).tobytes()); w.close()
     open(f'{d}/{id}.cs.srt', 'w', encoding='utf-8').write('\n'.join(srt))
+    if audio_only: return round(total, 1)
     col = COL.get(id[0], '#1f4e9c')
     fc = (f"color=c={col}:s=1920x10:r=30[bar];[0:v]fps=30,format=yuv420p[v0];"
           f"[v0][bar]overlay=x='-W+W*t/{total:.3f}':y=H-84-10:shortest=1[v]")

@@ -88,7 +88,7 @@ def build(part):
         for c in range(n, 0, -1):
             add(dict(slide, kind=slide['kind'] + '-w', c=c, msg=msg), dur=1.0)
 
-    def chap(t): chapters.append((round(sum(s['dur'] for s in segs), 2), t))
+    def chap(t): chapters.append((len(segs), t))  # індекс сегмента; час рахуємо після фільтра пауз
 
     def lesson(n):
         p = gen.FN[k](D, n); out = []
@@ -192,7 +192,13 @@ def build(part):
     add(dict(kind='sb-outro', t='Zkouška A2 do sluchátek', next='Další části kurzu a cvičné zkoušky zdarma na webu'), FINAL, pad=2.5)
 
     # 7.12 (Андре): пауза з відліком — не довше 5 секунд у всьому курсі
-    segs = [x for x in segs if not (x['slide']['kind'].endswith(('-w', '-wait')) and x['slide'].get('c', 0) > MAX_WAIT)]
+    keep = [not (x['slide']['kind'].endswith(('-w', '-wait')) and x['slide'].get('c', 0) > MAX_WAIT) for x in segs]
+    tt, acc = [], 0.0
+    for x, k_ in zip(segs, keep):
+        tt.append(acc); acc += x['dur'] if k_ else 0
+    tt.append(acc)
+    chapters = [(round(tt[i], 2), t) for i, t in chapters]
+    segs = [x for x, k_ in zip(segs, keep) if k_]
     # прогрес-смуга по розділах блоків
     T = sum(s['dur'] for s in segs)
     out = f'{gen.OUT}/prod_{part}'; os.makedirs(out, exist_ok=True)
