@@ -35,7 +35,7 @@ def add(slide, text=None, voice=EL_M, name=None, pad=0.8, audio=None, dur=None, 
     if side: sl['side'] = side
     segs.append(dict(slide=sl, dur=dur or fr(d + pad + 0.2), audio=path, adur=d, sub=spoken(text) if text else None))
 def wait(slide, n, msg, side=None):
-    for c in range(n, 0, -1):
+    for c in range(min(n, 5), 0, -1):  # пауза ≤ 5 с (Андре 7–8.12)
         sl = dict(slide, kind=slide['kind'] + ('-w' if slide['kind'] == 'sb-ph' else '-wait'), c=c, msg=msg, sec='d', **FR)
         if side: sl['side'] = side
         segs.append(dict(slide=sl, dur=1.0, audio=None, sub=None))

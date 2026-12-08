@@ -31,6 +31,8 @@ def fr(x): return round(x * FPS) / FPS
 
 
 FIX = {  # ручні правки тексту для чоловічого голосу / без справжніх імен родини
+    'd31': [('20 GB', '20 gigabajtů')],
+    'p31': [('chtěla bych se objednat na stříhání a barvení vlasů', 'chtěl bych se objednat na stříhání vlasů'), ('Alina Rudenko', 'Oleh Rudenko')],
     'f30': [('můj manžel a naše dcera', 'moje manželka a naše dcera'), ('a manžel pracuje', 'a manželka pracuje')],
     'p28': [('Díky, Olga', 'Díky, Oleh')],
     'p27': [('chtěla bych', 'chtěl bych'), ('Natalija Kovalčuk', 'Taras Kovalčuk')],
@@ -93,7 +95,7 @@ class Plan:
             self.segs.append(dict(slide=sl, dur=dur or 1.0, audio=None, sub=None))
 
     def wait(self, slide, n, msg, side=None):
-        for c in range(n, 0, -1):
+        for c in range(min(n, 5), 0, -1):  # пауза ≤ 5 с (Андре 7–8.12)
             self.add(dict(slide, kind=slide['kind'] + '-wait', c=c, msg=msg, tick=1, ding=int(c == 1)), side=side)
 
     def dump(self, extra):
@@ -169,13 +171,18 @@ def m_lesson(D, n):
     return P.dump(dict(cz=cz, uk=tr[0], en=tr[1], ru=tr[2], vi=tr[3]))
 
 
+def _fx(pid, t):
+    for x, y in FIX.get(pid, []): t = t.replace(x, y)
+    return t
+
+
 def d_lesson(D, n):
     e = D['d'][n - 1]; P = Plan(f'd{n:02d}'); nm = e['cz']
     sit, goal = e['situation'], e['goal']; cues = [c for c, _ in e['pairs']]
     P.add(dict(kind='x-intro', chip=f'Karta {n} / 40', title=nm, sub='Mluvení · úloha 2 · položte 4 otázky · 3 podle nápovědy + 1 vlastní', tag=INTRO_TAG, name=nm),
           f'Mluvení, úloha dvě. Karta číslo {n}. {sit} {goal} Položte čtyři otázky.', pad=0.7)
     P.add(dict(kind='d-card', sit=sit, goal=goal, cues=cues, name=nm), f'{sit} {goal}', pad=0.7)
-    dl = e['dialog']; lines = []
+    dl = [[r, _fx(P.id, t)] for r, t in e['dialog']]; lines = []
     # 1. привітання екзаменаторки
     lines.append(['T', fem(dl[0][1])]); P.add(dict(kind='d-chat', sit=sit, goal=goal, cues=cues, k=0, lines=list(lines), name=nm), fem(dl[0][1]), v=EL_F, pad=0.5)
     i = 1; k = 0

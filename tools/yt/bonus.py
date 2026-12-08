@@ -20,7 +20,8 @@ for scr in ('gen_poslech.py', 'zk.py'):
 L = json.load(open(f'{OUT}/l40/plan.json')); Z = json.load(open(f'{OUT}/zk40/plan.json'))
 
 P = gen.Plan('z40')
-INTRO = (f'{LABEL}. Celý test jako na zkoušce na trvalý pobyt: poslech, psaní a celá ústní zkouška. Tuto zkoušku najdete jen v kurzu Zkouška A2 do sluchátek. Připravte si papír a tužku.' if EX else
+SAY = LABEL.replace('č. 1', 'číslo jedna').replace('č. 2', 'číslo dvě')
+INTRO = (f'{SAY}. Celý test jako na zkoušce na trvalý pobyt: poslech, psaní a celá ústní zkouška. Tuto zkoušku najdete jen v kurzu Zkouška A2 do sluchátek. Připravte si papír a tužku.' if EX else
          f'{LABEL}. Celý test jako na zkoušce na trvalý pobyt: poslech, psaní a celá ústní zkouška. Všechno o Mikulášovi. Připravte si papír a tužku.')
 P.add(dict(kind='bx-intro', label=LABEL, ex=int(EX)), INTRO, v=EL_M, pad=1.0, side='')
 intro = P.segs[:]; P.segs = []

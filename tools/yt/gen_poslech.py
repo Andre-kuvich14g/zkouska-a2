@@ -38,7 +38,7 @@ def still(slide, dur, sub=None):
 
 
 def count(slide, kind, n):
-    for c in range(n, 0, -1):
+    for c in range(min(n, 5), 0, -1):  # пауза ≤ 5 с (Андре 7–8.12)
         still(dict(slide, kind=kind, c=c, tick=1, ding=int(c == 1)), 1.0)
 
 

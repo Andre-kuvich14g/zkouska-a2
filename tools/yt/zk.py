@@ -38,7 +38,7 @@ def add(slide, text=None, v=EL_M, pad=0.8, sec='z', part='', **kw):
 
 
 def wait(slide, n, msg, sec, part):
-    for c in range(n, 0, -1):
+    for c in range(min(n, 5), 0, -1):  # пауза ≤ 5 с (Андре 7–8.12)
         add(dict(slide, kind=slide['kind'] + '-wait', c=c, msg=msg, tick=1, ding=int(c == 1)), sec=sec, part=part)
 
 

@@ -7,3 +7,4 @@ tools/yt/fraze200.py
 tools/el/miss_kurz*.json
 tools/el/miss_bx_kurz*.json
 tools/el/miss_fraze200.json
+tools/yt/kurz_pdf.py
