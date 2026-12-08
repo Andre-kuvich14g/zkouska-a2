@@ -46,7 +46,18 @@ def gender(t):  # як genderize() на сайті (за замовчуванн�
     return re.sub(r'(\w+)/(\w+)', lambda m: m.group(1), t)
 
 
-def clean(t): return re.sub(r'[\U0001F300-\U0001FAF6☀-➿]', '', gender(t).replace(' – ', '. ').replace(' - ', '. '))
+PRIV = [('v Kralupech nad Vltavou', 'v Mělníku'), ('v Kralupech', 'v Mělníku'), ('Kralupy', 'Mělník'), ('Kralup', 'Mělníka'), ('Lobečská', 'Nádražní')]  # без реального міста родини
+
+
+def priv(t):
+    for a, b in PRIV: t = t.replace(a, b)
+    return t
+
+
+V = json.loads(priv(json.dumps(V, ensure_ascii=False)))
+
+
+def clean(t): return priv(re.sub(r'[\U0001F300-\U0001FAF6☀-➿]', '', gender(t).replace(' – ', '. ').replace(' - ', '. ')))
 
 
 def alt(script): return sum(ord(c) for c in script) % 2 == 1
