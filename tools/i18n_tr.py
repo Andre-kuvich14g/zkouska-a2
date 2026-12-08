@@ -880,3 +880,8 @@ T += [
 ("Усі 40 тем кожної з 6 частин іспиту в навушниках, текст у PDF і 4 бонуси (2 ексклюзивні пробні іспити, 200 фраз, 200 дієслів у минулому часі). До 18 грудня — 399 Kč з ПДВ.", "All 40 topics of each of the 6 exam parts in your headphones, the text as PDF and 4 bonuses (2 exclusive mock exams, 200 phrases, 200 past-tense verbs). Until 18 December: 399 Kč incl. VAT.", "Все 40 тем каждой из 6 частей экзамена в наушниках, текст в PDF и 4 бонуса (2 эксклюзивных пробных экзамена, 200 фраз, 200 глаголов в прошедшем времени). До 18 декабря — 399 Kč с НДС.", "Đủ 40 chủ đề của cả 6 phần thi qua tai nghe, văn bản PDF và 4 quà tặng (2 đề thi thử độc quyền, 200 câu, 200 động từ thì quá khứ). Đến 18/12: 399 Kč đã gồm VAT."),
 ("🎧 Детальніше й купити", "🎧 Details and buy", "🎧 Подробнее и купить", "🎧 Chi tiết và mua"),
 ]
+T += [
+("Аудіокурс «Zkouška A2 do sluchátek» — уже в продажу", "Audio course “Zkouška A2 do sluchátek” – on sale now", "Аудиокурс «Zkouška A2 do sluchátek» — уже в продаже", "Khóa học audio “Zkouška A2 do sluchátek” – đã mở bán"),
+("Усі 40 тем кожної частини + PDF + 4 бонуси · до 18.12 — 399 Kč", "All 40 topics of every part + PDF + 4 bonuses · until 18 Dec: 399 Kč", "Все 40 тем каждой части + PDF + 4 бонуса · до 18.12 — 399 Kč", "Đủ 40 chủ đề mỗi phần + PDF + 4 quà tặng · đến 18/12: 399 Kč"),
+("Купити →", "Buy →", "Купить →", "Mua →"),
+]
