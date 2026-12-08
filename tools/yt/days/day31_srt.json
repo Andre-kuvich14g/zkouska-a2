@@ -1,0 +1,428 @@
+{
+ "Psaní, úloha jedna. Formulář číslo 31. Chcete jet na výlet s cestovní kanceláří. Vyplňte objednávku. Odpovězte celou větou, minimálně deset slov.": {
+  "uk": "Письмо, завдання 1. Формуляр № 31. Ви хочете поїхати на екскурсію з турагенцією. Заповніть замовлення. Відповідайте повним реченням, щонайменше 10 слів.",
+  "ru": "Письмо, задание 1. Анкета № 31. Вы хотите поехать на экскурсию с турагентством. Заполните заказ. Отвечайте полным предложением, минимум 10 слов.",
+  "en": "Writing, task 1. Form no. 31. You want to go on a trip with a travel agency. Fill in the booking. Answer in a full sentence, at least 10 words.",
+  "vi": "Viết, bài 1. Mẫu đơn số 31. Bạn muốn đi du lịch với công ty lữ hành. Hãy điền phiếu đặt tour. Trả lời bằng câu đầy đủ, ít nhất 10 từ."
+ },
+ "Kam chcete jet a kdy?": {
+  "uk": "Куди і коли ви хочете поїхати?",
+  "ru": "Куда и когда вы хотите поехать?",
+  "en": "Where and when do you want to go?",
+  "vi": "Bạn muốn đi đâu và khi nào?"
+ },
+ "Chceme jet na tři dny do Vídně na konci listopadu.": {
+  "uk": "Ми хочемо поїхати на три дні до Відня наприкінці листопада.",
+  "ru": "Мы хотим поехать на три дня в Вену в конце ноября.",
+  "en": "We want to go to Vienna for three days at the end of November.",
+  "vi": "Chúng tôi muốn đi Viên ba ngày vào cuối tháng Mười Một."
+ },
+ "Kolik osob pojede?": {
+  "uk": "Скільки осіб поїде?",
+  "ru": "Сколько человек поедет?",
+  "en": "How many people will go?",
+  "vi": "Bao nhiêu người sẽ đi?"
+ },
+ "Pojedou čtyři osoby: já, manželka a dvě děti, kterým je osm a deset let.": {
+  "uk": "Поїдуть четверо: я, дружина і двоє дітей, яким вісім і десять років.",
+  "ru": "Поедут четверо: я, жена и двое детей, которым восемь и десять лет.",
+  "en": "Four people will go: me, my wife and two children aged eight and ten.",
+  "vi": "Bốn người sẽ đi: tôi, vợ tôi và hai con, tám tuổi và mười tuổi."
+ },
+ "Co chcete na výletě vidět?": {
+  "uk": "Що ви хочете побачити під час поїздки?",
+  "ru": "Что вы хотите увидеть во время поездки?",
+  "en": "What do you want to see on the trip?",
+  "vi": "Bạn muốn xem gì trong chuyến đi?"
+ },
+ "Na výletě chceme vidět zámek, vánoční trhy a velkou zoo.": {
+  "uk": "Під час поїздки ми хочемо побачити замок, різдвяні ярмарки і великий зоопарк.",
+  "ru": "Во время поездки мы хотим увидеть замок, рождественские ярмарки и большой зоопарк.",
+  "en": "On the trip we want to see a castle, the Christmas markets and a big zoo.",
+  "vi": "Trong chuyến đi chúng tôi muốn xem lâu đài, chợ Giáng sinh và vườn thú lớn."
+ },
+ "Vyplňte formulář 31 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.": {
+  "uk": "Заповніть формуляр 31 на сайті Zkouška A2 nanečisto. Посилання — в описі відео. І підписуйтеся на канал: щодня нове відео.",
+  "ru": "Заполните анкету 31 на сайте Zkouška A2 nanečisto. Ссылка — в описании видео. И подписывайтесь на канал: каждый день новое видео.",
+  "en": "Fill in form 31 on the Zkouška A2 nanečisto website. The link is in the video description. And subscribe — there's a new video every day.",
+  "vi": "Hãy điền mẫu đơn 31 trên trang Zkouška A2 nanečisto. Đường link ở phần mô tả video. Và hãy đăng ký kênh — mỗi ngày có video mới."
+ },
+ "Psaní, úloha dvě. E-mail číslo 31: Objednání.": {
+  "uk": "Письмо, завдання 2. E-mail № 31: Запис.",
+  "ru": "Письмо, задание 2. E-mail № 31: Запись.",
+  "en": "Writing, task 2. E-mail no. 31: Booking an appointment.",
+  "vi": "Viết, bài 2. E-mail số 31: Đặt lịch hẹn."
+ },
+ "Chcete se objednat ke kadeřnici. Napište e-mail. Napište e-mail, minimálně třicet pět slov. Ke každému obrázku napište jednu větu.": {
+  "uk": "Ви хочете записатися до перукарки. Напишіть e-mail, щонайменше 35 слів. До кожної картинки напишіть одне речення.",
+  "ru": "Вы хотите записаться к парикмахеру. Напишите e-mail, минимум 35 слов. К каждой картинке напишите одно предложение.",
+  "en": "You want to book an appointment at the hairdresser's. Write an e-mail of at least 35 words. Write one sentence for each picture.",
+  "vi": "Bạn muốn đặt lịch ở tiệm làm tóc. Hãy viết e-mail ít nhất 35 từ. Viết một câu cho mỗi bức tranh."
+ },
+ "chtěl bych se objednat na stříhání vlasů.": {
+  "uk": "я хотів би записатися на стрижку.",
+  "ru": "я хотел бы записаться на стрижку.",
+  "en": "I would like to book a haircut.",
+  "vi": "tôi muốn đặt lịch cắt tóc."
+ },
+ "Můžu přijít v pátek příští týden.": {
+  "uk": "Я можу прийти в п'ятницю наступного тижня.",
+  "ru": "Я могу прийти в пятницу на следующей неделе.",
+  "en": "I can come on Friday next week.",
+  "vi": "Tôi có thể đến vào thứ Sáu tuần sau."
+ },
+ "Nejlépe se mi hodí odpoledne ve tři hodiny.": {
+  "uk": "Найкраще мені підходить після обіду о третій.",
+  "ru": "Лучше всего мне подходит днём в три часа.",
+  "en": "The best time for me is three in the afternoon.",
+  "vi": "Thời gian phù hợp nhất với tôi là ba giờ chiều."
+ },
+ "Je to důležité, protože v sobotu jdu na svatbu kamarádky.": {
+  "uk": "Це важливо, бо в суботу я йду на весілля подруги.",
+  "ru": "Это важно, потому что в субботу я иду на свадьбу подруги.",
+  "en": "It's important because on Saturday I'm going to a friend's wedding.",
+  "vi": "Việc này quan trọng vì thứ Bảy tôi đi dự đám cưới của bạn."
+ },
+ "Prosím, napište mi, jak dlouho to bude trvat a kolik to stojí.": {
+  "uk": "Будь ласка, напишіть мені, скільки часу це займе і скільки коштує.",
+  "ru": "Пожалуйста, напишите мне, сколько времени это займёт и сколько стоит.",
+  "en": "Please let me know how long it will take and how much it costs.",
+  "vi": "Vui lòng cho tôi biết mất bao lâu và giá bao nhiêu."
+ },
+ "Mluvení, úloha jedna. Téma 31: Česko. Deset otázek. Poslouchejte otázku a odpovězte nahlas.": {
+  "uk": "Мовлення, завдання 1. Тема 31: Чехія. Десять питань. Слухайте питання й відповідайте вголос.",
+  "ru": "Говорение, задание 1. Тема 31: Чехия. Десять вопросов. Слушайте вопрос и отвечайте вслух.",
+  "en": "Speaking, task 1. Topic 31: The Czech Republic. Ten questions. Listen to the question and answer out loud.",
+  "vi": "Nói, bài 1. Chủ đề 31: Cộng hòa Séc. Mười câu hỏi. Hãy nghe câu hỏi và trả lời thành tiếng."
+ },
+ "Jak se vám líbí v Česku?": {
+  "uk": "Як вам подобається в Чехії?",
+  "ru": "Как вам нравится в Чехии?",
+  "en": "How do you like it in the Czech Republic?",
+  "vi": "Bạn thấy cuộc sống ở Séc thế nào?"
+ },
+ "V Česku se mi líbí, je tady klid a pořádek.": {
+  "uk": "У Чехії мені подобається, тут спокійно і порядок.",
+  "ru": "В Чехии мне нравится, здесь спокойно и порядок.",
+  "en": "I like it in the Czech Republic, it's calm and orderly here.",
+  "vi": "Tôi thích ở Séc, ở đây yên bình và trật tự."
+ },
+ "Co se vám v Česku líbí nejvíc?": {
+  "uk": "Що вам у Чехії подобається найбільше?",
+  "ru": "Что вам в Чехии нравится больше всего?",
+  "en": "What do you like most about the Czech Republic?",
+  "vi": "Bạn thích điều gì nhất ở Séc?"
+ },
+ "Nejvíc se mi líbí příroda a staré hrady.": {
+  "uk": "Найбільше мені подобається природа і старі замки.",
+  "ru": "Больше всего мне нравится природа и старые замки.",
+  "en": "I like the nature and the old castles most.",
+  "vi": "Tôi thích nhất là thiên nhiên và những lâu đài cổ."
+ },
+ "Co se vám v Česku nelíbí?": {
+  "uk": "Що вам у Чехії не подобається?",
+  "ru": "Что вам в Чехии не нравится?",
+  "en": "What don't you like about the Czech Republic?",
+  "vi": "Bạn không thích điều gì ở Séc?"
+ },
+ "Nelíbí se mi, že je tady často zima a prší.": {
+  "uk": "Мені не подобається, що тут часто холодно і йде дощ.",
+  "ru": "Мне не нравится, что здесь часто холодно и идёт дождь.",
+  "en": "I don't like that it's often cold and rainy here.",
+  "vi": "Tôi không thích việc ở đây thường lạnh và hay mưa."
+ },
+ "Jaká česká města znáte?": {
+  "uk": "Які чеські міста ви знаєте?",
+  "ru": "Какие чешские города вы знаете?",
+  "en": "Which Czech towns do you know?",
+  "vi": "Bạn biết những thành phố nào của Séc?"
+ },
+ "Znám Prahu, Brno, Plzeň a Český Krumlov.": {
+  "uk": "Я знаю Прагу, Брно, Пльзень і Чеський Крумлов.",
+  "ru": "Я знаю Прагу, Брно, Пльзень и Чески-Крумлов.",
+  "en": "I know Prague, Brno, Plzeň and Český Krumlov.",
+  "vi": "Tôi biết Praha, Brno, Plzeň và Český Krumlov."
+ },
+ "Jací jsou Češi?": {
+  "uk": "Які чехи?",
+  "ru": "Какие чехи?",
+  "en": "What are Czech people like?",
+  "vi": "Người Séc như thế nào?"
+ },
+ "Češi jsou podle mě klidní, pracovití a mají rádi pivo.": {
+  "uk": "Чехи, на мою думку, спокійні, працьовиті й люблять пиво.",
+  "ru": "Чехи, по-моему, спокойные, трудолюбивые и любят пиво.",
+  "en": "In my opinion Czechs are calm, hard-working and they like beer.",
+  "vi": "Theo tôi người Séc điềm tĩnh, chăm chỉ và thích bia."
+ },
+ "Co bylo pro vás v Česku nové?": {
+  "uk": "Що було для вас у Чехії новим?",
+  "ru": "Что было для вас в Чехии новым?",
+  "en": "What was new for you in the Czech Republic?",
+  "vi": "Điều gì ở Séc là mới mẻ với bạn?"
+ },
+ "Nové pro mě bylo, že obchody mají v neděli často zavřeno.": {
+  "uk": "Новим для мене було те, що магазини в неділю часто зачинені.",
+  "ru": "Новым для меня было то, что магазины в воскресенье часто закрыты.",
+  "en": "What was new for me was that shops are often closed on Sunday.",
+  "vi": "Điều mới với tôi là cửa hàng thường đóng cửa vào Chủ nhật."
+ },
+ "Které místo v Česku jste navštívil jako první?": {
+  "uk": "Яке місце в Чехії ви відвідали першим?",
+  "ru": "Какое место в Чехии вы посетили первым?",
+  "en": "Which place in the Czech Republic did you visit first?",
+  "vi": "Nơi đầu tiên bạn đến thăm ở Séc là đâu?"
+ },
+ "Jako první jsem navštívil Prahu a Karlův most.": {
+  "uk": "Першою я відвідав Прагу і Карлів міст.",
+  "ru": "Первой я посетил Прагу и Карлов мост.",
+  "en": "The first place I visited was Prague and Charles Bridge.",
+  "vi": "Nơi đầu tiên tôi đến là Praha và cầu Charles."
+ },
+ "Co jste se v Česku naučil?": {
+  "uk": "Чого ви навчилися в Чехії?",
+  "ru": "Чему вы научились в Чехии?",
+  "en": "What have you learned in the Czech Republic?",
+  "vi": "Bạn đã học được gì ở Séc?"
+ },
+ "Naučil jsem se česky a třídit odpad.": {
+  "uk": "Я навчився чеської і сортувати сміття.",
+  "ru": "Я научился чешскому и сортировать мусор.",
+  "en": "I learned Czech and how to sort rubbish.",
+  "vi": "Tôi đã học tiếng Séc và cách phân loại rác."
+ },
+ "Zůstanete v Česku?": {
+  "uk": "Ви залишитеся в Чехії?",
+  "ru": "Вы останетесь в Чехии?",
+  "en": "Will you stay in the Czech Republic?",
+  "vi": "Bạn sẽ ở lại Séc chứ?"
+ },
+ "Ano, chci tady zůstat a dostat trvalý pobyt.": {
+  "uk": "Так, я хочу тут залишитися й отримати ПМЖ.",
+  "ru": "Да, я хочу здесь остаться и получить ПМЖ.",
+  "en": "Yes, I want to stay here and get permanent residence.",
+  "vi": "Có, tôi muốn ở lại đây và có thẻ thường trú."
+ },
+ "Kam byste v Česku chtěl ještě jet?": {
+  "uk": "Куди в Чехії ви ще хотіли б поїхати?",
+  "ru": "Куда в Чехии вы ещё хотели бы поехать?",
+  "en": "Where else in the Czech Republic would you like to go?",
+  "vi": "Bạn còn muốn đi đâu nữa ở Séc?"
+ },
+ "Chtěl bych ještě jet na Moravu na víno.": {
+  "uk": "Я ще хотів би поїхати на Моравію на вино.",
+  "ru": "Я ещё хотел бы поехать в Моравию на вино.",
+  "en": "I'd still like to go to Moravia for the wine.",
+  "vi": "Tôi còn muốn đến Moravia để thưởng thức rượu vang."
+ },
+ "Výborně! Procvičte si téma 31 na webu Zkouška A2 nanečisto, odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.": {
+  "uk": "Чудово! Потренуйте тему 31 на сайті Zkouška A2 nanečisto, посилання — в описі відео. І підписуйтеся на канал: щодня нове відео.",
+  "ru": "Отлично! Потренируйте тему 31 на сайте Zkouška A2 nanečisto, ссылка — в описании видео. И подписывайтесь на канал: каждый день новое видео.",
+  "en": "Well done! Practise topic 31 on the Zkouška A2 nanečisto website — the link is in the description. And subscribe — there's a new video every day.",
+  "vi": "Tuyệt vời! Hãy luyện chủ đề 31 trên trang Zkouška A2 nanečisto, link ở phần mô tả. Và hãy đăng ký kênh — mỗi ngày có video mới."
+ },
+ "Mluvení, úloha dvě. Karta číslo 31. Jste v obchodě s mobilními telefony. Chcete nový tarif. Položte čtyři otázky.": {
+  "uk": "Мовлення, завдання 2. Картка № 31. Ви в магазині мобільних телефонів. Ви хочете новий тариф. Поставте чотири питання.",
+  "ru": "Говорение, задание 2. Карточка № 31. Вы в магазине мобильных телефонов. Вы хотите новый тариф. Задайте четыре вопроса.",
+  "en": "Speaking, task 2. Card no. 31. You are in a mobile phone shop. You want a new plan. Ask four questions.",
+  "vi": "Nói, bài 2. Thẻ số 31. Bạn đang ở cửa hàng điện thoại. Bạn muốn gói cước mới. Hãy đặt bốn câu hỏi."
+ },
+ "Jste v obchodě s mobilními telefony. Chcete nový tarif.": {
+  "uk": "Ви в магазині мобільних телефонів. Ви хочете новий тариф.",
+  "ru": "Вы в магазине мобильных телефонов. Вы хотите новый тариф.",
+  "en": "You are in a mobile phone shop. You want a new plan.",
+  "vi": "Bạn đang ở cửa hàng điện thoại. Bạn muốn gói cước mới."
+ },
+ "Dobrý den, kolik stojí tento tarif?": {
+  "uk": "Добрий день, скільки коштує цей тариф?",
+  "ru": "Добрый день, сколько стоит этот тариф?",
+  "en": "Hello, how much is this plan?",
+  "vi": "Xin chào, gói cước này giá bao nhiêu?"
+ },
+ "Tarif stojí 499 Kč měsíčně.": {
+  "uk": "Тариф коштує 499 крон на місяць.",
+  "ru": "Тариф стоит 499 крон в месяц.",
+  "en": "The plan costs 499 crowns a month.",
+  "vi": "Gói cước giá 499 korun mỗi tháng."
+ },
+ "Kolik mám dat?": {
+  "uk": "Скільки в мене даних?",
+  "ru": "Сколько у меня данных?",
+  "en": "How much data do I get?",
+  "vi": "Tôi có bao nhiêu dữ liệu?"
+ },
+ "Máte 20 gigabajtů dat.": {
+  "uk": "У вас 20 гігабайтів даних.",
+  "ru": "У вас 20 гигабайт данных.",
+  "en": "You get 20 gigabytes of data.",
+  "vi": "Bạn có 20 gigabyte dữ liệu."
+ },
+ "Kolik stojí volání do zahraničí?": {
+  "uk": "Скільки коштують дзвінки за кордон?",
+  "ru": "Сколько стоят звонки за границу?",
+  "en": "How much do calls abroad cost?",
+  "vi": "Gọi ra nước ngoài giá bao nhiêu?"
+ },
+ "Volání na Ukrajinu je za 5 Kč za minutu.": {
+  "uk": "Дзвінки в Україну — 5 крон за хвилину.",
+  "ru": "Звонки в Украину — 5 крон за минуту.",
+  "en": "Calls to Ukraine are 5 crowns a minute.",
+  "vi": "Gọi về Ukraina 5 korun một phút."
+ },
+ "Můžu si nechat staré číslo?": {
+  "uk": "Чи можу я залишити старий номер?",
+  "ru": "Могу ли я оставить старый номер?",
+  "en": "Can I keep my old number?",
+  "vi": "Tôi có thể giữ số cũ không?"
+ },
+ "Ano, staré číslo vám převedeme.": {
+  "uk": "Так, старий номер ми вам перенесемо.",
+  "ru": "Да, старый номер мы вам перенесём.",
+  "en": "Yes, we will transfer your old number.",
+  "vi": "Có, chúng tôi sẽ chuyển số cũ cho bạn."
+ },
+ "Procvičte si kartu 31 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.": {
+  "uk": "Потренуйте картку 31 на сайті Zkouška A2 nanečisto. Посилання — в описі відео. І підписуйтеся на канал: щодня нове відео.",
+  "ru": "Потренируйте карточку 31 на сайте Zkouška A2 nanečisto. Ссылка — в описании видео. И подписывайтесь на канал: каждый день новое видео.",
+  "en": "Practise card 31 on the Zkouška A2 nanečisto website. The link is in the video description. And subscribe — there's a new video every day.",
+  "vi": "Hãy luyện thẻ 31 trên trang Zkouška A2 nanečisto. Đường link ở phần mô tả video. Và hãy đăng ký kênh — mỗi ngày có video mới."
+ },
+ "Mluvení, úloha tři. Příběh číslo 31: Pracovní pohovor. Jak dopadl pohovor paní Kovalenko? Vyprávějte podle obrázků v minulém čase.": {
+  "uk": "Мовлення, завдання 3. Розповідь № 31: Співбесіда. Як пройшла співбесіда пані Коваленко? Розкажіть за картинками в минулому часі.",
+  "ru": "Говорение, задание 3. Рассказ № 31: Собеседование. Как прошло собеседование госпожи Коваленко? Расскажите по картинкам в прошедшем времени.",
+  "en": "Speaking, task 3. Story no. 31: A job interview. How did Mrs Kovalenko's interview go? Tell the story from the pictures in the past tense.",
+  "vi": "Nói, bài 3. Câu chuyện số 31: Phỏng vấn xin việc. Buổi phỏng vấn của bà Kovalenko diễn ra thế nào? Hãy kể theo tranh ở thì quá khứ."
+ },
+ "Jak dopadl pohovor paní Kovalenko?": {
+  "uk": "Як пройшла співбесіда пані Коваленко?",
+  "ru": "Как прошло собеседование госпожи Коваленко?",
+  "en": "How did Mrs Kovalenko's interview go?",
+  "vi": "Buổi phỏng vấn của bà Kovalenko diễn ra thế nào?"
+ },
+ "Minulý měsíc hledala paní Kovalenko novou práci.": {
+  "uk": "Минулого місяця пані Коваленко шукала нову роботу.",
+  "ru": "В прошлом месяце госпожа Коваленко искала новую работу.",
+  "en": "Last month Mrs Kovalenko was looking for a new job.",
+  "vi": "Tháng trước bà Kovalenko tìm việc mới."
+ },
+ "Na internetu našla inzerát na místo v kanceláři.": {
+  "uk": "В інтернеті вона знайшла оголошення про місце в офісі.",
+  "ru": "В интернете она нашла объявление о месте в офисе.",
+  "en": "On the internet she found an ad for an office job.",
+  "vi": "Trên mạng bà tìm thấy tin tuyển dụng việc văn phòng."
+ },
+ "Napsala životopis v češtině a poslala ho do firmy.": {
+  "uk": "Вона написала резюме чеською і надіслала його у фірму.",
+  "ru": "Она написала резюме на чешском и отправила его в фирму.",
+  "en": "She wrote a CV in Czech and sent it to the company.",
+  "vi": "Bà viết sơ yếu lý lịch bằng tiếng Séc và gửi cho công ty."
+ },
+ "Za tři dny jí zavolali a pozvali ji na pohovor.": {
+  "uk": "Через три дні їй зателефонували й запросили на співбесіду.",
+  "ru": "Через три дня ей позвонили и пригласили на собеседование.",
+  "en": "Three days later they called her and invited her to an interview.",
+  "vi": "Ba ngày sau họ gọi điện và mời bà đi phỏng vấn."
+ },
+ "Byla nervózní, ale připravila se.": {
+  "uk": "Вона хвилювалася, але підготувалася.",
+  "ru": "Она волновалась, но подготовилась.",
+  "en": "She was nervous, but she prepared.",
+  "vi": "Bà hồi hộp nhưng đã chuẩn bị kỹ."
+ },
+ "Na pohovoru mluvila o své práci a o tom, co umí.": {
+  "uk": "На співбесіді вона розповідала про свою роботу і про те, що вміє.",
+  "ru": "На собеседовании она рассказывала о своей работе и о том, что умеет.",
+  "en": "At the interview she talked about her work and what she can do.",
+  "vi": "Trong buổi phỏng vấn bà nói về công việc của mình và những gì bà biết làm."
+ },
+ "Za týden jí firma zavolala, že práci dostala.": {
+  "uk": "Через тиждень фірма їй зателефонувала, що вона отримала роботу.",
+  "ru": "Через неделю фирма ей позвонила, что она получила работу.",
+  "en": "A week later the company called her to say she got the job.",
+  "vi": "Một tuần sau công ty gọi báo bà đã được nhận."
+ },
+ "Byla moc šťastná.": {
+  "uk": "Вона була дуже щаслива.",
+  "ru": "Она была очень счастлива.",
+  "en": "She was very happy.",
+  "vi": "Bà rất hạnh phúc."
+ },
+ "Vyprávějte příběh 31 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.": {
+  "uk": "Розкажіть розповідь 31 на сайті Zkouška A2 nanečisto. Посилання — в описі відео. І підписуйтеся на канал: щодня нове відео.",
+  "ru": "Расскажите рассказ 31 на сайте Zkouška A2 nanečisto. Ссылка — в описании видео. И подписывайтесь на канал: каждый день новое видео.",
+  "en": "Tell story 31 on the Zkouška A2 nanečisto website. The link is in the video description. And subscribe — there's a new video every day.",
+  "vi": "Hãy kể câu chuyện 31 trên trang Zkouška A2 nanečisto. Đường link ở phần mô tả video. Và hãy đăng ký kênh — mỗi ngày có video mới."
+ },
+ "Mluvení, úloha čtyři. Situace číslo 31. Zkoušející vám řekne situaci. Domluvte se s ní, vyberte jednu možnost a řekněte proč.": {
+  "uk": "Мовлення, завдання 4. Ситуація № 31. Екзаменаторка розповість вам ситуацію. Домовтеся з нею, виберіть один варіант і скажіть чому.",
+  "ru": "Говорение, задание 4. Ситуация № 31. Экзаменатор расскажет вам ситуацию. Договоритесь с ней, выберите один вариант и скажите почему.",
+  "en": "Speaking, task 4. Situation no. 31. The examiner will describe a situation. Agree with her, choose one option and say why.",
+  "vi": "Nói, bài 4. Tình huống số 31. Giám khảo sẽ nêu tình huống. Hãy thỏa thuận với cô ấy, chọn một phương án và nói lý do."
+ },
+ "Jedeme na výlet. Co si vezmeme k jídlu? Máš nějaký nápad? Můžeš vybírat z těchto možností.": {
+  "uk": "Ми їдемо на прогулянку. Що візьмемо поїсти? Є якась ідея? Можеш вибрати з цих варіантів.",
+  "ru": "Мы едем на прогулку. Что возьмём поесть? Есть какая-нибудь идея? Можешь выбрать из этих вариантов.",
+  "en": "We're going on a trip. What shall we take to eat? Any ideas? You can choose from these options.",
+  "vi": "Chúng ta đi dã ngoại. Mang gì theo ăn nhỉ? Bạn có ý gì không? Bạn có thể chọn từ các phương án này."
+ },
+ "Můžeme si udělat chlebíčky.": {
+  "uk": "Можемо зробити бутерброди.",
+  "ru": "Можем сделать бутерброды.",
+  "en": "We can make open sandwiches.",
+  "vi": "Chúng ta có thể làm bánh mì kẹp."
+ },
+ "Chlebíčky se v teple zkazí.": {
+  "uk": "Бутерброди в теплі зіпсуються.",
+  "ru": "Бутерброды в тепле испортятся.",
+  "en": "The sandwiches will go off in the heat.",
+  "vi": "Bánh mì kẹp sẽ bị hỏng khi trời nóng."
+ },
+ "Tak si vezmeme ovoce.": {
+  "uk": "Тоді візьмемо фрукти.",
+  "ru": "Тогда возьмём фрукты.",
+  "en": "Then let's take fruit.",
+  "vi": "Vậy mang trái cây nhé."
+ },
+ "Ovoce mě nenasytí, budu mít hlad.": {
+  "uk": "Фрукти мене не наситять, я буду голодна.",
+  "ru": "Фрукты меня не насытят, я буду голодная.",
+  "en": "Fruit won't fill me up, I'll be hungry.",
+  "vi": "Trái cây không đủ no, tôi sẽ bị đói."
+ },
+ "Tak si cestou koupíme pizzu.": {
+  "uk": "Тоді дорогою купимо піцу.",
+  "ru": "Тогда по дороге купим пиццу.",
+  "en": "Then we'll buy pizza on the way.",
+  "vi": "Vậy trên đường đi mình mua pizza."
+ },
+ "Protože je v batohu lehká a všichni ji mají rádi.": {
+  "uk": "Бо в рюкзаку вона легка і всі її люблять.",
+  "ru": "Потому что в рюкзаке она лёгкая и все её любят.",
+  "en": "Because it's light in the backpack and everyone likes it.",
+  "vi": "Vì nó nhẹ trong ba lô và ai cũng thích."
+ },
+ "Platí, koupíme pizzu u nádraží.": {
+  "uk": "Домовились, купимо піцу біля вокзалу.",
+  "ru": "Договорились, купим пиццу у вокзала.",
+  "en": "Deal, we'll buy pizza by the station.",
+  "vi": "Được, mình mua pizza gần nhà ga."
+ },
+ "Procvičte si situaci 31 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.": {
+  "uk": "Потренуйте ситуацію 31 на сайті Zkouška A2 nanečisto. Посилання — в описі відео. І підписуйтеся на канал: щодня нове відео.",
+  "ru": "Потренируйте ситуацию 31 на сайте Zkouška A2 nanečisto. Ссылка — в описании видео. И подписывайтесь на канал: каждый день новое видео.",
+  "en": "Practise situation 31 on the Zkouška A2 nanečisto website. The link is in the video description. And subscribe — there's a new video every day.",
+  "vi": "Hãy luyện tình huống 31 trên trang Zkouška A2 nanečisto. Đường link ở phần mô tả video. Và hãy đăng ký kênh — mỗi ngày có video mới."
+ },
+ "Nehoda se stala včera odpoledne na parkovišti u supermarketu v Mělníku.": {
+  "uk": "Аварія сталася вчора після обіду на парковці біля супермаркету в Мельнику.",
+  "ru": "Авария произошла вчера днём на парковке у супермаркета в Мельнике.",
+  "en": "The accident happened yesterday afternoon in the supermarket car park in Mělník.",
+  "vi": "Tai nạn xảy ra chiều hôm qua tại bãi đỗ xe siêu thị ở Mělník."
+ },
+ "Řídil jste už někdy auto?": {
+  "uk": "Ви вже колись водили авто?",
+  "ru": "Вы уже когда-нибудь водили машину?",
+  "en": "Have you ever driven a car?",
+  "vi": "Bạn đã bao giờ lái ô tô chưa?"
+ }
+}

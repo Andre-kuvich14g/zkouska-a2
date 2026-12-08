@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,319
+Writing, task 1. Form no. 31. You want to go on a trip with a travel agency. Fill in the booking. Answer in a full sentence, at least 10 words.
+
+2
+00:00:13,167 --> 00:00:14,915
+Where and when do you want to go?
+
+3
+00:00:20,567 --> 00:00:23,490
+We want to go to Vienna for three days at the end of November.
+
+4
+00:00:24,533 --> 00:00:26,098
+How many people will go?
+
+5
+00:00:31,733 --> 00:00:37,818
+Four people will go: me, my wife and two children aged eight and ten.
+
+6
+00:00:38,867 --> 00:00:40,589
+What do you want to see on the trip?
+
+7
+00:00:46,233 --> 00:00:49,993
+On the trip we want to see a castle, the Christmas markets and a big zoo.
+
+8
+00:00:51,033 --> 00:00:59,521
+Fill in form 31 on the Zkouška A2 nanečisto website. The link is in the video description. And subscribe — there's a new video every day.

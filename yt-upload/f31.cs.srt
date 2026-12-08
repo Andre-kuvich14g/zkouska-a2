@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,319
+Psaní, úloha jedna. Formulář číslo 31. Chcete jet na výlet s cestovní kanceláří. Vyplňte objednávku. Odpovězte celou větou, minimálně deset slov.
+
+2
+00:00:13,167 --> 00:00:14,915
+Kam chcete jet a kdy?
+
+3
+00:00:20,567 --> 00:00:23,490
+Chceme jet na tři dny do Vídně na konci listopadu.
+
+4
+00:00:24,533 --> 00:00:26,098
+Kolik osob pojede?
+
+5
+00:00:31,733 --> 00:00:37,818
+Pojedou čtyři osoby: já, manželka a dvě děti, kterým je osm a deset let.
+
+6
+00:00:38,867 --> 00:00:40,589
+Co chcete na výletě vidět?
+
+7
+00:00:46,233 --> 00:00:49,993
+Na výletě chceme vidět zámek, vánoční trhy a velkou zoo.
+
+8
+00:00:51,033 --> 00:00:59,521
+Vyplňte formulář 31 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.

@@ -1,0 +1,43 @@
+1
+00:00:00,200 --> 00:00:10,124
+Mluvení, úloha čtyři. Situace číslo 31. Zkoušející vám řekne situaci. Domluvte se s ní, vyberte jednu možnost a řekněte proč.
+
+2
+00:00:10,967 --> 00:00:17,182
+Jedeme na výlet. Co si vezmeme k jídlu? Máš nějaký nápad? Můžeš vybírat z těchto možností.
+
+3
+00:00:22,833 --> 00:00:24,634
+Můžeme si udělat chlebíčky.
+
+4
+00:00:25,100 --> 00:00:26,952
+Chlebíčky se v teple zkazí.
+
+5
+00:00:27,400 --> 00:00:29,017
+Tak si vezmeme ovoce.
+
+6
+00:00:29,467 --> 00:00:31,737
+Ovoce mě nenasytí, budu mít hlad.
+
+7
+00:00:32,200 --> 00:00:34,105
+Tak si cestou koupíme pizzu.
+
+8
+00:00:34,567 --> 00:00:36,602
+A proč myslíš, že je to nejlepší?
+
+9
+00:00:37,067 --> 00:00:40,042
+Protože je v batohu lehká a všichni ji mají rádi.
+
+10
+00:00:40,500 --> 00:00:42,823
+Platí, koupíme pizzu u nádraží.
+
+11
+00:00:43,267 --> 00:00:53,060
+Procvičte si situaci 31 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.

@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,319
+Viết, bài 1. Mẫu đơn số 31. Bạn muốn đi du lịch với công ty lữ hành. Hãy điền phiếu đặt tour. Trả lời bằng câu đầy đủ, ít nhất 10 từ.
+
+2
+00:00:13,167 --> 00:00:14,915
+Bạn muốn đi đâu và khi nào?
+
+3
+00:00:20,567 --> 00:00:23,490
+Chúng tôi muốn đi Viên ba ngày vào cuối tháng Mười Một.
+
+4
+00:00:24,533 --> 00:00:26,098
+Bao nhiêu người sẽ đi?
+
+5
+00:00:31,733 --> 00:00:37,818
+Bốn người sẽ đi: tôi, vợ tôi và hai con, tám tuổi và mười tuổi.
+
+6
+00:00:38,867 --> 00:00:40,589
+Bạn muốn xem gì trong chuyến đi?
+
+7
+00:00:46,233 --> 00:00:49,993
+Trong chuyến đi chúng tôi muốn xem lâu đài, chợ Giáng sinh và vườn thú lớn.
+
+8
+00:00:51,033 --> 00:00:59,521
+Hãy điền mẫu đơn 31 trên trang Zkouška A2 nanečisto. Đường link ở phần mô tả video. Và hãy đăng ký kênh — mỗi ngày có video mới.

@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,445
+Speaking, task 2. Card no. 31. You are in a mobile phone shop. You want a new plan. Ask four questions.
+
+2
+00:00:10,300 --> 00:00:14,059
+You are in a mobile phone shop. You want a new plan.
+
+3
+00:00:14,900 --> 00:00:17,484
+Good afternoon. What can I do for you?
+
+4
+00:00:23,133 --> 00:00:25,534
+Hello, how much is this plan?
+
+5
+00:00:26,100 --> 00:00:29,572
+The plan costs 499 crowns a month.
+
+6
+00:00:35,233 --> 00:00:36,485
+How much data do I get?
+
+7
+00:00:37,033 --> 00:00:38,781
+You get 20 gigabytes of data.
+
+8
+00:00:44,433 --> 00:00:46,416
+How much do calls abroad cost?
+
+9
+00:00:46,967 --> 00:00:50,125
+Calls to Ukraine are 5 crowns a minute.
+
+10
+00:00:55,767 --> 00:00:57,619
+Can I keep my old number?
+
+11
+00:00:58,167 --> 00:01:00,620
+Yes, we will transfer your old number.
+
+12
+00:01:01,267 --> 00:01:04,373
+Thank you for the information. Goodbye.
+
+13
+00:01:05,033 --> 00:01:06,285
+Goodbye.
+
+14
+00:01:06,933 --> 00:01:16,414
+Practise card 31 on the Zkouška A2 nanečisto website. The link is in the video description. And subscribe — there's a new video every day.

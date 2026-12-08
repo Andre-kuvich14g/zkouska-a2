@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,445
+Nói, bài 2. Thẻ số 31. Bạn đang ở cửa hàng điện thoại. Bạn muốn gói cước mới. Hãy đặt bốn câu hỏi.
+
+2
+00:00:10,300 --> 00:00:14,059
+Bạn đang ở cửa hàng điện thoại. Bạn muốn gói cước mới.
+
+3
+00:00:14,900 --> 00:00:17,484
+Xin chào. Tôi có thể giúp gì cho bạn?
+
+4
+00:00:23,133 --> 00:00:25,534
+Xin chào, gói cước này giá bao nhiêu?
+
+5
+00:00:26,100 --> 00:00:29,572
+Gói cước giá 499 korun mỗi tháng.
+
+6
+00:00:35,233 --> 00:00:36,485
+Tôi có bao nhiêu dữ liệu?
+
+7
+00:00:37,033 --> 00:00:38,781
+Bạn có 20 gigabyte dữ liệu.
+
+8
+00:00:44,433 --> 00:00:46,416
+Gọi ra nước ngoài giá bao nhiêu?
+
+9
+00:00:46,967 --> 00:00:50,125
+Gọi về Ukraina 5 korun một phút.
+
+10
+00:00:55,767 --> 00:00:57,619
+Tôi có thể giữ số cũ không?
+
+11
+00:00:58,167 --> 00:01:00,620
+Có, chúng tôi sẽ chuyển số cũ cho bạn.
+
+12
+00:01:01,267 --> 00:01:04,373
+Cảm ơn thông tin. Tạm biệt.
+
+13
+00:01:05,033 --> 00:01:06,285
+Tạm biệt.
+
+14
+00:01:06,933 --> 00:01:16,414
+Hãy luyện thẻ 31 trên trang Zkouška A2 nanečisto. Đường link ở phần mô tả video. Và hãy đăng ký kênh — mỗi ngày có video mới.
