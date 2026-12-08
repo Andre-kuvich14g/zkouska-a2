@@ -1,0 +1,439 @@
+1
+00:00:00,200 --> 00:00:09,393
+Poslech. Cvičný test číslo sedm. Uslyšíte pět úloh. Každou nahrávku uslyšíte dvakrát. Připravte si papír a tužku.
+
+2
+00:00:10,333 --> 00:00:21,694
+Úloha jedna. Uslyšíte pět krátkých dialogů. Ke každému dialogu vyberte jednu správnou odpověď A, B, C nebo D.
+
+3
+00:00:22,633 --> 00:00:23,833
+Číslo 1.
+
+4
+00:00:29,267 --> 00:00:32,739
+Neviděl jsi moje brýle? Nemůžu nic přečíst.
+
+5
+00:00:33,333 --> 00:00:37,563
+Telefon máš na stole a klíče v kabátě. Brýle jsem neviděl.
+
+6
+00:00:38,167 --> 00:00:40,202
+Ráno jsem je měla v kuchyni.
+
+7
+00:00:40,800 --> 00:00:42,783
+Počkej, nejsou na tvé hlavě?
+
+8
+00:00:45,133 --> 00:00:48,605
+Neviděl jsi moje brýle? Nemůžu nic přečíst.
+
+9
+00:00:49,200 --> 00:00:53,430
+Telefon máš na stole a klíče v kabátě. Brýle jsem neviděl.
+
+10
+00:00:54,033 --> 00:00:56,069
+Ráno jsem je měla v kuchyni.
+
+11
+00:00:56,667 --> 00:00:58,650
+Počkej, nejsou na tvé hlavě?
+
+12
+00:01:13,622 --> 00:01:14,325
+Číslo 2.
+
+13
+00:01:19,789 --> 00:01:21,328
+Kolik stojí ta jablka?
+
+14
+00:01:21,922 --> 00:01:26,100
+Červená jsou za třicet devět korun kilo, zelená za dvacet devět.
+
+15
+00:01:26,689 --> 00:01:28,071
+Dám si kilo červených.
+
+16
+00:01:28,656 --> 00:01:30,090
+Prosím, tady jsou.
+
+17
+00:01:32,456 --> 00:01:33,995
+Kolik stojí ta jablka?
+
+18
+00:01:34,589 --> 00:01:38,766
+Červená jsou za třicet devět korun kilo, zelená za dvacet devět.
+
+19
+00:01:39,356 --> 00:01:40,738
+Dám si kilo červených.
+
+20
+00:01:41,322 --> 00:01:42,757
+Prosím, tady jsou.
+
+21
+00:01:57,056 --> 00:01:57,837
+Číslo 3.
+
+22
+00:02:03,289 --> 00:02:05,794
+Paní Nová, můžeme mít schůzku dnes?
+
+23
+00:02:06,389 --> 00:02:09,391
+Dnes ani zítra nemám čas. Co ve čtvrtek?
+
+24
+00:02:09,989 --> 00:02:13,983
+Ve čtvrtek ráno je to pro mě dobré. V pátek jsem na dovolené.
+
+25
+00:02:14,589 --> 00:02:16,572
+Dobře, tak ve čtvrtek v devět.
+
+26
+00:02:18,922 --> 00:02:21,428
+Paní Nová, můžeme mít schůzku dnes?
+
+27
+00:02:22,022 --> 00:02:25,024
+Dnes ani zítra nemám čas. Co ve čtvrtek?
+
+28
+00:02:25,622 --> 00:02:29,617
+Ve čtvrtek ráno je to pro mě dobré. V pátek jsem na dovolené.
+
+29
+00:02:30,222 --> 00:02:32,205
+Dobře, tak ve čtvrtek v devět.
+
+30
+00:02:47,378 --> 00:02:48,238
+Číslo 4.
+
+31
+00:02:53,678 --> 00:02:55,112
+Hraješ pořád fotbal?
+
+32
+00:02:55,711 --> 00:03:00,855
+Ne, fotbal jsem hrál jen ve škole. Teď hraju hokej, dvakrát týdně na zimním stadionu.
+
+33
+00:03:01,444 --> 00:03:02,565
+A tenis?
+
+34
+00:03:03,178 --> 00:03:04,795
+Na tenis nemám čas.
+
+35
+00:03:07,144 --> 00:03:08,579
+Hraješ pořád fotbal?
+
+36
+00:03:09,178 --> 00:03:14,322
+Ne, fotbal jsem hrál jen ve škole. Teď hraju hokej, dvakrát týdně na zimním stadionu.
+
+37
+00:03:14,911 --> 00:03:16,032
+A tenis?
+
+38
+00:03:16,644 --> 00:03:18,262
+Na tenis nemám čas.
+
+39
+00:03:32,678 --> 00:03:33,485
+Číslo 5.
+
+40
+00:03:38,944 --> 00:03:40,797
+Pracuješ ještě v tom hotelu?
+
+41
+00:03:41,411 --> 00:03:44,047
+Ne, už rok pracuju v kanceláři účetní firmy.
+
+42
+00:03:44,644 --> 00:03:45,896
+A baví tě to?
+
+43
+00:03:46,511 --> 00:03:49,931
+Ano, mám pevnou pracovní dobu a víkendy volno.
+
+44
+00:03:52,278 --> 00:03:54,130
+Pracuješ ještě v tom hotelu?
+
+45
+00:03:54,744 --> 00:03:57,381
+Ne, už rok pracuju v kanceláři účetní firmy.
+
+46
+00:03:57,978 --> 00:03:59,229
+A baví tě to?
+
+47
+00:03:59,844 --> 00:04:03,264
+Ano, mám pevnou pracovní dobu a víkendy volno.
+
+48
+00:04:17,656 --> 00:04:29,121
+Úloha dvě. Uslyšíte pět krátkých oznámení. Ke každému vyberte jednu správnou odpověď A, B, C nebo D.
+
+49
+00:04:30,056 --> 00:04:30,915
+Číslo 6.
+
+50
+00:04:36,356 --> 00:04:49,493
+V bistru Slunce máme tento týden polední menu za sto čtyřicet devět korun. Dětské menu stojí osmdesát devět korun. Polévka samostatně stojí třicet devět korun.
+
+51
+00:04:51,856 --> 00:05:04,993
+V bistru Slunce máme tento týden polední menu za sto čtyřicet devět korun. Dětské menu stojí osmdesát devět korun. Polévka samostatně stojí třicet devět korun.
+
+52
+00:05:19,467 --> 00:05:20,379
+Číslo 7.
+
+53
+00:05:25,833 --> 00:05:35,340
+Vážení zákazníci, oddělení hraček se přestěhovalo z prvního patra do třetího patra. V prvním patře je nyní oddělení sportu. Pokladny najdete v přízemí.
+
+54
+00:05:37,700 --> 00:05:47,206
+Vážení zákazníci, oddělení hraček se přestěhovalo z prvního patra do třetího patra. V prvním patře je nyní oddělení sportu. Pokladny najdete v přízemí.
+
+55
+00:06:01,478 --> 00:06:02,468
+Číslo 8.
+
+56
+00:06:07,911 --> 00:06:18,776
+Koncert skupiny Kabát se z technických důvodů nebude konat v sobotu, ale v neděli. Vstupenky platí. Kdo v neděli nemůže, dostane peníze zpátky.
+
+57
+00:06:21,111 --> 00:06:31,976
+Koncert skupiny Kabát se z technických důvodů nebude konat v sobotu, ale v neděli. Vstupenky platí. Kdo v neděli nemůže, dostane peníze zpátky.
+
+58
+00:06:46,067 --> 00:06:47,005
+Číslo 9.
+
+59
+00:06:52,467 --> 00:07:04,585
+Řidiči, pozor! Na náměstí je nově parkování placené, stojí čtyřicet korun za hodinu. Zdarma můžete parkovat na parkovišti u obchodního centra. U nádraží a u nemocnice platíte dvacet korun.
+
+60
+00:07:06,933 --> 00:07:19,052
+Řidiči, pozor! Na náměstí je nově parkování placené, stojí čtyřicet korun za hodinu. Zdarma můžete parkovat na parkovišti u obchodního centra. U nádraží a u nemocnice platíte dvacet korun.
+
+61
+00:07:34,133 --> 00:07:35,071
+Číslo 10.
+
+62
+00:07:40,533 --> 00:07:51,163
+Lékárna Dr. Max vám přeje dobrý den. Tento měsíc máme slevu dvacet procent na všechny vitamíny. Léky na chřipku a krémy prodáváme za běžné ceny.
+
+63
+00:07:53,500 --> 00:08:04,130
+Lékárna Dr. Max vám přeje dobrý den. Tento měsíc máme slevu dvacet procent na všechny vitamíny. Léky na chřipku a krémy prodáváme za běžné ceny.
+
+64
+00:08:18,244 --> 00:08:27,803
+Úloha tři. Uslyšíte pět krátkých textů. Ke každému textu vyberte správnou možnost A až G. Dvě možnosti jsou navíc.
+
+65
+00:08:28,744 --> 00:08:29,761
+Číslo 11.
+
+66
+00:08:35,211 --> 00:08:44,169
+Jsem Ahmed z Jordánska. Přijel jsem do Česka studovat medicínu v Praze. Až školu dokončím, chci tady pracovat jako lékař.
+
+67
+00:08:46,511 --> 00:08:55,469
+Jsem Ahmed z Jordánska. Přijel jsem do Česka studovat medicínu v Praze. Až školu dokončím, chci tady pracovat jako lékař.
+
+68
+00:09:09,056 --> 00:09:10,072
+Číslo 12.
+
+69
+00:09:15,522 --> 00:09:26,021
+Jsem Jessica z Kanady. Na dovolené v Itálii jsem potkala Čecha Martina. Zamilovali jsme se a já jsem se kvůli němu přestěhovala sem.
+
+70
+00:09:28,356 --> 00:09:38,855
+Jsem Jessica z Kanady. Na dovolené v Itálii jsem potkala Čecha Martina. Zamilovali jsme se a já jsem se kvůli němu přestěhovala sem.
+
+71
+00:09:52,700 --> 00:09:53,769
+Číslo 13.
+
+72
+00:09:59,233 --> 00:10:06,833
+Jsem Dmytro z Charkova. Když začala válka, museli jsme s rodinou odejít. Teď bydlíme v Mělníku.
+
+73
+00:10:09,167 --> 00:10:16,766
+Jsem Dmytro z Charkova. Když začala válka, museli jsme s rodinou odejít. Teď bydlíme v Mělníku.
+
+74
+00:10:29,767 --> 00:10:30,862
+Číslo 14.
+
+75
+00:10:36,300 --> 00:10:41,966
+Jsem Kim z Koreje. Moje firma má továrnu v Česku. Poslali mě sem na tři roky jako manažerku.
+
+76
+00:10:44,300 --> 00:10:49,966
+Jsem Kim z Koreje. Moje firma má továrnu v Česku. Poslali mě sem na tři roky jako manažerku.
+
+77
+00:11:02,922 --> 00:11:04,017
+Číslo 15.
+
+78
+00:11:09,456 --> 00:11:17,865
+Jsem Tomás z Chile. Moje sestra tady žije patnáct let. Chtěl jsem být blízko ní a jejích dětí, tak jsem přijel.
+
+79
+00:11:20,222 --> 00:11:28,631
+Jsem Tomás z Chile. Moje sestra tady žije patnáct let. Chtěl jsem být blízko ní a jejích dětí, tak jsem přijel.
+
+80
+00:11:42,011 --> 00:11:51,935
+Úloha čtyři. Uslyšíte pět krátkých dialogů. Ke každému dialogu vyberte správný obrázek A až F. Jeden obrázek je navíc.
+
+81
+00:11:52,878 --> 00:11:54,156
+Číslo 16.
+
+82
+00:11:59,611 --> 00:12:03,606
+Kde si můžu ohřát oběd? Je tady na koleji nějaká kuchyňka?
+
+83
+00:12:04,211 --> 00:12:07,265
+Ano, na konci chodby, je tam mikrovlnka.
+
+84
+00:12:09,611 --> 00:12:13,606
+Kde si můžu ohřát oběd? Je tady na koleji nějaká kuchyňka?
+
+85
+00:12:14,211 --> 00:12:17,265
+Ano, na konci chodby, je tam mikrovlnka.
+
+86
+00:12:30,544 --> 00:12:31,535
+Číslo 17.
+
+87
+00:12:36,978 --> 00:12:40,450
+Potřebuju si vyprat oblečení. Kde jsou pračky?
+
+88
+00:12:41,044 --> 00:12:42,531
+Prádelna je ve sklepě.
+
+89
+00:12:44,878 --> 00:12:48,350
+Potřebuju si vyprat oblečení. Kde jsou pračky?
+
+90
+00:12:48,944 --> 00:12:50,431
+Prádelna je ve sklepě.
+
+91
+00:13:03,044 --> 00:13:04,192
+Číslo 18.
+
+92
+00:13:09,644 --> 00:13:11,628
+Kde můžu nechat auto přes noc?
+
+93
+00:13:12,211 --> 00:13:14,952
+Garáž je pod domem, vjezd je zezadu.
+
+94
+00:13:17,311 --> 00:13:19,294
+Kde můžu nechat auto přes noc?
+
+95
+00:13:19,878 --> 00:13:22,618
+Garáž je pod domem, vjezd je zezadu.
+
+96
+00:13:35,200 --> 00:13:36,295
+Číslo 19.
+
+97
+00:13:41,733 --> 00:13:44,787
+Děti si chtějí hrát venku. Má dům zahradu?
+
+98
+00:13:45,400 --> 00:13:47,801
+Ano, je za domem, s pískovištěm.
+
+99
+00:13:50,167 --> 00:13:53,221
+Děti si chtějí hrát venku. Má dům zahradu?
+
+100
+00:13:53,833 --> 00:13:56,234
+Ano, je za domem, s pískovištěm.
+
+101
+00:14:09,000 --> 00:14:09,781
+Číslo 20.
+
+102
+00:14:15,233 --> 00:14:18,157
+Chtěla bych se osprchovat. Kde je koupelna?
+
+103
+00:14:18,767 --> 00:14:21,742
+Druhé dveře vpravo, ručníky jsou ve skříni.
+
+104
+00:14:24,100 --> 00:14:27,023
+Chtěla bych se osprchovat. Kde je koupelna?
+
+105
+00:14:27,633 --> 00:14:30,609
+Druhé dveře vpravo, ručníky jsou ve skříni.
+
+106
+00:14:43,633 --> 00:14:48,359
+Úloha pět. Uslyšíte hlasovou zprávu. Doplňte pět informací.
+
+107
+00:14:54,300 --> 00:15:28,388
+Dobrý den, pane Tkačenko, tady Hana Svobodová ze základní školy. Váš syn Matvij dnes ve škole spadl na hřišti a bolí ho noha. Není to nic vážného, ale prosím, přijďte pro něj. Je teď u paní zdravotnice v prvním patře. Přijďte nejpozději do jedné hodiny. Na vchodu zazvoňte na sekretariát. Sekretariát se píše velké es e ká er e té á er i á té. Kdybyste nemohl přijít, zavolejte na číslo sedm dva jedna, pět čtyři čtyři, nula jedna tři. Děkuji.
+
+108
+00:15:29,133 --> 00:15:30,568
+Ještě jednou.
+
+109
+00:15:31,333 --> 00:16:05,421
+Dobrý den, pane Tkačenko, tady Hana Svobodová ze základní školy. Váš syn Matvij dnes ve škole spadl na hřišti a bolí ho noha. Není to nic vážného, ale prosím, přijďte pro něj. Je teď u paní zdravotnice v prvním patře. Přijďte nejpozději do jedné hodiny. Na vchodu zazvoňte na sekretariát. Sekretariát se píše velké es e ká er e té á er i á té. Kdybyste nemohl přijít, zavolejte na číslo sedm dva jedna, pět čtyři čtyři, nula jedna tři. Děkuji.
+
+110
+00:16:21,167 --> 00:16:38,484
+To je konec testu. Spočítejte si body. Za každou správnou odpověď máte jeden bod. Celou zkoušku si můžete zdarma vyzkoušet na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. A odebírejte kanál, každý den je tu nové video.

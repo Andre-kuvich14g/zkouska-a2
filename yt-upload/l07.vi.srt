@@ -1,0 +1,439 @@
+1
+00:00:00,200 --> 00:00:09,393
+Nghe. Bài thi thử số bảy. Bạn sẽ nghe năm bài. Mỗi đoạn ghi âm được phát hai lần. Hãy chuẩn bị giấy và bút.
+
+2
+00:00:10,333 --> 00:00:21,694
+Bài một. Bạn sẽ nghe năm đoạn hội thoại ngắn. Với mỗi đoạn, chọn một đáp án đúng A, B, C hoặc D.
+
+3
+00:00:22,633 --> 00:00:23,833
+Câu 1.
+
+4
+00:00:29,267 --> 00:00:32,739
+Anh có thấy kính của em không? Em không đọc được gì cả.
+
+5
+00:00:33,333 --> 00:00:37,563
+Điện thoại của em ở trên bàn, chìa khóa trong áo khoác. Anh không thấy kính.
+
+6
+00:00:38,167 --> 00:00:40,202
+Sáng nay em để chúng trong bếp.
+
+7
+00:00:40,800 --> 00:00:42,783
+Khoan đã, chẳng phải chúng ở trên đầu em sao?
+
+8
+00:00:45,133 --> 00:00:48,605
+Anh có thấy kính của em không? Em không đọc được gì cả.
+
+9
+00:00:49,200 --> 00:00:53,430
+Điện thoại của em ở trên bàn, chìa khóa trong áo khoác. Anh không thấy kính.
+
+10
+00:00:54,033 --> 00:00:56,069
+Sáng nay em để chúng trong bếp.
+
+11
+00:00:56,667 --> 00:00:58,650
+Khoan đã, chẳng phải chúng ở trên đầu em sao?
+
+12
+00:01:13,622 --> 00:01:14,325
+Câu 2.
+
+13
+00:01:19,789 --> 00:01:21,328
+Táo này giá bao nhiêu?
+
+14
+00:01:21,922 --> 00:01:26,100
+Táo đỏ ba mươi chín korun một cân, táo xanh hai mươi chín.
+
+15
+00:01:26,689 --> 00:01:28,071
+Cho tôi một cân táo đỏ.
+
+16
+00:01:28,656 --> 00:01:30,090
+Của chị đây.
+
+17
+00:01:32,456 --> 00:01:33,995
+Táo này giá bao nhiêu?
+
+18
+00:01:34,589 --> 00:01:38,766
+Táo đỏ ba mươi chín korun một cân, táo xanh hai mươi chín.
+
+19
+00:01:39,356 --> 00:01:40,738
+Cho tôi một cân táo đỏ.
+
+20
+00:01:41,322 --> 00:01:42,757
+Của chị đây.
+
+21
+00:01:57,056 --> 00:01:57,837
+Câu 3.
+
+22
+00:02:03,289 --> 00:02:05,794
+Chị Nová, hôm nay chúng ta họp được không?
+
+23
+00:02:06,389 --> 00:02:09,391
+Hôm nay và ngày mai tôi đều không rảnh. Thứ Năm thì sao?
+
+24
+00:02:09,989 --> 00:02:13,983
+Sáng thứ Năm thì tôi được. Thứ Sáu tôi nghỉ phép.
+
+25
+00:02:14,589 --> 00:02:16,572
+Được, vậy chín giờ thứ Năm.
+
+26
+00:02:18,922 --> 00:02:21,428
+Chị Nová, hôm nay chúng ta họp được không?
+
+27
+00:02:22,022 --> 00:02:25,024
+Hôm nay và ngày mai tôi đều không rảnh. Thứ Năm thì sao?
+
+28
+00:02:25,622 --> 00:02:29,617
+Sáng thứ Năm thì tôi được. Thứ Sáu tôi nghỉ phép.
+
+29
+00:02:30,222 --> 00:02:32,205
+Được, vậy chín giờ thứ Năm.
+
+30
+00:02:47,378 --> 00:02:48,238
+Câu 4.
+
+31
+00:02:53,678 --> 00:02:55,112
+Cậu vẫn chơi bóng đá à?
+
+32
+00:02:55,711 --> 00:03:00,855
+Không, mình chỉ chơi bóng đá hồi đi học. Giờ mình chơi khúc côn cầu, hai lần một tuần ở sân băng.
+
+33
+00:03:01,444 --> 00:03:02,565
+Còn quần vợt?
+
+34
+00:03:03,178 --> 00:03:04,795
+Mình không có thời gian chơi quần vợt.
+
+35
+00:03:07,144 --> 00:03:08,579
+Cậu vẫn chơi bóng đá à?
+
+36
+00:03:09,178 --> 00:03:14,322
+Không, mình chỉ chơi bóng đá hồi đi học. Giờ mình chơi khúc côn cầu, hai lần một tuần ở sân băng.
+
+37
+00:03:14,911 --> 00:03:16,032
+Còn quần vợt?
+
+38
+00:03:16,644 --> 00:03:18,262
+Mình không có thời gian chơi quần vợt.
+
+39
+00:03:32,678 --> 00:03:33,485
+Câu 5.
+
+40
+00:03:38,944 --> 00:03:40,797
+Cậu vẫn làm ở khách sạn đó à?
+
+41
+00:03:41,411 --> 00:03:44,047
+Không, mình đã làm ở văn phòng một công ty kế toán được một năm rồi.
+
+42
+00:03:44,644 --> 00:03:45,896
+Cậu có thích không?
+
+43
+00:03:46,511 --> 00:03:49,931
+Có, mình có giờ làm cố định và cuối tuần được nghỉ.
+
+44
+00:03:52,278 --> 00:03:54,130
+Cậu vẫn làm ở khách sạn đó à?
+
+45
+00:03:54,744 --> 00:03:57,381
+Không, mình đã làm ở văn phòng một công ty kế toán được một năm rồi.
+
+46
+00:03:57,978 --> 00:03:59,229
+Cậu có thích không?
+
+47
+00:03:59,844 --> 00:04:03,264
+Có, mình có giờ làm cố định và cuối tuần được nghỉ.
+
+48
+00:04:17,656 --> 00:04:29,121
+Bài hai. Bạn sẽ nghe năm thông báo ngắn. Với mỗi thông báo, chọn một đáp án đúng A, B, C hoặc D.
+
+49
+00:04:30,056 --> 00:04:30,915
+Câu 6.
+
+50
+00:04:36,356 --> 00:04:49,493
+Tuần này ở quán Slunce, thực đơn trưa giá một trăm bốn mươi chín korun. Thực đơn trẻ em tám mươi chín korun. Riêng súp ba mươi chín korun.
+
+51
+00:04:51,856 --> 00:05:04,993
+Tuần này ở quán Slunce, thực đơn trưa giá một trăm bốn mươi chín korun. Thực đơn trẻ em tám mươi chín korun. Riêng súp ba mươi chín korun.
+
+52
+00:05:19,467 --> 00:05:20,379
+Câu 7.
+
+53
+00:05:25,833 --> 00:05:35,340
+Kính thưa quý khách, gian hàng đồ chơi đã chuyển từ tầng một lên tầng ba. Tầng một bây giờ là gian hàng thể thao. Quầy thu ngân ở tầng trệt.
+
+54
+00:05:37,700 --> 00:05:47,206
+Kính thưa quý khách, gian hàng đồ chơi đã chuyển từ tầng một lên tầng ba. Tầng một bây giờ là gian hàng thể thao. Quầy thu ngân ở tầng trệt.
+
+55
+00:06:01,478 --> 00:06:02,468
+Câu 8.
+
+56
+00:06:07,911 --> 00:06:18,776
+Vì lý do kỹ thuật, buổi hòa nhạc của ban Kabát sẽ không diễn ra thứ Bảy mà vào Chủ nhật. Vé vẫn có hiệu lực. Ai không đến được vào Chủ nhật sẽ được hoàn tiền.
+
+57
+00:06:21,111 --> 00:06:31,976
+Vì lý do kỹ thuật, buổi hòa nhạc của ban Kabát sẽ không diễn ra thứ Bảy mà vào Chủ nhật. Vé vẫn có hiệu lực. Ai không đến được vào Chủ nhật sẽ được hoàn tiền.
+
+58
+00:06:46,067 --> 00:06:47,005
+Câu 9.
+
+59
+00:06:52,467 --> 00:07:04,585
+Các tài xế chú ý! Đỗ xe ở quảng trường giờ phải trả phí, bốn mươi korun một giờ. Bạn có thể đỗ miễn phí ở bãi xe trung tâm thương mại. Ở nhà ga và bệnh viện bạn trả hai mươi korun.
+
+60
+00:07:06,933 --> 00:07:19,052
+Các tài xế chú ý! Đỗ xe ở quảng trường giờ phải trả phí, bốn mươi korun một giờ. Bạn có thể đỗ miễn phí ở bãi xe trung tâm thương mại. Ở nhà ga và bệnh viện bạn trả hai mươi korun.
+
+61
+00:07:34,133 --> 00:07:35,071
+Câu 10.
+
+62
+00:07:40,533 --> 00:07:51,163
+Nhà thuốc Dr. Max xin chào. Tháng này giảm hai mươi phần trăm cho tất cả vitamin. Thuốc cảm cúm và kem bán giá thường.
+
+63
+00:07:53,500 --> 00:08:04,130
+Nhà thuốc Dr. Max xin chào. Tháng này giảm hai mươi phần trăm cho tất cả vitamin. Thuốc cảm cúm và kem bán giá thường.
+
+64
+00:08:18,244 --> 00:08:27,803
+Bài ba. Bạn sẽ nghe năm đoạn ngắn. Với mỗi đoạn, chọn phương án đúng từ A đến G. Có hai phương án thừa.
+
+65
+00:08:28,744 --> 00:08:29,761
+Câu 11.
+
+66
+00:08:35,211 --> 00:08:44,169
+Tôi là Ahmed đến từ Jordan. Tôi đến Séc để học y ở Praha. Khi học xong, tôi muốn làm bác sĩ ở đây.
+
+67
+00:08:46,511 --> 00:08:55,469
+Tôi là Ahmed đến từ Jordan. Tôi đến Séc để học y ở Praha. Khi học xong, tôi muốn làm bác sĩ ở đây.
+
+68
+00:09:09,056 --> 00:09:10,072
+Câu 12.
+
+69
+00:09:15,522 --> 00:09:26,021
+Tôi là Jessica đến từ Canada. Trong kỳ nghỉ ở Ý tôi gặp anh Martin người Séc. Chúng tôi yêu nhau và tôi chuyển đến đây vì anh ấy.
+
+70
+00:09:28,356 --> 00:09:38,855
+Tôi là Jessica đến từ Canada. Trong kỳ nghỉ ở Ý tôi gặp anh Martin người Séc. Chúng tôi yêu nhau và tôi chuyển đến đây vì anh ấy.
+
+71
+00:09:52,700 --> 00:09:53,769
+Câu 13.
+
+72
+00:09:59,233 --> 00:10:06,833
+Tôi là Dmytro đến từ Kharkiv. Khi chiến tranh bắt đầu, gia đình tôi phải rời đi. Giờ chúng tôi sống ở Mělník.
+
+73
+00:10:09,167 --> 00:10:16,766
+Tôi là Dmytro đến từ Kharkiv. Khi chiến tranh bắt đầu, gia đình tôi phải rời đi. Giờ chúng tôi sống ở Mělník.
+
+74
+00:10:29,767 --> 00:10:30,862
+Câu 14.
+
+75
+00:10:36,300 --> 00:10:41,966
+Tôi là Kim đến từ Hàn Quốc. Công ty tôi có nhà máy ở Séc. Họ cử tôi sang đây ba năm làm quản lý.
+
+76
+00:10:44,300 --> 00:10:49,966
+Tôi là Kim đến từ Hàn Quốc. Công ty tôi có nhà máy ở Séc. Họ cử tôi sang đây ba năm làm quản lý.
+
+77
+00:11:02,922 --> 00:11:04,017
+Câu 15.
+
+78
+00:11:09,456 --> 00:11:17,865
+Tôi là Tomás đến từ Chile. Chị gái tôi sống ở đây mười lăm năm rồi. Tôi muốn ở gần chị và các cháu nên đã đến.
+
+79
+00:11:20,222 --> 00:11:28,631
+Tôi là Tomás đến từ Chile. Chị gái tôi sống ở đây mười lăm năm rồi. Tôi muốn ở gần chị và các cháu nên đã đến.
+
+80
+00:11:42,011 --> 00:11:51,935
+Bài bốn. Bạn sẽ nghe năm đoạn hội thoại ngắn. Với mỗi đoạn, chọn hình đúng từ A đến F. Có một hình thừa.
+
+81
+00:11:52,878 --> 00:11:54,156
+Câu 16.
+
+82
+00:11:59,611 --> 00:12:03,606
+Tôi có thể hâm nóng bữa trưa ở đâu? Ký túc xá có bếp nhỏ không?
+
+83
+00:12:04,211 --> 00:12:07,265
+Có, ở cuối hành lang, ở đó có lò vi sóng.
+
+84
+00:12:09,611 --> 00:12:13,606
+Tôi có thể hâm nóng bữa trưa ở đâu? Ký túc xá có bếp nhỏ không?
+
+85
+00:12:14,211 --> 00:12:17,265
+Có, ở cuối hành lang, ở đó có lò vi sóng.
+
+86
+00:12:30,544 --> 00:12:31,535
+Câu 17.
+
+87
+00:12:36,978 --> 00:12:40,450
+Tôi cần giặt quần áo. Máy giặt ở đâu?
+
+88
+00:12:41,044 --> 00:12:42,531
+Phòng giặt ở tầng hầm.
+
+89
+00:12:44,878 --> 00:12:48,350
+Tôi cần giặt quần áo. Máy giặt ở đâu?
+
+90
+00:12:48,944 --> 00:12:50,431
+Phòng giặt ở tầng hầm.
+
+91
+00:13:03,044 --> 00:13:04,192
+Câu 18.
+
+92
+00:13:09,644 --> 00:13:11,628
+Tôi có thể để xe qua đêm ở đâu?
+
+93
+00:13:12,211 --> 00:13:14,952
+Nhà để xe ở dưới tòa nhà, lối vào ở phía sau.
+
+94
+00:13:17,311 --> 00:13:19,294
+Tôi có thể để xe qua đêm ở đâu?
+
+95
+00:13:19,878 --> 00:13:22,618
+Nhà để xe ở dưới tòa nhà, lối vào ở phía sau.
+
+96
+00:13:35,200 --> 00:13:36,295
+Câu 19.
+
+97
+00:13:41,733 --> 00:13:44,787
+Bọn trẻ muốn chơi ngoài trời. Nhà có vườn không?
+
+98
+00:13:45,400 --> 00:13:47,801
+Có, ở sau nhà, có cả hố cát.
+
+99
+00:13:50,167 --> 00:13:53,221
+Bọn trẻ muốn chơi ngoài trời. Nhà có vườn không?
+
+100
+00:13:53,833 --> 00:13:56,234
+Có, ở sau nhà, có cả hố cát.
+
+101
+00:14:09,000 --> 00:14:09,781
+Câu 20.
+
+102
+00:14:15,233 --> 00:14:18,157
+Tôi muốn tắm. Phòng tắm ở đâu?
+
+103
+00:14:18,767 --> 00:14:21,742
+Cửa thứ hai bên phải, khăn tắm ở trong tủ.
+
+104
+00:14:24,100 --> 00:14:27,023
+Tôi muốn tắm. Phòng tắm ở đâu?
+
+105
+00:14:27,633 --> 00:14:30,609
+Cửa thứ hai bên phải, khăn tắm ở trong tủ.
+
+106
+00:14:43,633 --> 00:14:48,359
+Bài năm. Bạn sẽ nghe một tin nhắn thoại. Điền năm thông tin.
+
+107
+00:14:54,300 --> 00:15:28,388
+Xin chào anh Tkachenko, tôi là Hana Svobodová ở trường tiểu học. Con trai anh, Matvij, hôm nay bị ngã ở sân chơi và đau chân. Không có gì nghiêm trọng, nhưng xin anh đến đón cháu. Cháu đang ở chỗ cô y tá tầng một. Anh hãy đến muộn nhất lúc một giờ. Ở cửa vào hãy bấm chuông phòng thư ký. Sekretariát viết là: S viết hoa-E-K-R-E-T-A-R-I-Á-T. Nếu không đến được, hãy gọi số 721 544 013. Cảm ơn.
+
+108
+00:15:29,133 --> 00:15:30,568
+Nghe lại lần nữa.
+
+109
+00:15:31,333 --> 00:16:05,421
+Xin chào anh Tkachenko, tôi là Hana Svobodová ở trường tiểu học. Con trai anh, Matvij, hôm nay bị ngã ở sân chơi và đau chân. Không có gì nghiêm trọng, nhưng xin anh đến đón cháu. Cháu đang ở chỗ cô y tá tầng một. Anh hãy đến muộn nhất lúc một giờ. Ở cửa vào hãy bấm chuông phòng thư ký. Sekretariát viết là: S viết hoa-E-K-R-E-T-A-R-I-Á-T. Nếu không đến được, hãy gọi số 721 544 013. Cảm ơn.
+
+110
+00:16:21,167 --> 00:16:38,484
+Bài thi kết thúc. Hãy tính điểm: mỗi câu đúng một điểm. Bạn có thể thử toàn bộ bài thi miễn phí trên trang Zkouška A2 nanečisto. Đường link có trong phần mô tả. Và hãy đăng ký kênh – mỗi ngày có video mới.

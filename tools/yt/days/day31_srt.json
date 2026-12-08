@@ -424,5 +424,257 @@
   "ru": "Вы уже когда-нибудь водили машину?",
   "en": "Have you ever driven a car?",
   "vi": "Bạn đã bao giờ lái ô tô chưa?"
+ },
+ "Poslech. Cvičný test číslo sedm. Uslyšíte pět úloh. Každou nahrávku uslyšíte dvakrát. Připravte si papír a tužku.": {
+  "uk": "Аудіювання. Пробний тест номер сім. Ви почуєте п'ять завдань. Кожен запис ви почуєте двічі. Приготуйте папір і ручку.",
+  "ru": "Аудирование. Пробный тест номер семь. Вы услышите пять заданий. Каждую запись вы услышите дважды. Приготовьте бумагу и ручку.",
+  "en": "Listening. Practice test number seven. You will hear five tasks. You will hear each recording twice. Get a pen and paper ready.",
+  "vi": "Nghe. Bài thi thử số bảy. Bạn sẽ nghe năm bài. Mỗi đoạn ghi âm được phát hai lần. Hãy chuẩn bị giấy và bút."
+ },
+ "Neviděl jsi moje brýle? Nemůžu nic přečíst.": {
+  "uk": "Ти не бачив мої окуляри? Нічого не можу прочитати.",
+  "ru": "Ты не видел мои очки? Ничего не могу прочитать.",
+  "en": "Have you seen my glasses? I can't read anything.",
+  "vi": "Anh có thấy kính của em không? Em không đọc được gì cả."
+ },
+ "Telefon máš na stole a klíče v kabátě. Brýle jsem neviděl.": {
+  "uk": "Телефон у тебе на столі, а ключі в пальті. Окулярів я не бачив.",
+  "ru": "Телефон у тебя на столе, а ключи в пальто. Очков я не видел.",
+  "en": "Your phone is on the table and your keys are in your coat. I haven't seen the glasses.",
+  "vi": "Điện thoại của em ở trên bàn, chìa khóa trong áo khoác. Anh không thấy kính."
+ },
+ "Ráno jsem je měla v kuchyni.": {
+  "uk": "Зранку вони були в мене на кухні.",
+  "ru": "Утром они были у меня на кухне.",
+  "en": "I had them in the kitchen this morning.",
+  "vi": "Sáng nay em để chúng trong bếp."
+ },
+ "Počkej, nejsou na tvé hlavě?": {
+  "uk": "Стривай, вони не в тебе на голові?",
+  "ru": "Подожди, они не у тебя на голове?",
+  "en": "Wait, aren't they on your head?",
+  "vi": "Khoan đã, chẳng phải chúng ở trên đầu em sao?"
+ },
+ "Kolik stojí ta jablka?": {
+  "uk": "Скільки коштують ці яблука?",
+  "ru": "Сколько стоят эти яблоки?",
+  "en": "How much are those apples?",
+  "vi": "Táo này giá bao nhiêu?"
+ },
+ "Červená jsou za třicet devět korun kilo, zelená za dvacet devět.": {
+  "uk": "Червоні по тридцять дев'ять крон за кіло, зелені по двадцять дев'ять.",
+  "ru": "Красные по тридцать девять крон за кило, зелёные по двадцать девять.",
+  "en": "The red ones are thirty-nine crowns a kilo, the green ones twenty-nine.",
+  "vi": "Táo đỏ ba mươi chín korun một cân, táo xanh hai mươi chín."
+ },
+ "Dám si kilo červených.": {
+  "uk": "Візьму кіло червоних.",
+  "ru": "Возьму кило красных.",
+  "en": "I'll take a kilo of the red ones.",
+  "vi": "Cho tôi một cân táo đỏ."
+ },
+ "Prosím, tady jsou.": {
+  "uk": "Прошу, ось вони.",
+  "ru": "Пожалуйста, вот они.",
+  "en": "Here you are.",
+  "vi": "Của chị đây."
+ },
+ "Paní Nová, můžeme mít schůzku dnes?": {
+  "uk": "Пані Нова, можемо зустрітися сьогодні?",
+  "ru": "Пани Нова, можем встретиться сегодня?",
+  "en": "Mrs Nová, can we have a meeting today?",
+  "vi": "Chị Nová, hôm nay chúng ta họp được không?"
+ },
+ "Dnes ani zítra nemám čas. Co ve čtvrtek?": {
+  "uk": "Ні сьогодні, ні завтра я не маю часу. Як щодо четверга?",
+  "ru": "Ни сегодня, ни завтра у меня нет времени. Как насчёт четверга?",
+  "en": "I have no time today or tomorrow. What about Thursday?",
+  "vi": "Hôm nay và ngày mai tôi đều không rảnh. Thứ Năm thì sao?"
+ },
+ "Ve čtvrtek ráno je to pro mě dobré. V pátek jsem na dovolené.": {
+  "uk": "У четвер зранку мені підходить. У п'ятницю я у відпустці.",
+  "ru": "В четверг утром мне подходит. В пятницу я в отпуске.",
+  "en": "Thursday morning is fine for me. On Friday I'm on holiday.",
+  "vi": "Sáng thứ Năm thì tôi được. Thứ Sáu tôi nghỉ phép."
+ },
+ "Dobře, tak ve čtvrtek v devět.": {
+  "uk": "Добре, тоді в четвер о дев'ятій.",
+  "ru": "Хорошо, тогда в четверг в девять.",
+  "en": "OK, Thursday at nine, then.",
+  "vi": "Được, vậy chín giờ thứ Năm."
+ },
+ "Hraješ pořád fotbal?": {
+  "uk": "Ти досі граєш у футбол?",
+  "ru": "Ты всё ещё играешь в футбол?",
+  "en": "Do you still play football?",
+  "vi": "Cậu vẫn chơi bóng đá à?"
+ },
+ "Ne, fotbal jsem hrál jen ve škole. Teď hraju hokej, dvakrát týdně na zimním stadionu.": {
+  "uk": "Ні, у футбол я грав лише в школі. Тепер граю в хокей, двічі на тиждень на зимовому стадіоні.",
+  "ru": "Нет, в футбол я играл только в школе. Теперь играю в хоккей, два раза в неделю на зимнем стадионе.",
+  "en": "No, I only played football at school. Now I play hockey, twice a week at the ice rink.",
+  "vi": "Không, mình chỉ chơi bóng đá hồi đi học. Giờ mình chơi khúc côn cầu, hai lần một tuần ở sân băng."
+ },
+ "A tenis?": {
+  "uk": "А теніс?",
+  "ru": "А теннис?",
+  "en": "And tennis?",
+  "vi": "Còn quần vợt?"
+ },
+ "Na tenis nemám čas.": {
+  "uk": "На теніс у мене немає часу.",
+  "ru": "На теннис у меня нет времени.",
+  "en": "I have no time for tennis.",
+  "vi": "Mình không có thời gian chơi quần vợt."
+ },
+ "Pracuješ ještě v tom hotelu?": {
+  "uk": "Ти ще працюєш у тому готелі?",
+  "ru": "Ты ещё работаешь в том отеле?",
+  "en": "Are you still working at that hotel?",
+  "vi": "Cậu vẫn làm ở khách sạn đó à?"
+ },
+ "Ne, už rok pracuju v kanceláři účetní firmy.": {
+  "uk": "Ні, вже рік я працюю в офісі бухгалтерської фірми.",
+  "ru": "Нет, уже год я работаю в офисе бухгалтерской фирмы.",
+  "en": "No, for a year now I've been working in the office of an accounting firm.",
+  "vi": "Không, mình đã làm ở văn phòng một công ty kế toán được một năm rồi."
+ },
+ "A baví tě to?": {
+  "uk": "І тобі подобається?",
+  "ru": "И тебе нравится?",
+  "en": "And do you enjoy it?",
+  "vi": "Cậu có thích không?"
+ },
+ "Ano, mám pevnou pracovní dobu a víkendy volno.": {
+  "uk": "Так, у мене фіксований робочий час і вільні вихідні.",
+  "ru": "Да, у меня фиксированный рабочий день и свободные выходные.",
+  "en": "Yes, I have fixed working hours and weekends off.",
+  "vi": "Có, mình có giờ làm cố định và cuối tuần được nghỉ."
+ },
+ "V bistru Slunce máme tento týden polední menu za sto čtyřicet devět korun. Dětské menu stojí osmdesát devět korun. Polévka samostatně stojí třicet devět korun.": {
+  "uk": "У бістро «Сонце» цього тижня обіднє меню за сто сорок дев'ять крон. Дитяче меню коштує вісімдесят дев'ять крон. Суп окремо коштує тридцять дев'ять крон.",
+  "ru": "В бистро «Солнце» на этой неделе обеденное меню за сто сорок девять крон. Детское меню стоит восемьдесят девять крон. Суп отдельно стоит тридцать девять крон.",
+  "en": "At Bistro Slunce this week the lunch menu costs one hundred forty-nine crowns. The children's menu is eighty-nine crowns. Soup on its own is thirty-nine crowns.",
+  "vi": "Tuần này ở quán Slunce, thực đơn trưa giá một trăm bốn mươi chín korun. Thực đơn trẻ em tám mươi chín korun. Riêng súp ba mươi chín korun."
+ },
+ "Vážení zákazníci, oddělení hraček se přestěhovalo z prvního patra do třetího patra. V prvním patře je nyní oddělení sportu. Pokladny najdete v přízemí.": {
+  "uk": "Шановні покупці, відділ іграшок переїхав з другого поверху на четвертий. На другому поверсі тепер відділ спорту. Каси ви знайдете на першому поверсі.",
+  "ru": "Уважаемые покупатели, отдел игрушек переехал со второго этажа на четвёртый. На втором этаже теперь отдел спорта. Кассы находятся на первом этаже.",
+  "en": "Dear customers, the toy department has moved from the first floor to the third floor. The first floor is now the sports department. The tills are on the ground floor.",
+  "vi": "Kính thưa quý khách, gian hàng đồ chơi đã chuyển từ tầng một lên tầng ba. Tầng một bây giờ là gian hàng thể thao. Quầy thu ngân ở tầng trệt."
+ },
+ "Koncert skupiny Kabát se z technických důvodů nebude konat v sobotu, ale v neděli. Vstupenky platí. Kdo v neděli nemůže, dostane peníze zpátky.": {
+  "uk": "Концерт гурту Kabát з технічних причин відбудеться не в суботу, а в неділю. Квитки дійсні. Хто в неділю не може, отримає гроші назад.",
+  "ru": "Концерт группы Kabát по техническим причинам состоится не в субботу, а в воскресенье. Билеты действительны. Кто в воскресенье не может, получит деньги обратно.",
+  "en": "For technical reasons, the Kabát concert will take place on Sunday, not Saturday. Tickets are valid. Anyone who can't come on Sunday will get their money back.",
+  "vi": "Vì lý do kỹ thuật, buổi hòa nhạc của ban Kabát sẽ không diễn ra thứ Bảy mà vào Chủ nhật. Vé vẫn có hiệu lực. Ai không đến được vào Chủ nhật sẽ được hoàn tiền."
+ },
+ "Řidiči, pozor! Na náměstí je nově parkování placené, stojí čtyřicet korun za hodinu. Zdarma můžete parkovat na parkovišti u obchodního centra. U nádraží a u nemocnice platíte dvacet korun.": {
+  "uk": "Водії, увага! На площі тепер платне паркування, сорок крон за годину. Безкоштовно можна паркуватися на парковці біля торгового центру. Біля вокзалу й лікарні ви платите двадцять крон.",
+  "ru": "Водители, внимание! На площади теперь платная парковка, сорок крон в час. Бесплатно можно парковаться на парковке у торгового центра. У вокзала и больницы вы платите двадцать крон.",
+  "en": "Drivers, attention! Parking on the square is now paid, forty crowns an hour. You can park for free at the shopping centre car park. At the station and the hospital you pay twenty crowns.",
+  "vi": "Các tài xế chú ý! Đỗ xe ở quảng trường giờ phải trả phí, bốn mươi korun một giờ. Bạn có thể đỗ miễn phí ở bãi xe trung tâm thương mại. Ở nhà ga và bệnh viện bạn trả hai mươi korun."
+ },
+ "Lékárna Dr. Max vám přeje dobrý den. Tento měsíc máme slevu dvacet procent na všechny vitamíny. Léky na chřipku a krémy prodáváme za běžné ceny.": {
+  "uk": "Аптека Dr. Max вітає вас. Цього місяця знижка двадцять відсотків на всі вітаміни. Ліки від грипу та креми продаємо за звичайними цінами.",
+  "ru": "Аптека Dr. Max приветствует вас. В этом месяце скидка двадцать процентов на все витамины. Лекарства от гриппа и кремы продаём по обычным ценам.",
+  "en": "Dr. Max pharmacy wishes you a good day. This month there is a twenty per cent discount on all vitamins. Flu medicines and creams are sold at normal prices.",
+  "vi": "Nhà thuốc Dr. Max xin chào. Tháng này giảm hai mươi phần trăm cho tất cả vitamin. Thuốc cảm cúm và kem bán giá thường."
+ },
+ "Jsem Ahmed z Jordánska. Přijel jsem do Česka studovat medicínu v Praze. Až školu dokončím, chci tady pracovat jako lékař.": {
+  "uk": "Я Ахмед з Йорданії. Я приїхав до Чехії вивчати медицину в Празі. Коли закінчу навчання, хочу тут працювати лікарем.",
+  "ru": "Я Ахмед из Иордании. Я приехал в Чехию изучать медицину в Праге. Когда закончу учёбу, хочу здесь работать врачом.",
+  "en": "I'm Ahmed from Jordan. I came to the Czech Republic to study medicine in Prague. When I finish, I want to work here as a doctor.",
+  "vi": "Tôi là Ahmed đến từ Jordan. Tôi đến Séc để học y ở Praha. Khi học xong, tôi muốn làm bác sĩ ở đây."
+ },
+ "Jsem Jessica z Kanady. Na dovolené v Itálii jsem potkala Čecha Martina. Zamilovali jsme se a já jsem se kvůli němu přestěhovala sem.": {
+  "uk": "Я Джессіка з Канади. У відпустці в Італії я познайомилася з чехом Мартіном. Ми закохалися, і я переїхала сюди заради нього.",
+  "ru": "Я Джессика из Канады. В отпуске в Италии я познакомилась с чехом Мартином. Мы влюбились, и я переехала сюда ради него.",
+  "en": "I'm Jessica from Canada. On holiday in Italy I met a Czech man, Martin. We fell in love and I moved here because of him.",
+  "vi": "Tôi là Jessica đến từ Canada. Trong kỳ nghỉ ở Ý tôi gặp anh Martin người Séc. Chúng tôi yêu nhau và tôi chuyển đến đây vì anh ấy."
+ },
+ "Jsem Dmytro z Charkova. Když začala válka, museli jsme s rodinou odejít. Teď bydlíme v Mělníku.": {
+  "uk": "Я Дмитро з Харкова. Коли почалася війна, нам із родиною довелося виїхати. Тепер ми живемо в Мельнику.",
+  "ru": "Я Дмитрий из Харькова. Когда началась война, нам с семьёй пришлось уехать. Теперь мы живём в Мельнике.",
+  "en": "I'm Dmytro from Kharkiv. When the war started, my family and I had to leave. Now we live in Mělník.",
+  "vi": "Tôi là Dmytro đến từ Kharkiv. Khi chiến tranh bắt đầu, gia đình tôi phải rời đi. Giờ chúng tôi sống ở Mělník."
+ },
+ "Jsem Kim z Koreje. Moje firma má továrnu v Česku. Poslali mě sem na tři roky jako manažerku.": {
+  "uk": "Я Кім з Кореї. Моя фірма має завод у Чехії. Мене відправили сюди на три роки як менеджерку.",
+  "ru": "Я Ким из Кореи. У моей фирмы есть завод в Чехии. Меня отправили сюда на три года менеджером.",
+  "en": "I'm Kim from Korea. My company has a factory in the Czech Republic. They sent me here for three years as a manager.",
+  "vi": "Tôi là Kim đến từ Hàn Quốc. Công ty tôi có nhà máy ở Séc. Họ cử tôi sang đây ba năm làm quản lý."
+ },
+ "Jsem Tomás z Chile. Moje sestra tady žije patnáct let. Chtěl jsem být blízko ní a jejích dětí, tak jsem přijel.": {
+  "uk": "Я Томас із Чилі. Моя сестра живе тут п'ятнадцять років. Я хотів бути поруч із нею та її дітьми, тож приїхав.",
+  "ru": "Я Томас из Чили. Моя сестра живёт здесь пятнадцать лет. Я хотел быть рядом с ней и её детьми, поэтому приехал.",
+  "en": "I'm Tomás from Chile. My sister has lived here for fifteen years. I wanted to be close to her and her children, so I came.",
+  "vi": "Tôi là Tomás đến từ Chile. Chị gái tôi sống ở đây mười lăm năm rồi. Tôi muốn ở gần chị và các cháu nên đã đến."
+ },
+ "Kde si můžu ohřát oběd? Je tady na koleji nějaká kuchyňka?": {
+  "uk": "Де я можу розігріти обід? Тут у гуртожитку є якась кухня?",
+  "ru": "Где я могу разогреть обед? Здесь в общежитии есть какая-нибудь кухня?",
+  "en": "Where can I heat up my lunch? Is there a kitchenette here in the dorm?",
+  "vi": "Tôi có thể hâm nóng bữa trưa ở đâu? Ký túc xá có bếp nhỏ không?"
+ },
+ "Ano, na konci chodby, je tam mikrovlnka.": {
+  "uk": "Так, у кінці коридору, там є мікрохвильовка.",
+  "ru": "Да, в конце коридора, там есть микроволновка.",
+  "en": "Yes, at the end of the corridor, there's a microwave there.",
+  "vi": "Có, ở cuối hành lang, ở đó có lò vi sóng."
+ },
+ "Potřebuju si vyprat oblečení. Kde jsou pračky?": {
+  "uk": "Мені треба випрати одяг. Де пральні машини?",
+  "ru": "Мне нужно постирать одежду. Где стиральные машины?",
+  "en": "I need to wash my clothes. Where are the washing machines?",
+  "vi": "Tôi cần giặt quần áo. Máy giặt ở đâu?"
+ },
+ "Prádelna je ve sklepě.": {
+  "uk": "Пральня в підвалі.",
+  "ru": "Прачечная в подвале.",
+  "en": "The laundry room is in the basement.",
+  "vi": "Phòng giặt ở tầng hầm."
+ },
+ "Kde můžu nechat auto přes noc?": {
+  "uk": "Де я можу залишити авто на ніч?",
+  "ru": "Где я могу оставить машину на ночь?",
+  "en": "Where can I leave the car overnight?",
+  "vi": "Tôi có thể để xe qua đêm ở đâu?"
+ },
+ "Garáž je pod domem, vjezd je zezadu.": {
+  "uk": "Гараж під будинком, в'їзд ззаду.",
+  "ru": "Гараж под домом, въезд сзади.",
+  "en": "The garage is under the building, the entrance is at the back.",
+  "vi": "Nhà để xe ở dưới tòa nhà, lối vào ở phía sau."
+ },
+ "Děti si chtějí hrát venku. Má dům zahradu?": {
+  "uk": "Діти хочуть гратися надворі. У будинку є сад?",
+  "ru": "Дети хотят играть на улице. У дома есть сад?",
+  "en": "The children want to play outside. Does the house have a garden?",
+  "vi": "Bọn trẻ muốn chơi ngoài trời. Nhà có vườn không?"
+ },
+ "Ano, je za domem, s pískovištěm.": {
+  "uk": "Так, він за будинком, з пісочницею.",
+  "ru": "Да, он за домом, с песочницей.",
+  "en": "Yes, it's behind the house, with a sandpit.",
+  "vi": "Có, ở sau nhà, có cả hố cát."
+ },
+ "Chtěla bych se osprchovat. Kde je koupelna?": {
+  "uk": "Я хотіла б прийняти душ. Де ванна?",
+  "ru": "Я хотела бы принять душ. Где ванная?",
+  "en": "I'd like to take a shower. Where is the bathroom?",
+  "vi": "Tôi muốn tắm. Phòng tắm ở đâu?"
+ },
+ "Druhé dveře vpravo, ručníky jsou ve skříni.": {
+  "uk": "Другі двері праворуч, рушники в шафі.",
+  "ru": "Вторая дверь справа, полотенца в шкафу.",
+  "en": "Second door on the right, the towels are in the wardrobe.",
+  "vi": "Cửa thứ hai bên phải, khăn tắm ở trong tủ."
+ },
+ "Dobrý den, pane Tkačenko, tady Hana Svobodová ze základní školy. Váš syn Matvij dnes ve škole spadl na hřišti a bolí ho noha. Není to nic vážného, ale prosím, přijďte pro něj. Je teď u paní zdravotnice v prvním patře. Přijďte nejpozději do jedné hodiny. Na vchodu zazvoňte na sekretariát. Sekretariát se píše velké es e ká er e té á er i á té. Kdybyste nemohl přijít, zavolejte na číslo sedm dva jedna, pět čtyři čtyři, nula jedna tři. Děkuji.": {
+  "uk": "Добрий день, пане Ткаченко, це Гана Свободова з початкової школи. Ваш син Матвій сьогодні в школі впав на майданчику, і в нього болить нога. Нічого серйозного, але, будь ласка, прийдіть по нього. Зараз він у медсестри на першому поверсі. Прийдіть не пізніше першої години. На вході подзвоніть у секретаріат. Sekretariát пишеться: велика S-E-K-R-E-T-A-R-I-Á-T. Якщо не зможете прийти, зателефонуйте на номер 721 544 013. Дякую.",
+  "ru": "Добрый день, господин Ткаченко, это Гана Свободова из начальной школы. Ваш сын Матвей сегодня в школе упал на площадке, и у него болит нога. Ничего серьёзного, но, пожалуйста, придите за ним. Сейчас он у медсестры на втором этаже. Придите не позже часа. На входе позвоните в секретариат. Sekretariát пишется: заглавная S-E-K-R-E-T-A-R-I-Á-T. Если не сможете прийти, позвоните по номеру 721 544 013. Спасибо.",
+  "en": "Hello Mr Tkachenko, this is Hana Svobodová from the primary school. Your son Matvij fell on the playground today and his leg hurts. It's nothing serious, but please come and pick him up. He's with the school nurse on the first floor. Come by one o'clock at the latest. At the entrance ring the office. Sekretariát is spelled capital S-E-K-R-E-T-A-R-I-Á-T. If you can't come, call 721 544 013. Thank you.",
+  "vi": "Xin chào anh Tkachenko, tôi là Hana Svobodová ở trường tiểu học. Con trai anh, Matvij, hôm nay bị ngã ở sân chơi và đau chân. Không có gì nghiêm trọng, nhưng xin anh đến đón cháu. Cháu đang ở chỗ cô y tá tầng một. Anh hãy đến muộn nhất lúc một giờ. Ở cửa vào hãy bấm chuông phòng thư ký. Sekretariát viết là: S viết hoa-E-K-R-E-T-A-R-I-Á-T. Nếu không đến được, hãy gọi số 721 544 013. Cảm ơn."
  }
 }
