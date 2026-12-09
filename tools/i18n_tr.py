@@ -885,3 +885,11 @@ T += [
 ("Усі 40 тем кожної частини + PDF + 4 бонуси · до 18.12 — 399 Kč", "All 40 topics of every part + PDF + 4 bonuses · until 18 Dec: 399 Kč", "Все 40 тем каждой части + PDF + 4 бонуса · до 18.12 — 399 Kč", "Đủ 40 chủ đề mỗi phần + PDF + 4 quà tặng · đến 18/12: 399 Kč"),
 ("Купити →", "Buy →", "Купить →", "Mua →"),
 ]
+T += [
+("Аудіокурс «Zkouška A2 do sluchátek»", "Audio course “Zkouška A2 do sluchátek”", "Аудиокурс «Zkouška A2 do sluchátek»", "Khóa học audio “Zkouška A2 do sluchátek”"),
+("— 399 Kč замість 499 Kč", "– 399 Kč instead of 499 Kč", "— 399 Kč вместо 499 Kč", "– 399 Kč thay vì 499 Kč"),
+("Купити", "Buy", "Купить", "Mua"),
+]
+T += [
+("Аудіокурс", "Audio course", "Аудиокурс", "Khóa học audio"),
+]
