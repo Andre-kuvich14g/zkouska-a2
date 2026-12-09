@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,789
+Writing, task 1. Form no. 32. You want to attend a dance course. Fill in the application. Answer in a full sentence, at least 10 words.
+
+2
+00:00:13,633 --> 00:00:15,851
+Have you ever danced before?
+
+3
+00:00:21,500 --> 00:00:24,841
+I have only danced at weddings, but I have never been to a course.
+
+4
+00:00:25,900 --> 00:00:28,170
+Why do you want to attend a dance course?
+
+5
+00:00:33,833 --> 00:00:38,011
+I want to attend the course because I want to exercise more and meet new people.
+
+6
+00:00:39,067 --> 00:00:40,919
+Who will you attend the course with?
+
+7
+00:00:46,567 --> 00:00:50,195
+I will attend with my wife because we want to dance together at a ball.
+
+8
+00:00:51,233 --> 00:01:05,625
+Fill in form 32 on the Zkouška A2 nanečisto website. The link is in the description, along with the audio course “Zkouška A2 do sluchátek”. Subscribe — a new video every day.

@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,789
+Psaní, úloha jedna. Formulář číslo 32. Chcete chodit do tanečního kurzu. Vyplňte přihlášku. Odpovězte celou větou, minimálně deset slov.
+
+2
+00:00:13,633 --> 00:00:15,851
+Tančil jste už někdy?
+
+3
+00:00:21,500 --> 00:00:24,841
+Tančil jsem jen na svatbách, ale v kurzu jsem nikdy nebyl.
+
+4
+00:00:25,900 --> 00:00:28,170
+Proč chcete chodit do tanečního kurzu?
+
+5
+00:00:33,833 --> 00:00:38,011
+Chci chodit do kurzu, protože chci víc sportovat a poznat nové lidi.
+
+6
+00:00:39,067 --> 00:00:40,919
+S kým budete do kurzu chodit?
+
+7
+00:00:46,567 --> 00:00:50,195
+Do kurzu budu chodit s manželkou, protože spolu chceme tančit na plese.
+
+8
+00:00:51,233 --> 00:01:05,625
+Vyplňte formulář 32 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. V popisu najdete i audiokurz Zkouška A2 do sluchátek. A odebírejte kanál, každý den je tu nové video.

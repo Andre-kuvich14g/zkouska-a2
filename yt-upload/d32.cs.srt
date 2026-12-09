@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:10,098
+Mluvení, úloha dvě. Karta číslo 32. Jste na koupališti. Chcete jít s dětmi plavat. Položte čtyři otázky.
+
+2
+00:00:10,933 --> 00:00:14,693
+Jste na koupališti. Chcete jít s dětmi plavat.
+
+3
+00:00:15,533 --> 00:00:17,151
+Dobrý den. Co si přejete?
+
+4
+00:00:22,800 --> 00:00:25,123
+Dobrý den, kolik stojí vstup?
+
+5
+00:00:25,667 --> 00:00:29,426
+Dospělí platí 120 Kč, děti 60 Kč.
+
+6
+00:00:35,067 --> 00:00:36,815
+Do kolika máte otevřeno?
+
+7
+00:00:37,367 --> 00:00:39,872
+Máme otevřeno do 19 hodin.
+
+8
+00:00:45,533 --> 00:00:46,968
+Je tady tobogán?
+
+9
+00:00:47,533 --> 00:00:49,934
+Ano, tobogán je pro děti od 6 let.
+
+10
+00:00:55,600 --> 00:00:57,400
+Můžeme si půjčit lehátko?
+
+11
+00:00:57,967 --> 00:01:00,838
+Ano, lehátko stojí 50 Kč na den.
+
+12
+00:01:01,500 --> 00:01:04,606
+Děkuju za informace. Na shledanou.
+
+13
+00:01:05,267 --> 00:01:06,466
+Hezký den.
+
+14
+00:01:07,100 --> 00:01:20,290
+Procvičte si kartu 32 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. V popisu najdete i audiokurz Zkouška A2 do sluchátek. A odebírejte kanál, každý den je tu nové video.

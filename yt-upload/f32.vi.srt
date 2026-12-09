@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,789
+Viết, bài 1. Mẫu đơn số 32. Bạn muốn tham gia khóa học khiêu vũ. Hãy điền đơn đăng ký. Trả lời bằng câu đầy đủ, ít nhất 10 từ.
+
+2
+00:00:13,633 --> 00:00:15,851
+Bạn đã từng khiêu vũ chưa?
+
+3
+00:00:21,500 --> 00:00:24,841
+Tôi chỉ nhảy ở đám cưới, chưa bao giờ đi học khóa nào.
+
+4
+00:00:25,900 --> 00:00:28,170
+Tại sao bạn muốn học khiêu vũ?
+
+5
+00:00:33,833 --> 00:00:38,011
+Tôi muốn học vì muốn vận động nhiều hơn và làm quen người mới.
+
+6
+00:00:39,067 --> 00:00:40,919
+Bạn sẽ đi học cùng ai?
+
+7
+00:00:46,567 --> 00:00:50,195
+Tôi sẽ đi cùng vợ vì chúng tôi muốn cùng nhảy ở buổi dạ hội.
+
+8
+00:00:51,233 --> 00:01:05,625
+Hãy điền mẫu đơn 32 trên trang Zkouška A2 nanečisto. Đường link ở phần mô tả, cùng khóa học audio “Zkouška A2 do sluchátek”. Hãy đăng ký kênh — mỗi ngày một video mới.

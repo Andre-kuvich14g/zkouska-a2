@@ -1,0 +1,43 @@
+1
+00:00:00,200 --> 00:00:09,889
+Nói, bài 4. Tình huống số 32. Giám khảo nêu tình huống. Hãy thỏa thuận, chọn một phương án và nói lý do.
+
+2
+00:00:10,733 --> 00:00:19,508
+Mùa đông chúng ta muốn cho các con chơi thể thao. Đi đâu nhỉ? Có ý gì không? Có thể chọn trong các lựa chọn này.
+
+3
+00:00:25,167 --> 00:00:26,497
+Đi trượt băng nhé.
+
+4
+00:00:26,933 --> 00:00:28,681
+Các con chưa biết trượt băng.
+
+5
+00:00:29,133 --> 00:00:30,672
+Vậy đi trượt tuyết.
+
+6
+00:00:31,133 --> 00:00:32,568
+Trượt tuyết đắt quá.
+
+7
+00:00:33,033 --> 00:00:34,598
+Vậy đi bể bơi.
+
+8
+00:00:35,033 --> 00:00:37,069
+Sao bạn nghĩ đó là lựa chọn tốt nhất?
+
+9
+00:00:37,533 --> 00:00:40,274
+Vì ở đó ấm và các con thích bơi.
+
+10
+00:00:40,733 --> 00:00:43,291
+Được, sáng thứ Bảy mình đi bể bơi.
+
+11
+00:00:43,733 --> 00:00:57,393
+Hãy luyện tình huống 32 trên trang Zkouška A2 nanečisto. Đường link ở phần mô tả, cùng khóa học audio “Zkouška A2 do sluchátek”. Hãy đăng ký kênh — mỗi ngày một video mới.

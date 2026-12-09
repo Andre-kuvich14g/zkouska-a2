@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:10,098
+Nói, bài 2. Thẻ số 32. Bạn ở bể bơi ngoài trời. Bạn muốn đưa các con đi bơi. Hãy đặt bốn câu hỏi.
+
+2
+00:00:10,933 --> 00:00:14,693
+Bạn ở bể bơi ngoài trời. Bạn muốn đưa các con đi bơi.
+
+3
+00:00:15,533 --> 00:00:17,151
+Xin chào. Anh cần gì ạ?
+
+4
+00:00:22,800 --> 00:00:25,123
+Xin chào, vé vào cửa bao nhiêu tiền?
+
+5
+00:00:25,667 --> 00:00:29,426
+Người lớn 120 korun, trẻ em 60 korun.
+
+6
+00:00:35,067 --> 00:00:36,815
+Cửa hàng mở đến mấy giờ?
+
+7
+00:00:37,367 --> 00:00:39,872
+Chúng tôi mở cửa đến 19 giờ.
+
+8
+00:00:45,533 --> 00:00:46,968
+Ở đây có cầu trượt nước không?
+
+9
+00:00:47,533 --> 00:00:49,934
+Có, cầu trượt dành cho trẻ từ 6 tuổi.
+
+10
+00:00:55,600 --> 00:00:57,400
+Chúng tôi có thể thuê ghế nằm không?
+
+11
+00:00:57,967 --> 00:01:00,838
+Có, ghế nằm giá 50 korun một ngày.
+
+12
+00:01:01,500 --> 00:01:04,606
+Cảm ơn thông tin. Tạm biệt.
+
+13
+00:01:05,267 --> 00:01:06,466
+Chúc một ngày tốt lành.
+
+14
+00:01:07,100 --> 00:01:20,290
+Hãy luyện thẻ 32 trên trang Zkouška A2 nanečisto. Đường link ở phần mô tả, cùng khóa học audio “Zkouška A2 do sluchátek”. Hãy đăng ký kênh — mỗi ngày một video mới.
