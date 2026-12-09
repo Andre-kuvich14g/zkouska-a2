@@ -119,7 +119,7 @@ add(dict(kind='sb-list', fs=70, t='Shrnutí: 4 pravidla na plný počet bodů',
          uk='Минулий час · сполучники · 2–3 речення на картинку · правильний рід'),
     'Shrnutí. Za prvé: vyprávějte v minulém čase. Za druhé: spojujte věty – nejdřív, potom, nakonec. Za třetí: ke každému obrázku řekněte dvě až tři věty. A za čtvrté: pozor na rod – on šel, ona šla.', name='n_sum', pad=1.5, side=scn(T0 + 3)[3])
 add(dict(kind='sb-cta', t='Který příběh je pro vás nejtěžší?', uk='Яка історія для вас найважча? Напишіть у коментарях — і підпишіться на канал 🔔', sub='Napište do komentáře · odebírejte kanál – každý den nové video'),
-    'Který příběh je pro vás nejtěžší? Napište to do komentáře – a zkuste tam napsat první dvě věty v minulém čase. A jestli vám video pomáhá, odebírejte kanál – každý den je tu nové video.', name='n_cta', pad=1.5, side=scn(T0 + 5)[3])
+    'Který příběh je pro vás nejtěžší? Napište to do komentáře – a zkuste tam napsat první dvě věty v minulém čase. Celý audiokurz Zkouška A2 do sluchátek najdete v popisu videa. A jestli vám video pomáhá, odebírejte kanál – každý den je tu nové video.', name='n_cta', pad=1.5, side=scn(T0 + 5)[3])
 
 # 7. Фінал
 chap('Co dál')

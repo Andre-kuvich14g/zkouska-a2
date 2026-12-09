@@ -49,6 +49,7 @@ def run(n, date):
             t[lang]['desc'] = renum(t[lang]['desc'], n - 1, n)
         tr[new] = t
         print(new, '|', x['title'], '|', t['uk']['title'])
+    import kurzline; kurzline.ensure([f'{k}{n:02d}' for k in 'fpmdvr'], meta, tr)  # аудіокурс у кожному описі (Андре 9.12)
     meta = json.loads(_ONE.sub(lambda m: m.group(1), json.dumps(meta, ensure_ascii=False)))  # один рід (Андре 3.12)
     json.dump(meta, open(mp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     # 1.12: YouTube приймає назву ≤100 символів — інакше переклад назви мовчки не зберігається

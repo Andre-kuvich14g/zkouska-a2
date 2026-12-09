@@ -1,0 +1,39 @@
+"""Рядок про аудіокурс у КОЖНОМУ описі відео (рішення Андре 9.12.2026, ПОСТІЙНЕ).
+
+python3 tools/yt/kurzline.py KEY [KEY …]   — додає рядок у meta.json і tr.json, якщо його ще немає.
+Викликається автоматично з meta.py; для zk/l/pt/sb/rad/s_v — запускати після створення метаданих.
+"""
+import json, os, re, sys
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+U = 'https://zkouska-a2.cz/kurz/?utm_source=youtube&utm_medium=video&utm_campaign=kurz&utm_content={k}'
+CS = '🎧 Audiokurz Zkouška A2 do sluchátek (MP3 + PDF + 2 exkluzivní zkoušky): ' + U
+TR = {'uk': '🎧 Аудіокурс «Zkouška A2 do sluchátek» — уже в продажу: ' + U,
+      'ru': '🎧 Аудиокурс «Zkouška A2 do sluchátek» — уже в продаже: ' + U,
+      'en': '🎧 Audio course “Zkouška A2 do sluchátek” – on sale now: ' + U,
+      'vi': '🎧 Khóa học audio “Zkouška A2 do sluchátek” đã mở bán: ' + U}
+
+
+def add(desc, line):
+    if 'zkouska-a2.cz/kurz/' in desc: return desc
+    m = re.search(r'(?m)^📲[^\n]*t\.me/[^\n]*$', desc)
+    if m: return desc[:m.end()] + '\n' + line + desc[m.end():]
+    return line + '\n' + desc
+
+
+def ensure(keys, meta=None, tr=None):
+    mp = os.path.join(ROOT, 'yt-upload', 'meta.json'); tp = os.path.join(ROOT, 'yt-upload', 'tr.json')
+    own = meta is None
+    if own: meta = json.load(open(mp, encoding='utf-8')); tr = json.load(open(tp, encoding='utf-8'))
+    for k in keys:
+        if k in meta: meta[k]['desc'] = add(meta[k]['desc'], CS.format(k=k))
+        for l, v in (tr.get(k) or {}).items():
+            if l in TR and 'desc' in v: v['desc'] = add(v['desc'], TR[l].format(k=k))
+    if own:
+        json.dump(meta, open(mp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        json.dump(tr, open(tp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    return meta, tr
+
+
+if __name__ == '__main__':
+    ensure(sys.argv[1:]); print('kurz line OK:', ' '.join(sys.argv[1:]))

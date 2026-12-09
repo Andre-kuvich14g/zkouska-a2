@@ -94,7 +94,7 @@ add(dict(kind='sb-list', fs=70, t='Shrnutí: 4 pravidla na plný počet bodů',
          uk='Повне речення · той самий час · відмінки · конкретика'),
     'Shrnutí. Za prvé: odpovídejte celou větou, nejlépe dvěma větami. Za druhé: poslouchejte čas v otázce a odpovězte ve stejném čase. Za třetí: pozor na pády – z Ukrajiny, v Praze. A za čtvrté: mluvte konkrétně – čísla, místa, jména.', pad=1.5, side=SIDE)
 add(dict(kind='sb-cta', t='Které téma je pro vás nejtěžší?', uk='Напишіть у коментарях відповідь цілим реченням — і підпишіться на канал 🔔', sub='Napište do komentáře · odebírejte kanál – každý den nové video'),
-    'Které téma je pro vás nejtěžší? Napište do komentáře odpověď celou větou. A jestli vám video pomáhá, odebírejte kanál – každý den je tu nové video.', pad=1.5, side=SIDE)
+    'Které téma je pro vás nejtěžší? Napište do komentáře odpověď celou větou. Celý audiokurz Zkouška A2 do sluchátek najdete v popisu videa. A jestli vám video pomáhá, odebírejte kanál – každý den je tu nové video.', pad=1.5, side=SIDE)
 chap('Co dál')
 add(dict(kind='sb-outro', t='Všech 40 témat na webu', next='Zítra: Mluvení 2 – velké opakování'),
     'Na webu Zkouška A2 nanečisto si můžete všechny otázky procvičit zdarma – web vás poslouchá a kontroluje odpověď. Odkaz je v popisu. Zítra: velké opakování Mluvení, úloha dvě.', pad=2.5, side=SC + 'outro.png')
