@@ -1,0 +1,371 @@
+1
+00:00:00,200 --> 00:00:08,426
+Thi thử A2. Đề ba. Phần Viết và toàn bộ phần Nói — như kỳ thi thật.
+
+2
+00:00:09,167 --> 00:00:18,229
+Khi đồng hồ chạy, hãy trả lời thành tiếng. Cần thêm thời gian? Hãy dừng video. Sau đó bạn nghe câu trả lời mẫu và tự chấm điểm.
+
+3
+00:00:18,967 --> 00:00:31,555
+Viết, bài 1. Mẫu đơn. Thành phố khảo sát cư dân. Trả lời mỗi câu bằng câu đầy đủ, ít nhất 10 từ.
+
+4
+00:00:32,700 --> 00:00:34,291
+Bạn sống ở thành phố của chúng tôi bao lâu rồi?
+
+5
+00:00:39,933 --> 00:00:44,947
+Tôi sống ở Mělník đã năm năm, chuyển đến cùng gia đình năm 2021.
+
+6
+00:00:46,000 --> 00:00:47,382
+Bạn thích gì ở thành phố?
+
+7
+00:00:53,033 --> 00:00:57,158
+Tôi thích dòng sông, công viên đẹp và việc thành phố yên tĩnh, sạch sẽ.
+
+8
+00:00:58,200 --> 00:01:00,706
+Bạn muốn thay đổi điều gì ở thành phố?
+
+9
+00:01:06,367 --> 00:01:10,727
+Tôi muốn thành phố có thêm sân chơi cho trẻ em và tuyến xe buýt đi Praha tốt hơn.
+
+10
+00:01:11,767 --> 00:01:21,430
+Bao nhiêu điểm? Câu hoàn chỉnh mười từ trả lời đúng câu hỏi cho bạn tối đa tám điểm. Một từ, ví dụ „Tôi chạy“, là không đủ.
+
+11
+00:01:23,167 --> 00:01:35,834
+Viết, bài 2. E-mail. Bạn muốn rủ bạn đi dã ngoại. Viết e-mail: mỗi hình một câu, tổng cộng ít nhất 35 từ.
+
+12
+00:01:44,000 --> 00:01:45,043
+Chào Martin,
+
+13
+00:01:45,300 --> 00:01:46,656
+bạn có muốn đi chơi cùng chúng mình không?
+
+14
+00:01:46,900 --> 00:01:48,465
+Chúng mình sẽ đi lâu đài Karlštejn.
+
+15
+00:01:48,700 --> 00:01:50,631
+Chúng mình đi vào sáng thứ Bảy lúc tám giờ.
+
+16
+00:01:50,867 --> 00:01:53,973
+Chúng mình đi tàu từ Praha, chỉ mất 40 phút.
+
+17
+00:01:54,233 --> 00:01:57,523
+Ở lâu đài sẽ có chuyến tham quan, sau đó chúng mình đi dạo trong rừng.
+
+18
+00:01:57,767 --> 00:02:00,377
+Hãy mang giày thoải mái và chút đồ ăn.
+
+19
+00:02:00,633 --> 00:02:02,225
+Nhắn cho mình biết bạn có đi không nhé.
+
+20
+00:02:02,467 --> 00:02:13,044
+Bao nhiêu điểm? E-mail tối đa mười hai điểm. Chú ý: dưới ba mươi lăm từ là không điểm. Mỗi hình viết một câu hoàn chỉnh.
+
+21
+00:02:14,800 --> 00:02:22,504
+Nói, bài một. Giám khảo sẽ hỏi bạn tám câu về hai chủ đề. Hãy trả lời bằng câu hoàn chỉnh.
+
+22
+00:02:23,667 --> 00:02:25,650
+Chủ đề 1: Mua sắm.
+
+23
+00:02:26,400 --> 00:02:28,070
+Bạn thường mua sắm ở đâu nhất?
+
+24
+00:02:33,633 --> 00:02:37,523
+Tôi thường mua ở siêu thị Lidl vì rẻ.
+
+25
+00:02:38,267 --> 00:02:39,884
+Bạn mua gì mỗi tuần?
+
+26
+00:02:45,433 --> 00:02:49,898
+Mỗi tuần tôi mua bánh mì, sữa, thịt, trái cây và rau.
+
+27
+00:02:50,633 --> 00:02:52,303
+Lần gần nhất bạn mua gì?
+
+28
+00:02:57,867 --> 00:03:00,424
+Lần gần nhất tôi mua đôi giày mùa đông mới.
+
+29
+00:03:01,167 --> 00:03:03,333
+Tháng sau bạn muốn mua gì?
+
+30
+00:03:08,867 --> 00:03:11,869
+Tháng sau tôi muốn mua điện thoại mới.
+
+31
+00:03:12,633 --> 00:03:14,434
+Chủ đề 2: Thời tiết.
+
+32
+00:03:15,200 --> 00:03:16,922
+Bạn thích thời tiết thế nào?
+
+33
+00:03:22,467 --> 00:03:28,029
+Tôi thích trời ấm và nắng. Mùa hè tôi thích ra chỗ có nước, vì tôi không thích mùa đông.
+
+34
+00:03:28,767 --> 00:03:30,306
+Hôm nay thời tiết thế nào?
+
+35
+00:03:35,867 --> 00:03:40,697
+Hôm nay lạnh và mưa nhẹ. Vì vậy tôi mang áo ấm và ô.
+
+36
+00:03:41,433 --> 00:03:43,704
+Cuối tuần trước thời tiết thế nào?
+
+37
+00:03:49,267 --> 00:03:52,974
+Cuối tuần trước trời đẹp, nắng và ấm.
+
+38
+00:03:53,733 --> 00:03:56,369
+Nếu cuối tuần mưa, bạn sẽ làm gì?
+
+39
+00:04:01,933 --> 00:04:05,458
+Nếu cuối tuần mưa, tôi sẽ ở nhà xem phim.
+
+40
+00:04:06,200 --> 00:04:15,523
+Bao nhiêu điểm? Mỗi câu một điểm, tổng tám. Một từ là không đủ – hãy trả lời bằng câu hoàn chỉnh, tốt nhất là hai câu.
+
+41
+00:04:17,267 --> 00:04:26,695
+Nói, bài hai. Bạn nhận hai thẻ. Mỗi thẻ bạn đặt bốn câu hỏi: ba theo gợi ý và một câu của bạn.
+
+42
+00:04:27,833 --> 00:04:32,742
+Thẻ 1. Bạn ở cửa hàng quần áo. Bạn muốn mua áo khoác mùa đông.
+
+43
+00:04:33,500 --> 00:04:36,084
+Xin chào. Tôi có thể giúp gì cho bạn?
+
+44
+00:04:41,633 --> 00:04:44,923
+Xin chào, áo này có size lớn hơn không?
+
+45
+00:04:45,367 --> 00:04:47,872
+Có, chúng tôi có cả size L.
+
+46
+00:04:53,433 --> 00:04:54,580
+Giá bao nhiêu?
+
+47
+00:04:55,033 --> 00:04:58,558
+Áo khoác giá 2 490 korun.
+
+48
+00:05:04,100 --> 00:05:06,841
+Tôi có thể trả lại nếu không thích không?
+
+49
+00:05:07,300 --> 00:05:09,440
+Bạn có thể trả lại trong vòng 30 ngày.
+
+50
+00:05:15,000 --> 00:05:16,905
+Có màu đen không?
+
+51
+00:05:17,367 --> 00:05:20,003
+Có, màu đen có đủ các size.
+
+52
+00:05:20,567 --> 00:05:23,673
+Cảm ơn thông tin. Tạm biệt.
+
+53
+00:05:24,233 --> 00:05:25,720
+Cảm ơn, tạm biệt.
+
+54
+00:05:26,267 --> 00:05:31,358
+Thẻ 2. Bạn gọi đến nhà hàng. Bạn muốn đặt bàn cho thứ Bảy.
+
+55
+00:05:32,100 --> 00:05:33,952
+Nhà hàng U Lva, xin chào.
+
+56
+00:05:39,500 --> 00:05:43,024
+Xin chào, thứ Bảy còn bàn trống cho sáu người không?
+
+57
+00:05:43,467 --> 00:05:45,789
+Có, thứ Bảy chúng tôi còn bàn trống.
+
+58
+00:05:51,333 --> 00:05:53,081
+Cửa hàng mở đến mấy giờ?
+
+59
+00:05:53,533 --> 00:05:56,222
+Chúng tôi mở cửa đến 23 giờ.
+
+60
+00:06:01,767 --> 00:06:03,619
+Có món chay không?
+
+61
+00:06:04,067 --> 00:06:06,651
+Có, chúng tôi có vài món chay.
+
+62
+00:06:12,200 --> 00:06:14,105
+Có thể đỗ xe ở nhà hàng không?
+
+63
+00:06:14,567 --> 00:06:16,837
+Có, bãi đỗ xe ngay sau nhà hàng.
+
+64
+00:06:17,400 --> 00:06:20,506
+Cảm ơn thông tin. Tạm biệt.
+
+65
+00:06:21,067 --> 00:06:22,684
+Hẹn gặp bạn.
+
+66
+00:06:23,233 --> 00:06:30,833
+Bao nhiêu điểm? Hai thẻ tối đa mười hai điểm. Đừng chỉ đọc từ trên thẻ – hãy biến nó thành câu hỏi lịch sự hoàn chỉnh.
+
+67
+00:06:32,567 --> 00:06:38,651
+Nói, bài ba. Kể chuyện theo bốn bức tranh. Luôn dùng thì quá khứ.
+
+68
+00:06:39,800 --> 00:06:42,175
+Hôm qua ông Tichý gặp chuyện gì?
+
+69
+00:06:47,833 --> 00:06:50,300
+Sáng hôm qua ông Tichý đạp xe đi làm.
+
+70
+00:06:50,500 --> 00:06:53,200
+Trời đẹp và ông ấy đi khá nhanh.
+
+71
+00:06:53,400 --> 00:06:55,667
+Đột nhiên một con chó lớn chạy ra đường.
+
+72
+00:06:55,867 --> 00:06:58,633
+Ông Tichý muốn dừng lại nhưng bị ngã khỏi xe.
+
+73
+00:06:58,833 --> 00:07:01,100
+Tay ông ấy bị đau và ông không thể đứng dậy.
+
+74
+00:07:01,300 --> 00:07:03,400
+Mọi người trên phố đã gọi xe cứu thương.
+
+75
+00:07:03,600 --> 00:07:07,067
+Xe cứu thương đến sau mười phút và đưa ông ấy vào bệnh viện.
+
+76
+00:07:07,267 --> 00:07:09,267
+Ở bệnh viện, bác sĩ đã khám cho ông ấy.
+
+77
+00:07:09,467 --> 00:07:12,533
+Bác sĩ nói ông bị gãy tay và bó bột cho ông.
+
+78
+00:07:12,733 --> 00:07:15,267
+Ông Tichý phải ở nhà sáu tuần.
+
+79
+00:07:15,467 --> 00:07:22,335
+Bao nhiêu điểm? Câu chuyện tối đa mười điểm. Quan trọng nhất là thì quá khứ và cả bốn bức tranh.
+
+80
+00:07:24,100 --> 00:07:32,170
+Nói, bài bốn. Thỏa thuận với giám khảo. Ở đây hai bên xưng hô thân mật. Chọn một phương án và nói lý do.
+
+81
+00:07:33,333 --> 00:07:41,220
+Mùa hè chúng ta muốn cùng đi nghỉ. Đi đâu đây? Bạn có ý tưởng gì không? Bạn có thể chọn trong các phương án này.
+
+82
+00:07:46,867 --> 00:07:48,197
+Chúng ta có thể đi biển.
+
+83
+00:07:48,633 --> 00:07:50,251
+Biển xa quá.
+
+84
+00:07:55,700 --> 00:07:58,101
+Vậy chúng ta đi một thành phố lớn.
+
+85
+00:07:58,567 --> 00:08:00,602
+Mùa hè ở thành phố nóng quá.
+
+86
+00:08:06,067 --> 00:08:07,501
+Vậy chúng ta đi núi.
+
+87
+00:08:07,967 --> 00:08:09,453
+Sao bạn muốn đi đến đó?
+
+88
+00:08:14,900 --> 00:08:18,738
+Vì ở đó yên tĩnh, không khí trong lành và có thể đi dã ngoại.
+
+89
+00:08:19,200 --> 00:08:21,418
+Bạn nói đúng. Chúng ta đi núi.
+
+90
+00:08:21,867 --> 00:08:28,970
+Bao nhiêu điểm? Phần thỏa thuận tối đa bảy điểm. Phát âm trong toàn bộ phần nói được thêm tối đa ba điểm.
+
+91
+00:08:30,733 --> 00:08:44,236
+Hãy cộng điểm. Phần nói tối đa bốn mươi điểm, cần ít nhất hai mươi bốn. Phần viết hai mươi điểm – cùng với đọc và nghe, phần viết cần ít nhất bốn mươi hai trên bảy mươi.
+
+92
+00:08:46,000 --> 00:08:56,159
+Bạn được bao nhiêu điểm? Hãy viết trong bình luận. Khóa học audio “Zkouška A2 do sluchátek” ở phần mô tả. Và hãy đăng ký kênh — đề tiếp theo sắp ra.
+
+93
+00:08:58,100 --> 00:09:04,498
+Bạn có thể làm toàn bộ bài thi, cả đọc và nghe, miễn phí trên trang Zkouška A2 nanečisto. Đường link có trong phần mô tả.
