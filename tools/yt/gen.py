@@ -31,6 +31,7 @@ def fr(x): return round(x * FPS) / FPS
 
 
 FIX = {  # ручні правки тексту для чоловічого голосу / без справжніх імен родини
+    'p33': [('z Kralup nad Vltavou, z ulice Hálkova sedm', 'z Mělníka, z ulice Nádražní sedm')],
     'f32': [('s manželem, protože', 's manželkou, protože')],
     'p32': [('s manželem do nemocnice', 's manželkou do nemocnice'), ('Tetjana', 'Taras')],
     'd31': [('20 GB', '20 gigabajtů')],
@@ -81,12 +82,21 @@ def data():
     return dict(f=W1, p=W2, m=U1, d=b.opt('u2', 'U2'), v=b.opt('u3', 'U3'), r=b.opt('u4', 'U4'))
 
 
+# Приватність родини Андре (8–10.12): у жодному відео — реальне місто/вулиця
+PRIV = [('V Kralupech nad Vltavou', 'V Mělníku'), ('v Kralupech nad Vltavou', 'v Mělníku'), ('z Kralup nad Vltavou', 'z Mělníka'), ('V Kralupech', 'V Mělníku'), ('v Kralupech', 'v Mělníku'),
+        ('Kralupy nad Vltavou', 'Mělník'), ('Kralupy', 'Mělník'), ('Kralup', 'Mělníka'), ('kralupy', 'melnik'), ('Lobečská', 'Nádražní'), ('Lobečské', 'Nádražní'), ('lobecska', 'nadrazni'), ('Hálkova', 'Nádražní'), ('Hálkově', 'Nádražní')]
+def priv(t):
+    for a, b in PRIV: t = t.replace(a, b)
+    return t
+
+
 class Plan:
     def __init__(self, id):
         self.id = id; self.k = id[0]; self.n = int(id[1:]); self.segs = []
         self.side = scene(id); self.sides = {}
 
     def add(self, slide, text=None, v=EL_M, pad=0.8, dur=None, side=None):
+        slide = json.loads(priv(json.dumps(slide, ensure_ascii=False))); text = priv(text) if text else text  # приватність (10.12): ніде без реального міста/вулиці
         sl = dict(slide, sec=self.k, n=self.n)
         sd = side if side is not None else self.side
         if sd: sl['side'] = sd
