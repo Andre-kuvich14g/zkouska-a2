@@ -897,3 +897,15 @@ T += [
 ("📝 Пробний іспит A2 — варіант 3, урок 32 і збірка Mluvení 1 (теми 26–30).", "📝 Mock exam A2 – version 3, lesson 32 and a Speaking 1 review (topics 26–30).", "📝 Пробный экзамен A2 — вариант 3, урок 32 и подборка Mluvení 1 (темы 26–30).", "📝 Thi thử A2 – đề 3, bài 32 và video ôn Nói 1 (chủ đề 26–30)."),
 ("Письмо + вся усна частина з балами (9 хв), запис до танцювальної студії, e-mail «посидіти з дітьми», моя країна, відкритий басейн, дитина захворіла, зимовий спорт з дітьми, а також усі 50 питань тем 26–30 зі зразками. Завтра о 19:00 — радіо «Psaní 1 + 2».", "Writing + the whole oral part with points (9 min), a dance studio application, an e-mail asking for babysitting, my country, the outdoor pool, a sick child, winter sports with kids, plus all 50 questions of topics 26–30 with model answers. Tomorrow at 7 pm: radio “Psaní 1 + 2”.", "Письмо + вся устная часть с баллами (9 мин), запись в танцевальную студию, e-mail «присмотреть за детьми», моя страна, открытый бассейн, ребёнок заболел, зимний спорт с детьми, а также все 50 вопросов тем 26–30 с образцами. Завтра в 19:00 — радио «Psaní 1 + 2».", "Viết + toàn bộ phần Nói có chấm điểm (9 phút), đăng ký lớp khiêu vũ, e-mail nhờ trông trẻ, đất nước tôi, bể bơi ngoài trời, đứa trẻ bị ốm, thể thao mùa đông với trẻ em, cùng 50 câu hỏi chủ đề 26–30 có mẫu. Ngày mai 19:00: radio “Psaní 1 + 2”."),
 ]
+T += [
+("Тренуйтеся й без екрана —", "Practise without a screen too –", "Тренируйтесь и без экрана —", "Luyện cả khi không nhìn màn hình –"),
+("аудіокурс «Zkouška A2 do sluchátek»", "the audio course “Zkouška A2 do sluchátek”", "аудиокурс «Zkouška A2 do sluchátek»", "khóa học audio “Zkouška A2 do sluchátek”"),
+("від авторів сайту · 399 Kč до 18.12", "by the authors of this site · 399 Kč until 18 Dec", "от авторов сайта · 399 Kč до 18.12", "của chính tác giả trang này · 399 Kč đến 18/12"),
+("Вчіться й без екрана:", "Learn without a screen:", "Учитесь и без экрана:", "Học cả khi không nhìn màn hình:"),
+("аудіокурс від авторів сайту", "audio course by this site’s authors", "аудиокурс от авторов сайта", "khóa học audio của tác giả trang"),
+("Детальніше →", "Learn more →", "Подробнее →", "Xem thêm →"),
+("Від авторів Zkouška A2 nanečisto", "From the makers of Zkouška A2 nanečisto", "От авторов Zkouška A2 nanečisto", "Từ tác giả Zkouška A2 nanečisto"),
+("Увесь іспит у навушниках: питання → пауза на вашу відповідь → зразок. MP3 + тексти PDF, для роботи, авто й прогулянок.", "The whole exam in your headphones: question → pause for your answer → model answer. MP3 + PDF texts, for work, the car and walks.", "Весь экзамен в наушниках: вопрос → пауза на ваш ответ → образец. MP3 + тексты PDF, для работы, машины и прогулок.", "Cả bài thi trong tai nghe: câu hỏi → khoảng dừng để bạn trả lời → câu mẫu. MP3 + văn bản PDF, nghe khi làm việc, lái xe, đi dạo."),
+("ціна до 18.12", "price until 18 Dec", "цена до 18.12", "giá đến 18/12"),
+("Детальніше", "Learn more", "Подробнее", "Xem thêm"),
+]

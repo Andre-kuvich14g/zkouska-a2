@@ -649,8 +649,7 @@ body:has(#startView:not([hidden])) .brand .eyebrow{display:none}
 .qb-yt{--qbg:#e62117;--qd:#9e130c;--qink:#fff}
 .qb-yt .qi{color:#e62117;font-size:.95rem}
 .vid-box{margin:16px 0;padding:14px;border-radius:14px;background:rgba(255,0,0,.06);border:1px solid rgba(255,0,0,.18)}.vid-links{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.yt-sub{display:block;text-align:center;background:#e62117;border-color:#e62117;color:#fff}
-.promo-bar{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;padding:8px 12px;background:linear-gradient(90deg,#e63946,#7b2fbf);color:#fff;font-size:.92rem;text-decoration:none;text-align:center}.promo-bar b{font-weight:800}.promo-bar .pb-cd{background:rgba(0,0,0,.25);border-radius:999px;padding:2px 10px;font-variant-numeric:tabular-nums;white-space:nowrap}.promo-bar .pb-go{background:#ffd500;color:#16203a;font-weight:800;border-radius:999px;padding:4px 14px;white-space:nowrap;animation:pbPulse 1.6s ease-in-out infinite}@keyframes pbPulse{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(255,213,0,.7)}50%{transform:scale(1.06);box-shadow:0 0 0 8px rgba(255,213,0,0)}}.kurz-hero{animation:khGlow 2.4s ease-in-out infinite}@keyframes khGlow{0%,100%{box-shadow:0 6px 18px -10px rgba(0,0,0,.5)}50%{box-shadow:0 0 0 4px rgba(255,213,0,.55),0 6px 22px -6px rgba(230,57,70,.6)}}.promo-bar .pb-s{display:none}@media (max-width:560px){.promo-bar{flex-wrap:nowrap;gap:6px;padding:6px 8px;font-size:.82rem}.promo-bar .pb-l{display:none}.promo-bar .pb-s{display:inline;white-space:nowrap}.promo-bar .pb-cd{padding:2px 6px}.promo-bar .pb-go{padding:3px 10px}}@media (max-width:400px){.promo-bar .pb-cd{display:none!important}}@media (prefers-reduced-motion:reduce){.promo-bar .pb-go,.kurz-hero{animation:none}}
-.kurz-hero{display:flex;align-items:center;gap:12px;margin:14px 0 4px;padding:12px 14px;border-radius:16px;background:#ffd500;color:#16203a;text-decoration:none;box-shadow:0 6px 18px -10px rgba(0,0,0,.5)}.kurz-hero:hover{background:#ffe14d}.kurz-hero .tgh-go{background:#16203a;color:#ffd500}.tg-hero{display:flex;align-items:center;gap:12px;margin:14px 0 4px;padding:12px 14px;border-radius:16px;background:#229ed9;color:#fff;text-decoration:none;box-shadow:0 6px 18px -10px rgba(0,0,0,.5)}.tg-hero:hover{background:#1b8cc2}.tgh-i{font-size:1.6rem;line-height:1}.tgh-t{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}.tgh-t b{font-size:1.02rem}.tgh-t span{font-size:.88rem;opacity:.92}.tgh-go{font-weight:700;white-space:nowrap;background:#fff;color:#16719c;border-radius:999px;padding:6px 12px;font-size:.9rem}@media (max-width:420px){.tgh-go{display:none}}
+.tg-hero{display:flex;align-items:center;gap:12px;margin:14px 0 4px;padding:12px 14px;border-radius:16px;background:#229ed9;color:#fff;text-decoration:none;box-shadow:0 6px 18px -10px rgba(0,0,0,.5)}.tg-hero:hover{background:#1b8cc2}.tgh-i{font-size:1.6rem;line-height:1}.tgh-t{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}.tgh-t b{font-size:1.02rem}.tgh-t span{font-size:.88rem;opacity:.92}.tgh-go{font-weight:700;white-space:nowrap;background:#fff;color:#16719c;border-radius:999px;padding:6px 12px;font-size:.9rem}@media (max-width:420px){.tgh-go{display:none}}
 .tg-cta{display:block;margin:14px 0 0;padding:12px 14px;border-radius:14px;background:#229ed9;color:#fff;font-weight:700;text-decoration:none;text-align:center}
 .qb-tg{--qbg:#229ed9;--qd:#16719c;--qink:#fff}
 .home .quick .qb-tg .qi{color:#fff}
@@ -715,11 +714,30 @@ a.tile{text-decoration:none;color:inherit}
 .home #history:empty{display:none}
 .home .appbar{margin:0}
 @media (min-width:760px){.lvl{padding:22px 24px}.lvl-exam{grid-template-columns:1fr minmax(260px,340px);align-items:center;column-gap:28px}.lvl-exam>.lvl-h,.lvl-exam>.lvl-p,.lvl-exam>.lvl-facts{grid-column:1}.lvl-exam>.gbtn{grid-column:2;grid-row:1/3}.lvl-exam>.codebox{grid-column:2;grid-row:3}}
+.kinfo{background:var(--sheet,#fff);border-bottom:1px solid var(--rule,#dfe5f1);font-size:.9rem;color:inherit}
+.kinfo-in{max-width:900px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;gap:10px;justify-content:center}
+.kinfo-i{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--ua-b,#0057b7);color:#fff;font-size:.85rem}
+.kinfo-t{min-width:0}.kinfo-t b{font-weight:700}
+.kinfo a{color:var(--ua-b,#0057b7);font-weight:700;white-space:nowrap;text-decoration:none}.kinfo a:hover{text-decoration:underline}
+.kinfo-s{display:none}
+@media (max-width:640px){.kinfo-l{display:none}.kinfo-s{display:inline}.kinfo-in{justify-content:flex-start;padding:7px 12px;font-size:.84rem}}
+.kurzcard{display:flex;gap:14px;align-items:center;margin:14px 0 6px;padding:14px 16px;border-radius:18px;background:var(--sheet,#fff);border:1px solid var(--rule,#dfe5f1);border-left:5px solid var(--ua-b,#0057b7);text-decoration:none;color:inherit;box-shadow:0 12px 28px -20px rgba(16,40,90,.5)}
+.kurzcard:hover{box-shadow:0 14px 30px -18px rgba(16,40,90,.6)}
+.kc-ic{flex:none;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--ua-b,#0057b7);color:#fff;font-size:1.6rem}
+.kc-tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.kc-k{font-size:.78rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:var(--ua-b,#0057b7)}
+.kc-tx b{font-size:1.05rem}.kc-tx span.kc-d{font-size:.9rem;opacity:.8}
+.kc-pr{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:6px;text-align:right}
+.kc-p{font-weight:800;font-size:1.15rem;white-space:nowrap}.kc-p s{font-weight:400;opacity:.55;font-size:.9rem;margin-right:4px}
+.kc-note{font-size:.78rem;opacity:.7;white-space:nowrap}
+.kc-go{background:var(--ua-y,#ffd500);color:#16203a;font-weight:800;border-radius:999px;padding:7px 14px;white-space:nowrap;font-size:.9rem}
+[data-theme="dark"] .kinfo a,[data-theme="dark"] .kc-k{color:#8ab4ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .kinfo a,:root:not([data-theme="light"]) .kc-k{color:#8ab4ff}}
+@media (max-width:560px){.kurzcard{flex-wrap:wrap}.kc-pr{flex-direction:row;align-items:center;width:100%;justify-content:space-between}}
 </style>
 </head>
 <body>
-<a class="promo-bar" id="promoBar" href="/kurz/koupit/?src=top_bar" onclick="try{track('kurz_buy_click',{place:'top_bar'})}catch(e){}"><span class="pb-l">🎧 <b>Аудиокурс «Zkouška A2 do sluchátek»</b> — 399 Kč вместо 499 Kč</span><span class="pb-s">🎧 <b>Аудиокурс</b> <s>499</s> <b>399 Kč</b></span><span class="pb-cd" id="pbCd" hidden></span><span class="pb-go">Купить</span></a>
-<script>(function(){var el=document.getElementById('pbCd');if(!el)return;var L=(document.documentElement.lang||'uk').slice(0,2);var T={uk:['\u0449\u0435 ','\u0434\u043d','\u0433\u043e\u0434','\u0445\u0432'],ru:['\u0435\u0449\u0451 ','\u0434\u043d','\u0447','\u043c\u0438\u043d'],en:['',' d',' h',' min left'],vi:['còn ',' ngày',' giờ',' phút']}[L]||['','d','h','m'];var end=new Date('2026-12-18T23:59:00+01:00').getTime();function f(){var d=end-Date.now();if(d<=0){el.hidden=true;var b=document.getElementById('promoBar');if(b&&Date.now()>new Date('2027-01-06T23:59:00+01:00').getTime())b.hidden=true;return}var D=Math.floor(d/864e5),H=Math.floor(d%864e5/36e5),M=Math.floor(d%36e5/6e4);el.textContent='⏰ '+T[0]+D+T[1]+' '+H+T[2]+' '+M+T[3];el.hidden=false}f();setInterval(f,30000)})();</script>
+<div class="kinfo" id="kinfo"><div class="kinfo-in"><span class="kinfo-i" aria-hidden="true">🎧</span><span class="kinfo-t"><span class="kinfo-l">Тренируйтесь и без экрана — <b>аудиокурс «Zkouška A2 do sluchátek»</b> от авторов сайта · 399 Kč до 18.12</span><span class="kinfo-s">Учитесь и без экрана: <b>аудиокурс от авторов сайта</b></span></span> <a href="/kurz/?src=info_bar" onclick="try{track('kurz_info_click',{place:'info_bar'})}catch(e){}">Подробнее →</a></div></div>
 <div class="iab" id="iab" hidden role="alert">
  <div class="iab-t"><b>Звук здесь не работает.</b> Вы открыли сайт внутри <span id="iabApp">приложения</span>. Откройте его в обычном браузере, чтобы работали аудио и запись голоса.</div>
  <div class="iab-b"><a class="btn primary" id="iabOpen" href="#">Открыть в браузере</a><button class="btn" type="button" id="iabCopy">Скопировать ссылку</button></div>
@@ -823,7 +841,7 @@ a.tile{text-decoration:none;color:inherit}
 
       <a class="starthere" id="startHere" href="https://www.youtube.com/watch?v=ANaKrm9Mqo4" target="_blank" rel="noopener"><img src="/learn/yt/ANaKrm9Mqo4.jpg" alt="" width="640" height="360" loading="lazy"><span class="sh-tx"><span class="sh-k">▶ Начните отсюда</span><b>Весь путь к экзамену A2 за 28 минут</b><span class="sh-d">Регистрация, оплата, подготовка, день экзамена и 10 ошибок. На чешском, с субтитрами.</span></span></a>
 
-      <a class="kurz-hero" id="kurzHero" href="/kurz/koupit/?src=home_top" onclick="try{track('kurz_buy_click',{place:'home_top'})}catch(e){}"><span class="tgh-i" aria-hidden="true">🎧</span><span class="tgh-t"><b>Аудиокурс «Zkouška A2 do sluchátek» — уже в продаже</b><span>Все 40 тем каждой части + PDF + 4 бонуса · до 18.12 — 399 Kč</span></span><span class="tgh-go">Купить →</span></a>
+      <a class="kurzcard" id="kurzHero" href="/kurz/?src=home_card" onclick="try{track('kurz_info_click',{place:'home_card'})}catch(e){}"><span class="kc-ic" aria-hidden="true">🎧</span><span class="kc-tx"><span class="kc-k">От авторов Zkouška A2 nanečisto</span><b>Аудиокурс «Zkouška A2 do sluchátek»</b><span class="kc-d">Весь экзамен в наушниках: вопрос → пауза на ваш ответ → образец. MP3 + тексты PDF, для работы, машины и прогулок.</span></span><span class="kc-pr"><span class="kc-p"><s>499</s>399 Kč</span><span class="kc-note">цена до 18.12</span><span class="kc-go">Подробнее</span></span></a>
       <a class="tg-hero" id="tgHero" href="https://t.me/+zNCpFZYhnf45MGNk" target="_blank" rel="noopener" onclick="try{track('tg_join',{place:'home_top'})}catch(e){}"><span class="tgh-i" aria-hidden="true">✈</span><span class="tgh-t"><b>2 минуты в день к экзамену — в Telegram</b><span>Аудио как на Poslech, викторины с пояснениями и новые видео</span></span><span class="tgh-go">Подписаться →</span></a>
       <div id="myprog"></div>
       <h2 class="hx-sec">Выберите, с чего начать</h2>
@@ -887,7 +905,7 @@ a.tile{text-decoration:none;color:inherit}
         </table>
         <p class="small muted" style="margin-top:8px">Чтобы сдать: письменная часть минимум 42 из 70, устная минимум 24 из 40.</p>
       </div></details>
-        <details class="news" id="news"><summary>🆕 Что нового · обновлено <time id="updDate" datetime="2026-12-09">09.12.2026</time></summary>
+        <details class="news" id="news"><summary>🆕 Что нового · обновлено <time id="updDate" datetime="2026-12-10">10.12.2026</time></summary>
           <p class="nh nh-hot">🔥 Новое на этой неделе</p><ul id="newsHot" class="nclip">
           <li><b>📝 Пробный экзамен A2 — вариант 3, урок 32 и подборка Mluvení 1 (темы 26–30).</b> Письмо + вся устная часть с баллами (9 мин), запись в танцевальную студию, e-mail «присмотреть за детьми», моя страна, открытый бассейн, ребёнок заболел, зимний спорт с детьми, а также все 50 вопросов тем 26–30 с образцами. Завтра в 19:00 — радио «Psaní 1 + 2». <a href="https://youtu.be/I9I2TTe_c98" target="_blank" rel="noopener">▶ YouTube</a></li>
           <li><b>🛒 Аудиокурс «Zkouška A2 do sluchátek» уже в продаже!</b> Все 40 тем каждой из 6 частей экзамена в наушниках, текст в PDF и 4 бонуса (2 эксклюзивных пробных экзамена, 200 фраз, 200 глаголов в прошедшем времени). До 18 декабря — 399 Kč с НДС. <a href="/kurz/">🎧 Подробнее и купить</a></li>
