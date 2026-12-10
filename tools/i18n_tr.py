@@ -909,3 +909,7 @@ T += [
 ("ціна до 18.12", "price until 18 Dec", "цена до 18.12", "giá đến 18/12"),
 ("Детальніше", "Learn more", "Подробнее", "Xem thêm"),
 ]
+T += [
+("📻 Сьогодні о 19:00 — радіо «Psaní 1 + 2» у навушниках, урок 33 і збірка Mluvení 2 (картки 26–30).", "📻 Today at 7 pm: radio “Psaní 1 + 2” for your headphones, lesson 33 and a Speaking 2 review (cards 26–30).", "📻 Сегодня в 19:00 — радио «Psaní 1 + 2» в наушниках, урок 33 и подборка Mluvení 2 (карточки 26–30).", "📻 Hôm nay 19:00: radio “Psaní 1 + 2” trong tai nghe, bài 33 và video ôn Nói 2 (thẻ 26–30)."),
+("10 формулярів і 10 e-mailів зі зразками (13 хв), анкета про шкільні обіди, таксі в аеропорт, плани на майбутнє, хімчистка, гучний сусід, вечір з друзями.", "10 forms and 10 e-mails with model answers (13 min), a school lunch questionnaire, a taxi to the airport, plans for the future, the dry cleaner's, a noisy neighbour, an evening with friends.", "10 анкет и 10 e-mail с образцами (13 мин), анкета о школьных обедах, такси в аэропорт, планы на будущее, химчистка, шумный сосед, вечер с друзьями.", "10 mẫu đơn và 10 e-mail có mẫu (13 phút), phiếu về bữa trưa ở trường, taxi ra sân bay, kế hoạch tương lai, tiệm giặt khô, hàng xóm ồn ào, buổi tối với bạn bè."),
+]
