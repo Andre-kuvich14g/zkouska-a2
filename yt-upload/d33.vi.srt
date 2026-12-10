@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,706
+Nói, bài 2. Thẻ số 33. Bạn ở tiệm giặt khô. Bạn muốn giặt áo khoác. Hãy đặt bốn câu hỏi.
+
+2
+00:00:10,567 --> 00:00:13,725
+Bạn ở tiệm giặt khô. Bạn muốn giặt áo khoác.
+
+3
+00:00:14,567 --> 00:00:17,151
+Xin chào. Tôi có thể giúp gì cho bạn?
+
+4
+00:00:22,800 --> 00:00:25,201
+Xin chào, khi nào áo khoác xong?
+
+5
+00:00:25,767 --> 00:00:27,906
+Áo khoác sẽ xong sau ba ngày.
+
+6
+00:00:33,567 --> 00:00:34,818
+Cái này giá bao nhiêu?
+
+7
+00:00:35,367 --> 00:00:37,768
+Giặt giá 350 korun.
+
+8
+00:00:43,433 --> 00:00:45,181
+Cửa hàng mở đến mấy giờ?
+
+9
+00:00:45,733 --> 00:00:48,369
+Chúng tôi mở cửa đến 18 giờ.
+
+10
+00:00:54,033 --> 00:00:55,572
+Có thể sửa luôn không?
+
+11
+00:00:56,133 --> 00:00:58,508
+Có, sửa nhỏ giá 100 korun.
+
+12
+00:00:59,167 --> 00:01:02,273
+Cảm ơn thông tin. Tạm biệt.
+
+13
+00:01:02,933 --> 00:01:04,185
+Tạm biệt.
+
+14
+00:01:04,833 --> 00:01:18,624
+Hãy luyện thẻ 33 trên trang Zkouška A2 nanečisto. Đường link ở phần mô tả. Bạn có thể mua khóa học audio “Zkouška A2 do sluchátek” — link ở phần mô tả. Hãy đăng ký kênh — mỗi ngày một video mới.

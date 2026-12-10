@@ -1,0 +1,359 @@
+1
+00:00:00,200 --> 00:00:12,684
+Všech pět karet z lekcí dvacet šest až třicet – celé dialogy se zkoušejícím. A navíc dvanáct užitečných otázek a pět chyb, kvůli kterým lidé ztrácejí body. Připravte se a ptejte se nahlas!
+
+2
+00:00:14,033 --> 00:00:28,607
+Jak úloha dvě funguje? Dostanete dvě karty se situací. Na každé kartě položíte čtyři otázky: tři podle nápovědy a jednu vlastní. Zkoušející vám odpovídá. Celkem můžete dostat dvanáct bodů.
+
+3
+00:00:29,967 --> 00:00:43,156
+Na kartě jsou jen krátké nápovědy. Vy z nich musíte udělat celou zdvořilou otázku. Teď si projdeme všech pět karet. Nejdřív se zeptejte sami, pak uslyšíte vzorovou otázku a odpověď zkoušejícího.
+
+4
+00:00:44,500 --> 00:00:47,606
+Karta dvacet šest: Jste v cestovní kanceláři.
+
+5
+00:00:48,367 --> 00:00:52,126
+Jste v cestovní kanceláři. Chcete jet na zájezd k moři.
+
+6
+00:00:52,967 --> 00:00:55,551
+Dobrý den. Co pro vás můžu udělat?
+
+7
+00:01:01,200 --> 00:01:03,575
+Dobrý den, kdy je volný termín?
+
+8
+00:01:04,133 --> 00:01:07,762
+Volný termín je od 10. do 17. července.
+
+9
+00:01:13,400 --> 00:01:14,939
+Kolik stojí zájezd?
+
+10
+00:01:15,500 --> 00:01:18,554
+Zájezd stojí 15 000 Kč na osobu.
+
+11
+00:01:24,200 --> 00:01:25,582
+Jaká je strava?
+
+12
+00:01:26,133 --> 00:01:27,463
+Strava je all inclusive.
+
+13
+00:01:33,100 --> 00:01:34,587
+Je v ceně letenka?
+
+14
+00:01:35,133 --> 00:01:37,534
+Ano, letenka i transfer jsou v ceně.
+
+15
+00:01:38,200 --> 00:01:41,306
+Děkuju za informace. Na shledanou.
+
+16
+00:01:41,967 --> 00:01:43,453
+Krásnou dovolenou.
+
+17
+00:01:44,100 --> 00:01:47,076
+Karta dvacet sedm: Jste v knihovně.
+
+18
+00:01:47,833 --> 00:01:51,123
+Jste v knihovně. Chcete se zaregistrovat.
+
+19
+00:01:51,967 --> 00:01:54,551
+Dobrý den. Co pro vás můžu udělat?
+
+20
+00:02:00,200 --> 00:02:02,758
+Dobrý den, kolik stojí registrace?
+
+21
+00:02:03,300 --> 00:02:05,570
+Registrace stojí 100 Kč na rok.
+
+22
+00:02:11,233 --> 00:02:13,269
+Kolik knih si můžu půjčit?
+
+23
+00:02:13,833 --> 00:02:15,686
+Můžete si půjčit 10 knih.
+
+24
+00:02:21,333 --> 00:02:22,533
+Na jak dlouho?
+
+25
+00:02:23,067 --> 00:02:24,684
+Knihy si půjčíte na měsíc.
+
+26
+00:02:30,333 --> 00:02:32,290
+Máte i knihy v ukrajinštině?
+
+27
+00:02:32,833 --> 00:02:35,652
+Ano, máme malé oddělení ukrajinských knih.
+
+28
+00:02:36,300 --> 00:02:39,406
+Děkuju za informace. Na shledanou.
+
+29
+00:02:40,067 --> 00:02:41,188
+Hezké čtení.
+
+30
+00:02:41,833 --> 00:02:45,175
+Karta dvacet osm: Jste v obchodě s potravinami.
+
+31
+00:02:45,933 --> 00:02:49,771
+Jste v obchodě s potravinami. Chcete koupit jídlo na oslavu.
+
+32
+00:02:50,633 --> 00:02:52,251
+Dobrý den. Co si přejete?
+
+33
+00:02:57,900 --> 00:03:00,771
+Dobrý den, děláte chlebíčky na objednávku?
+
+34
+00:03:01,333 --> 00:03:03,708
+Ano, chlebíčky děláme na objednávku.
+
+35
+00:03:09,367 --> 00:03:10,749
+Kolik stojí jeden?
+
+36
+00:03:11,300 --> 00:03:13,675
+Jeden stojí 35 Kč.
+
+37
+00:03:19,333 --> 00:03:20,820
+Kdy budou hotové?
+
+38
+00:03:21,367 --> 00:03:23,872
+Hotové budou zítra v 10 hodin.
+
+39
+00:03:29,533 --> 00:03:30,916
+Můžete je zabalit?
+
+40
+00:03:31,467 --> 00:03:33,215
+Ano, zabalíme je do krabice.
+
+41
+00:03:33,867 --> 00:03:36,973
+Děkuju za informace. Na shledanou.
+
+42
+00:03:37,633 --> 00:03:38,885
+Na shledanou.
+
+43
+00:03:39,533 --> 00:03:42,457
+Karta dvacet devět: Jste ve školce.
+
+44
+00:03:43,200 --> 00:03:46,202
+Jste ve školce. Chcete přihlásit dítě.
+
+45
+00:03:47,067 --> 00:03:49,651
+Dobrý den. Co pro vás můžu udělat?
+
+46
+00:03:55,300 --> 00:03:58,302
+Dobrý den, máte volné místo pro mou dceru?
+
+47
+00:03:58,867 --> 00:04:01,320
+Ano, od září máme volné místo.
+
+48
+00:04:06,967 --> 00:04:08,584
+Kolik to stojí měsíčně?
+
+49
+00:04:09,133 --> 00:04:11,717
+Školné je 800 Kč měsíčně.
+
+50
+00:04:17,367 --> 00:04:19,219
+Kdy je školka otevřená?
+
+51
+00:04:19,767 --> 00:04:23,709
+Školka je otevřená od 6:30 do 16:30.
+
+52
+00:04:29,367 --> 00:04:30,932
+Mají děti i oběd?
+
+53
+00:04:31,467 --> 00:04:33,868
+Ano, děti mají svačinu a teplý oběd.
+
+54
+00:04:34,533 --> 00:04:37,640
+Děkuju za informace. Na shledanou.
+
+55
+00:04:38,300 --> 00:04:39,552
+Na shledanou.
+
+56
+00:04:40,200 --> 00:04:42,523
+Karta třicet: Jste v kině.
+
+57
+00:04:43,267 --> 00:04:46,556
+Jste v kině. Chcete koupit lístky.
+
+58
+00:04:47,400 --> 00:04:49,017
+Dobrý den. Co si přejete?
+
+59
+00:04:54,667 --> 00:04:57,120
+Dobrý den, jaký film dnes hrajete?
+
+60
+00:04:57,667 --> 00:05:01,008
+Dnes hrajeme novou komedii v 19 hodin.
+
+61
+00:05:06,667 --> 00:05:08,101
+Kolik stojí lístek?
+
+62
+00:05:08,667 --> 00:05:11,224
+Lístek stojí 180 Kč.
+
+63
+00:05:16,867 --> 00:05:18,353
+Je film dabovaný?
+
+64
+00:05:18,900 --> 00:05:20,570
+Film je s českým dabingem.
+
+65
+00:05:26,233 --> 00:05:27,616
+Jak dlouho trvá?
+
+66
+00:05:28,167 --> 00:05:29,732
+Film trvá hodinu a půl.
+
+67
+00:05:30,367 --> 00:05:33,473
+Děkuju za informace. Na shledanou.
+
+68
+00:05:34,133 --> 00:05:35,672
+Příjemnou zábavu.
+
+69
+00:05:36,333 --> 00:05:40,824
+Teď dvanáct užitečných otázek. Poslouchejte a opakujte nahlas.
+
+70
+00:05:41,967 --> 00:05:44,133
+Kolik stojí zájezd k moři na týden?
+
+71
+00:05:47,767 --> 00:05:49,306
+Co všechno je v ceně?
+
+72
+00:05:52,967 --> 00:05:54,689
+Je hotel blízko pláže?
+
+73
+00:05:58,333 --> 00:06:00,473
+Jak se můžu zaregistrovat do knihovny?
+
+74
+00:06:04,133 --> 00:06:06,273
+Na jak dlouho si můžu knihy půjčit?
+
+75
+00:06:09,933 --> 00:06:11,498
+Kolik stojí kilo jablek?
+
+76
+00:06:15,133 --> 00:06:16,698
+Je ten chleba dnešní?
+
+77
+00:06:20,333 --> 00:06:22,891
+Od kolika let můžou děti chodit do školky?
+
+78
+00:06:26,533 --> 00:06:28,751
+Do kolika hodin je školka otevřená?
+
+79
+00:06:32,400 --> 00:06:34,148
+V kolik hodin začíná film?
+
+80
+00:06:37,800 --> 00:06:39,757
+Jsou ještě volná místa na sobotu?
+
+81
+00:06:43,400 --> 00:06:46,036
+Je ten film česky, nebo s titulky?
+
+82
+00:06:49,700 --> 00:06:52,545
+Pět typických chyb, kvůli kterým lidé ztrácejí body.
+
+83
+00:06:56,200 --> 00:07:02,546
+Správně: Kolik to stojí? Nečtěte jen slovo z karty. Udělejte celou otázku.
+
+84
+00:07:06,700 --> 00:07:14,273
+Správně: Můžu platit kartou? Musíte se ptát, ne oznamovat. Otázka končí otazníkem.
+
+85
+00:07:18,433 --> 00:07:25,406
+Správně: Máte volný termín? Se zkoušejícím mluvíte formálně – vykáte: máte, můžete.
+
+86
+00:07:29,567 --> 00:07:37,741
+Správně: Kdy jede vlak do Brna? Tázací slovo dejte na začátek: kdy, kde, kolik.
+
+87
+00:07:41,900 --> 00:07:51,145
+Správně: Je tam parkoviště? Čtvrtou otázku si připravte předem. Hodí se: Je tam parkoviště? Můžu přijít i v sobotu?
+
+88
+00:07:52,800 --> 00:08:10,953
+Shrnutí. Za prvé: z nápovědy udělejte celou otázku. Za druhé: vykejte – máte, můžete. Za třetí: tázací slovo dejte na začátek. A za čtvrté: vlastní otázku mějte připravenou předem.
+
+89
+00:08:12,600 --> 00:08:28,977
+Která karta je pro vás nejtěžší? Napište do komentáře svou vlastní otázku. Celý audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu videa. A jestli vám video pomáhá, odebírejte kanál – každý den je tu nové video.
+
+90
+00:08:30,633 --> 00:08:43,875
+Na webu Zkouška A2 nanečisto si můžete všechny karty procvičit zdarma – web vás poslouchá a kontroluje otázku. Odkaz je v popisu. Zítra: velké opakování Mluvení, úloha tři.

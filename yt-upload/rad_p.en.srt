@@ -1,0 +1,599 @@
+1
+00:00:00,200 --> 00:00:16,211
+Czech A2 in your headphones. Writing, tasks 1 and 2: ten forms and ten e-mails with model answers. Listen to the question, answer aloud, then hear the model. That way you'll remember whole sentences to write in the exam.
+
+2
+00:00:17,367 --> 00:00:23,216
+Form 1. You want to join a fitness centre. Answer the questions in the application.
+
+3
+00:00:23,867 --> 00:00:25,824
+What sport do you do and how often?
+
+4
+00:00:29,367 --> 00:00:33,074
+I go running in the park three times a week and in winter I sometimes swim in the pool.
+
+5
+00:00:34,033 --> 00:00:36,069
+Why do you want to come to our fitness centre?
+
+6
+00:00:39,633 --> 00:00:44,229
+I want to come to your centre because it is close to my home and you have modern machines.
+
+7
+00:00:45,167 --> 00:00:46,497
+When do you have time to exercise?
+
+8
+00:00:50,033 --> 00:00:54,446
+I have time to exercise mainly in the evening after work, from six o'clock, and at the weekend.
+
+9
+00:00:55,400 --> 00:01:01,537
+Form 2. You want to register at the city library. Answer the registration questions.
+
+10
+00:01:02,200 --> 00:01:04,993
+What books or magazines do you like to read?
+
+11
+00:01:08,533 --> 00:01:13,364
+I like reading detective stories and historical novels, sometimes also a cooking magazine.
+
+12
+00:01:14,300 --> 00:01:16,388
+Why do you want to register at our library?
+
+13
+00:01:19,933 --> 00:01:24,346
+I want to register because books are expensive and I want to read more in Czech.
+
+14
+00:01:25,300 --> 00:01:26,891
+When do you have time to go to the library?
+
+15
+00:01:30,433 --> 00:01:34,794
+I can go to the library on Tuesday and Thursday afternoons or on Saturday morning.
+
+16
+00:01:35,733 --> 00:01:41,034
+Form 3. The town is surveying its residents. Answer the questions.
+
+17
+00:01:41,700 --> 00:01:43,291
+How long have you lived in our town?
+
+18
+00:01:46,833 --> 00:01:51,847
+I have lived in Mělník for five years; I moved here with my family in 2021.
+
+19
+00:01:52,800 --> 00:01:54,182
+What do you like about the town?
+
+20
+00:01:57,733 --> 00:02:01,858
+I like the river, the nice park and that the town is quiet and clean.
+
+21
+00:02:02,800 --> 00:02:04,391
+What would you like to change in the town?
+
+22
+00:02:07,933 --> 00:02:12,294
+I would like more playgrounds for children and a better bus connection to Prague.
+
+23
+00:02:13,233 --> 00:02:19,396
+Form 4. You want a temporary job in a supermarket. Answer the questions in the application.
+
+24
+00:02:20,033 --> 00:02:22,408
+What work have you done before?
+
+25
+00:02:25,967 --> 00:02:31,032
+For two years I worked as a shop assistant in a grocery store and stocked the shelves.
+
+26
+00:02:31,967 --> 00:02:34,080
+Why do you want to work in our supermarket?
+
+27
+00:02:37,633 --> 00:02:43,117
+I want to work for you because the supermarket is close and I'm looking for a part-time job.
+
+28
+00:02:44,067 --> 00:02:45,214
+When can you work?
+
+29
+00:02:48,767 --> 00:02:53,127
+I can work Monday to Friday in the afternoon and every other Saturday all day.
+
+30
+00:02:54,067 --> 00:03:00,621
+Form 5. You want to sign your child up for a club. Answer the questions in the application.
+
+31
+00:03:01,267 --> 00:03:03,328
+What does your child like doing in their free time?
+
+32
+00:03:06,867 --> 00:03:11,410
+My daughter likes drawing, singing and playing with friends outside at the playground.
+
+33
+00:03:12,367 --> 00:03:14,297
+Why do you want to enrol your child in our club?
+
+34
+00:03:17,833 --> 00:03:22,664
+I want to enrol her because she will learn new things there and make friends.
+
+35
+00:03:23,600 --> 00:03:25,452
+When can your child attend the club?
+
+36
+00:03:29,000 --> 00:03:32,890
+She can go on Mondays and Wednesdays after school, from three o'clock.
+
+37
+00:03:33,833 --> 00:03:40,936
+Form 6. You are looking for a new job. Answer the employment agency's questionnaire.
+
+38
+00:03:41,600 --> 00:03:43,087
+What job do you do now?
+
+39
+00:03:46,633 --> 00:03:50,889
+I currently work as a warehouse worker in a big company, loading and unloading goods.
+
+40
+00:03:51,833 --> 00:03:53,660
+What job are you looking for and why?
+
+41
+00:03:57,200 --> 00:04:02,396
+I'm looking for an office job because I studied economics and want to work in my field.
+
+42
+00:04:03,333 --> 00:04:04,898
+When can you start work?
+
+43
+00:04:08,433 --> 00:04:12,088
+I can start on the first of December because I have to hand in my notice.
+
+44
+00:04:13,033 --> 00:04:19,718
+Form 7. You want to rent a car. Answer the questions in the form.
+
+45
+00:04:20,367 --> 00:04:22,506
+For how many days and when do you want to rent the car?
+
+46
+00:04:26,067 --> 00:04:31,211
+I want to rent the car for four days, from Friday the twelfth to Monday the fifteenth of July.
+
+47
+00:04:32,167 --> 00:04:33,444
+Where are you going and why?
+
+48
+00:04:37,000 --> 00:04:41,177
+We're going to Šumava with the family because we want to see the mountains and go hiking.
+
+49
+00:04:42,133 --> 00:04:43,986
+What car do you need and why?
+
+50
+00:04:47,533 --> 00:04:52,547
+I need a big car for five people because we have three children and lots of luggage.
+
+51
+00:04:53,500 --> 00:05:00,081
+Form 8. You want to register with a new GP. Answer the questions in the form.
+
+52
+00:05:00,733 --> 00:05:02,821
+Why are you looking for a new doctor?
+
+53
+00:05:06,367 --> 00:05:11,511
+I'm looking for a new doctor because I moved and my old doctor is too far away.
+
+54
+00:05:12,467 --> 00:05:15,155
+Do you have any health problems or allergies?
+
+55
+00:05:18,700 --> 00:05:23,008
+I have no serious health problems, but I'm allergic to pollen and penicillin.
+
+56
+00:05:23,967 --> 00:05:25,715
+When can you go to the doctor?
+
+57
+00:05:29,267 --> 00:05:33,757
+I can go to the doctor in the morning before work or on Friday afternoon when I'm free.
+
+58
+00:05:34,700 --> 00:05:40,863
+Form 9. You want to join a sports club. Answer the questions in the application.
+
+59
+00:05:41,500 --> 00:05:43,640
+Which sport would you like to do with us?
+
+60
+00:05:47,200 --> 00:05:51,926
+I'd like to play volleyball with you because it's a team sport and I enjoy it.
+
+61
+00:05:52,867 --> 00:05:54,484
+Why do you want to do sport?
+
+62
+00:05:58,033 --> 00:06:01,923
+I want to do sport because I sit at work all day and I want to be healthy.
+
+63
+00:06:02,867 --> 00:06:04,902
+What sports did you do before?
+
+64
+00:06:08,467 --> 00:06:11,991
+I used to play football at school and went swimming for several years.
+
+65
+00:06:12,933 --> 00:06:19,096
+Form 10. You want to order home internet. Answer the questions in the form.
+
+66
+00:06:19,733 --> 00:06:22,422
+Where do you live and how many people live with you?
+
+67
+00:06:25,967 --> 00:06:30,222
+I live in Mělník on Nádražní street with my wife and two sons.
+
+68
+00:06:31,167 --> 00:06:33,150
+What will you use the internet for?
+
+69
+00:06:36,700 --> 00:06:41,243
+We will use the internet for working from home, for the children's school and for films.
+
+70
+00:06:42,200 --> 00:06:43,948
+When can the technician come?
+
+71
+00:06:47,500 --> 00:06:51,860
+The technician can come on Saturday morning or on a weekday after five o'clock.
+
+72
+00:06:52,800 --> 00:07:09,098
+A short break. Here you hear the first ten forms. All forty forms and forty e-mails, plus PDF texts, are in the audio course “Zkouška A2 do sluchátek”, which you can buy. The link is in the description. And now the e-mails.
+
+73
+00:07:10,233 --> 00:07:17,519
+E-mail 1: Looking for a flat. You want to move. Write an e-mail to an estate agency.
+
+74
+00:07:21,167 --> 00:07:22,366
+Good afternoon,
+
+75
+00:07:22,600 --> 00:07:24,034
+I am looking for a flat to rent.
+
+76
+00:07:24,500 --> 00:07:27,841
+I need a 2+1 flat because I have a wife and a son.
+
+77
+00:07:28,300 --> 00:07:30,649
+We want to live near the centre or near a school.
+
+78
+00:07:31,100 --> 00:07:34,389
+We can pay at most 18,000 CZK a month.
+
+79
+00:07:34,833 --> 00:07:36,999
+We want to move from 1 September.
+
+80
+00:07:37,433 --> 00:07:40,409
+I can come to see the flat on Monday or Wednesday afternoon.
+
+81
+00:07:40,867 --> 00:07:41,962
+Thank you for your reply.
+
+82
+00:07:42,400 --> 00:07:49,555
+E-mail 2: Illness. You are ill and can't come to work. Write an e-mail to your manager.
+
+83
+00:07:53,200 --> 00:07:54,608
+Dear Mr Dvořák,
+
+84
+00:07:54,867 --> 00:07:57,320
+I am sorry, but I can't come to work today.
+
+85
+00:07:57,767 --> 00:07:59,802
+I have a high temperature and a sore throat.
+
+86
+00:08:00,267 --> 00:08:02,668
+The doctor told me I must stay at home for a week.
+
+87
+00:08:03,133 --> 00:08:07,546
+I will probably be back on Monday 10 February. My colleague Petr can do my work.
+
+88
+00:08:08,000 --> 00:08:13,379
+You can call me on 605 123 456.
+
+89
+00:08:13,833 --> 00:08:20,597
+E-mail 3: A weekend trip. You want to invite a friend on a trip. Write him an e-mail.
+
+90
+00:08:24,233 --> 00:08:25,276
+Hi Martin,
+
+91
+00:08:25,533 --> 00:08:26,889
+do you want to come on a trip with us?
+
+92
+00:08:27,333 --> 00:08:28,898
+We're going to Karlštejn Castle.
+
+93
+00:08:29,333 --> 00:08:31,264
+We'll leave on Saturday morning at eight.
+
+94
+00:08:31,700 --> 00:08:34,806
+We'll take the train from Prague, it's only 40 minutes.
+
+95
+00:08:35,267 --> 00:08:38,556
+We'll have a tour of the castle and then go for a walk in the forest.
+
+96
+00:08:39,000 --> 00:08:41,610
+Bring comfortable shoes and something to eat.
+
+97
+00:08:42,067 --> 00:08:43,658
+Let me know if you're coming.
+
+98
+00:08:44,100 --> 00:08:52,170
+E-mail 4: Booking a room. You want to go on holiday to Šumava with your family. Write an e-mail to the hotel.
+
+99
+00:08:55,833 --> 00:08:57,033
+Good afternoon,
+
+100
+00:08:57,267 --> 00:08:59,328
+I would like to book a room in your hotel.
+
+101
+00:08:59,767 --> 00:09:04,231
+We will arrive on Friday 10 July and leave on Sunday 19 July.
+
+102
+00:09:04,667 --> 00:09:07,329
+There will be three of us: me, my wife and my son.
+
+103
+00:09:07,767 --> 00:09:09,697
+We would like a family room with a balcony.
+
+104
+00:09:10,133 --> 00:09:12,195
+We would like breakfast and dinner at the hotel.
+
+105
+00:09:12,633 --> 00:09:15,217
+We're coming by car, we need a parking space.
+
+106
+00:09:15,667 --> 00:09:17,989
+Thank you, I look forward to your reply.
+
+107
+00:09:18,433 --> 00:09:25,771
+E-mail 5: Shoe complaint. You bought shoes online but there is a problem. Write an e-mail to the shop.
+
+108
+00:09:29,433 --> 00:09:30,633
+Good afternoon,
+
+109
+00:09:30,867 --> 00:09:37,735
+I bought Nike sports shoes from you, size 43. I bought them online on 2 October.
+
+110
+00:09:38,200 --> 00:09:42,116
+I've only worn them for a week and they're already broken, the left shoe has a hole.
+
+111
+00:09:42,567 --> 00:09:44,315
+I would like to exchange them for new ones.
+
+112
+00:09:44,767 --> 00:09:46,462
+I'll send the shoes back to you by post tomorrow.
+
+113
+00:09:46,900 --> 00:09:47,995
+Thank you for your reply.
+
+114
+00:09:48,433 --> 00:09:55,432
+E-mail 6: Noise in the building. Your neighbour makes noise at night. Write an e-mail to the building manager.
+
+115
+00:09:59,067 --> 00:10:00,266
+Good afternoon,
+
+116
+00:10:00,500 --> 00:10:03,554
+I live at Nádražní 12, on the third floor.
+
+117
+00:10:04,000 --> 00:10:05,957
+I have a problem with my neighbour on the fourth floor.
+
+118
+00:10:06,400 --> 00:10:08,461
+Every evening he plays music very loudly.
+
+119
+00:10:08,900 --> 00:10:10,883
+It's always from ten in the evening until two at night.
+
+120
+00:10:11,333 --> 00:10:14,178
+I get up at four in the morning for work and I can't sleep.
+
+121
+00:10:14,633 --> 00:10:16,904
+Could you please talk to the neighbour?
+
+122
+00:10:17,367 --> 00:10:18,122
+Thank you.
+
+123
+00:10:18,567 --> 00:10:27,002
+E-mail 7: A Czech course. You want to sign up for a Czech course. Write an e-mail to a language school.
+
+124
+00:10:30,667 --> 00:10:31,866
+Good afternoon,
+
+125
+00:10:32,100 --> 00:10:35,441
+I would like to sign up for a Czech course for lower-intermediate learners.
+
+126
+00:10:35,900 --> 00:10:39,712
+I want to learn Czech because I'm going to take the permanent residence exam.
+
+127
+00:10:40,167 --> 00:10:43,456
+I'm free on Tuesday and Thursday evenings, I work during the day.
+
+128
+00:10:43,900 --> 00:10:45,570
+I'd like to pay by bank transfer.
+
+129
+00:10:46,033 --> 00:10:53,371
+You can call me on 777 456 123 or write me an e-mail.
+
+130
+00:10:53,833 --> 00:10:54,589
+Thank you.
+
+131
+00:10:55,033 --> 00:11:02,685
+E-mail 8: A children's party. You want to hold your son's birthday party. Write an e-mail to a children's centre.
+
+132
+00:11:06,333 --> 00:11:07,533
+Good afternoon,
+
+133
+00:11:07,767 --> 00:11:10,351
+I would like to hold a birthday party at your place.
+
+134
+00:11:10,800 --> 00:11:12,652
+My son will be ten years old.
+
+135
+00:11:13,100 --> 00:11:16,259
+We'd like the party on Saturday 14 March in the afternoon.
+
+136
+00:11:16,700 --> 00:11:18,317
+Twelve children will come.
+
+137
+00:11:18,767 --> 00:11:22,004
+We'd like a programme with games and face painting.
+
+138
+00:11:22,467 --> 00:11:25,521
+For food we'd like pizza, lemonade and a cake.
+
+139
+00:11:25,967 --> 00:11:27,453
+How much will it cost?
+
+140
+00:11:27,900 --> 00:11:34,768
+E-mail 9: A lost bag. You lost your bag on the train. Write an e-mail to Czech Railways.
+
+141
+00:11:38,433 --> 00:11:39,633
+Good afternoon,
+
+142
+00:11:39,867 --> 00:11:41,954
+yesterday I lost my bag on the train.
+
+143
+00:11:42,400 --> 00:11:44,488
+I was travelling by train from Mělník to Prague.
+
+144
+00:11:44,933 --> 00:11:47,151
+It was on Monday morning at seven o'clock.
+
+145
+00:11:47,600 --> 00:11:50,236
+The bag is black, leather and small.
+
+146
+00:11:50,700 --> 00:11:53,859
+In the bag there are documents, a wallet and keys.
+
+147
+00:11:54,300 --> 00:12:04,224
+Please, if you find it, call me on 604 321 987. Thank you.
+
+148
+00:12:04,667 --> 00:12:12,606
+E-mail 10: A wedding. A friend invited you to her wedding but you can't come. Write her an e-mail.
+
+149
+00:12:16,267 --> 00:12:17,466
+Hi Petra,
+
+150
+00:12:17,700 --> 00:12:36,976
+That's the end of today's radio. You can write the forms and e-mails for free on the Zkouška A2 nanečisto website — it counts your words. You can buy the full audio course “Zkouška A2 do sluchátek” — link in the description. Subscribe, the next radio is next Thursday.

@@ -1,0 +1,43 @@
+1
+00:00:00,200 --> 00:00:10,359
+Mluvení, úloha čtyři. Situace číslo 33. Zkoušející vám řekne situaci. Domluvte se s ní, vyberte jednu možnost a řekněte proč.
+
+2
+00:00:11,200 --> 00:00:18,251
+Večer přijdou kamarádi. Co budeme dělat? Máš nějaký nápad? Můžeš vybírat z těchto možností.
+
+3
+00:00:23,900 --> 00:00:25,465
+Můžeme hrát šachy.
+
+4
+00:00:25,900 --> 00:00:27,622
+Šachy hrají jen dva lidé.
+
+5
+00:00:28,067 --> 00:00:30,442
+Tak můžeme hrát na kytaru a zpívat.
+
+6
+00:00:30,900 --> 00:00:32,387
+Na kytaru neumím hrát.
+
+7
+00:00:32,833 --> 00:00:34,503
+Tak se podíváme na film.
+
+8
+00:00:34,967 --> 00:00:37,002
+A proč myslíš, že je to nejlepší?
+
+9
+00:00:37,467 --> 00:00:40,469
+Protože to bude bavit všechny a můžeme jíst popcorn.
+
+10
+00:00:40,933 --> 00:00:43,073
+Dobře, vyberu nějakou komedii.
+
+11
+00:00:43,533 --> 00:00:56,984
+Procvičte si situaci 33 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. A odebírejte kanál, každý den je tu nové video.

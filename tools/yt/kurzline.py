@@ -7,15 +7,16 @@ import json, os, re, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 U = 'https://zkouska-a2.cz/kurz/?utm_source=youtube&utm_medium=video&utm_campaign=kurz&utm_content={k}'
-CS = '🎧 Audiokurz Zkouška A2 do sluchátek (MP3 + PDF + 2 exkluzivní zkoušky): ' + U
-TR = {'uk': '🎧 Аудіокурс «Zkouška A2 do sluchátek» — уже в продажу: ' + U,
-      'ru': '🎧 Аудиокурс «Zkouška A2 do sluchátek» — уже в продаже: ' + U,
-      'en': '🎧 Audio course “Zkouška A2 do sluchátek” – on sale now: ' + U,
-      'vi': '🎧 Khóa học audio “Zkouška A2 do sluchátek” đã mở bán: ' + U}
+CS = '🎧 Audiokurz Zkouška A2 do sluchátek si můžete koupit (MP3 + PDF + 2 exkluzivní zkoušky): ' + U
+TR = {'uk': '🎧 Аудіокурс «Zkouška A2 do sluchátek» можна купити (MP3 + PDF): ' + U,
+      'ru': '🎧 Аудиокурс «Zkouška A2 do sluchátek» можно купить (MP3 + PDF): ' + U,
+      'en': '🎧 Buy the audio course “Zkouška A2 do sluchátek” (MP3 + PDF): ' + U,
+      'vi': '🎧 Mua khóa học audio “Zkouška A2 do sluchátek” (MP3 + PDF): ' + U}
 
 
 def add(desc, line):
-    if 'zkouska-a2.cz/kurz/' in desc: return desc
+    if 'zkouska-a2.cz/kurz/' in desc:  # оновлюємо старий рядок курсу на новий текст
+        return re.sub(r'(?m)^🎧[^\n]*zkouska-a2\.cz/kurz/[^\n]*$', lambda m: line, desc, count=1)
     m = re.search(r'(?m)^📲[^\n]*t\.me/[^\n]*$', desc)
     if m: return desc[:m.end()] + '\n' + line + desc[m.end():]
     return line + '\n' + desc

@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,706
+Mluvení, úloha dvě. Karta číslo 33. Jste v čistírně. Chcete vyčistit kabát. Položte čtyři otázky.
+
+2
+00:00:10,567 --> 00:00:13,725
+Jste v čistírně. Chcete vyčistit kabát.
+
+3
+00:00:14,567 --> 00:00:17,151
+Dobrý den. Co pro vás můžu udělat?
+
+4
+00:00:22,800 --> 00:00:25,201
+Dobrý den, kdy bude kabát hotový?
+
+5
+00:00:25,767 --> 00:00:27,906
+Kabát bude hotový za tři dny.
+
+6
+00:00:33,567 --> 00:00:34,818
+Kolik to stojí?
+
+7
+00:00:35,367 --> 00:00:37,768
+Čištění stojí 350 Kč.
+
+8
+00:00:43,433 --> 00:00:45,181
+Do kolika máte otevřeno?
+
+9
+00:00:45,733 --> 00:00:48,369
+Máme otevřeno do 18 hodin.
+
+10
+00:00:54,033 --> 00:00:55,572
+Můžete ho i opravit?
+
+11
+00:00:56,133 --> 00:00:58,508
+Ano, malé opravy děláme za 100 Kč.
+
+12
+00:00:59,167 --> 00:01:02,273
+Děkuju za informace. Na shledanou.
+
+13
+00:01:02,933 --> 00:01:04,185
+Na shledanou.
+
+14
+00:01:04,833 --> 00:01:18,624
+Procvičte si kartu 33 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. A odebírejte kanál, každý den je tu nové video.
