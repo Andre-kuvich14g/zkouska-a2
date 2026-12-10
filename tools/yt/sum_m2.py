@@ -94,7 +94,7 @@ add(dict(kind='sb-list', fs=70, t='Shrnutí: 4 pravidla na plný počet bodů',
          uk='Повне питання · на «ви» · питальне слово на початку · своє питання заздалегідь'),
     'Shrnutí. Za prvé: z nápovědy udělejte celou otázku. Za druhé: vykejte – máte, můžete. Za třetí: tázací slovo dejte na začátek. A za čtvrté: vlastní otázku mějte připravenou předem.', pad=1.5, side=SIDE)
 add(dict(kind='sb-cta', t='Která karta je pro vás nejtěžší?', uk='Напишіть у коментарях своє четверте питання — і підпишіться на канал 🔔', sub='Napište do komentáře · odebírejte kanál – každý den nové video'),
-    'Která karta je pro vás nejtěžší? Napište do komentáře svou vlastní otázku. Celý audiokurz Zkouška A2 do sluchátek najdete v popisu videa. A jestli vám video pomáhá, odebírejte kanál – každý den je tu nové video.', pad=1.5, side=SIDE)
+    'Která karta je pro vás nejtěžší? Napište do komentáře svou vlastní otázku. Celý audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu videa. A jestli vám video pomáhá, odebírejte kanál – každý den je tu nové video.', pad=1.5, side=SIDE)
 chap('Co dál')
 add(dict(kind='sb-outro', t='Všech 40 karet na webu', next='Zítra: Mluvení 3 – velké opakování'),
     'Na webu Zkouška A2 nanečisto si můžete všechny karty procvičit zdarma – web vás poslouchá a kontroluje otázku. Odkaz je v popisu. Zítra: velké opakování Mluvení, úloha tři.', pad=2.5, side=SC + 'outro.png')

@@ -15,7 +15,7 @@ from tts_cs import say_cs
 OUT = os.environ.get('YT_OUT', '/home/claude/yt/out')
 SCN = os.path.join(HERE, 'scenes')
 FPS = 30
-END = ' Odkaz najdete v popisu videa. V popisu najdete i audiokurz Zkouška A2 do sluchátek. A odebírejte kanál, každý den je tu nové video.'
+END = ' Odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. A odebírejte kanál, každý den je tu nové video.'
 NUM = {1: 'jedna', 2: 'dvě', 3: 'tři', 4: 'čtyři', 5: 'pět', 6: 'šest', 7: 'sedm', 8: 'osm', 9: 'devět', 10: 'deset',
        11: 'jedenáct', 12: 'dvanáct', 13: 'třináct', 14: 'čtrnáct', 15: 'patnáct', 16: 'šestnáct', 17: 'sedmnáct',
        18: 'osmnáct', 19: 'devatenáct', 20: 'dvacet'}
@@ -162,7 +162,7 @@ def p_lesson(D, n):
     P.add(dict(kind='p-tip', subj=subj, wc=wc), f'Tento e-mail má {wc} slov. Na každý obrázek je jedna věta. Nezapomeňte na pozdrav na začátku a na konci.', pad=0.9)
     nx = D['p'][n]['subject'] if n < 40 else ''
     P.add(dict(kind='x-outro', line='Napište svůj e-mail na webu', sub='web počítá slova a kontroluje e-mail · zdarma', nxt=nx, nxtlab=f'E-mail {n + 1}', subj=subj),
-          'Napište svůj e-mail na webu Zkouška A2 nanečisto, odkaz najdete v popisu videa. V popisu najdete i audiokurz Zkouška A2 do sluchátek. A odebírejte kanál, každý den je tu nové video.', pad=2.0, side=scene('outro'))
+          'Napište svůj e-mail na webu Zkouška A2 nanečisto, odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. A odebírejte kanál, každý den je tu nové video.', pad=2.0, side=scene('outro'))
     return P.dump(dict(subj=subj))
 
 
@@ -179,7 +179,7 @@ def m_lesson(D, n):
         P.add(dict(base, kind='m-a', a=a), a, pad=0.7, side=sd)
     nx = D['m'][n][0] if n < 40 else ''
     P.add(dict(kind='x-outro', line=f'Procvičte si téma {n} na webu', sub='web poslouchá a kontroluje vaši odpověď · zdarma', nxt=nx, nxtlab=f'Téma {n + 1}', cz=cz),
-          f'Výborně! Procvičte si téma {n} na webu Zkouška A2 nanečisto, odkaz najdete v popisu videa. V popisu najdete i audiokurz Zkouška A2 do sluchátek. A odebírejte kanál, každý den je tu nové video.', pad=2.0, side=scene('outro'))
+          f'Výborně! Procvičte si téma {n} na webu Zkouška A2 nanečisto, odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. A odebírejte kanál, každý den je tu nové video.', pad=2.0, side=scene('outro'))
     return P.dump(dict(cz=cz, uk=tr[0], en=tr[1], ru=tr[2], vi=tr[3]))
 
 

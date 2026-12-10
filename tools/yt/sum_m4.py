@@ -118,7 +118,7 @@ add(dict(kind='sb-list', fs=70, t='Shrnutí: 4 pravidla na plný počet bodů',
          uk='Ціле речення · нова пропозиція після «ні» · причина з protože · на «ти»'),
     'Shrnutí. Za prvé: navrhujte celou větou. Za druhé: když zkoušející nesouhlasí, navrhněte jinou možnost. Za třetí: na konci řekněte důvod – protože. A za čtvrté: s kamarádkou si tykáte.', name='n_sum', pad=1.5, side=sc(T0 + 5))
 add(dict(kind='sb-cta', t='Kterou možnost byste vybrali vy?', uk='Яка ситуація для вас найважча? Напишіть у коментарях, що б ви запропонували, — і підпишіться на канал 🔔', sub='Napište do komentáře · odebírejte kanál – každý den nové video'),
-    'A co vy? Která situace z dnešního videa je pro vás nejtěžší? Napište do komentáře celou větou, co byste navrhli, a řekněte proč. Celý audiokurz Zkouška A2 do sluchátek najdete v popisu videa. A jestli vám video pomáhá, odebírejte kanál – každý den je tu nové video.', name='n_cta', pad=1.5, side=sc(T0 + 3))
+    'A co vy? Která situace z dnešního videa je pro vás nejtěžší? Napište do komentáře celou větou, co byste navrhli, a řekněte proč. Celý audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu videa. A jestli vám video pomáhá, odebírejte kanál – každý den je tu nové video.', name='n_cta', pad=1.5, side=sc(T0 + 3))
 
 # 7. Фінал
 chap('Co dál')

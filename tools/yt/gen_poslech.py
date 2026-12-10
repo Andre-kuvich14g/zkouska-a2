@@ -127,7 +127,7 @@ count(b5, 'l5-wait', 8)
 still(dict(b5, kind='l5-ans'), 10.0)
 
 chap('Kolik máte bodů?')
-say(dict(kind='l-outro'), 'To je konec testu. Spočítejte si body. Za každou správnou odpověď máte jeden bod. Celou zkoušku si můžete zdarma vyzkoušet na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. V popisu najdete i audiokurz Zkouška A2 do sluchátek. A odebírejte kanál, každý den je tu nové video.', pad=2.5)
+say(dict(kind='l-outro'), 'To je konec testu. Spočítejte si body. Za každou správnou odpověď máte jeden bod. Celou zkoušku si můžete zdarma vyzkoušet na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. A odebírejte kanál, každý den je tu nové video.', pad=2.5)
 
 p = P.dump(dict(chapters=chapters))
 n, ch = voice.save_missing(os.path.join(ROOT, 'tools', 'el', f'miss_l{N:02d}.json'))

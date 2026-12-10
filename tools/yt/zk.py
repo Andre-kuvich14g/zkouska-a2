@@ -182,7 +182,7 @@ score(5, ['Navrhněte: Můžeme…', 'Reagujte na zkoušející', 'Vyberte jednu
 chap('Výsledek: kolik máte bodů?')
 add(dict(kind='zk-total', parts=[(nm, what, pts) for _, nm, what, pts in PARTS]),
     'Sečtěte si body. Za Mluvení můžete mít čtyřicet bodů a potřebujete aspoň dvacet čtyři. Za Psaní je dvacet bodů – spolu se čtením a poslechem potřebujete z písemné části aspoň čtyřicet dva bodů ze sedmdesáti.', pad=1.6)
-add(dict(kind='zk-cta'), 'Kolik bodů máte? Napište do komentáře. Celý audiokurz Zkouška A2 do sluchátek najdete v popisu videa. A odebírejte kanál – další varianta už brzy.', pad=1.8)
+add(dict(kind='zk-cta'), 'Kolik bodů máte? Napište do komentáře. Celý audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu videa. A odebírejte kanál – další varianta už brzy.', pad=1.8)
 chap('Co dál')
 add(dict(kind='zk-outro', nxt=N + 1),
     'Celou zkoušku i se čtením a poslechem si můžete udělat zdarma na webu Zkouška A2 nanečisto. Odkaz je v popisu.', pad=2.5)

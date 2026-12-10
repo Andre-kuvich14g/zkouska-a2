@@ -47,7 +47,7 @@ for i, n in enumerate(range(A, B + 1), 1):
 
 chap('Celý kurz do sluchátek')
 P.add(dict(kind='x-outro', line='Všech 40 formulářů a e-mailů do sluchátek', sub='MP3 bez internetu + texty v PDF · odkaz v popisu', nxt='', nxtlab='', cz='Kurz'),
-      'Malá pauza. Tady slyšíte prvních deset formulářů. Všech čtyřicet formulářů a čtyřicet e-mailů, k tomu texty v PDF, najdete v audiokurzu Zkouška A2 do sluchátek. Odkaz je v popisu videa. A teď e-maily.', pad=1.0)
+      'Malá pauza. Tady slyšíte prvních deset formulářů. Všech čtyřicet formulářů a čtyřicet e-mailů, k tomu texty v PDF, najdete v audiokurzu Zkouška A2 do sluchátek, který si můžete koupit. Odkaz je v popisu videa. A teď e-maily.', pad=1.0)
 
 for i, n in enumerate(range(A, B + 1), 1):
     e = D['p'][n - 1]; subj = e['subject']
@@ -70,7 +70,7 @@ for i, n in enumerate(range(A, B + 1), 1):
 
 chap('Konec')
 P.add(dict(kind='x-outro', line='Celou zkoušku zdarma na webu', sub='Zkouška A2 nanečisto · kurz do sluchátek – odkaz v popisu', nxt='', nxtlab='', cz='Konec'),
-      'To je konec dnešního rádia. Formuláře a e-maily si zdarma napíšete na webu Zkouška A2 nanečisto, web vám spočítá slova. Celý audiokurz Zkouška A2 do sluchátek najdete v popisu videa. Odebírejte kanál, další rádio příští čtvrtek.', pad=2.5)
+      'To je konec dnešního rádia. Formuláře a e-maily si zdarma napíšete na webu Zkouška A2 nanečisto, web vám spočítá slova. Celý audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu videa. Odebírejte kanál, další rádio příští čtvrtek.', pad=2.5)
 
 p = P.dump(dict(cz='Rádio', uk='Радіо', en='Radio', ru='Радио', vi='Radio', chapters=chapters))
 n, ch = voice.save_missing(os.path.join(gen.ROOT, 'tools', 'el', f'miss_{P.id}.json'))

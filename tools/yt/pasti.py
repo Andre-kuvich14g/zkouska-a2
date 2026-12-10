@@ -52,7 +52,7 @@ def build(n):
         P.add(dict(base, kind='pt-recap', items=items, hi=j), f"{w[0].capitalize()} {'znamenají' if w[0] == 'jahody' else 'znamená'} {D['syn'][j]}.", pad=1.4)
     t = sum(s['dur'] for s in P.segs); ch.append([t, 'Kolik jste uhodli?'])
     P.add(dict(base, kind='pt-score'), 'Kolik slov jste uhodli z patnácti? Napište číslo do komentáře. A napište, jaké české slovo vás někdy překvapilo.', pad=1.2)
-    P.add(dict(base, kind='pt-outro', next=D['next']), 'Celou cvičnou zkoušku A2 k trvalému pobytu najdete zdarma na webu Zkouška A2 nanečisto, odkaz je v popisu videa. V popisu najdete i audiokurz Zkouška A2 do sluchátek. A odebírejte kanál!', pad=2.0)
+    P.add(dict(base, kind='pt-outro', next=D['next']), 'Celou cvičnou zkoušku A2 k trvalému pobytu najdete zdarma na webu Zkouška A2 nanečisto, odkaz je v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. A odebírejte kanál!', pad=2.0)
     p = P.dump(dict(chapters=ch, name=D['title']))
     return p
 
