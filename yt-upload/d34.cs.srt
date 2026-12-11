@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,393
+Mluvení, úloha dvě. Karta číslo 34. Voláte do servisu pračky. Pračka nefunguje. Položte čtyři otázky.
+
+2
+00:00:10,233 --> 00:00:13,653
+Voláte do servisu pračky. Pračka nefunguje.
+
+3
+00:00:14,500 --> 00:00:16,039
+Servis, dobrý den.
+
+4
+00:00:21,700 --> 00:00:24,075
+Dobrý den, kdy může přijít technik?
+
+5
+00:00:24,633 --> 00:00:26,486
+Technik může přijít ve středu.
+
+6
+00:00:32,133 --> 00:00:33,672
+Kolik stojí oprava?
+
+7
+00:00:34,233 --> 00:00:36,321
+Výjezd stojí 500 Kč.
+
+8
+00:00:41,967 --> 00:00:43,819
+Je pračka ještě v záruce?
+
+9
+00:00:44,367 --> 00:00:47,160
+Pokud je pračka v záruce, je oprava zdarma.
+
+10
+00:00:52,800 --> 00:00:54,365
+Můžu platit kartou?
+
+11
+00:00:54,900 --> 00:00:56,935
+Ano, technik má terminál na karty.
+
+12
+00:00:57,600 --> 00:01:00,706
+Děkuju za informace. Na shledanou.
+
+13
+00:01:01,367 --> 00:01:02,566
+Na slyšenou.
+
+14
+00:01:03,200 --> 00:01:17,121
+Procvičte si kartu 34 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. A odebírejte kanál, každý den je tu nové video.

@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:11,718
+Writing, task 1. Form no. 34. Your washing machine doesn't work. Fill in the repair order. Answer in a full sentence, at least 10 words.
+
+2
+00:00:12,567 --> 00:00:14,471
+What is the problem with your washing machine?
+
+3
+00:00:20,133 --> 00:00:23,788
+My washing machine doesn't drain the water and makes a lot of noise when washing.
+
+4
+00:00:24,833 --> 00:00:26,320
+When did the problem start?
+
+5
+00:00:31,967 --> 00:00:35,778
+The problem started last Monday when I was washing towels.
+
+6
+00:00:36,833 --> 00:00:38,581
+When can the technician come?
+
+7
+00:00:44,233 --> 00:00:48,594
+The technician can come on Saturday morning or on a weekday after five o'clock.
+
+8
+00:00:49,633 --> 00:01:04,547
+Fill in form 34 on the Zkouška A2 nanečisto website. The link is in the description. You can buy the audio course “Zkouška A2 do sluchátek” — link in the description. Subscribe — a new video every day.

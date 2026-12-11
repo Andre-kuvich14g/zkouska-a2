@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,393
+Speaking, task 2. Card no. 34. You are calling a washing machine service. The machine doesn't work. Ask four questions.
+
+2
+00:00:10,233 --> 00:00:13,653
+You are calling a washing machine service. The machine doesn't work.
+
+3
+00:00:14,500 --> 00:00:16,039
+Service centre, good afternoon.
+
+4
+00:00:21,700 --> 00:00:24,075
+Hello, when can the technician come?
+
+5
+00:00:24,633 --> 00:00:26,486
+The technician can come on Wednesday.
+
+6
+00:00:32,133 --> 00:00:33,672
+How much does the repair cost?
+
+7
+00:00:34,233 --> 00:00:36,321
+The call-out costs 500 crowns.
+
+8
+00:00:41,967 --> 00:00:43,819
+Is the washing machine still under warranty?
+
+9
+00:00:44,367 --> 00:00:47,160
+If the machine is under warranty, the repair is free.
+
+10
+00:00:52,800 --> 00:00:54,365
+Can I pay by card?
+
+11
+00:00:54,900 --> 00:00:56,935
+Yes, the technician has a card terminal.
+
+12
+00:00:57,600 --> 00:01:00,706
+Thank you for the information. Goodbye.
+
+13
+00:01:01,367 --> 00:01:02,566
+Goodbye.
+
+14
+00:01:03,200 --> 00:01:17,121
+Practise card 34 on the Zkouška A2 nanečisto website. The link is in the description. You can buy the audio course “Zkouška A2 do sluchátek” — link in the description. Subscribe — a new video every day.

@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,393
+Nói, bài 2. Thẻ số 34. Bạn gọi dịch vụ sửa máy giặt. Máy bị hỏng. Hãy hỏi bốn câu.
+
+2
+00:00:10,233 --> 00:00:13,653
+Bạn gọi dịch vụ sửa máy giặt. Máy bị hỏng.
+
+3
+00:00:14,500 --> 00:00:16,039
+Dịch vụ sửa chữa, xin chào.
+
+4
+00:00:21,700 --> 00:00:24,075
+Xin chào, khi nào thợ có thể đến?
+
+5
+00:00:24,633 --> 00:00:26,486
+Thợ có thể đến vào thứ Tư.
+
+6
+00:00:32,133 --> 00:00:33,672
+Sửa giá bao nhiêu?
+
+7
+00:00:34,233 --> 00:00:36,321
+Phí đến tận nơi là 500 korun.
+
+8
+00:00:41,967 --> 00:00:43,819
+Máy giặt còn bảo hành không?
+
+9
+00:00:44,367 --> 00:00:47,160
+Nếu máy còn bảo hành thì sửa miễn phí.
+
+10
+00:00:52,800 --> 00:00:54,365
+Tôi có thể trả bằng thẻ không?
+
+11
+00:00:54,900 --> 00:00:56,935
+Có, thợ có máy quẹt thẻ.
+
+12
+00:00:57,600 --> 00:01:00,706
+Cảm ơn thông tin. Tạm biệt.
+
+13
+00:01:01,367 --> 00:01:02,566
+Tạm biệt.
+
+14
+00:01:03,200 --> 00:01:17,121
+Hãy luyện thẻ 34 trên trang Zkouška A2 nanečisto. Đường link ở phần mô tả. Bạn có thể mua khóa học audio “Zkouška A2 do sluchátek” — link ở phần mô tả. Hãy đăng ký kênh — mỗi ngày một video mới.

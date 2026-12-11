@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:11,718
+Psaní, úloha jedna. Formulář číslo 34. Nefunguje vám pračka. Vyplňte objednávku opravy. Odpovězte celou větou, minimálně deset slov.
+
+2
+00:00:12,567 --> 00:00:14,471
+Jaký problém má vaše pračka?
+
+3
+00:00:20,133 --> 00:00:23,788
+Moje pračka nevypouští vodu a dělá velký hluk, když pere.
+
+4
+00:00:24,833 --> 00:00:26,320
+Kdy problém začal?
+
+5
+00:00:31,967 --> 00:00:35,778
+Problém začal minulý týden v pondělí, když jsem pral ručníky.
+
+6
+00:00:36,833 --> 00:00:38,581
+Kdy může technik přijít?
+
+7
+00:00:44,233 --> 00:00:48,594
+Technik může přijít v sobotu dopoledne nebo ve všední den po páté hodině.
+
+8
+00:00:49,633 --> 00:01:04,547
+Vyplňte formulář 34 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. A odebírejte kanál, každý den je tu nové video.

@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:11,718
+Viết, bài 1. Mẫu số 34. Máy giặt bị hỏng. Hãy điền phiếu đặt sửa. Trả lời câu đầy đủ, ít nhất 10 từ.
+
+2
+00:00:12,567 --> 00:00:14,471
+Máy giặt của bạn bị làm sao?
+
+3
+00:00:20,133 --> 00:00:23,788
+Máy giặt của tôi không xả nước và kêu rất to khi giặt.
+
+4
+00:00:24,833 --> 00:00:26,320
+Sự cố bắt đầu khi nào?
+
+5
+00:00:31,967 --> 00:00:35,778
+Sự cố bắt đầu thứ Hai tuần trước, khi tôi giặt khăn tắm.
+
+6
+00:00:36,833 --> 00:00:38,581
+Khi nào kỹ thuật viên có thể đến?
+
+7
+00:00:44,233 --> 00:00:48,594
+Kỹ thuật viên có thể đến vào sáng thứ Bảy hoặc ngày thường sau năm giờ.
+
+8
+00:00:49,633 --> 00:01:04,547
+Hãy điền mẫu 34 trên trang Zkouška A2 nanečisto. Đường link ở phần mô tả. Bạn có thể mua khóa học audio “Zkouška A2 do sluchátek” — link ở phần mô tả. Hãy đăng ký kênh — mỗi ngày một video mới.
