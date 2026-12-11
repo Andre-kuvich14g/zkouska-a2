@@ -34,7 +34,9 @@ def wait(slide, n=5, msg='Vyberte odpověď'):
 PARTS = [('Čtení', '5 úloh · 25 bodů · 40 min'), ('Psaní', '2 úlohy · 20 bodů · 25 min'), ('Poslech', '5 úloh · 25 bodů · 40 min'), ('Mluvení', '4 úlohy · 40 bodů · 15 min')]
 VN = cznum(N)
 chap('Úvod')
-add(dict(kind='cz-intro', vn=N, parts=PARTS), f'Celá zkouška A2 nanečisto, varianta {VN}. Projdeme celou zkoušku k trvalému pobytu od začátku do konce: čtení, psaní, poslech a ústní zkoušku. Před každou částí vám řekneme, jak funguje a kolik bodů můžete získat. Připravte si papír a tužku. Když potřebujete víc času, zastavte video.', pad=1.0, sec='z')
+add(dict(kind='sb-sec', ic='🌿', t='Klid. Zvládnete to.', uk='Хвилюватися перед іспитом — нормально. Хто тренується, той складає.'),
+    'Máte ze zkoušky trochu strach? To je úplně normální. Skoro každý se před zkouškou bojí. Ale zkouška A2 není past. Ptá se na obyčejné věci ze života: obchod, lékař, práce, rodina. Kdo pravidelně trénuje, ten ji udělá. A právě to dnes uděláme spolu.', pad=1.0, sec='z')
+add(dict(kind='cz-intro', vn=N, parts=PARTS), f'Celá zkouška A2 nanečisto, varianta {VN}. Projdeme celou zkoušku k trvalému pobytu od začátku do konce: čtení, psaní, poslech a ústní zkoušku. Před každou částí vám řekneme, jak funguje a kolik bodů můžete získat. Připravte si papír a tužku. Když potřebujete víc času, zastavte video. A pokud chcete trénovat i bez obrazovky, v práci nebo v autě, máme pro vás audiokurz Zkouška A2 do sluchátek, odkaz je v popisu.', pad=1.0, sec='z')
 add(dict(kind='cz-part', chip='JAK SE ZKOUŠKA SKLÁDÁ', t='Dvě části', facts=[('Písemná', 'čtení, psaní, poslech'), ('70 bodů', 'minimum 42'), ('Ústní', 'mluvení'), ('40 bodů', 'minimum 24')], uk='Письмова частина — 70 балів (мінімум 42), усна — 40 балів (мінімум 24). Треба скласти обидві.'),
     'Zkouška má dvě části. Písemná část má sedmdesát bodů a potřebujete aspoň čtyřicet dva. Ústní část má čtyřicet bodů a potřebujete aspoň dvacet čtyři. Musíte udělat obě části.', pad=1.0, sec='z')
 
@@ -117,15 +119,15 @@ cten = P.segs[:]; P.segs = []
 def blk(kind_chip, t_, facts, uk, text, sec='z'):
     add(dict(kind='cz-part', chip=kind_chip, t=t_, facts=facts, uk=uk), text, pad=1.0, sec=sec); s = P.segs[:]; P.segs.clear(); return s
 p_psani = blk('ČÁST 2 / 4', 'Psaní', [('2 úlohy', 'formulář + e-mail'), ('20 bodů', '8 + 12'), ('25 minut', 'na zkoušce')], 'Письмо: формуляр (8 балів) і e-mail від 35 слів (12 балів), 25 хвилин.',
-              'Část druhá: psaní. Dvě úlohy: formulář za osm bodů a e-mail za dvanáct bodů. Na zkoušce máte dvacet pět minut. E-mail musí mít aspoň třicet pět slov.', sec='f')
+              'Část druhá: psaní. Dvě úlohy: formulář za osm bodů a e-mail za dvanáct bodů. Na zkoušce máte dvacet pět minut. E-mail musí mít aspoň třicet pět slov. Tip: pište jednoduché, krátké věty. Malá chyba nevadí, důležité je odpovědět na všechno.', sec='f')
 p_posl = blk('ČÁST 3 / 4', 'Poslech', [('5 úloh', '25 otázek'), ('25 bodů', '1 bod za otázku'), ('2×', 'každá nahrávka')], 'Аудіювання: 5 завдань, 25 балів, кожен запис звучить двічі.',
-             'Část třetí: poslech. Pět úloh, dvacet pět otázek. Každou nahrávku uslyšíte dvakrát. Nejdřív si vždycky přečtěte možnosti.', sec='l')
+             'Část třetí: poslech. Pět úloh, dvacet pět otázek. Každou nahrávku uslyšíte dvakrát. Nejdřív si vždycky přečtěte možnosti. A nebojte se, když nerozumíte každému slovu. Stačí zachytit hlavní informaci. Jestli vám video pomáhá, dejte like a odebírejte kanál, ať vám neuteče další zkouška.', sec='l')
 p_mluv = blk('ČÁST 4 / 4', 'Mluvení', [('4 úlohy', 'otázky, dialogy, příběh, domluva'), ('40 bodů', 'min. 24'), ('15 minut', 'se zkoušející')], 'Усна частина: 4 завдання, 40 балів (мінімум 24), близько 15 хвилин з екзаменаторкою.',
-             'Část čtvrtá: ústní zkouška. Čtyři úlohy: otázky, dialogy, příběh podle obrázků a domluva. Celkem čtyřicet bodů, potřebujete aspoň dvacet čtyři. Trvá asi patnáct minut.', sec='m')
+             'Část čtvrtá: ústní zkouška. Čtyři úlohy: otázky, dialogy, příběh podle obrázků a domluva. Celkem čtyřicet bodů, potřebujete aspoň dvacet čtyři. Trvá asi patnáct minut. Zkoušející jsou milí a chtějí vám pomoct. Když nerozumíte, klidně řekněte: Můžete to prosím zopakovat? To je úplně v pořádku a body za to neztratíte. Mluvte celými větami a v klidu.', sec='m')
 add(dict(kind='cz-total', rows=[('Čtení', 25, 0), ('Psaní', 20, 0), ('Poslech', 25, 0), ('Písemná část celkem', '___ / 70', 1), ('Mluvení', 40, 0)]),
     'Spočítejte si body. Písemná část: čtení, psaní a poslech, dohromady sedmdesát bodů, potřebujete aspoň čtyřicet dva. Ústní část: čtyřicet bodů, potřebujete aspoň dvacet čtyři.', pad=2.0, sec='z')
 add(dict(kind='zk-cta'), 'Kolik bodů máte? Napište do komentáře. Mluvení a psaní můžete trénovat každý den ve sluchátkách. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu videa.', pad=1.8, sec='z')
-add(dict(kind='zk-outro', nxt=N + 1), 'Celou zkoušku si můžete zdarma vyzkoušet na webu Zkouška A2 nanečisto, i s časomírou. A odebírejte kanál, každý pátek je tu celá zkouška.', pad=2.5, sec='z')
+add(dict(kind='zk-outro', nxt=N + 1), 'Celou zkoušku si můžete zdarma vyzkoušet na webu Zkouška A2 nanečisto, i s časomírou. A odebírejte kanál, každý pátek je tu celá zkouška. Věříme, že to zvládnete. Hodně štěstí u zkoušky!', pad=2.5, sec='z')
 end = P.segs[:]
 
 for s in end + p_psani + p_posl + p_mluv:
