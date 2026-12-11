@@ -50,7 +50,7 @@ t = R['t1']; texts = list(t['texts'].items())
 chap('Čtení 1 – Obrázky a texty A–H')
 add(dict(kind='c-task', u=1, pts='5 bodů', lab='Obrázky a texty', ins='Ke každému obrázku vyberte jeden text A–H. Tři texty jsou navíc.', uk='До кожної картинки виберіть один текст A–H. Три тексти зайві.'),
     'Úloha jedna. Uvidíte pět obrázků a osm krátkých textů. Ke každému obrázku vyberte jeden text, A až H. Tři texty jsou navíc.')
-base = dict(u=1, ctxlist=texts, ctx=1, ch='TEXTY A–H', cfs=30)
+base = dict(u=1, ctxlist=texts, ctx=1, ch='TEXTY A–H', cfs=34)
 add(dict(base, kind='c-q', num='1–5', q='Nejdřív si přečtěte texty.'), 'Texty: ' + ' '.join(f'{k}. {v}' for k, v in texts), v=EL_F, pad=0.8)
 for it in t['items']:
     b = dict(base, num=it['n'], q=f"Obrázek {it['n']}: {it['caption']}", pic=it['om'], ans=it['answer'], atext=f"{it['answer']} – {t['texts'][it['answer']]}")
@@ -63,7 +63,7 @@ t = R['t2']
 chap('Čtení 2 – Text a otázky A–D')
 add(dict(kind='c-task', u=2, pts='5 bodů', lab='Jeden delší text', ins='Přečtěte si text. Ke každé otázce vyberte jednu odpověď A–D.', uk='Один текст і 5 питань. Виберіть A–D.'),
     'Úloha dvě. Přečtěte si jeden delší text, například dopis nebo oznámení. Potom ke každé otázce vyberte jednu odpověď, A, B, C nebo D.')
-base = dict(u=2, ctx=t['text'], cfs=27)
+base = dict(u=2, ctx=t['text'], cfs=33)
 add(dict(base, kind='c-q', num='6–10', q='Přečtěte si text.'), t['text'].replace('\n', ' '), v=EL_F, pad=0.8)
 for it in t['items']:
     opts = list(it['options'].items())
@@ -77,7 +77,7 @@ t = R['t3']; pers = list(t['persons'].items())
 chap('Čtení 3 – Kdo co hledá? A–E')
 add(dict(kind='c-task', u=3, pts='4 body', lab='Kdo co hledá?', ins='Čtyři inzeráty a pět lidí. Ke každému inzerátu vyberte osobu A–E. Jedna osoba je navíc.', uk='4 оголошення і 5 людей. До кожного оголошення — людина A–E, одна зайва.'),
     'Úloha tři. Máte pět lidí, A až E, a čtyři inzeráty. Ke každému inzerátu vyberte jednu osobu. Jedna osoba je navíc.')
-base = dict(u=3, ctxlist=pers, ctx=1, ch='OSOBY A–E', cfs=30)
+base = dict(u=3, ctxlist=pers, ctx=1, ch='OSOBY A–E', cfs=34)
 add(dict(base, kind='c-q', num='11–14', q='Nejdřív si přečtěte, co lidé hledají.'), 'Osoby: ' + ' '.join(f'{k}. {v}' for k, v in pers), v=EL_F, pad=0.8)
 for it in t['items']:
     nm = t['persons'][it['answer']].split(' ')[0]
@@ -104,7 +104,7 @@ t = R['t5']
 chap('Čtení 5 – Text a tabulka: doplňte')
 add(dict(kind='c-task', u=5, pts='5 bodů', lab='Text a tabulka', ins='Přečtěte si text a tabulku. Doplňte do vět jedno slovo nebo číslo.', uk='Текст і таблиця. Допишіть у речення одне слово або число.'),
     'Úloha pět. Přečtěte si text a tabulku. Potom doplňte do pěti vět jedno slovo nebo číslo.')
-base = dict(u=5, ctx=t['text'], ch=t['title'].upper(), table=t['table'], cfs=28)
+base = dict(u=5, ctx=t['text'], ch=t['title'].upper(), table=t['table'], cfs=33)
 add(dict(base, kind='c-q', num='21–25', q='Přečtěte si text a tabulku.'), t['title'] + '. ' + t['text'] + ' Ceník: ' + ', '.join(f'{a}: {b}' for a, b in t['table']) + '.', v=EL_F, pad=0.8)
 for it in t['items']:
     a = it['answers'][0]; full = it['sentence'].replace('__________', a)
@@ -127,7 +127,7 @@ p_mluv = blk('ČÁST 4 / 4', 'Mluvení', [('4 úlohy', 'otázky, dialogy, příb
 add(dict(kind='cz-total', rows=[('Čtení', 25, 0), ('Psaní', 20, 0), ('Poslech', 25, 0), ('Písemná část celkem', '___ / 70', 1), ('Mluvení', 40, 0)]),
     'Spočítejte si body. Písemná část: čtení, psaní a poslech, dohromady sedmdesát bodů, potřebujete aspoň čtyřicet dva. Ústní část: čtyřicet bodů, potřebujete aspoň dvacet čtyři.', pad=2.0, sec='z')
 add(dict(kind='zk-cta'), 'Kolik bodů máte? Napište do komentáře. Mluvení a psaní můžete trénovat každý den ve sluchátkách. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu videa.', pad=1.8, sec='z')
-add(dict(kind='zk-outro', nxt=N + 1), 'Celou zkoušku si můžete zdarma vyzkoušet na webu Zkouška A2 nanečisto, i s časomírou. A odebírejte kanál, každý pátek je tu celá zkouška. Věříme, že to zvládnete. Hodně štěstí u zkoušky!', pad=2.5, sec='z')
+add(dict(kind='cz-outro'), 'Celou zkoušku si můžete zdarma vyzkoušet na webu Zkouška A2 nanečisto, i s časomírou. A odebírejte kanál, každý pátek je tu celá zkouška. Věříme, že to zvládnete. Hodně štěstí u zkoušky!', pad=2.5, sec='z')
 end = P.segs[:]
 
 for s in end + p_psani + p_posl + p_mluv:
@@ -137,7 +137,7 @@ zs = Z['segs']; zt = 0.0; zch = dict((c, t) for t, c in Z['chapters'])
 def zcut(a, b):
     out = []; t = 0.0
     for s in zs:
-        if a <= t + 1e-6 and (b is None or t < b - 1e-6): out.append(s)
+        if a <= t + 0.05 and (b is None or t < b - 0.05): out.append(s)
         t += s['dur']
     return out
 z_ps = zcut(zch['Psaní 1 – Formulář'], zch['Mluvení 1 – Otázky'])
