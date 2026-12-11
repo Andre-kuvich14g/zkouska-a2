@@ -923,3 +923,7 @@ T += [
 ("Аудіокурс «Zkouška A2 do sluchátek»: усі 40 тем, питання → пауза на вашу відповідь → зразок. MP3 + тексти PDF.", "Audio course “Zkouška A2 do sluchátek”: all 40 topics, question → pause for your answer → model answer. MP3 + PDF texts.", "Аудиокурс «Zkouška A2 do sluchátek»: все 40 тем, вопрос → пауза на ваш ответ → образец. MP3 + тексты PDF.", "Khóa học audio “Zkouška A2 do sluchátek”: cả 40 chủ đề, câu hỏi → khoảng dừng để bạn trả lời → câu mẫu. MP3 + văn bản PDF."),
 ("Щоденне завдання й вікторина — у нашому Telegram-каналі", "Daily task and quiz in our Telegram channel", "Ежедневное задание и викторина — в нашем Telegram-канале", "Bài tập và câu đố hằng ngày trên kênh Telegram của chúng tôi"),
 ]
+T += [
+("🎬 Нове щоп’ятниці: повний іспит A2 від А до Я на YouTube.", "🎬 New every Friday: the full A2 exam from A to Z on YouTube.", "🎬 Новое каждую пятницу: полный экзамен A2 от А до Я на YouTube.", "🎬 Mới mỗi thứ Sáu: bài thi A2 đầy đủ từ A đến Z trên YouTube."),
+("Čtení, Psaní, Poslech і Mluvení — усі 4 частини з поясненнями, відповідями й підрахунком балів (42 хв). Варіант 1 — прем’єра сьогодні о 20:00.", "Čtení, Psaní, Poslech and Mluvení: all 4 parts with explanations, answers and scoring (42 min). Version 1 premieres today at 8 pm.", "Čtení, Psaní, Poslech и Mluvení — все 4 части с объяснениями, ответами и подсчётом баллов (42 мин). Вариант 1 — премьера сегодня в 20:00.", "Čtení, Psaní, Poslech và Mluvení: cả 4 phần có giải thích, đáp án và tính điểm (42 phút). Đề 1 công chiếu hôm nay lúc 20:00."),
+]
