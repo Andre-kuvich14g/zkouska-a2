@@ -1656,6 +1656,9 @@ function analysisHTML(rows, srows, wr, sp, writtenDone, oralDone, overall){
     if(!vids.length) vids.push(['PLROyJEw4bAqA', 'Velké opakování']);
     if(weak.some(r => /^[ws]/.test(r[1]))) vids.push(['PLOEQOoDD1Kvg', 'Zkouška nanečisto · Psaní + Mluvení']);
     h += `<div class="vid-box"><h4>🎬 Розбір на відео</h4><p class="small">Відео-уроки до ваших найслабших завдань — з паузами для відповіді та зразками на повний бал.</p><div class="vid-links">${vids.map(([pl, n]) => `<a class="btn" target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=${pl}" onclick="try{track('yt_review',{pl:'${pl}'})}catch(e){}">▶ ${n}</a>`).join('')}</div><a class="btn primary yt-sub" target="_blank" rel="noopener" href="https://www.youtube.com/channel/UCpkz24CVlceUnyC8PIF9KMA?sub_confirmation=1" onclick="try{track('yt_sub',{from:'result'})}catch(e){}">🔔 Підписатися на YouTube — щодня нове відео</a></div>`;
+    // 11.12: course card for weak Psani/Mluveni + Telegram link
+    if(weak.some(r => /^[ws]/.test(r[1]))) h += `<a class="kurzcard" href="/kurz/?src=result" onclick="try{track('kurz_info_click',{place:'result'})}catch(e){}"><span class="kc-ic" aria-hidden="true">🎧</span><span class="kc-tx"><span class="kc-k">Слабке місце — Psaní чи Mluvení?</span><b>Тренуйте його в навушниках</b><span class="kc-d">Аудіокурс «Zkouška A2 do sluchátek»: усі 40 тем, питання → пауза на вашу відповідь → зразок. MP3 + тексти PDF.</span></span><span class="kc-pr"><span class="kc-p"><s>499</s>399 Kč</span><span class="kc-note">ціна до 18.12</span><span class="kc-go">Детальніше</span></span></a>`;
+    h += `<p class="small">📲 <a href="https://t.me/zkouska_A2_cz" target="_blank" rel="noopener" onclick="try{track('tg_click',{from:'result'})}catch(e){}">Щоденне завдання й вікторина — у нашому Telegram-каналі</a></p>`;
   }
   h += `<h4>Що робити далі</h4><ul class="an-list">${next.map(x => `<li>${x}</li>`).join('')}</ul></div>`;
   return h;
