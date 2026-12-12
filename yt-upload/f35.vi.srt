@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:11,770
+Viết, bài 1. Mẫu số 35. Bạn muốn cùng đội chơi giải bóng đá. Hãy điền phiếu đăng ký. Trả lời câu đầy đủ, ít nhất 10 từ.
+
+2
+00:00:12,633 --> 00:00:14,486
+Đội bạn có bao nhiêu cầu thủ?
+
+3
+00:00:20,133 --> 00:00:24,128
+Đội chúng tôi có tám cầu thủ, đều là đồng nghiệp.
+
+4
+00:00:25,167 --> 00:00:26,889
+Các bạn chơi cùng nhau bao lâu rồi?
+
+5
+00:00:32,533 --> 00:00:36,423
+Chúng tôi chơi cùng khoảng một năm, tập mỗi tối thứ Tư ở sân.
+
+6
+00:00:37,467 --> 00:00:39,267
+Vì sao bạn muốn chơi giải đấu?
+
+7
+00:00:44,933 --> 00:00:49,294
+Chúng tôi muốn chơi vì vui và muốn làm quen người mới.
+
+8
+00:00:50,333 --> 00:01:05,273
+Hãy điền mẫu 35 trên trang Zkouška A2 nanečisto. Đường link ở phần mô tả. Bạn có thể mua khóa học audio “Zkouška A2 do sluchátek” — link ở phần mô tả. Hãy đăng ký kênh — mỗi ngày một video mới.

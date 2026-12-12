@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,445
+Speaking, task 2. Card no. 35. You're at a car rental. You want to rent a car for the weekend. Ask four questions.
+
+2
+00:00:10,300 --> 00:00:14,190
+You're at a car rental. You want to rent a car for the weekend.
+
+3
+00:00:15,033 --> 00:00:17,617
+Good afternoon. What can I do for you?
+
+4
+00:00:23,267 --> 00:00:26,269
+Hello, do you have a car available for the weekend?
+
+5
+00:00:26,833 --> 00:00:28,921
+Yes, we have a Škoda Octavia available.
+
+6
+00:00:34,567 --> 00:00:35,949
+How much is it per day?
+
+7
+00:00:36,500 --> 00:00:38,953
+It's 1,200 CZK per day.
+
+8
+00:00:44,600 --> 00:00:45,982
+How much is the deposit?
+
+9
+00:00:46,533 --> 00:00:48,281
+The deposit is 10,000 CZK.
+
+10
+00:00:53,933 --> 00:00:55,551
+Can I go abroad?
+
+11
+00:00:56,100 --> 00:00:58,475
+Yes, to EU countries, yes.
+
+12
+00:00:59,133 --> 00:01:02,240
+Thank you for the information. Goodbye.
+
+13
+00:01:02,900 --> 00:01:04,282
+Have a nice trip.
+
+14
+00:01:04,933 --> 00:01:20,160
+Practise card 35 on the Zkouška A2 nanečisto website. The link is in the description. You can buy the audio course “Zkouška A2 do sluchátek” — link in the description. Subscribe — a new video every day.

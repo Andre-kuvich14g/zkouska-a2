@@ -1,0 +1,439 @@
+1
+00:00:00,200 --> 00:00:09,158
+Nghe. Bài thi thử số tám. Bạn sẽ nghe năm bài. Mỗi đoạn được nghe hai lần. Chuẩn bị giấy bút.
+
+2
+00:00:10,100 --> 00:00:21,461
+Bài một. Bạn sẽ nghe năm đoạn hội thoại ngắn. Với mỗi đoạn, chọn một đáp án đúng A, B, C hoặc D.
+
+3
+00:00:22,400 --> 00:00:23,599
+Câu 1.
+
+4
+00:00:29,033 --> 00:00:32,192
+Tối nay em nấu gì? Gà à?
+
+5
+00:00:32,800 --> 00:00:36,977
+Hôm qua ăn gà rồi. Em muốn mua cá nhưng cửa hàng không có.
+
+6
+00:00:37,567 --> 00:00:38,766
+Còn súp?
+
+7
+00:00:39,367 --> 00:00:44,458
+Súp ăn trưa rồi. Em sẽ làm mì Ý sốt cà chua.
+
+8
+00:00:46,800 --> 00:00:49,959
+Tối nay em nấu gì? Gà à?
+
+9
+00:00:50,567 --> 00:00:54,744
+Hôm qua ăn gà rồi. Em muốn mua cá nhưng cửa hàng không có.
+
+10
+00:00:55,333 --> 00:00:56,533
+Còn súp?
+
+11
+00:00:57,133 --> 00:01:02,225
+Súp ăn trưa rồi. Em sẽ làm mì Ý sốt cà chua.
+
+12
+00:01:17,322 --> 00:01:18,025
+Câu 2.
+
+13
+00:01:23,489 --> 00:01:26,073
+Xin chào, tôi có thể nói chuyện với ông giám đốc không?
+
+14
+00:01:26,689 --> 00:01:31,284
+Rất tiếc, ông ấy đang họp. Sau đó mới đi ăn trưa.
+
+15
+00:01:31,889 --> 00:01:33,323
+Khi nào ông ấy ở văn phòng?
+
+16
+00:01:33,922 --> 00:01:35,487
+Khoảng hai giờ.
+
+17
+00:01:37,822 --> 00:01:40,406
+Xin chào, tôi có thể nói chuyện với ông giám đốc không?
+
+18
+00:01:41,022 --> 00:01:45,618
+Rất tiếc, ông ấy đang họp. Sau đó mới đi ăn trưa.
+
+19
+00:01:46,222 --> 00:01:47,657
+Khi nào ông ấy ở văn phòng?
+
+20
+00:01:48,256 --> 00:01:49,821
+Khoảng hai giờ.
+
+21
+00:02:04,178 --> 00:02:04,959
+Câu 3.
+
+22
+00:02:10,411 --> 00:02:13,935
+Xin chào, màn hình tôi bị vỡ. Sửa hết bao nhiêu?
+
+23
+00:02:14,544 --> 00:02:18,069
+Màn hình mới 1 200, tiền công 600 korun.
+
+24
+00:02:18,678 --> 00:02:20,478
+Vậy tổng cộng 1 800?
+
+25
+00:02:21,078 --> 00:02:22,408
+Vâng, đúng vậy.
+
+26
+00:02:24,744 --> 00:02:28,269
+Xin chào, màn hình tôi bị vỡ. Sửa hết bao nhiêu?
+
+27
+00:02:28,878 --> 00:02:32,402
+Màn hình mới 1 200, tiền công 600 korun.
+
+28
+00:02:33,011 --> 00:02:34,811
+Vậy tổng cộng 1 800?
+
+29
+00:02:35,411 --> 00:02:36,741
+Vâng, đúng vậy.
+
+30
+00:02:51,633 --> 00:02:52,493
+Câu 4.
+
+31
+00:02:57,933 --> 00:03:00,073
+Bà đến sáng thứ Bảy à?
+
+32
+00:03:00,667 --> 00:03:04,713
+Không, sáng bà đi bác sĩ. Bà đến tối bằng tàu lúc tám giờ.
+
+33
+00:03:05,300 --> 00:03:06,552
+Còn khi nào bà về?
+
+34
+00:03:07,167 --> 00:03:08,549
+Tối Chủ nhật.
+
+35
+00:03:10,900 --> 00:03:13,040
+Bà đến sáng thứ Bảy à?
+
+36
+00:03:13,633 --> 00:03:17,680
+Không, sáng bà đi bác sĩ. Bà đến tối bằng tàu lúc tám giờ.
+
+37
+00:03:18,267 --> 00:03:19,518
+Còn khi nào bà về?
+
+38
+00:03:20,133 --> 00:03:21,516
+Tối Chủ nhật.
+
+39
+00:03:35,400 --> 00:03:36,208
+Câu 5.
+
+40
+00:03:41,667 --> 00:03:43,624
+Em mua gì thế? Váy mới à?
+
+41
+00:03:44,233 --> 00:03:50,500
+Không, váy đắt quá. Em muốn mua áo khoác nhưng không có cỡ của em.
+
+42
+00:03:51,100 --> 00:03:52,482
+Vậy trong túi có gì?
+
+43
+00:03:53,067 --> 00:03:54,632
+Áo len ấm cho mùa đông.
+
+44
+00:03:56,967 --> 00:03:58,924
+Em mua gì thế? Váy mới à?
+
+45
+00:03:59,533 --> 00:04:05,800
+Không, váy đắt quá. Em muốn mua áo khoác nhưng không có cỡ của em.
+
+46
+00:04:06,400 --> 00:04:07,782
+Vậy trong túi có gì?
+
+47
+00:04:08,367 --> 00:04:09,932
+Áo len ấm cho mùa đông.
+
+48
+00:04:24,378 --> 00:04:35,843
+Bài hai. Bạn sẽ nghe năm thông báo ngắn. Với mỗi thông báo, chọn một đáp án đúng A, B, C hoặc D.
+
+49
+00:04:36,778 --> 00:04:37,638
+Câu 6.
+
+50
+00:04:43,078 --> 00:04:57,338
+Thông báo: bể bơi trong nhà đóng cửa cả tháng Tám để sửa. Tháng Bảy mở bình thường. Từ tháng Chín mở cả cuối tuần từ bảy giờ.
+
+51
+00:04:59,678 --> 00:05:13,938
+Thông báo: bể bơi trong nhà đóng cửa cả tháng Tám để sửa. Tháng Bảy mở bình thường. Từ tháng Chín mở cả cuối tuần từ bảy giờ.
+
+52
+00:05:28,233 --> 00:05:29,145
+Câu 7.
+
+53
+00:05:34,600 --> 00:05:45,099
+Điện thoại Galaxy mới giờ chỉ 4 990 korun! Giá gốc 7 990. Khuyến mãi chỉ đến Chủ nhật.
+
+54
+00:05:47,433 --> 00:05:57,932
+Điện thoại Galaxy mới giờ chỉ 4 990 korun! Giá gốc 7 990. Khuyến mãi chỉ đến Chủ nhật.
+
+55
+00:06:12,067 --> 00:06:13,057
+Câu 8.
+
+56
+00:06:18,500 --> 00:06:32,238
+Thư viện thành phố đã chuyển từ quảng trường sang nhà văn hóa phố Nerudova. Mở cửa thứ Hai đến thứ Sáu. Khu thiếu nhi ở tầng một.
+
+57
+00:06:34,600 --> 00:06:48,338
+Thư viện thành phố đã chuyển từ quảng trường sang nhà văn hóa phố Nerudova. Mở cửa thứ Hai đến thứ Sáu. Khu thiếu nhi ở tầng một.
+
+58
+00:07:02,589 --> 00:07:03,527
+Câu 9.
+
+59
+00:07:08,989 --> 00:07:20,167
+Dự báo cuối tuần. Thứ Bảy mưa và gió mạnh. Buổi sáng có sương mù. Chủ nhật nắng ấm, đến hai mươi lăm độ.
+
+60
+00:07:22,522 --> 00:07:33,700
+Dự báo cuối tuần. Thứ Bảy mưa và gió mạnh. Buổi sáng có sương mù. Chủ nhật nắng ấm, đến hai mươi lăm độ.
+
+61
+00:07:47,633 --> 00:07:48,571
+Câu 10.
+
+62
+00:07:54,033 --> 00:08:05,812
+Kính thưa hành khách, hôm nay chuyến tàu điện ngầm cuối đặc biệt chạy lúc 24 giờ, không phải 0 giờ 30. Sau đó có tàu điện đêm.
+
+63
+00:08:08,167 --> 00:08:19,946
+Kính thưa hành khách, hôm nay chuyến tàu điện ngầm cuối đặc biệt chạy lúc 24 giờ, không phải 0 giờ 30. Sau đó có tàu điện đêm.
+
+64
+00:08:34,078 --> 00:08:43,636
+Bài ba. Bạn sẽ nghe năm đoạn ngắn. Với mỗi đoạn, chọn phương án đúng từ A đến G. Có hai phương án thừa.
+
+65
+00:08:44,578 --> 00:08:45,594
+Câu 11.
+
+66
+00:08:51,044 --> 00:09:00,708
+Tôi là Marta. Tôi sống ở Praha lâu nhưng ở đó đông người và ồn. Giờ tôi sống ở một làng nhỏ cạnh rừng.
+
+67
+00:09:03,044 --> 00:09:12,708
+Tôi là Marta. Tôi sống ở Praha lâu nhưng ở đó đông người và ồn. Giờ tôi sống ở một làng nhỏ cạnh rừng.
+
+68
+00:09:25,978 --> 00:09:26,994
+Câu 12.
+
+69
+00:09:32,444 --> 00:09:39,495
+Tôi là Rustam. Tôi làm ở nhà máy luyện kim nên sống ở Ostrava. Trước đó tôi ở Brno hai năm.
+
+70
+00:09:41,844 --> 00:09:48,895
+Tôi là Rustam. Tôi làm ở nhà máy luyện kim nên sống ở Ostrava. Trước đó tôi ở Brno hai năm.
+
+71
+00:10:01,756 --> 00:10:02,824
+Câu 13.
+
+72
+00:10:08,289 --> 00:10:15,105
+Tôi là Ling. Chồng tôi làm ở nhà máy bia nên chúng tôi chuyển đến Plzeň. Tôi rất thích ở đó.
+
+73
+00:10:17,456 --> 00:10:24,271
+Tôi là Ling. Chồng tôi làm ở nhà máy bia nên chúng tôi chuyển đến Plzeň. Tôi rất thích ở đó.
+
+74
+00:10:37,378 --> 00:10:38,473
+Câu 14.
+
+75
+00:10:43,911 --> 00:10:51,302
+Tôi là Igor. Tôi thích núi và trượt tuyết nên tìm việc ở Liberec. Từ cửa sổ tôi thấy núi Ještěd.
+
+76
+00:10:53,644 --> 00:11:01,035
+Tôi là Igor. Tôi thích núi và trượt tuyết nên tìm việc ở Liberec. Từ cửa sổ tôi thấy núi Ještěd.
+
+77
+00:11:14,000 --> 00:11:15,095
+Câu 15.
+
+78
+00:11:20,533 --> 00:11:25,729
+Tôi là Sára đến từ Slovakia. Tôi học đại học ở Olomouc và ở ký túc xá.
+
+79
+00:11:28,067 --> 00:11:33,263
+Tôi là Sára đến từ Slovakia. Tôi học đại học ở Olomouc và ở ký túc xá.
+
+80
+00:11:45,867 --> 00:11:55,791
+Bài bốn. Bạn sẽ nghe năm đoạn hội thoại ngắn. Với mỗi đoạn, chọn hình đúng từ A đến F. Có một hình thừa.
+
+81
+00:11:56,733 --> 00:11:58,011
+Câu 16.
+
+82
+00:12:03,467 --> 00:12:07,409
+Tôi cần mua thịt bò nấu goulash. Hàng thịt ở đâu?
+
+83
+00:12:08,000 --> 00:12:10,218
+Ở góc đường, đối diện bưu điện.
+
+84
+00:12:12,567 --> 00:12:16,509
+Tôi cần mua thịt bò nấu goulash. Hàng thịt ở đâu?
+
+85
+00:12:17,100 --> 00:12:19,318
+Ở góc đường, đối diện bưu điện.
+
+86
+00:12:32,289 --> 00:12:33,279
+Câu 17.
+
+87
+00:12:38,722 --> 00:12:43,318
+Xin chào, tôi tìm chỗ ngủ hai đêm. Ở đây có khách sạn không?
+
+88
+00:12:43,922 --> 00:12:46,428
+Khách sạn Slavia ngay cạnh nhà ga.
+
+89
+00:12:48,789 --> 00:12:53,384
+Xin chào, tôi tìm chỗ ngủ hai đêm. Ở đây có khách sạn không?
+
+90
+00:12:53,989 --> 00:12:56,494
+Khách sạn Slavia ngay cạnh nhà ga.
+
+91
+00:13:09,789 --> 00:13:10,936
+Câu 18.
+
+92
+00:13:16,389 --> 00:13:18,137
+Mua bánh mì tươi ở đâu?
+
+93
+00:13:18,722 --> 00:13:21,593
+Tiệm bánh cạnh trường học, mở cửa từ sáu giờ.
+
+94
+00:13:23,956 --> 00:13:25,704
+Mua bánh mì tươi ở đâu?
+
+95
+00:13:26,289 --> 00:13:29,160
+Tiệm bánh cạnh trường học, mở cửa từ sáu giờ.
+
+96
+00:13:41,811 --> 00:13:42,906
+Câu 19.
+
+97
+00:13:48,344 --> 00:13:52,470
+Tôi muốn uống espresso ngon. Gần đây có quán cà phê không?
+
+98
+00:13:53,078 --> 00:13:55,479
+Có, quán Slavia ở quảng trường.
+
+99
+00:13:57,844 --> 00:14:01,970
+Tôi muốn uống espresso ngon. Gần đây có quán cà phê không?
+
+100
+00:14:02,578 --> 00:14:04,979
+Có, quán Slavia ở quảng trường.
+
+101
+00:14:18,122 --> 00:14:18,904
+Câu 20.
+
+102
+00:14:24,356 --> 00:14:27,462
+Chúng tôi muốn đi uống bia với đồng nghiệp. Quán bia nào ngon?
+
+103
+00:14:28,056 --> 00:14:30,561
+Quán U Zlatého tygra, cách đây hai con phố.
+
+104
+00:14:32,922 --> 00:14:36,029
+Chúng tôi muốn đi uống bia với đồng nghiệp. Quán bia nào ngon?
+
+105
+00:14:36,622 --> 00:14:39,128
+Quán U Zlatého tygra, cách đây hai con phố.
+
+106
+00:14:52,200 --> 00:14:56,926
+Bài năm. Bạn sẽ nghe một tin nhắn thoại. Điền năm thông tin.
+
+107
+00:15:02,867 --> 00:15:34,499
+Chào anh Bondar, tôi là Lucie Krejčí từ công ty Job Plus. Tôi có việc làm cho anh ở kho tại Hostivice. Phỏng vấn vào thứ Hai ngày ba mươi tháng Ba lúc mười giờ. Lương bốn mươi nghìn korun một tháng. Mang hộ chiếu và sơ yếu lý lịch. Công ty tên Logimax. Viết là: L, o, g, i, m, a, x. Nếu quan tâm, gọi tôi số 732 611 805. Cảm ơn, chào anh.
+
+108
+00:15:35,233 --> 00:15:36,668
+Nghe lại lần nữa.
+
+109
+00:15:37,433 --> 00:16:09,065
+Chào anh Bondar, tôi là Lucie Krejčí từ công ty Job Plus. Tôi có việc làm cho anh ở kho tại Hostivice. Phỏng vấn vào thứ Hai ngày ba mươi tháng Ba lúc mười giờ. Lương bốn mươi nghìn korun một tháng. Mang hộ chiếu và sơ yếu lý lịch. Công ty tên Logimax. Viết là: L, o, g, i, m, a, x. Nếu quan tâm, gọi tôi số 732 611 805. Cảm ơn, chào anh.
+
+110
+00:16:24,800 --> 00:16:48,491
+Hết bài thi. Hãy tính điểm: mỗi câu đúng một điểm. Bạn có thể thử toàn bộ bài thi miễn phí trên trang Zkouška A2 nanečisto, link ở mô tả. Có thể mua khóa học audio “Zkouška A2 do sluchátek” — link ở mô tả. Hãy đăng ký kênh — mỗi ngày một video mới.

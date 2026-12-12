@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,445
+Nói, bài 2. Thẻ số 35. Bạn ở chỗ thuê xe. Bạn muốn thuê xe cuối tuần. Hãy hỏi bốn câu.
+
+2
+00:00:10,300 --> 00:00:14,190
+Bạn ở chỗ thuê xe. Bạn muốn thuê xe cuối tuần.
+
+3
+00:00:15,033 --> 00:00:17,617
+Xin chào. Tôi có thể giúp gì cho bạn?
+
+4
+00:00:23,267 --> 00:00:26,269
+Xin chào, có xe trống cuối tuần không?
+
+5
+00:00:26,833 --> 00:00:28,921
+Có, còn một chiếc Škoda Octavia.
+
+6
+00:00:34,567 --> 00:00:35,949
+Một ngày giá bao nhiêu?
+
+7
+00:00:36,500 --> 00:00:38,953
+Giá 1 200 Kč một ngày.
+
+8
+00:00:44,600 --> 00:00:45,982
+Tiền đặt cọc bao nhiêu?
+
+9
+00:00:46,533 --> 00:00:48,281
+Tiền cọc là 10 000 Kč.
+
+10
+00:00:53,933 --> 00:00:55,551
+Tôi có thể đi ra nước ngoài không?
+
+11
+00:00:56,100 --> 00:00:58,475
+Có, đến các nước EU thì được.
+
+12
+00:00:59,133 --> 00:01:02,240
+Cảm ơn thông tin. Tạm biệt.
+
+13
+00:01:02,900 --> 00:01:04,282
+Chúc thượng lộ bình an.
+
+14
+00:01:04,933 --> 00:01:20,160
+Hãy luyện thẻ 35 trên trang Zkouška A2 nanečisto. Đường link ở phần mô tả. Bạn có thể mua khóa học audio “Zkouška A2 do sluchátek” — link ở phần mô tả. Hãy đăng ký kênh — mỗi ngày một video mới.

@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:11,770
+Psaní, úloha jedna. Formulář číslo 35. Chcete se svým týmem hrát fotbalový turnaj. Vyplňte registraci. Odpovězte celou větou, minimálně deset slov.
+
+2
+00:00:12,633 --> 00:00:14,486
+Kolik hráčů má váš tým?
+
+3
+00:00:20,133 --> 00:00:24,128
+Náš tým má osm hráčů, všichni jsou kolegové z práce.
+
+4
+00:00:25,167 --> 00:00:26,889
+Jak dlouho spolu hrajete?
+
+5
+00:00:32,533 --> 00:00:36,423
+Spolu hrajeme asi rok, trénujeme každou středu večer na hřišti.
+
+6
+00:00:37,467 --> 00:00:39,267
+Proč chcete hrát v turnaji?
+
+7
+00:00:44,933 --> 00:00:49,294
+Chceme hrát v turnaji, protože je to zábava a chceme poznat nové lidi.
+
+8
+00:00:50,333 --> 00:01:05,273
+Vyplňte formulář 35 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. A odebírejte kanál, každý den je tu nové video.
