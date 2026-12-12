@@ -139,7 +139,7 @@ The correct answer is A, Olga.
 Advert number thirteen. Yoga for a healthy back: classes every Tuesday and Thursday from 7 pm. Suitable for beginners too.
 
 36
-00:06:60,000 --> 00:07:01,617
+00:07:00,000 --> 00:07:01,617
 The correct answer is B, Pavel.
 
 37

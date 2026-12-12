@@ -139,7 +139,7 @@ Správně je A, Olga.
 Inzerát číslo třináct. Jóga pro zdravá záda: lekce každé úterý a čtvrtek od 19:00. Vhodné i pro začátečníky.
 
 36
-00:06:60,000 --> 00:07:01,617
+00:07:00,000 --> 00:07:01,617
 Správně je B, Pavel.
 
 37
