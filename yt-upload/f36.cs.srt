@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,136
+Psaní, úloha jedna. Formulář číslo 36. Chcete chodit na kurz první pomoci. Vyplňte přihlášku. Odpovězte celou větou, minimálně deset slov.
+
+2
+00:00:13,000 --> 00:00:14,983
+Proč chcete kurz první pomoci?
+
+3
+00:00:20,633 --> 00:00:25,464
+Chci kurz první pomoci, protože mám malé děti a chci jim umět pomoct.
+
+4
+00:00:26,500 --> 00:00:30,077
+Pomáhal jste někdy někomu, kdo byl zraněný?
+
+5
+00:00:35,733 --> 00:00:39,545
+Jednou jsem pomáhal kolegovi, který se v práci řízl do ruky.
+
+6
+00:00:40,600 --> 00:00:42,270
+Kdy máte čas na kurz?
+
+7
+00:00:47,933 --> 00:00:51,353
+Na kurz mám čas o víkendu, nejlépe v sobotu od rána.
+
+8
+00:00:52,400 --> 00:01:10,370
+Vyplňte formulář 36 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. Každý den nový kvíz najdete na našem Telegramu. A odebírejte kanál, každý den je tu nové video.

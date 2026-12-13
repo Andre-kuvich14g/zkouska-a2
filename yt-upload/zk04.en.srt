@@ -1,0 +1,363 @@
+1
+00:00:00,200 --> 00:00:08,191
+A2 mock exam. Version four. Writing and the whole speaking exam – just like the real thing.
+
+2
+00:00:08,933 --> 00:00:17,996
+When the timer runs, answer out loud. Need more time? Pause the video. Then you'll hear a model answer and score yourself.
+
+3
+00:00:18,733 --> 00:00:32,184
+Writing, task 1. Form. You want a part-time job in a supermarket. Answer the questions in the application. Answer each one in a full sentence, at least ten words.
+
+4
+00:00:33,333 --> 00:00:35,708
+What work have you done before?
+
+5
+00:00:41,367 --> 00:00:46,432
+For two years I worked as a shop assistant in a grocery store and stocked the shelves.
+
+6
+00:00:47,467 --> 00:00:49,580
+Why do you want to work in our supermarket?
+
+7
+00:00:55,233 --> 00:01:00,717
+I want to work for you because the supermarket is close and I'm looking for a part-time job.
+
+8
+00:01:01,767 --> 00:01:02,914
+When can you work?
+
+9
+00:01:08,567 --> 00:01:12,927
+I can work Monday to Friday in the afternoon and every other Saturday all day.
+
+10
+00:01:13,967 --> 00:01:23,630
+How many points? Full ten-word sentences that answer the question give you up to eight points. One word, like 'I run', is not enough.
+
+11
+00:01:25,367 --> 00:01:37,851
+Writing, task 2. E-mail. You want to go on holiday to Šumava with your family. Write an e-mail to the hotel. One sentence for each picture, at least thirty-five words in total.
+
+12
+00:01:46,000 --> 00:01:47,199
+Good afternoon,
+
+13
+00:01:47,433 --> 00:01:49,495
+I would like to book a room in your hotel.
+
+14
+00:01:49,733 --> 00:01:54,198
+We will arrive on Friday 10 July and leave on Sunday 19 July.
+
+15
+00:01:54,433 --> 00:01:57,096
+There will be three of us: me, my wife and my son.
+
+16
+00:01:57,333 --> 00:01:59,264
+We would like a family room with a balcony.
+
+17
+00:01:59,500 --> 00:02:01,561
+We would like breakfast and dinner at the hotel.
+
+18
+00:02:01,800 --> 00:02:04,384
+We're coming by car, we need a parking space.
+
+19
+00:02:04,633 --> 00:02:06,956
+Thank you, I look forward to your reply.
+
+20
+00:02:07,200 --> 00:02:17,777
+How many points? The e-mail is worth up to twelve points. Careful: under thirty-five words means zero points. Write a full sentence for each picture.
+
+21
+00:02:19,533 --> 00:02:27,237
+Speaking, task one. The examiner will ask you eight questions on two topics. Answer in full sentences.
+
+22
+00:02:28,400 --> 00:02:30,148
+Topic one: Travel.
+
+23
+00:02:30,900 --> 00:02:33,301
+How do you get to work or school?
+
+24
+00:02:38,867 --> 00:02:42,104
+I go to work by train; the journey takes twenty minutes.
+
+25
+00:02:42,867 --> 00:02:44,615
+Where do you like to travel and why?
+
+26
+00:02:50,167 --> 00:02:53,508
+I like travelling to the sea because I love water and sun.
+
+27
+00:02:54,267 --> 00:02:56,354
+Where did you go on your last trip?
+
+28
+00:03:01,900 --> 00:03:04,536
+On my last trip I visited Karlštejn Castle.
+
+29
+00:03:05,300 --> 00:03:07,048
+Where will you go next summer?
+
+30
+00:03:12,600 --> 00:03:15,184
+Next summer we'll go on holiday to Italy.
+
+31
+00:03:15,933 --> 00:03:17,603
+Topic two: Health.
+
+32
+00:03:18,367 --> 00:03:19,984
+What do you do for your health?
+
+33
+00:03:25,533 --> 00:03:28,535
+For my health I walk and eat lots of vegetables.
+
+34
+00:03:29,300 --> 00:03:31,205
+How often do you go to the doctor?
+
+35
+00:03:36,767 --> 00:03:39,168
+I go to the doctor once a year for a check-up.
+
+36
+00:03:39,933 --> 00:03:42,387
+When were you last ill?
+
+37
+00:03:47,933 --> 00:03:51,144
+I was last ill in winter, I had the flu.
+
+38
+00:03:51,900 --> 00:03:54,353
+What will you do if you have the flu?
+
+39
+00:03:59,900 --> 00:04:03,790
+If I have the flu, I'll stay at home in bed and drink tea.
+
+40
+00:04:04,533 --> 00:04:13,857
+How many points? One point per question, eight in total. One word isn't enough – answer in a full sentence, ideally two.
+
+41
+00:04:15,600 --> 00:04:25,028
+Speaking, task two. You get two cards. For each card you ask four questions: three from the prompts and one of your own.
+
+42
+00:04:26,167 --> 00:04:31,049
+Card one. You are at the bank. You want to open a bank account.
+
+43
+00:04:31,800 --> 00:04:34,384
+Good afternoon. What can I do for you?
+
+44
+00:04:39,933 --> 00:04:44,476
+Hello, I want to open an account. How much does the account cost per month?
+
+45
+00:04:44,933 --> 00:04:46,498
+The account is free of charge.
+
+46
+00:04:52,033 --> 00:04:53,755
+Will I get a bank card?
+
+47
+00:04:54,200 --> 00:04:56,706
+Yes, you'll get the card by post within a week.
+
+48
+00:05:02,267 --> 00:05:04,485
+Can I have online banking?
+
+49
+00:05:04,933 --> 00:05:07,256
+Yes, online banking is free.
+
+50
+00:05:12,800 --> 00:05:14,234
+Do I need a passport?
+
+51
+00:05:14,700 --> 00:05:17,206
+Yes, you need a passport and a residence permit.
+
+52
+00:05:17,767 --> 00:05:20,873
+Thank you for the information. Goodbye.
+
+53
+00:05:21,433 --> 00:05:22,920
+Thank you, goodbye.
+
+54
+00:05:23,467 --> 00:05:28,558
+Card two. You are at a bike rental. You want to rent a bike for a trip.
+
+55
+00:05:29,300 --> 00:05:31,884
+Good afternoon. What can I do for you?
+
+56
+00:05:37,433 --> 00:05:40,122
+Hello, how much is a bike for one day?
+
+57
+00:05:40,567 --> 00:05:43,360
+A bike costs 350 crowns a day.
+
+58
+00:05:48,900 --> 00:05:50,570
+Will you lend me a helmet too?
+
+59
+00:05:51,033 --> 00:05:52,651
+We'll lend you a helmet for free.
+
+60
+00:05:58,200 --> 00:06:00,340
+By what time do I have to return the bike?
+
+61
+00:06:00,800 --> 00:06:03,358
+You have to return the bike by 7 p.m.
+
+62
+00:06:08,900 --> 00:06:10,465
+Do you have a children's bike too?
+
+63
+00:06:10,900 --> 00:06:13,719
+Yes, we have children's bikes for kids from 6 years.
+
+64
+00:06:14,267 --> 00:06:17,373
+Thank you for the information. Goodbye.
+
+65
+00:06:17,933 --> 00:06:19,185
+Have a nice trip!
+
+66
+00:06:19,733 --> 00:06:27,333
+How many points? Both cards are worth up to twelve points. Don't just read the word on the card – turn it into a full polite question.
+
+67
+00:06:29,067 --> 00:06:35,151
+Speaking, task three. Tell a story from four pictures. Always in the past tense.
+
+68
+00:06:36,300 --> 00:06:38,858
+What happened to Mr Dvořák yesterday?
+
+69
+00:06:44,500 --> 00:06:47,333
+Yesterday morning Mr Dvořák took the bus to work.
+
+70
+00:06:47,533 --> 00:06:49,400
+The bus was very crowded.
+
+71
+00:06:49,600 --> 00:06:53,867
+When he got to work he wanted to buy a coffee, but found that his wallet was gone.
+
+72
+00:06:54,067 --> 00:06:59,500
+He was nervous because his bank card, driving licence and residence permit were in the wallet.
+
+73
+00:06:59,700 --> 00:07:02,400
+First he called the bank and blocked the card.
+
+74
+00:07:02,600 --> 00:07:05,933
+In the afternoon he went to the police and reported the lost documents.
+
+75
+00:07:06,133 --> 00:07:07,933
+The police officer wrote a report.
+
+76
+00:07:08,133 --> 00:07:12,567
+In the evening the transport company called him: someone had found the wallet on the bus.
+
+77
+00:07:12,767 --> 00:07:19,635
+How many points? The story is worth up to ten points. The key is the past tense and all four pictures.
+
+78
+00:07:21,400 --> 00:07:29,470
+Speaking, task four. Agree with the examiner. Here you use the informal 'ty'. Choose one option and say why.
+
+79
+00:07:30,633 --> 00:07:40,375
+Some friends are coming over on Saturday. We want to cook dinner together. What shall we cook? Any ideas? You can choose from these options.
+
+80
+00:07:46,033 --> 00:07:47,651
+We could cook fish.
+
+81
+00:07:48,100 --> 00:07:50,005
+I don't like fish, I don't like the taste.
+
+82
+00:07:55,467 --> 00:07:56,901
+Then let's make pizza.
+
+83
+00:07:57,367 --> 00:07:59,350
+We had pizza last week.
+
+84
+00:08:04,800 --> 00:08:06,522
+Then let's cook goulash.
+
+85
+00:08:06,967 --> 00:08:08,506
+And why do you want to cook that?
+
+86
+00:08:13,967 --> 00:08:17,308
+Because everyone likes goulash and we can cook it in advance.
+
+87
+00:08:17,767 --> 00:08:20,324
+OK, goulash is a good idea. Let's cook goulash.
+
+88
+00:08:20,767 --> 00:08:27,870
+How many points? The agreement task is worth up to seven points. And pronunciation across the whole speaking part gives up to three more.
+
+89
+00:08:29,633 --> 00:08:43,136
+Add up your points. Speaking gives up to forty points and you need at least twenty-four. Writing gives twenty – together with reading and listening you need at least forty-two of seventy in the written part.
+
+90
+00:08:44,900 --> 00:08:57,907
+How many points did you get? Write in the comments. You can buy the full audio course “Zkouška A2 do sluchátek” – the link is in the description. And subscribe – the next version is coming soon.
+
+91
+00:08:59,867 --> 00:09:06,264
+You can take the whole exam, including reading and listening, for free on the Zkouška A2 nanečisto website. The link is in the description.

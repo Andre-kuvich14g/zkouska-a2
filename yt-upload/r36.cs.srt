@@ -1,0 +1,43 @@
+1
+00:00:00,200 --> 00:00:10,359
+Mluvení, úloha čtyři. Situace číslo 36. Zkoušející vám řekne situaci. Domluvte se s ní, vyberte jednu možnost a řekněte proč.
+
+2
+00:00:11,200 --> 00:00:18,721
+Chceme se spolu učit česky. Jak se budeme učit? Máš nějaký nápad? Můžeš vybírat z těchto možností.
+
+3
+00:00:24,367 --> 00:00:26,324
+Můžeme se učit v aplikaci.
+
+4
+00:00:26,767 --> 00:00:29,220
+Aplikace mě nebaví, je to jen hra.
+
+5
+00:00:29,667 --> 00:00:31,467
+Tak se budeme učit z knihy.
+
+6
+00:00:31,933 --> 00:00:33,498
+Z knihy je to nudné.
+
+7
+00:00:33,933 --> 00:00:36,073
+Tak se budeme dívat na české filmy.
+
+8
+00:00:36,533 --> 00:00:38,569
+A proč myslíš, že je to nejlepší?
+
+9
+00:00:39,033 --> 00:00:41,774
+Protože slyšíme, jak lidé opravdu mluví.
+
+10
+00:00:42,233 --> 00:00:45,157
+Dobře, každý pátek se podíváme na jeden film.
+
+11
+00:00:45,600 --> 00:01:03,518
+Procvičte si situaci 36 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. Každý den nový kvíz najdete na našem Telegramu. A odebírejte kanál, každý den je tu nové video.

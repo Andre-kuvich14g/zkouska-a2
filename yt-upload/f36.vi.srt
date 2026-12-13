@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,136
+Viết, bài 1. Mẫu đơn số 36. Bạn muốn tham gia khóa học sơ cứu. Hãy điền đơn đăng ký. Trả lời bằng câu đầy đủ, ít nhất mười từ.
+
+2
+00:00:13,000 --> 00:00:14,983
+Tại sao bạn muốn học khóa sơ cứu?
+
+3
+00:00:20,633 --> 00:00:25,464
+Tôi muốn học sơ cứu vì tôi có con nhỏ và muốn biết cách giúp chúng.
+
+4
+00:00:26,500 --> 00:00:30,077
+Bạn đã bao giờ giúp ai đó bị thương chưa?
+
+5
+00:00:35,733 --> 00:00:39,545
+Có lần tôi đã giúp một đồng nghiệp bị đứt tay ở chỗ làm.
+
+6
+00:00:40,600 --> 00:00:42,270
+Khi nào bạn có thời gian cho khóa học?
+
+7
+00:00:47,933 --> 00:00:51,353
+Tôi có thời gian học vào cuối tuần, tốt nhất là sáng thứ Bảy.
+
+8
+00:00:52,400 --> 00:01:10,370
+Hãy điền mẫu đơn 36 trên trang Zkouška A2 nanečisto. Đường link có trong phần mô tả video. Bạn có thể mua khóa học audio “Zkouška A2 do sluchátek”, link trong phần mô tả. Mỗi ngày có câu đố mới trên Telegram của chúng tôi. Và hãy đăng ký kênh, mỗi ngày đều có video mới.

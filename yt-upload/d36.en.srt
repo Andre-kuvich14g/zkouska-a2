@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,210
+Speaking, task 2. Card no. 36. You are at the dentist's reception. You have a toothache. Ask four questions.
+
+2
+00:00:10,067 --> 00:00:13,069
+You are at the dentist's reception. You have a toothache.
+
+3
+00:00:13,933 --> 00:00:16,517
+Good afternoon. What can I do for you?
+
+4
+00:00:22,167 --> 00:00:26,240
+Hello, I have a toothache. Do you have a free slot today?
+
+5
+00:00:26,800 --> 00:00:29,358
+You can come today at 3 pm.
+
+6
+00:00:35,000 --> 00:00:36,487
+How much will it cost?
+
+7
+00:00:37,033 --> 00:00:38,703
+The examination is covered by insurance.
+
+8
+00:00:44,367 --> 00:00:45,932
+Can I pay by card?
+
+9
+00:00:46,467 --> 00:00:48,267
+Yes, you can pay by card.
+
+10
+00:00:53,933 --> 00:00:55,551
+How long will it take?
+
+11
+00:00:56,100 --> 00:00:58,501
+The examination takes about 30 minutes.
+
+12
+00:00:59,167 --> 00:01:02,273
+Thank you for the information. Goodbye.
+
+13
+00:01:02,933 --> 00:01:04,185
+Goodbye.
+
+14
+00:01:04,833 --> 00:01:23,352
+Practise card 36 on the Zkouška A2 nanečisto website. The link is in the video description. You can buy the audio course “Zkouška A2 do sluchátek” – the link is in the description. A new quiz every day on our Telegram. And subscribe – there is a new video here every day.

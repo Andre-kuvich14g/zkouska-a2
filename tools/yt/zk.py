@@ -90,7 +90,7 @@ sec_slide(1, t2['subject'], 'Na zkoušce: Psaní 1 + 2 = 25 minut', ['5 obrázk�
 base = dict(kind='p-task', subj=t2['subject'], sit=masc(t2['situation']), to=t2['to'], pr=pr, sec='p')
 add(base, None, dur=2.0, sec='p', part='Psaní 2 · E-mail')
 wait(base, 5, 'Zastavte video a napište e-mail.', 'p', 'Psaní 2 · E-mail')
-mod = clean(masc(t2['model'])).replace('Andrij Kovalenko', 'Andrij Kovalenko')
+mod = clean(masc(t2['model'])).replace('Andrij Kovalenko', 'Andrij Kovalenko').replace('chtěla bych', 'chtěl bych').replace('já, manžel a syn', 'já, manželka a syn').replace('Julija Petrenko', 'Andrij Petrenko')
 lines = mod.split('\n'); greet, close = lines[0], '\n'.join(lines[-2:]); body = ' '.join(lines[1:-2])
 sents = [x.strip() for x in re.split(r'(?<=[.!?])(?<![0-9]\.)\s+(?=[A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ])', body) if x.strip()]
 mb = dict(kind='p-model', subj=t2['subject'], to=t2['to'], greet=greet, sents=sents, close=close, pr=pr)
