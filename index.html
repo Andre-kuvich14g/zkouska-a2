@@ -389,6 +389,11 @@ body.hide-q .qtext{visibility:hidden}
 .skyline{position:absolute!important;left:0;right:0;bottom:0;width:100%;height:76px;max-width:none!important;color:var(--accent);opacity:.22;pointer-events:none}
 .badges{display:flex;flex-wrap:wrap;gap:8px}
 .badges span{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;font-size:.8rem!important;border-radius:999px;background:var(--sheet);border:1px solid var(--rule);font-size:.85rem;font-weight:600}
+.realcard{margin:14px 0;padding:16px 18px;border-radius:var(--r);border:2px solid #e8590c;background:linear-gradient(135deg,rgba(255,146,43,.14),rgba(255,212,59,.10))}
+.realcard .rc-k{font-weight:800;color:#e8590c;font-size:.85em;letter-spacing:.3px}.realcard .rc-t{display:block;font-size:1.35em;margin:2px 0 4px}
+.realcard .rc-p{margin:0 0 10px}.realcard .rc-b{display:flex;gap:8px;flex-wrap:wrap}.realcard .rc-d{margin:10px 0 0;font-size:.82em;opacity:.8}
+.realbar{display:none;margin:10px 0;padding:10px 14px;border-radius:var(--r);background:#e8590c;color:#fff;font-weight:700}.realbar a{color:#fff;text-decoration:underline}
+html.set-real .realbar{display:block}html.set-real .realcard{display:none}
 /* mode cards */
 .m-practice{--m:var(--c-read);--m-soft:var(--c-read-soft)}
 .m-exam{--m:var(--c-exam);--m-soft:var(--c-exam-soft)}
@@ -843,6 +848,8 @@ a.tile{text-decoration:none;color:inherit}
 
       <a class="kurzcard" id="kurzHero" href="/kurz/?src=home_card" onclick="try{track('kurz_info_click',{place:'home_card'})}catch(e){}"><span class="kc-ic" aria-hidden="true">🎧</span><span class="kc-tx"><span class="kc-k">Від авторів Zkouška A2 nanečisto</span><b>Аудіокурс «Zkouška A2 do sluchátek»</b><span class="kc-d">Увесь іспит у навушниках: питання → пауза на вашу відповідь → зразок. MP3 + тексти PDF, для роботи, авто й прогулянок.</span></span><span class="kc-pr"><span class="kc-p"><s>499</s>399 Kč</span><span class="kc-note">ціна до 18.12</span><span class="kc-go">Детальніше</span></span></a>
       <a class="tg-hero" id="tgHero" href="https://t.me/+zNCpFZYhnf45MGNk" target="_blank" rel="noopener" onclick="try{track('tg_join',{place:'home_top'})}catch(e){}"><span class="tgh-i" aria-hidden="true">✈</span><span class="tgh-t"><b>Щодня 2 хвилини до іспиту — у Telegram</b><span>Аудіо як на Poslech, вікторини з поясненнями й нові відео</span></span><span class="tgh-go">Підписатися →</span></a>
+      <div class="realcard" id="realCard"><div class="rc-k">🔥 Новий розділ</div><b class="rc-t">Reálná zkouška 2026</b><p class="rc-p">10 варіантів Psaní і Mluvení за темами, які кандидати реально отримували на іспитах у 2026 році.</p><div class="rc-b"><a class="btn primary" href="?set=real&amp;go=trainW" onclick="try{track('real_click',{part:'w'})}catch(e){}">✍️ Psaní</a><a class="btn" href="?set=real&amp;go=trainS" onclick="try{track('real_click',{part:'s'})}catch(e){}">🗣 Mluvení</a></div><p class="rc-d">Ми не гарантуємо, що на вашому іспиті будуть саме ці завдання. Але регулярна практика на реальних темах допоможе впевнено впоратися з будь-яким завданням.</p></div>
+      <div class="realbar" id="realBar">🔥 Reálná zkouška 2026 — реальні теми іспиту. <a href="./">← основні варіанти</a></div>
       <div id="myprog"></div>
       <h2 class="hx-sec">Оберіть, з чого почати</h2>
       <div class="levels">
@@ -1037,8 +1044,9 @@ function track(name, params){ try{ if(typeof gtag === 'function') gtag('event', 
 })();
 let V = [];
 const V_READY = (async () => { const el = document.getElementById('exam-data'); const t = (el.textContent || '').trim();
-  if(t.length > 2){ V = JSON.parse(t).variants; return; }
-  for(let k = 0; k < 3 && !V.length; k++){ try{ const r = await fetch(el.dataset.src, {cache: 'default'}); if(r.ok) V = (await r.json()).variants; }catch(e){ await new Promise(r => setTimeout(r, 800 * (k + 1))); } }
+  if(t.length > 2 && new URLSearchParams(location.search).get('set') !== 'real'){ V = JSON.parse(t).variants; return; }
+  const REAL = new URLSearchParams(location.search).get('set') === 'real'; const SRC = REAL ? '/data/real.json' : el.dataset.src; if(REAL) document.documentElement.classList.add('set-real');
+  for(let k = 0; k < 3 && !V.length; k++){ try{ const r = await fetch(SRC, {cache: 'default'}); if(r.ok) V = (await r.json()).variants; }catch(e){ await new Promise(r => setTimeout(r, 800 * (k + 1))); } }
 })();
 const $ = (s, r=document) => r.querySelector(s);
 const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
