@@ -204,7 +204,8 @@ const SEC = {
   l: ['#be185d', '#fce7f3', 'POSLECH · CELÝ TEST', 'Test'],
   z: ['#1f4e9c', '#e4ecfa', 'ZKOUŠKA NANEČISTO', 'Varianta'],
   c: ['#a16207', '#fef3c7', 'ČTENÍ', 'Test'],
-  x: ['#b91c1c', '#fde4e4', 'PASTI ČEŠTINY', 'Díl'] };
+  x: ['#b91c1c', '#fde4e4', 'PASTI ČEŠTINY', 'Díl'],
+  o: ['#c2410c', '#fdeadf', 'NOVINKA · REÁLNÁ ZKOUŠKA 2026', 'Promo'] };
 function frame(p, s, body) {
   const k = s.sec || s.kind[0]; const [c, cs, badge, lab] = SEC[k];
   const nm = s.name || s.cz || s.subj;
