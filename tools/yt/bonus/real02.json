@@ -2,14 +2,14 @@
  "writing": {
   "t1": {
    "form": "Kino Svět – anketa o filmu",
-   "situation": "Byl/a jste v kině. Kino vás prosí, abyste vyplnil/a krátkou anketu o filmu.",
+   "situation": "Byl jste v kině. Kino vás prosí, abyste vyplnil krátkou anketu o filmu.",
    "questions": [
-    "Kde a s kým jste film viděl/a?",
+    "Kde a s kým jste film viděl?",
     "O čem byl film?",
     "Líbil se vám film? Proč ano, nebo proč ne?"
    ],
    "models": [
-    "Film jsem viděl/a v sobotu večer v kině v centru s manželkou a s kamarády.",
+    "Film jsem viděl v sobotu večer v kině v centru s manželkou a s kamarády.",
     "Film byl o rodině, která se přestěhovala do Prahy a hledala novou práci.",
     "Film se mi moc líbil, protože byl vtipný a herci mluvili pomalu a jasně."
    ]
@@ -64,13 +64,13 @@
     "topic": "Zdraví",
     "questions": [
      "Jak často chodíte k lékaři?",
-     "Kdy jste byl/a naposledy u zubaře?",
+     "Kdy jste byl naposledy u zubaře?",
      "Co uděláte, když vás bude bolet záda?",
      "Kdy lidé jezdí na pohotovost?"
     ],
     "answers": [
      "K lékaři chodím jednou za rok na preventivní prohlídku.",
-     "Naposledy jsem byl/a u zubaře v září, protože mě bolel zub.",
+     "Naposledy jsem byl u zubaře v září, protože mě bolel zub.",
      "Když mě budou bolet záda, vezmu si lék a budu odpočívat.",
      "Na pohotovost lidé jezdí v noci nebo o víkendu, když je ordinace zavřená."
     ]
@@ -80,13 +80,13 @@
     "questions": [
      "Jak často chodíte nakupovat?",
      "Kde nejčastěji nakupujete a proč?",
-     "Co jste si koupil/a naposledy?",
+     "Co jste si koupil naposledy?",
      "Jaký dárek koupíte kamarádovi k narozeninám?"
     ],
     "answers": [
      "Nakupovat chodím dvakrát týdně, hlavně v sobotu.",
      "Nejčastěji nakupuju v supermarketu u nás, protože je levný a blízko.",
-     "Naposledy jsem si koupil/a novou bundu na zimu.",
+     "Naposledy jsem si koupil novou bundu na zimu.",
      "Kamarádovi koupím knihu, protože rád čte."
     ]
    }

@@ -2,14 +2,14 @@
  "writing": {
   "t1": {
    "form": "Hotel Lesní zátiší – dotazník pro hosty",
-   "situation": "Byl/a jste na víkend v hotelu. Hotel vás prosí o hodnocení. Odpovězte na otázky v dotazníku.",
+   "situation": "Byl jste na víkend v hotelu. Hotel vás prosí o hodnocení. Odpovězte na otázky v dotazníku.",
    "questions": [
-    "Jak jste se dozvěděl/a o našem hotelu?",
+    "Jak jste se dozvěděl o našem hotelu?",
     "Co se vám v hotelu nejvíc líbilo?",
     "Co bychom mohli udělat lépe?"
    ],
    "models": [
-    "O vašem hotelu jsem se dozvěděl/a od kolegy, který tady byl loni v létě.",
+    "O vašem hotelu jsem se dozvěděl od kolegy, který tady byl loni v létě.",
     "Nejvíc se mi líbila velká snídaně a hezký výhled z pokoje na les.",
     "Myslím, že byste mohli mít v pokoji rychlejší internet a tišší lednici."
    ]
@@ -80,14 +80,14 @@
     "questions": [
      "Kde bydlíte?",
      "Jaký je váš byt?",
-     "Co byste chtěl/a ve svém bytě změnit?",
-     "Kde byste chtěl/a bydlet za deset let?"
+     "Co byste chtěl ve svém bytě změnit?",
+     "Kde byste chtěl bydlet za deset let?"
     ],
     "answers": [
      "Bydlím v malém bytě v Mělníku, blízko nádraží.",
      "Můj byt je dva plus jedna, má balkon a novou kuchyň.",
-     "Chtěl/a bych nový gauč a větší stůl do obýváku.",
-     "Za deset let bych chtěl/a bydlet v domě se zahradou."
+     "Chtěl bych nový gauč a větší stůl do obýváku.",
+     "Za deset let bych chtěl bydlet v domě se zahradou."
     ]
    }
   ],

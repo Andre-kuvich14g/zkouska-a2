@@ -64,13 +64,13 @@
     "topic": "Můj den",
     "questions": [
      "V kolik hodin vstáváte?",
-     "Co jste dělal/a včera večer?",
+     "Co jste dělal včera večer?",
      "Co obvykle děláte o víkendu?",
      "Co budete dělat zítra po práci?"
     ],
     "answers": [
      "Vstávám ve čtyři ráno, protože začínám pracovat v pět.",
-     "Včera večer jsem vařil/a večeři a díval/a se na zprávy.",
+     "Včera večer jsem vařil večeři a díval se na zprávy.",
      "O víkendu obvykle uklízím a jezdíme na výlety.",
      "Zítra po práci půjdu nakoupit a potom vyzvednu syna."
     ]
@@ -81,13 +81,13 @@
      "Odkud jste?",
      "Čím je známé vaše rodné město?",
      "Co se vám líbí na městě, kde teď bydlíte?",
-     "Kam byste vzal/a kamaráda ve vašem městě?"
+     "Kam byste vzal kamaráda ve vašem městě?"
     ],
     "answers": [
      "Jsem z Ukrajiny, z Charkova.",
      "Moje rodné město je známé velkou univerzitou a parky.",
      "Líbí se mi, že je tady klid a hezká příroda.",
-     "Kamaráda bych vzal/a na zámek a do vinného sklepa."
+     "Kamaráda bych vzal na zámek a do vinného sklepa."
     ]
    }
   ],

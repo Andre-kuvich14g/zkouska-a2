@@ -2,14 +2,14 @@
  "writing": {
   "t1": {
    "form": "E-shop Dům a zahrada – dotazník",
-   "situation": "Nakoupil/a jste v e-shopu. E-shop vás prosí, abyste vyplnil/a krátký dotazník.",
+   "situation": "Nakoupil jste v e-shopu. E-shop vás prosí, abyste vyplnil krátký dotazník.",
    "questions": [
-    "Jak jste se o našem e-shopu dozvěděl/a?",
+    "Jak jste se o našem e-shopu dozvěděl?",
     "Proč u nás nakupujete?",
     "Co bychom mohli zlepšit?"
    ],
    "models": [
-    "O vašem e-shopu jsem se dozvěděl/a z reklamy na internetu.",
+    "O vašem e-shopu jsem se dozvěděl z reklamy na internetu.",
     "Nakupuju u vás, protože máte nízké ceny a zboží přijde rychle.",
     "Mohli byste mít víc možností dopravy, například výdejní box u nás ve městě."
    ]
@@ -63,14 +63,14 @@
    {
     "topic": "Dovolená a doprava",
     "questions": [
-     "Kde jste byl/a naposledy na dovolené?",
-     "Jak jste se dostal/a dnes na zkoušku?",
+     "Kde jste byl naposledy na dovolené?",
+     "Jak jste se dostal dnes na zkoušku?",
      "Jakou dopravu máte nejradši a proč?",
      "Kam pojedete příští léto?"
     ],
     "answers": [
-     "Naposledy jsem byl/a na dovolené v Chorvatsku u moře.",
-     "Dnes jsem přijel/a na zkoušku vlakem a pak tramvají.",
+     "Naposledy jsem byl na dovolené v Chorvatsku u moře.",
+     "Dnes jsem přijel na zkoušku vlakem a pak tramvají.",
      "Nejradši jezdím vlakem, protože si můžu číst.",
      "Příští léto pojedeme na hory na Šumavu."
     ]
@@ -79,13 +79,13 @@
     "topic": "Pošta a úřady",
     "questions": [
      "Jak často chodíte na poštu?",
-     "Co jste naposledy vyřizoval/a na úřadě?",
+     "Co jste naposledy vyřizoval na úřadě?",
      "Co děláte, když nerozumíte úředníkovi?",
      "Kdy půjdete příště na úřad?"
     ],
     "answers": [
      "Na poštu chodím asi jednou za měsíc pro balík.",
-     "Naposledy jsem na úřadě měnil/a adresu v dokladech.",
+     "Naposledy jsem na úřadě měnil adresu v dokladech.",
      "Když nerozumím, poprosím úředníka, aby mluvil pomaleji.",
      "Příště půjdu na úřad v lednu, až budu žádat o trvalý pobyt."
     ]

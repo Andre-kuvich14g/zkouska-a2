@@ -4,12 +4,12 @@
    "form": "Sportovní klub Sokol – přihláška",
    "situation": "Chcete chodit do sportovního klubu. Vyplňte přihlášku.",
    "questions": [
-    "Jaký sport jste dělal/a dřív?",
+    "Jaký sport jste dělal dřív?",
     "Proč chcete chodit do našeho klubu?",
     "Kdy máte čas na trénink?"
    ],
    "models": [
-    "Dřív jsem pět let hrál/a volejbal ve škole a v zimě jsem bruslil/a.",
+    "Dřív jsem pět let hrál volejbal ve škole a v zimě jsem bruslil.",
     "Do vašeho klubu chci chodit, protože chci být zdravý/á a poznat nové lidi.",
     "Na trénink mám čas v pondělí a ve čtvrtek večer po šesté hodině."
    ]

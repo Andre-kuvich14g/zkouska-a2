@@ -2,7 +2,7 @@
  "writing": {
   "t1": {
    "form": "Realitní kancelář Domov – dotazník pro zájemce",
-   "situation": "Chcete se přestěhovat. Realitní kancelář vás prosí, abyste vyplnil/a dotazník.",
+   "situation": "Chcete se přestěhovat. Realitní kancelář vás prosí, abyste vyplnil dotazník.",
    "questions": [
     "Proč hledáte nové bydlení?",
     "Jaký byt hledáte?",
@@ -15,7 +15,7 @@
    ]
   },
   "t2": {
-   "situation": "Měl/a jste dopravní nehodu a nemůžete přijít do práce. Napište e-mail vedoucímu.",
+   "situation": "Měl jste dopravní nehodu a nemůžete přijít do práce. Napište e-mail vedoucímu.",
    "to": "vedouci@sklad-novak.cz",
    "subject": "Nemůžu přijít do práce",
    "prompts": [
@@ -64,13 +64,13 @@
     "topic": "Jídlo a restaurace",
     "questions": [
      "Jaké je vaše oblíbené jídlo a proč?",
-     "Co jste dnes jedl/a k snídani?",
+     "Co jste dnes jedl k snídani?",
      "Jak často chodíte do restaurace?",
      "Kde budete dnes večeřet?"
     ],
     "answers": [
      "Moje oblíbené jídlo je boršč, protože mi připomíná domov.",
-     "K snídani jsem jedl/a chleba se sýrem a pil/a kávu.",
+     "K snídani jsem jedl chleba se sýrem a pil kávu.",
      "Do restaurace chodíme asi dvakrát za měsíc, většinou v neděli.",
      "Dnes budu večeřet doma, manželka uvaří polévku."
     ]
@@ -80,13 +80,13 @@
     "questions": [
      "Jak často se scházíte s kamarády?",
      "Jak vypadá váš nejlepší kamarád?",
-     "Kdy jste byl/a naposledy u kamaráda na návštěvě?",
+     "Kdy jste byl naposledy u kamaráda na návštěvě?",
      "Co budete dělat s kamarády o víkendu?"
     ],
     "answers": [
      "S kamarády se scházím asi jednou týdně, většinou v pátek.",
      "Můj nejlepší kamarád je vysoký, má krátké černé vlasy a brýle.",
-     "Naposledy jsem byl/a u kamaráda minulou sobotu na grilování.",
+     "Naposledy jsem byl u kamaráda minulou sobotu na grilování.",
      "O víkendu půjdeme s kamarády na fotbal a potom na pizzu."
     ]
    }

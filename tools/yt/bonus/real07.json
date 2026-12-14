@@ -2,16 +2,16 @@
  "writing": {
   "t1": {
    "form": "Jazyková škola Most – hodnocení kurzu",
-   "situation": "Chodil/a jste na kurz češtiny. Škola vás prosí o hodnocení kurzu.",
+   "situation": "Chodil jste na kurz češtiny. Škola vás prosí o hodnocení kurzu.",
    "questions": [
     "Proč se učíte česky?",
     "Co se vám na kurzu líbilo?",
-    "S čím jste měl/a problémy?"
+    "S čím jste měl problémy?"
    ],
    "models": [
     "Česky se učím, protože chci dostat trvalý pobyt a mluvit s kolegy v práci.",
     "Na kurzu se mi líbilo, že jsme hodně mluvili a učitelka byla trpělivá.",
-    "Největší problémy jsem měl/a s gramatikou, hlavně s minulým časem."
+    "Největší problémy jsem měl s gramatikou, hlavně s minulým časem."
    ]
   },
   "t2": {
@@ -63,14 +63,14 @@
    {
     "topic": "Kultura a volný čas",
     "questions": [
-     "Jaké filmy máte rád/a?",
-     "Kdy jste byl/a naposledy v divadle nebo na koncertě?",
+     "Jaké filmy máte rád?",
+     "Kdy jste byl naposledy v divadle nebo na koncertě?",
      "Jaký seriál teď sledujete?",
      "Kam půjdete příští víkend?"
     ],
     "answers": [
-     "Mám rád/a komedie a filmy o historii.",
-     "Naposledy jsem byl/a na koncertě v létě na festivalu.",
+     "Mám rád komedie a filmy o historii.",
+     "Naposledy jsem byl na koncertě v létě na festivalu.",
      "Teď sleduju jeden český seriál o nemocnici.",
      "Příští víkend půjdeme s rodinou do muzea."
     ]
@@ -81,13 +81,13 @@
      "Kolik je vás v rodině?",
      "Co děláte s rodinou o víkendu?",
      "Kde žijí vaši rodiče?",
-     "Kdy jste naposledy viděl/a svoje rodiče?"
+     "Kdy jste naposledy viděl svoje rodiče?"
     ],
     "answers": [
      "V rodině jsme tři, já, manželka a syn.",
      "O víkendu jezdíme s rodinou do přírody nebo k moři.",
      "Moji rodiče žijí na Ukrajině ve vesnici.",
-     "Naposledy jsem je viděl/a minulé léto."
+     "Naposledy jsem je viděl minulé léto."
     ]
    }
   ],

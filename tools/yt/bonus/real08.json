@@ -10,7 +10,7 @@
    ],
    "models": [
     "Mám zájem o pozici řidiče dodávky, protože mám řidičský průkaz skupiny B.",
-    "Jsem spolehlivý/á a pracovitý/á a tři roky jsem pracoval/a jako kurýr.",
+    "Jsem spolehlivý/á a pracovitý/á a tři roky jsem pracoval jako kurýr.",
     "U vás chci pracovat, protože máte dobré podmínky a firma je blízko mého bydliště."
    ]
   },
@@ -78,16 +78,16 @@
    {
     "topic": "Vzdělávání",
     "questions": [
-     "Kde jste studoval/a?",
-     "Jaký předmět jste měl/a ve škole rád/a?",
+     "Kde jste studoval?",
+     "Jaký předmět jste měl ve škole rád?",
      "Chodí vaše dítě do školy v Česku?",
-     "Co byste se chtěl/a ještě naučit?"
+     "Co byste se chtěl ještě naučit?"
     ],
     "answers": [
-     "Studoval/a jsem na střední škole na Ukrajině.",
-     "Ve škole jsem měl/a rád/a matematiku a tělocvik.",
+     "Studoval jsem na střední škole na Ukrajině.",
+     "Ve škole jsem měl rád matematiku a tělocvik.",
      "Ano, syn chodí do čtvrté třídy a má rád češtinu.",
-     "Chtěl/a bych se naučit dobře anglicky."
+     "Chtěl bych se naučit dobře anglicky."
     ]
    }
   ],
