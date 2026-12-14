@@ -1,0 +1,327 @@
+1
+00:00:00,200 --> 00:00:14,905
+Tiếng Séc chậm. Phần 1: Ở phòng khám. Bạn sẽ nghe một đoạn hội thoại ngắn. Đầu tiên chậm, sau đó từng câu và cuối cùng tốc độ bình thường. Hãy nghe và nhắc lại to.
+
+2
+00:00:16,067 --> 00:00:17,815
+Đầu tiên cả đoạn hội thoại thật chậm.
+
+3
+00:00:18,567 --> 00:00:23,580
+Chào anh. Mời anh ngồi. Anh bị sao?
+
+4
+00:00:24,233 --> 00:00:28,933
+Chào bác sĩ. Từ hôm qua tôi bị đau họng và sốt.
+
+5
+00:00:29,600 --> 00:00:31,897
+Anh sốt bao nhiêu độ?
+
+6
+00:00:32,533 --> 00:00:35,509
+Sáng nay tôi sốt ba mươi tám độ rưỡi.
+
+7
+00:00:36,167 --> 00:00:37,601
+Anh có ho không?
+
+8
+00:00:38,233 --> 00:00:42,385
+Có, chủ yếu ban đêm. Tôi ngủ không ngon.
+
+9
+00:00:43,033 --> 00:00:47,185
+Anh há miệng ra. Họng rất đỏ.
+
+10
+00:00:47,833 --> 00:00:49,895
+Có nghiêm trọng không?
+
+11
+00:00:50,533 --> 00:00:53,875
+Không, là viêm amidan. Tôi kê thuốc kháng sinh cho anh.
+
+12
+00:00:54,533 --> 00:00:56,778
+Tôi uống mấy lần một ngày?
+
+13
+00:00:57,433 --> 00:01:02,081
+Hai lần một ngày sau ăn, trong bảy ngày. Và uống nhiều nước.
+
+14
+00:01:02,733 --> 00:01:04,951
+Mai tôi đi làm được không?
+
+15
+00:01:05,600 --> 00:01:09,020
+Không. Tôi cho anh giấy nghỉ ốm năm ngày.
+
+16
+00:01:09,667 --> 00:01:12,904
+Cảm ơn. Tạm biệt.
+
+17
+00:01:13,567 --> 00:01:16,986
+Tạm biệt, mau khỏe nhé.
+
+18
+00:01:17,633 --> 00:01:23,900
+Giờ từng câu một. Mỗi câu đọc chậm rồi bình thường. Sau đó nhắc lại to.
+
+19
+00:01:24,667 --> 00:01:29,680
+Chào anh. Mời anh ngồi. Anh bị sao?
+
+20
+00:01:30,233 --> 00:01:34,045
+Chào anh. Mời anh ngồi. Anh bị sao?
+
+21
+00:01:37,500 --> 00:01:42,200
+Chào bác sĩ. Từ hôm qua tôi bị đau họng và sốt.
+
+22
+00:01:42,767 --> 00:01:46,343
+Chào bác sĩ. Từ hôm qua tôi bị đau họng và sốt.
+
+23
+00:01:49,800 --> 00:01:52,097
+Anh sốt bao nhiêu độ?
+
+24
+00:01:52,633 --> 00:01:54,381
+Anh sốt bao nhiêu độ?
+
+25
+00:01:57,833 --> 00:02:00,809
+Sáng nay tôi sốt ba mươi tám độ rưỡi.
+
+26
+00:02:01,367 --> 00:02:03,637
+Sáng nay tôi sốt ba mươi tám độ rưỡi.
+
+27
+00:02:07,100 --> 00:02:08,534
+Anh có ho không?
+
+28
+00:02:09,067 --> 00:02:10,188
+Anh có ho không?
+
+29
+00:02:13,633 --> 00:02:17,785
+Có, chủ yếu ban đêm. Tôi ngủ không ngon.
+
+30
+00:02:18,333 --> 00:02:21,492
+Có, chủ yếu ban đêm. Tôi ngủ không ngon.
+
+31
+00:02:24,933 --> 00:02:29,085
+Anh há miệng ra. Họng rất đỏ.
+
+32
+00:02:29,633 --> 00:02:32,792
+Anh há miệng ra. Họng rất đỏ.
+
+33
+00:02:36,233 --> 00:02:38,295
+Có nghiêm trọng không?
+
+34
+00:02:38,833 --> 00:02:40,398
+Có nghiêm trọng không?
+
+35
+00:02:43,833 --> 00:02:47,175
+Không, là viêm amidan. Tôi kê thuốc kháng sinh cho anh.
+
+36
+00:02:47,733 --> 00:02:50,291
+Không, là viêm amidan. Tôi kê thuốc kháng sinh cho anh.
+
+37
+00:02:53,733 --> 00:02:55,978
+Tôi uống mấy lần một ngày?
+
+38
+00:02:56,533 --> 00:02:58,255
+Tôi uống mấy lần một ngày?
+
+39
+00:03:01,700 --> 00:03:06,348
+Hai lần một ngày sau ăn, trong bảy ngày. Và uống nhiều nước.
+
+40
+00:03:06,900 --> 00:03:10,424
+Hai lần một ngày sau ăn, trong bảy ngày. Và uống nhiều nước.
+
+41
+00:03:13,867 --> 00:03:16,085
+Mai tôi đi làm được không?
+
+42
+00:03:16,633 --> 00:03:18,355
+Mai tôi đi làm được không?
+
+43
+00:03:21,800 --> 00:03:25,220
+Không. Tôi cho anh giấy nghỉ ốm năm ngày.
+
+44
+00:03:25,767 --> 00:03:28,351
+Không. Tôi cho anh giấy nghỉ ốm năm ngày.
+
+45
+00:03:31,800 --> 00:03:35,037
+Cảm ơn. Tạm biệt.
+
+46
+00:03:35,600 --> 00:03:38,053
+Cảm ơn. Tạm biệt.
+
+47
+00:03:41,500 --> 00:03:44,920
+Tạm biệt, mau khỏe nhé.
+
+48
+00:03:45,467 --> 00:03:48,051
+Tạm biệt, mau khỏe nhé.
+
+49
+00:03:51,500 --> 00:03:53,352
+Anh bị sao?
+
+50
+00:03:53,933 --> 00:03:55,368
+Anh bị sao?
+
+51
+00:03:58,933 --> 00:04:00,681
+Tôi bị đau họng.
+
+52
+00:04:01,233 --> 00:04:02,563
+Tôi bị đau họng.
+
+53
+00:04:06,100 --> 00:04:07,639
+Tôi bị sốt.
+
+54
+00:04:08,167 --> 00:04:09,366
+Tôi bị sốt.
+
+55
+00:04:12,900 --> 00:04:14,700
+Mấy lần một ngày?
+
+56
+00:04:15,267 --> 00:04:16,649
+Mấy lần một ngày?
+
+57
+00:04:20,200 --> 00:04:21,817
+giấy nghỉ ốm
+
+58
+00:04:22,367 --> 00:04:23,618
+giấy nghỉ ốm
+
+59
+00:04:27,167 --> 00:04:28,471
+Bệnh nhân bị đau ở đâu?
+
+60
+00:04:33,033 --> 00:04:34,781
+Bệnh nhân bị đau họng.
+
+61
+00:04:35,733 --> 00:04:37,873
+Anh ấy phải uống kháng sinh bao lâu?
+
+62
+00:04:42,433 --> 00:04:44,521
+Anh ấy phải uống kháng sinh bảy ngày.
+
+63
+00:04:45,467 --> 00:04:47,789
+Anh ấy được nghỉ ốm mấy ngày?
+
+64
+00:04:52,333 --> 00:04:54,421
+Anh ấy được nghỉ ốm năm ngày.
+
+65
+00:04:55,367 --> 00:04:58,995
+Và giờ cả đoạn hội thoại tốc độ bình thường. Bạn hiểu hết không?
+
+66
+00:04:59,733 --> 00:05:03,545
+Chào anh. Mời anh ngồi. Anh bị sao?
+
+67
+00:05:04,100 --> 00:05:07,677
+Chào bác sĩ. Từ hôm qua tôi bị đau họng và sốt.
+
+68
+00:05:08,233 --> 00:05:09,981
+Anh sốt bao nhiêu độ?
+
+69
+00:05:10,533 --> 00:05:12,804
+Sáng nay tôi sốt ba mươi tám độ rưỡi.
+
+70
+00:05:13,367 --> 00:05:14,488
+Anh có ho không?
+
+71
+00:05:15,033 --> 00:05:18,192
+Có, chủ yếu ban đêm. Tôi ngủ không ngon.
+
+72
+00:05:18,733 --> 00:05:21,892
+Anh há miệng ra. Họng rất đỏ.
+
+73
+00:05:22,433 --> 00:05:23,998
+Có nghiêm trọng không?
+
+74
+00:05:24,533 --> 00:05:27,091
+Không, là viêm amidan. Tôi kê thuốc kháng sinh cho anh.
+
+75
+00:05:27,633 --> 00:05:29,355
+Tôi uống mấy lần một ngày?
+
+76
+00:05:29,900 --> 00:05:33,424
+Hai lần một ngày sau ăn, trong bảy ngày. Và uống nhiều nước.
+
+77
+00:05:33,967 --> 00:05:35,689
+Mai tôi đi làm được không?
+
+78
+00:05:36,233 --> 00:05:38,817
+Không. Tôi cho anh giấy nghỉ ốm năm ngày.
+
+79
+00:05:39,367 --> 00:05:41,820
+Cảm ơn. Tạm biệt.
+
+80
+00:05:42,367 --> 00:05:44,951
+Tạm biệt, mau khỏe nhé.
+
+81
+00:05:45,500 --> 00:05:53,256
+Bạn hiểu hết không? Hãy viết trong bình luận bạn hiểu bao nhiêu phần trăm. Và cho biết lần sau bạn muốn hội thoại nào.
+
+82
+00:05:54,600 --> 00:06:08,861
+Bài thi thử A2 đầy đủ cho thường trú miễn phí trên trang Zkouška A2 nanečisto, link trong mô tả. Bạn có thể mua khóa audio “Zkouška A2 do sluchátek”, link trong mô tả. Và hãy đăng ký kênh!

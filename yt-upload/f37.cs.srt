@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:11,561
+Psaní, úloha jedna. Formulář číslo 37. Chcete registrovat psa u veterináře. Vyplňte formulář. Odpovězte celou větou, minimálně deset slov.
+
+2
+00:00:12,400 --> 00:00:14,670
+Jaké zvíře máte a kolik má let?
+
+3
+00:00:20,333 --> 00:00:23,675
+Mám psa, je to hnědý labrador a jsou mu tři roky.
+
+4
+00:00:24,733 --> 00:00:26,534
+Proč jdete k veterináři?
+
+5
+00:00:32,200 --> 00:00:36,325
+Jdu k veterináři, protože pes potřebuje očkování a nechce moc jíst.
+
+6
+00:00:37,367 --> 00:00:38,984
+Jak se o psa staráte?
+
+7
+00:00:44,633 --> 00:00:47,975
+Se psem chodím ven třikrát denně a dávám mu dobré granule.
+
+8
+00:00:49,033 --> 00:01:06,037
+Vyplňte formulář 37 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. Každý den nový kvíz najdete na našem Telegramu. A odebírejte kanál, každý den je tu nové video.

@@ -1,0 +1,327 @@
+1
+00:00:00,200 --> 00:00:14,905
+Slow Czech. Part 1: At the doctor. You'll hear a short everyday dialogue. First slowly, then step by step and finally at normal speed. Listen and repeat out loud.
+
+2
+00:00:16,067 --> 00:00:17,815
+First the whole dialogue slowly.
+
+3
+00:00:18,567 --> 00:00:23,580
+Hello. Please sit down. What's troubling you?
+
+4
+00:00:24,233 --> 00:00:28,933
+Hello. Since yesterday I've had a sore throat and a temperature.
+
+5
+00:00:29,600 --> 00:00:31,897
+How high is your temperature?
+
+6
+00:00:32,533 --> 00:00:35,509
+In the morning it was thirty-eight and a half.
+
+7
+00:00:36,167 --> 00:00:37,601
+Do you have a cough?
+
+8
+00:00:38,233 --> 00:00:42,385
+Yes, mainly at night. I sleep badly.
+
+9
+00:00:43,033 --> 00:00:47,185
+Open your mouth, please. Your throat is very red.
+
+10
+00:00:47,833 --> 00:00:49,895
+Is it something serious?
+
+11
+00:00:50,533 --> 00:00:53,875
+No, it's tonsillitis. I'll prescribe you antibiotics.
+
+12
+00:00:54,533 --> 00:00:56,778
+How many times a day should I take them?
+
+13
+00:00:57,433 --> 00:01:02,081
+Twice a day after meals, for seven days. And drink a lot.
+
+14
+00:01:02,733 --> 00:01:04,951
+Can I go to work tomorrow?
+
+15
+00:01:05,600 --> 00:01:09,020
+No. I'll give you a sick note for five days.
+
+16
+00:01:09,667 --> 00:01:12,904
+Thank you. Goodbye.
+
+17
+00:01:13,567 --> 00:01:16,986
+Goodbye and get well soon.
+
+18
+00:01:17,633 --> 00:01:23,900
+Now step by step. Each sentence slowly, then normally. Then repeat it out loud.
+
+19
+00:01:24,667 --> 00:01:29,680
+Hello. Please sit down. What's troubling you?
+
+20
+00:01:30,233 --> 00:01:34,045
+Hello. Please sit down. What's troubling you?
+
+21
+00:01:37,500 --> 00:01:42,200
+Hello. Since yesterday I've had a sore throat and a temperature.
+
+22
+00:01:42,767 --> 00:01:46,343
+Hello. Since yesterday I've had a sore throat and a temperature.
+
+23
+00:01:49,800 --> 00:01:52,097
+How high is your temperature?
+
+24
+00:01:52,633 --> 00:01:54,381
+How high is your temperature?
+
+25
+00:01:57,833 --> 00:02:00,809
+In the morning it was thirty-eight and a half.
+
+26
+00:02:01,367 --> 00:02:03,637
+In the morning it was thirty-eight and a half.
+
+27
+00:02:07,100 --> 00:02:08,534
+Do you have a cough?
+
+28
+00:02:09,067 --> 00:02:10,188
+Do you have a cough?
+
+29
+00:02:13,633 --> 00:02:17,785
+Yes, mainly at night. I sleep badly.
+
+30
+00:02:18,333 --> 00:02:21,492
+Yes, mainly at night. I sleep badly.
+
+31
+00:02:24,933 --> 00:02:29,085
+Open your mouth, please. Your throat is very red.
+
+32
+00:02:29,633 --> 00:02:32,792
+Open your mouth, please. Your throat is very red.
+
+33
+00:02:36,233 --> 00:02:38,295
+Is it something serious?
+
+34
+00:02:38,833 --> 00:02:40,398
+Is it something serious?
+
+35
+00:02:43,833 --> 00:02:47,175
+No, it's tonsillitis. I'll prescribe you antibiotics.
+
+36
+00:02:47,733 --> 00:02:50,291
+No, it's tonsillitis. I'll prescribe you antibiotics.
+
+37
+00:02:53,733 --> 00:02:55,978
+How many times a day should I take them?
+
+38
+00:02:56,533 --> 00:02:58,255
+How many times a day should I take them?
+
+39
+00:03:01,700 --> 00:03:06,348
+Twice a day after meals, for seven days. And drink a lot.
+
+40
+00:03:06,900 --> 00:03:10,424
+Twice a day after meals, for seven days. And drink a lot.
+
+41
+00:03:13,867 --> 00:03:16,085
+Can I go to work tomorrow?
+
+42
+00:03:16,633 --> 00:03:18,355
+Can I go to work tomorrow?
+
+43
+00:03:21,800 --> 00:03:25,220
+No. I'll give you a sick note for five days.
+
+44
+00:03:25,767 --> 00:03:28,351
+No. I'll give you a sick note for five days.
+
+45
+00:03:31,800 --> 00:03:35,037
+Thank you. Goodbye.
+
+46
+00:03:35,600 --> 00:03:38,053
+Thank you. Goodbye.
+
+47
+00:03:41,500 --> 00:03:44,920
+Goodbye and get well soon.
+
+48
+00:03:45,467 --> 00:03:48,051
+Goodbye and get well soon.
+
+49
+00:03:51,500 --> 00:03:53,352
+What's troubling you?
+
+50
+00:03:53,933 --> 00:03:55,368
+What's troubling you?
+
+51
+00:03:58,933 --> 00:04:00,681
+I have a sore throat.
+
+52
+00:04:01,233 --> 00:04:02,563
+I have a sore throat.
+
+53
+00:04:06,100 --> 00:04:07,639
+I have a temperature.
+
+54
+00:04:08,167 --> 00:04:09,366
+I have a temperature.
+
+55
+00:04:12,900 --> 00:04:14,700
+How many times a day?
+
+56
+00:04:15,267 --> 00:04:16,649
+How many times a day?
+
+57
+00:04:20,200 --> 00:04:21,817
+sick note
+
+58
+00:04:22,367 --> 00:04:23,618
+sick note
+
+59
+00:04:27,167 --> 00:04:28,471
+What hurts the patient?
+
+60
+00:04:33,033 --> 00:04:34,781
+The patient has a sore throat.
+
+61
+00:04:35,733 --> 00:04:37,873
+How long should he take the antibiotics?
+
+62
+00:04:42,433 --> 00:04:44,521
+He should take the antibiotics for seven days.
+
+63
+00:04:45,467 --> 00:04:47,789
+For how many days does he get a sick note?
+
+64
+00:04:52,333 --> 00:04:54,421
+He gets a sick note for five days.
+
+65
+00:04:55,367 --> 00:04:58,995
+And now the whole dialogue at normal speed. Do you understand everything?
+
+66
+00:04:59,733 --> 00:05:03,545
+Hello. Please sit down. What's troubling you?
+
+67
+00:05:04,100 --> 00:05:07,677
+Hello. Since yesterday I've had a sore throat and a temperature.
+
+68
+00:05:08,233 --> 00:05:09,981
+How high is your temperature?
+
+69
+00:05:10,533 --> 00:05:12,804
+In the morning it was thirty-eight and a half.
+
+70
+00:05:13,367 --> 00:05:14,488
+Do you have a cough?
+
+71
+00:05:15,033 --> 00:05:18,192
+Yes, mainly at night. I sleep badly.
+
+72
+00:05:18,733 --> 00:05:21,892
+Open your mouth, please. Your throat is very red.
+
+73
+00:05:22,433 --> 00:05:23,998
+Is it something serious?
+
+74
+00:05:24,533 --> 00:05:27,091
+No, it's tonsillitis. I'll prescribe you antibiotics.
+
+75
+00:05:27,633 --> 00:05:29,355
+How many times a day should I take them?
+
+76
+00:05:29,900 --> 00:05:33,424
+Twice a day after meals, for seven days. And drink a lot.
+
+77
+00:05:33,967 --> 00:05:35,689
+Can I go to work tomorrow?
+
+78
+00:05:36,233 --> 00:05:38,817
+No. I'll give you a sick note for five days.
+
+79
+00:05:39,367 --> 00:05:41,820
+Thank you. Goodbye.
+
+80
+00:05:42,367 --> 00:05:44,951
+Goodbye and get well soon.
+
+81
+00:05:45,500 --> 00:05:53,256
+Did you understand everything? Write in the comments how many percent you understood. And tell us which dialogue you want next time.
+
+82
+00:05:54,600 --> 00:06:08,861
+The full A2 mock exam for permanent residence is free on the Zkouška A2 nanečisto website, link in the description. You can buy the audio course “Zkouška A2 do sluchátek”, link in the description. And subscribe!

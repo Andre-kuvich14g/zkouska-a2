@@ -1,0 +1,327 @@
+1
+00:00:00,200 --> 00:00:14,905
+Pomalá čeština. Díl jedna: U lékaře. Uslyšíte krátký rozhovor ze života. Nejdřív pomalu, potom krok za krokem a nakonec normální rychlostí. Poslouchejte a opakujte nahlas.
+
+2
+00:00:16,067 --> 00:00:17,815
+Nejdřív celý rozhovor pomalu.
+
+3
+00:00:18,567 --> 00:00:23,580
+Dobrý den. Posaďte se, prosím. Co vás trápí?
+
+4
+00:00:24,233 --> 00:00:28,933
+Dobrý den. Od včerejška mě bolí v krku a mám teplotu.
+
+5
+00:00:29,600 --> 00:00:31,897
+Jak vysokou teplotu máte?
+
+6
+00:00:32,533 --> 00:00:35,509
+Ráno jsem měl třicet osm a půl.
+
+7
+00:00:36,167 --> 00:00:37,601
+Kašlete?
+
+8
+00:00:38,233 --> 00:00:42,385
+Ano, hlavně v noci. Špatně spím.
+
+9
+00:00:43,033 --> 00:00:47,185
+Otevřete pusu, prosím. Krk je hodně červený.
+
+10
+00:00:47,833 --> 00:00:49,895
+Je to něco vážného?
+
+11
+00:00:50,533 --> 00:00:53,875
+Ne, je to angína. Napíšu vám antibiotika.
+
+12
+00:00:54,533 --> 00:00:56,778
+Kolikrát denně je mám brát?
+
+13
+00:00:57,433 --> 00:01:02,081
+Dvakrát denně po jídle, sedm dní. A hodně pijte.
+
+14
+00:01:02,733 --> 00:01:04,951
+Můžu zítra jít do práce?
+
+15
+00:01:05,600 --> 00:01:09,020
+Ne. Dám vám neschopenku na pět dní.
+
+16
+00:01:09,667 --> 00:01:12,904
+Děkuju. Na shledanou.
+
+17
+00:01:13,567 --> 00:01:16,986
+Na shledanou a brzy se uzdravte.
+
+18
+00:01:17,633 --> 00:01:23,900
+Teď krok za krokem. Každá věta pomalu, potom normálně. Potom ji zopakujte nahlas.
+
+19
+00:01:24,667 --> 00:01:29,680
+Dobrý den. Posaďte se, prosím. Co vás trápí?
+
+20
+00:01:30,233 --> 00:01:34,045
+Dobrý den. Posaďte se, prosím. Co vás trápí?
+
+21
+00:01:37,500 --> 00:01:42,200
+Dobrý den. Od včerejška mě bolí v krku a mám teplotu.
+
+22
+00:01:42,767 --> 00:01:46,343
+Dobrý den. Od včerejška mě bolí v krku a mám teplotu.
+
+23
+00:01:49,800 --> 00:01:52,097
+Jak vysokou teplotu máte?
+
+24
+00:01:52,633 --> 00:01:54,381
+Jak vysokou teplotu máte?
+
+25
+00:01:57,833 --> 00:02:00,809
+Ráno jsem měl třicet osm a půl.
+
+26
+00:02:01,367 --> 00:02:03,637
+Ráno jsem měl třicet osm a půl.
+
+27
+00:02:07,100 --> 00:02:08,534
+Kašlete?
+
+28
+00:02:09,067 --> 00:02:10,188
+Kašlete?
+
+29
+00:02:13,633 --> 00:02:17,785
+Ano, hlavně v noci. Špatně spím.
+
+30
+00:02:18,333 --> 00:02:21,492
+Ano, hlavně v noci. Špatně spím.
+
+31
+00:02:24,933 --> 00:02:29,085
+Otevřete pusu, prosím. Krk je hodně červený.
+
+32
+00:02:29,633 --> 00:02:32,792
+Otevřete pusu, prosím. Krk je hodně červený.
+
+33
+00:02:36,233 --> 00:02:38,295
+Je to něco vážného?
+
+34
+00:02:38,833 --> 00:02:40,398
+Je to něco vážného?
+
+35
+00:02:43,833 --> 00:02:47,175
+Ne, je to angína. Napíšu vám antibiotika.
+
+36
+00:02:47,733 --> 00:02:50,291
+Ne, je to angína. Napíšu vám antibiotika.
+
+37
+00:02:53,733 --> 00:02:55,978
+Kolikrát denně je mám brát?
+
+38
+00:02:56,533 --> 00:02:58,255
+Kolikrát denně je mám brát?
+
+39
+00:03:01,700 --> 00:03:06,348
+Dvakrát denně po jídle, sedm dní. A hodně pijte.
+
+40
+00:03:06,900 --> 00:03:10,424
+Dvakrát denně po jídle, sedm dní. A hodně pijte.
+
+41
+00:03:13,867 --> 00:03:16,085
+Můžu zítra jít do práce?
+
+42
+00:03:16,633 --> 00:03:18,355
+Můžu zítra jít do práce?
+
+43
+00:03:21,800 --> 00:03:25,220
+Ne. Dám vám neschopenku na pět dní.
+
+44
+00:03:25,767 --> 00:03:28,351
+Ne. Dám vám neschopenku na pět dní.
+
+45
+00:03:31,800 --> 00:03:35,037
+Děkuju. Na shledanou.
+
+46
+00:03:35,600 --> 00:03:38,053
+Děkuju. Na shledanou.
+
+47
+00:03:41,500 --> 00:03:44,920
+Na shledanou a brzy se uzdravte.
+
+48
+00:03:45,467 --> 00:03:48,051
+Na shledanou a brzy se uzdravte.
+
+49
+00:03:51,500 --> 00:03:53,352
+Co vás trápí?
+
+50
+00:03:53,933 --> 00:03:55,368
+Co vás trápí?
+
+51
+00:03:58,933 --> 00:04:00,681
+Bolí mě v krku.
+
+52
+00:04:01,233 --> 00:04:02,563
+Bolí mě v krku.
+
+53
+00:04:06,100 --> 00:04:07,639
+Mám teplotu.
+
+54
+00:04:08,167 --> 00:04:09,366
+Mám teplotu.
+
+55
+00:04:12,900 --> 00:04:14,700
+Kolikrát denně?
+
+56
+00:04:15,267 --> 00:04:16,649
+Kolikrát denně?
+
+57
+00:04:20,200 --> 00:04:21,817
+neschopenka
+
+58
+00:04:22,367 --> 00:04:23,618
+neschopenka
+
+59
+00:04:27,167 --> 00:04:28,471
+Co pacienta bolí?
+
+60
+00:04:33,033 --> 00:04:34,781
+Pacienta bolí v krku.
+
+61
+00:04:35,733 --> 00:04:37,873
+Jak dlouho má brát antibiotika?
+
+62
+00:04:42,433 --> 00:04:44,521
+Antibiotika má brát sedm dní.
+
+63
+00:04:45,467 --> 00:04:47,789
+Na kolik dní dostane neschopenku?
+
+64
+00:04:52,333 --> 00:04:54,421
+Neschopenku dostane na pět dní.
+
+65
+00:04:55,367 --> 00:04:58,995
+A teď celý rozhovor normální rychlostí. Rozumíte všemu?
+
+66
+00:04:59,733 --> 00:05:03,545
+Dobrý den. Posaďte se, prosím. Co vás trápí?
+
+67
+00:05:04,100 --> 00:05:07,677
+Dobrý den. Od včerejška mě bolí v krku a mám teplotu.
+
+68
+00:05:08,233 --> 00:05:09,981
+Jak vysokou teplotu máte?
+
+69
+00:05:10,533 --> 00:05:12,804
+Ráno jsem měl třicet osm a půl.
+
+70
+00:05:13,367 --> 00:05:14,488
+Kašlete?
+
+71
+00:05:15,033 --> 00:05:18,192
+Ano, hlavně v noci. Špatně spím.
+
+72
+00:05:18,733 --> 00:05:21,892
+Otevřete pusu, prosím. Krk je hodně červený.
+
+73
+00:05:22,433 --> 00:05:23,998
+Je to něco vážného?
+
+74
+00:05:24,533 --> 00:05:27,091
+Ne, je to angína. Napíšu vám antibiotika.
+
+75
+00:05:27,633 --> 00:05:29,355
+Kolikrát denně je mám brát?
+
+76
+00:05:29,900 --> 00:05:33,424
+Dvakrát denně po jídle, sedm dní. A hodně pijte.
+
+77
+00:05:33,967 --> 00:05:35,689
+Můžu zítra jít do práce?
+
+78
+00:05:36,233 --> 00:05:38,817
+Ne. Dám vám neschopenku na pět dní.
+
+79
+00:05:39,367 --> 00:05:41,820
+Děkuju. Na shledanou.
+
+80
+00:05:42,367 --> 00:05:44,951
+Na shledanou a brzy se uzdravte.
+
+81
+00:05:45,500 --> 00:05:53,256
+Rozuměli jste všemu? Napište do komentáře, kolik procent jste rozuměli. A napište, jaký rozhovor chcete příště.
+
+82
+00:05:54,600 --> 00:06:08,861
+Celou cvičnou zkoušku A2 k trvalému pobytu najdete zdarma na webu Zkouška A2 nanečisto, odkaz je v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. A odebírejte kanál!
