@@ -1,0 +1,331 @@
+{
+ "writing": {
+  "t1": {
+   "form": "Realitní kancelář Domov – dotazník pro zájemce",
+   "situation": "Chcete se přestěhovat. Realitní kancelář vás prosí, abyste vyplnil/a dotazník.",
+   "questions": [
+    "Proč hledáte nové bydlení?",
+    "Jaký byt hledáte?",
+    "Co by mělo být v blízkosti bytu?"
+   ],
+   "models": [
+    "Hledám nové bydlení, protože náš byt je pro naši rodinu už moc malý.",
+    "Hledám byt tři plus jedna s balkonem, nejlépe ve druhém nebo třetím patře.",
+    "V blízkosti bytu by měla být škola pro syna, obchod a zastávka autobusu."
+   ]
+  },
+  "t2": {
+   "situation": "Měl/a jste dopravní nehodu a nemůžete přijít do práce. Napište e-mail vedoucímu.",
+   "to": "vedouci@sklad-novak.cz",
+   "subject": "Nemůžu přijít do práce",
+   "prompts": [
+    {
+     "icon": "🚗💥",
+     "q": "CO SE STALO?",
+     "om": [
+      "1F697-1F4A5"
+     ]
+    },
+    {
+     "icon": "📍",
+     "q": "KDE SE TO STALO?",
+     "om": [
+      "1F4CD"
+     ]
+    },
+    {
+     "icon": "🏥",
+     "q": "KDE JSTE TEĎ?",
+     "om": [
+      "1F3E5"
+     ]
+    },
+    {
+     "icon": "📅",
+     "q": "DO KDY NEMŮŽETE PRACOVAT?",
+     "om": [
+      "1F4C5"
+     ]
+    },
+    {
+     "icon": "📞",
+     "q": "JAK VÁS KONTAKTOVAT?",
+     "om": [
+      "1F4DE"
+     ]
+    }
+   ],
+   "model": "Vážený pane vedoucí,\nomlouvám se, ale dnes nemůžu přijít do práce. Včera večer jsem měl dopravní nehodu v Dlouhé ulici. Teď jsem v nemocnici, mám zlomenou ruku. Lékař říká, že nemůžu pracovat do 20. ledna. Když budete něco potřebovat, zavolejte mi prosím na mobil.\nDěkuji za pochopení.\nAndrij Kovalenko"
+  }
+ },
+ "speaking": {
+  "t1": [
+   {
+    "topic": "Jídlo a restaurace",
+    "questions": [
+     "Jaké je vaše oblíbené jídlo a proč?",
+     "Co jste dnes jedl/a k snídani?",
+     "Jak často chodíte do restaurace?",
+     "Kde budete dnes večeřet?"
+    ],
+    "answers": [
+     "Moje oblíbené jídlo je boršč, protože mi připomíná domov.",
+     "K snídani jsem jedl/a chleba se sýrem a pil/a kávu.",
+     "Do restaurace chodíme asi dvakrát za měsíc, většinou v neděli.",
+     "Dnes budu večeřet doma, manželka uvaří polévku."
+    ]
+   },
+   {
+    "topic": "Kamarádi",
+    "questions": [
+     "Jak často se scházíte s kamarády?",
+     "Jak vypadá váš nejlepší kamarád?",
+     "Kdy jste byl/a naposledy u kamaráda na návštěvě?",
+     "Co budete dělat s kamarády o víkendu?"
+    ],
+    "answers": [
+     "S kamarády se scházím asi jednou týdně, většinou v pátek.",
+     "Můj nejlepší kamarád je vysoký, má krátké černé vlasy a brýle.",
+     "Naposledy jsem byl/a u kamaráda minulou sobotu na grilování.",
+     "O víkendu půjdeme s kamarády na fotbal a potom na pizzu."
+    ]
+   }
+  ],
+  "t2": [
+   {
+    "situation": "Jste na recepci v hotelu.",
+    "goal": "Chcete pokoj na dvě noci.",
+    "points": [
+     "Snídaně?",
+     "Parkování?",
+     "Pes?",
+     "…? (vaše otázka)"
+    ],
+    "examiner": {
+     "open": "Dobrý den. Co pro vás můžu udělat?",
+     "replies": [
+      "Ano, snídaně je v ceně od sedmi do deseti.",
+      "Parkování je za hotelem a je zdarma.",
+      "Ano, pes může být v pokoji za 200 Kč."
+     ],
+     "own": "Ano, heslo najdete v pokoji.",
+     "close": "Tady je klíč, pokoj číslo dvanáct."
+    },
+    "model": "Dobrý den, chtěl bych pokoj na dvě noci. Je snídaně v ceně? Můžu parkovat u hotelu? Může být v pokoji pes? Máte Wi-Fi?",
+    "dialog": [
+     [
+      "T",
+      "Dobrý den. Co pro vás můžu udělat?"
+     ],
+     [
+      "U",
+      "Dobrý den, chtěl bych pokoj na dvě noci. Je snídaně v ceně?"
+     ],
+     [
+      "T",
+      "Ano, snídaně je v ceně od sedmi do deseti."
+     ],
+     [
+      "U",
+      "Můžu parkovat u hotelu?"
+     ],
+     [
+      "T",
+      "Parkování je za hotelem a je zdarma."
+     ],
+     [
+      "U",
+      "Může být v pokoji pes?"
+     ],
+     [
+      "T",
+      "Ano, pes může být v pokoji za 200 Kč."
+     ],
+     [
+      "U",
+      "Máte Wi-Fi?"
+     ],
+     [
+      "T",
+      "Ano, heslo najdete v pokoji."
+     ],
+     [
+      "U",
+      "Děkuju za informace. Na shledanou."
+     ],
+     [
+      "T",
+      "Tady je klíč, pokoj číslo dvanáct."
+     ]
+    ]
+   },
+   {
+    "situation": "Jste v kavárně.",
+    "goal": "Chcete si objednat oběd.",
+    "points": [
+     "Polévka dne?",
+     "Nealkoholické nápoje?",
+     "Kč?",
+     "…? (vaše otázka)"
+    ],
+    "examiner": {
+     "open": "Dobrý den. Co pro vás můžu udělat?",
+     "replies": [
+      "Dnes máme gulášovou polévku.",
+      "Máme minerálku, džus a limonádu.",
+      "Polední menu stojí 165 Kč."
+     ],
+     "own": "Ano, hotově i kartou.",
+     "close": "Dobrou chuť."
+    },
+    "model": "Dobrý den, jakou máte dnes polévku? Máte nealkoholické nápoje? Kolik stojí polední menu? Můžu platit hotově?",
+    "dialog": [
+     [
+      "T",
+      "Dobrý den. Co pro vás můžu udělat?"
+     ],
+     [
+      "U",
+      "Dobrý den, jakou máte dnes polévku?"
+     ],
+     [
+      "T",
+      "Dnes máme gulášovou polévku."
+     ],
+     [
+      "U",
+      "Máte nealkoholické nápoje?"
+     ],
+     [
+      "T",
+      "Máme minerálku, džus a limonádu."
+     ],
+     [
+      "U",
+      "Kolik stojí polední menu?"
+     ],
+     [
+      "T",
+      "Polední menu stojí 165 Kč."
+     ],
+     [
+      "U",
+      "Můžu platit hotově?"
+     ],
+     [
+      "T",
+      "Ano, hotově i kartou."
+     ],
+     [
+      "U",
+      "Děkuju za informace. Na shledanou."
+     ],
+     [
+      "T",
+      "Dobrou chuť."
+     ]
+    ]
+   }
+  ],
+  "t3": {
+   "title": "Lampa nesvítí",
+   "q": "Co se stalo minulou sobotu manželům Dvořákovým?",
+   "pictures": [
+    "🛒💡 Manželé kupují v obchodě stojací lampu.",
+    "🏠❌💡 Doma zjistí, že lampa nesvítí.",
+    "🧾🏬 S lampou a účtenkou jdou zpátky do obchodu.",
+    "🙂💡 Odcházejí s novou lampou."
+   ],
+   "model": "Minulou sobotu šli manželé Dvořákovi do obchodu s nábytkem. Chtěli novou lampu do obýváku. Vybrali si velkou stojací lampu a zaplatili. Když přišli domů, lampu zapojili, ale vůbec nesvítila. Zkusili jinou žárovku, ale nic. Byli naštvaní. Vzali lampu i účtenku a jeli zpátky do obchodu. Prodavač lampu vyzkoušel a omluvil se. Dal jim novou lampu, která fungovala. Manželé odešli spokojení.",
+   "om": [
+    [
+     "1F6D2",
+     "1F4A1"
+    ],
+    [
+     "1F3E0",
+     "274C",
+     "1F4A1"
+    ],
+    [
+     "1F9FE",
+     "1F3EC"
+    ],
+    [
+     "1F642",
+     "1F4A1"
+    ]
+   ]
+  },
+  "t4": {
+   "situation": "Chceme spolu začít sportovat. Kam budeme chodit?",
+   "options": [
+    {
+     "icon": "🏋️",
+     "label": "do posilovny",
+     "om": [
+      "1F3CB"
+     ]
+    },
+    {
+     "icon": "🏊",
+     "label": "do bazénu",
+     "om": [
+      "1F3CA"
+     ]
+    },
+    {
+     "icon": "🏟️",
+     "label": "na stadion",
+     "om": [
+      "1F3DF"
+     ]
+    }
+   ],
+   "examiner": [
+    "Do posilovny ne, tam je moc lidí.",
+    "Na stadion je to daleko.",
+    "A proč chceš chodit tam?"
+   ],
+   "model": "Co třeba do posilovny? – Tak na stadion? – Tak do bazénu. – Protože plavání je zdravé a bolí mě záda. – Dobře, budeme chodit plavat každou středu.",
+   "dialog": [
+    [
+     "T",
+     "Chceme spolu začít sportovat. Kam budeme chodit? Máš nějaký nápad? Můžeš vybírat z těchto možností."
+    ],
+    [
+     "U",
+     "Co třeba do posilovny?"
+    ],
+    [
+     "T",
+     "Do posilovny ne, tam je moc lidí."
+    ],
+    [
+     "U",
+     "Tak na stadion?"
+    ],
+    [
+     "T",
+     "Na stadion je to daleko."
+    ],
+    [
+     "U",
+     "Tak do bazénu."
+    ],
+    [
+     "T",
+     "A proč chceš chodit tam?"
+    ],
+    [
+     "U",
+     "Protože plavání je zdravé a bolí mě záda."
+    ],
+    [
+     "T",
+     "Dobře, budeme chodit plavat každou středu."
+    ]
+   ]
+  }
+ }
+}

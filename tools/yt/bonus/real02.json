@@ -1,0 +1,329 @@
+{
+ "writing": {
+  "t1": {
+   "form": "Kino Svět – anketa o filmu",
+   "situation": "Byl/a jste v kině. Kino vás prosí, abyste vyplnil/a krátkou anketu o filmu.",
+   "questions": [
+    "Kde a s kým jste film viděl/a?",
+    "O čem byl film?",
+    "Líbil se vám film? Proč ano, nebo proč ne?"
+   ],
+   "models": [
+    "Film jsem viděl/a v sobotu večer v kině v centru s manželkou a s kamarády.",
+    "Film byl o rodině, která se přestěhovala do Prahy a hledala novou práci.",
+    "Film se mi moc líbil, protože byl vtipný a herci mluvili pomalu a jasně."
+   ]
+  },
+  "t2": {
+   "situation": "Chcete se přihlásit na kurz češtiny. Napište e-mail řediteli jazykové školy.",
+   "to": "reditel@jazykovka-plus.cz",
+   "subject": "Přihláška na kurz",
+   "prompts": [
+    {
+     "icon": "📝",
+     "q": "PROČ PÍŠETE?",
+     "om": [
+      "1F4DD"
+     ]
+    },
+    {
+     "icon": "🗓️",
+     "q": "OD KDY A DO KDY MŮŽETE CHODIT?",
+     "om": [
+      "1F5D3"
+     ]
+    },
+    {
+     "icon": "📘",
+     "q": "MÁTE UČEBNICI?",
+     "om": [
+      "1F4D8"
+     ]
+    },
+    {
+     "icon": "💵",
+     "q": "JAK ZAPLATÍTE?",
+     "om": [
+      "1F4B5"
+     ]
+    },
+    {
+     "icon": "❓",
+     "q": "NA CO SE CHCETE ZEPTAT?",
+     "om": [
+      "2753"
+     ]
+    }
+   ],
+   "model": "Vážený pane řediteli,\nrád bych se přihlásil na týdenní kurz češtiny. Můžu chodit od pondělí 12. do pátku 16. ledna, vždy odpoledne. Učebnici zatím nemám, můžu si ji koupit u vás? Za kurz zaplatím v hotovosti první den. Chtěl bych se ještě zeptat, jestli dostanu certifikát.\nS pozdravem\nAndrij Kovalenko"
+  }
+ },
+ "speaking": {
+  "t1": [
+   {
+    "topic": "Zdraví",
+    "questions": [
+     "Jak často chodíte k lékaři?",
+     "Kdy jste byl/a naposledy u zubaře?",
+     "Co uděláte, když vás bude bolet záda?",
+     "Kdy lidé jezdí na pohotovost?"
+    ],
+    "answers": [
+     "K lékaři chodím jednou za rok na preventivní prohlídku.",
+     "Naposledy jsem byl/a u zubaře v září, protože mě bolel zub.",
+     "Když mě budou bolet záda, vezmu si lék a budu odpočívat.",
+     "Na pohotovost lidé jezdí v noci nebo o víkendu, když je ordinace zavřená."
+    ]
+   },
+   {
+    "topic": "Nakupování",
+    "questions": [
+     "Jak často chodíte nakupovat?",
+     "Kde nejčastěji nakupujete a proč?",
+     "Co jste si koupil/a naposledy?",
+     "Jaký dárek koupíte kamarádovi k narozeninám?"
+    ],
+    "answers": [
+     "Nakupovat chodím dvakrát týdně, hlavně v sobotu.",
+     "Nejčastěji nakupuju v supermarketu u nás, protože je levný a blízko.",
+     "Naposledy jsem si koupil/a novou bundu na zimu.",
+     "Kamarádovi koupím knihu, protože rád čte."
+    ]
+   }
+  ],
+  "t2": [
+   {
+    "situation": "Jste v autobazaru.",
+    "goal": "Chcete koupit ojeté auto.",
+    "points": [
+     "Kč?",
+     "Nehoda?",
+     "Technický stav?",
+     "…? (vaše otázka)"
+    ],
+    "examiner": {
+     "open": "Dobrý den. Co pro vás můžu udělat?",
+     "replies": [
+      "Auto stojí 189 000 Kč.",
+      "Ne, auto nikdy nemělo nehodu.",
+      "Technický stav je dobrý, auto má novou STK."
+     ],
+     "own": "Ano, můžete jet zkušební jízdu.",
+     "close": "Rádo se stalo. Na shledanou."
+    },
+    "model": "Dobrý den, kolik stojí tohle auto? Mělo auto někdy nehodu? Jaký je technický stav auta? Můžu auto vyzkoušet?",
+    "dialog": [
+     [
+      "T",
+      "Dobrý den. Co pro vás můžu udělat?"
+     ],
+     [
+      "U",
+      "Dobrý den, kolik stojí tohle auto?"
+     ],
+     [
+      "T",
+      "Auto stojí 189 000 Kč."
+     ],
+     [
+      "U",
+      "Mělo auto někdy nehodu?"
+     ],
+     [
+      "T",
+      "Ne, auto nikdy nemělo nehodu."
+     ],
+     [
+      "U",
+      "Jaký je technický stav auta?"
+     ],
+     [
+      "T",
+      "Technický stav je dobrý, auto má novou STK."
+     ],
+     [
+      "U",
+      "Můžu auto vyzkoušet?"
+     ],
+     [
+      "T",
+      "Ano, můžete jet zkušební jízdu."
+     ],
+     [
+      "U",
+      "Děkuju za informace. Na shledanou."
+     ],
+     [
+      "T",
+      "Rádo se stalo. Na shledanou."
+     ]
+    ]
+   },
+   {
+    "situation": "Jste v lékárně.",
+    "goal": "Potřebujete lék pro malé dítě.",
+    "points": [
+     "Kč?",
+     "Kolikrát denně?",
+     "Kapky?",
+     "…? (vaše otázka)"
+    ],
+    "examiner": {
+     "open": "Dobrý den. Co pro vás můžu udělat?",
+     "replies": [
+      "Sirup stojí 149 Kč.",
+      "Dítě ho bere třikrát denně po jídle.",
+      "Ano, máme ho i v kapkách."
+     ],
+     "own": "Ne, recept nepotřebujete.",
+     "close": "Ať je brzy zdravé. Na shledanou."
+    },
+    "model": "Dobrý den, potřebuju lék pro malé dítě. Kolik stojí tenhle sirup? Kolikrát denně ho má dítě brát? Máte ho i v kapkách? Potřebuju recept?",
+    "dialog": [
+     [
+      "T",
+      "Dobrý den. Co pro vás můžu udělat?"
+     ],
+     [
+      "U",
+      "Dobrý den, potřebuju lék pro malé dítě. Kolik stojí tenhle sirup?"
+     ],
+     [
+      "T",
+      "Sirup stojí 149 Kč."
+     ],
+     [
+      "U",
+      "Kolikrát denně ho má dítě brát?"
+     ],
+     [
+      "T",
+      "Dítě ho bere třikrát denně po jídle."
+     ],
+     [
+      "U",
+      "Máte ho i v kapkách?"
+     ],
+     [
+      "T",
+      "Ano, máme ho i v kapkách."
+     ],
+     [
+      "U",
+      "Potřebuju recept?"
+     ],
+     [
+      "T",
+      "Ne, recept nepotřebujete."
+     ],
+     [
+      "U",
+      "Děkuju za informace. Na shledanou."
+     ],
+     [
+      "T",
+      "Ať je brzy zdravé. Na shledanou."
+     ]
+    ]
+   }
+  ],
+  "t3": {
+   "title": "Zmrzlina",
+   "q": "Co se stalo minulý týden Tomášovi?",
+   "pictures": [
+    "🍦 Tomáš si v parku kupuje zmrzlinu.",
+    "🤒🌡️ Večer má horečku a bolí ho v krku.",
+    "👨‍⚕️ Lékař mu prohlíží krk.",
+    "🛏️💊 Tomáš leží doma v posteli a bere lék."
+   ],
+   "model": "Minulý týden bylo krásně a Tomáš šel s kamarády do parku. Tam si koupil velkou zmrzlinu a rychle ji snědl. Večer mu ale nebylo dobře. Měl horečku a bolelo ho v krku. Druhý den ráno šel s maminkou k lékaři. Lékař mu prohlédl krk a předepsal lék. Potom Tomáš celý týden ležel doma v posteli, bral lék a pil čaj s medem. Už ví, že v zimě nemá jíst zmrzlinu tak rychle.",
+   "om": [
+    [
+     "1F366"
+    ],
+    [
+     "1F912",
+     "1F321"
+    ],
+    [
+     "1F468",
+     "2695"
+    ],
+    [
+     "1F6CF",
+     "1F48A"
+    ]
+   ]
+  },
+  "t4": {
+   "situation": "Kamarádka potřebuje něco nového do obýváku. Co jí poradíš?",
+   "options": [
+    {
+     "icon": "🛋️",
+     "label": "stojací lampa",
+     "om": [
+      "1F6CB"
+     ]
+    },
+    {
+     "icon": "🪴",
+     "label": "květina",
+     "om": [
+      "1FAB4"
+     ]
+    },
+    {
+     "icon": "📺",
+     "label": "televize",
+     "om": [
+      "1F4FA"
+     ]
+    }
+   ],
+   "examiner": [
+    "Televizi už mám, nepotřebuju ji.",
+    "Květiny mi vždycky uschnou.",
+    "A proč myslíš, že je to nejlepší?"
+   ],
+   "model": "Co třeba televize? – Tak květina? – Tak stojací lampa. – Protože večer bude mít v obýváku hezké světlo a může si tam číst. – Máš pravdu, koupím si stojací lampu.",
+   "dialog": [
+    [
+     "T",
+     "Kamarádka potřebuje něco nového do obýváku. Co jí poradíš? Máš nějaký nápad? Můžeš vybírat z těchto možností."
+    ],
+    [
+     "U",
+     "Co třeba televize?"
+    ],
+    [
+     "T",
+     "Televizi už mám, nepotřebuju ji."
+    ],
+    [
+     "U",
+     "Tak květina?"
+    ],
+    [
+     "T",
+     "Květiny mi vždycky uschnou."
+    ],
+    [
+     "U",
+     "Tak stojací lampa."
+    ],
+    [
+     "T",
+     "A proč myslíš, že je to nejlepší?"
+    ],
+    [
+     "U",
+     "Protože večer bude mít v obýváku hezké světlo a může si tam číst."
+    ],
+    [
+     "T",
+     "Máš pravdu, koupím si stojací lampu."
+    ]
+   ]
+  }
+ }
+}

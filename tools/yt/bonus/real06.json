@@ -1,0 +1,329 @@
+{
+ "writing": {
+  "t1": {
+   "form": "Servis Elektro Rychle – objednávka opravy",
+   "situation": "Nefunguje vám pračka. Vyplňte objednávku opravy na webu servisu.",
+   "questions": [
+    "Co se stalo s vaší pračkou?",
+    "Co od nás potřebujete?",
+    "Kdy může technik přijít?"
+   ],
+   "models": [
+    "Moje pračka nechce točit a z dvířek teče na podlahu voda.",
+    "Potřebuju, aby k nám přišel technik a pračku co nejdřív opravil.",
+    "Technik může přijít v úterý nebo ve středu po třetí hodině odpoledne."
+   ]
+  },
+  "t2": {
+   "situation": "Jste nemocný/á a potřebujete pomoc. Napište e-mail kamarádovi.",
+   "to": "martin.cerny@seznam.cz",
+   "subject": "Prosba",
+   "prompts": [
+    {
+     "icon": "🚲",
+     "q": "CO SE STALO?",
+     "om": [
+      "1F6B2"
+     ]
+    },
+    {
+     "icon": "🤕",
+     "q": "CO VÁS BOLÍ?",
+     "om": [
+      "1F915"
+     ]
+    },
+    {
+     "icon": "💊",
+     "q": "CO MÁ KOUPIT?",
+     "om": [
+      "1F48A"
+     ]
+    },
+    {
+     "icon": "🏠",
+     "q": "KAM TO MÁ PŘINÉST?",
+     "om": [
+      "1F3E0"
+     ]
+    },
+    {
+     "icon": "🙏",
+     "q": "JAK MU PODĚKUJETE?",
+     "om": [
+      "1F64F"
+     ]
+    }
+   ],
+   "model": "Ahoj Martine,\nvčera jsem spadl z kola a teď mě moc bolí záda. Nemůžu jít ven. Můžeš mi prosím koupit v lékárně něco proti bolesti? Přines mi to prosím dnes večer domů, bydlím pořád v Nádražní ulici. Moc děkuju, až budu zdravý, pozvu tě na pivo.\nAndrij"
+  }
+ },
+ "speaking": {
+  "t1": [
+   {
+    "topic": "Můj den",
+    "questions": [
+     "V kolik hodin vstáváte?",
+     "Co jste dělal/a včera večer?",
+     "Co obvykle děláte o víkendu?",
+     "Co budete dělat zítra po práci?"
+    ],
+    "answers": [
+     "Vstávám ve čtyři ráno, protože začínám pracovat v pět.",
+     "Včera večer jsem vařil/a večeři a díval/a se na zprávy.",
+     "O víkendu obvykle uklízím a jezdíme na výlety.",
+     "Zítra po práci půjdu nakoupit a potom vyzvednu syna."
+    ]
+   },
+   {
+    "topic": "Moje město",
+    "questions": [
+     "Odkud jste?",
+     "Čím je známé vaše rodné město?",
+     "Co se vám líbí na městě, kde teď bydlíte?",
+     "Kam byste vzal/a kamaráda ve vašem městě?"
+    ],
+    "answers": [
+     "Jsem z Ukrajiny, z Charkova.",
+     "Moje rodné město je známé velkou univerzitou a parky.",
+     "Líbí se mi, že je tady klid a hezká příroda.",
+     "Kamaráda bych vzal/a na zámek a do vinného sklepa."
+    ]
+   }
+  ],
+  "t2": [
+   {
+    "situation": "Jste v muzeu.",
+    "goal": "Chcete si koupit vstupenky na výstavu.",
+    "points": [
+     "Kč?",
+     "Otevírací doba?",
+     "Šatna?",
+     "…? (vaše otázka)"
+    ],
+    "examiner": {
+     "open": "Dobrý den. Co pro vás můžu udělat?",
+     "replies": [
+      "Vstupenka stojí 220 Kč, děti mají polovinu.",
+      "Výstava je otevřená od deseti do šesti.",
+      "Ano, šatna je vpravo a je zdarma."
+     ],
+     "own": "Ano, ale bez blesku.",
+     "close": "Přejeme hezký zážitek."
+    },
+    "model": "Dobrý den, kolik stojí vstupenka na výstavu? Do kolika je výstava otevřená? Máte tady šatnu? Můžu tady fotit?",
+    "dialog": [
+     [
+      "T",
+      "Dobrý den. Co pro vás můžu udělat?"
+     ],
+     [
+      "U",
+      "Dobrý den, kolik stojí vstupenka na výstavu?"
+     ],
+     [
+      "T",
+      "Vstupenka stojí 220 Kč, děti mají polovinu."
+     ],
+     [
+      "U",
+      "Do kolika je výstava otevřená?"
+     ],
+     [
+      "T",
+      "Výstava je otevřená od deseti do šesti."
+     ],
+     [
+      "U",
+      "Máte tady šatnu?"
+     ],
+     [
+      "T",
+      "Ano, šatna je vpravo a je zdarma."
+     ],
+     [
+      "U",
+      "Můžu tady fotit?"
+     ],
+     [
+      "T",
+      "Ano, ale bez blesku."
+     ],
+     [
+      "U",
+      "Děkuju za informace. Na shledanou."
+     ],
+     [
+      "T",
+      "Přejeme hezký zážitek."
+     ]
+    ]
+   },
+   {
+    "situation": "Jste ve fitness centru.",
+    "goal": "Chcete si koupit permanentku.",
+    "points": [
+     "Kč za měsíc?",
+     "Otevírací doba?",
+     "Trenér?",
+     "…? (vaše otázka)"
+    ],
+    "examiner": {
+     "open": "Dobrý den. Co pro vás můžu udělat?",
+     "replies": [
+      "Měsíční permanentka stojí 990 Kč.",
+      "Máme otevřeno každý den od šesti do deseti.",
+      "Ano, první hodina s trenérem je zdarma."
+     ],
+     "own": "Ano, sauna je v ceně.",
+     "close": "Vítejte u nás."
+    },
+    "model": "Dobrý den, kolik stojí měsíční permanentka? Kdy máte otevřeno? Můžu cvičit s trenérem? Je tady sauna?",
+    "dialog": [
+     [
+      "T",
+      "Dobrý den. Co pro vás můžu udělat?"
+     ],
+     [
+      "U",
+      "Dobrý den, kolik stojí měsíční permanentka?"
+     ],
+     [
+      "T",
+      "Měsíční permanentka stojí 990 Kč."
+     ],
+     [
+      "U",
+      "Kdy máte otevřeno?"
+     ],
+     [
+      "T",
+      "Máme otevřeno každý den od šesti do deseti."
+     ],
+     [
+      "U",
+      "Můžu cvičit s trenérem?"
+     ],
+     [
+      "T",
+      "Ano, první hodina s trenérem je zdarma."
+     ],
+     [
+      "U",
+      "Je tady sauna?"
+     ],
+     [
+      "T",
+      "Ano, sauna je v ceně."
+     ],
+     [
+      "U",
+      "Děkuju za informace. Na shledanou."
+     ],
+     [
+      "T",
+      "Vítejte u nás."
+     ]
+    ]
+   }
+  ],
+  "t3": {
+   "title": "Zlomená noha",
+   "q": "Co se stalo minulou sobotu panu Kratochvílovi?",
+   "pictures": [
+    "🥾⛰️ Pan Kratochvíl jde s manželkou na hory.",
+    "🤕 Na cestě uklouzne a spadne.",
+    "📱🚑 Manželka volá záchranku.",
+    "🏥🦵 V nemocnici má nohu v sádře."
+   ],
+   "model": "Minulou sobotu šel pan Kratochvíl s manželkou na výlet do hor. Bylo krásné počasí. Na cestě nahoru ale uklouzl na kameni a spadl. Strašně ho bolela noha a nemohl jít dál. Manželka hned zavolala záchranku. Záchranáři přijeli asi za půl hodiny a odvezli ho do nemocnice. Tam mu udělali rentgen. Noha byla zlomená, a tak mu ji dali do sádry. Teď musí šest týdnů odpočívat.",
+   "om": [
+    [
+     "1F97E",
+     "26F0"
+    ],
+    [
+     "1F915"
+    ],
+    [
+     "1F4F1",
+     "1F691"
+    ],
+    [
+     "1F3E5",
+     "1F9B5"
+    ]
+   ]
+  },
+  "t4": {
+   "situation": "Mám kašel a rýmu. Co mi poradíš?",
+   "options": [
+    {
+     "icon": "🍎",
+     "label": "jablka",
+     "om": [
+      "1F34E"
+     ]
+    },
+    {
+     "icon": "🧄",
+     "label": "česnek",
+     "om": [
+      "1F9C4"
+     ]
+    },
+    {
+     "icon": "💊",
+     "label": "tablety",
+     "om": [
+      "1F48A"
+     ]
+    }
+   ],
+   "examiner": [
+    "Tablety nechci, beru už moc léků.",
+    "Jablka mi nepomůžou.",
+    "A proč myslíš, že pomůže zrovna tohle?"
+   ],
+   "model": "Co třeba tablety? – Tak jablka? – Tak česnek. – Protože česnek je přírodní lék a moje babička ho dávala vždycky. – Dobře, dám si česnek a čaj s medem.",
+   "dialog": [
+    [
+     "T",
+     "Mám kašel a rýmu. Co mi poradíš? Máš nějaký nápad? Můžeš vybírat z těchto možností."
+    ],
+    [
+     "U",
+     "Co třeba tablety?"
+    ],
+    [
+     "T",
+     "Tablety nechci, beru už moc léků."
+    ],
+    [
+     "U",
+     "Tak jablka?"
+    ],
+    [
+     "T",
+     "Jablka mi nepomůžou."
+    ],
+    [
+     "U",
+     "Tak česnek."
+    ],
+    [
+     "T",
+     "A proč myslíš, že pomůže zrovna tohle?"
+    ],
+    [
+     "U",
+     "Protože česnek je přírodní lék a moje babička ho dávala vždycky."
+    ],
+    [
+     "T",
+     "Dobře, dám si česnek a čaj s medem."
+    ]
+   ]
+  }
+ }
+}

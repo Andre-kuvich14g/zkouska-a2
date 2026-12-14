@@ -1,0 +1,328 @@
+{
+ "writing": {
+  "t1": {
+   "form": "Firma Logistika CZ – žádost o práci",
+   "situation": "Chcete pracovat ve firmě Logistika CZ. Vyplňte žádost o práci.",
+   "questions": [
+    "O jakou pozici máte zájem?",
+    "Jaké máte vlastnosti a zkušenosti?",
+    "Proč chcete pracovat právě u nás?"
+   ],
+   "models": [
+    "Mám zájem o pozici řidiče dodávky, protože mám řidičský průkaz skupiny B.",
+    "Jsem spolehlivý/á a pracovitý/á a tři roky jsem pracoval/a jako kurýr.",
+    "U vás chci pracovat, protože máte dobré podmínky a firma je blízko mého bydliště."
+   ]
+  },
+  "t2": {
+   "situation": "Máte objednané očkování, ale nemůžete přijít. Napište e-mail do ordinace.",
+   "to": "ordinace@mudr-mala.cz",
+   "subject": "Změna termínu očkování",
+   "prompts": [
+    {
+     "icon": "💉",
+     "q": "PROČ PÍŠETE?",
+     "om": [
+      "1F489"
+     ]
+    },
+    {
+     "icon": "🏖️",
+     "q": "PROČ NEMŮŽETE PŘIJÍT?",
+     "om": [
+      "1F3D6"
+     ]
+    },
+    {
+     "icon": "🙏",
+     "q": "OMLUVTE SE.",
+     "om": [
+      "1F64F"
+     ]
+    },
+    {
+     "icon": "📅",
+     "q": "KDY MŮŽETE PŘIJÍT?",
+     "om": [
+      "1F4C5"
+     ]
+    },
+    {
+     "icon": "🕑",
+     "q": "V KOLIK HODIN?",
+     "om": [
+      "1F551"
+     ]
+    }
+   ],
+   "model": "Dobrý den,\nmám objednané očkování na pondělí 9. března. Bohužel nemůžu přijít, protože budu s rodinou na dovolené. Moc se omlouvám. Můžu přijít příští týden ve středu? Nejlépe po druhé hodině odpoledne, protože ráno pracuju.\nDěkuji za odpověď.\nAndrij Kovalenko"
+  }
+ },
+ "speaking": {
+  "t1": [
+   {
+    "topic": "Čeština a Česko",
+    "questions": [
+     "Jak dlouho se učíte česky?",
+     "Jak se učíte česky?",
+     "Proč chcete pokračovat ve studiu češtiny?",
+     "Co se vám v Česku nelíbí?"
+    ],
+    "answers": [
+     "Česky se učím asi dva roky.",
+     "Učím se v aplikaci, poslouchám rádio a mluvím s kolegy.",
+     "Chci pokračovat, protože chci najít lepší práci.",
+     "Nelíbí se mi, že úřady jsou pomalé."
+    ]
+   },
+   {
+    "topic": "Vzdělávání",
+    "questions": [
+     "Kde jste studoval/a?",
+     "Jaký předmět jste měl/a ve škole rád/a?",
+     "Chodí vaše dítě do školy v Česku?",
+     "Co byste se chtěl/a ještě naučit?"
+    ],
+    "answers": [
+     "Studoval/a jsem na střední škole na Ukrajině.",
+     "Ve škole jsem měl/a rád/a matematiku a tělocvik.",
+     "Ano, syn chodí do čtvrté třídy a má rád češtinu.",
+     "Chtěl/a bych se naučit dobře anglicky."
+    ]
+   }
+  ],
+  "t2": [
+   {
+    "situation": "Jste v obchodě s oblečením.",
+    "goal": "Chcete koupit černou zimní bundu.",
+    "points": [
+     "Materiál?",
+     "Kč?",
+     "Velikost?",
+     "…? (vaše otázka)"
+    ],
+    "examiner": {
+     "open": "Dobrý den. Co pro vás můžu udělat?",
+     "replies": [
+      "Bunda je z peří, je velmi teplá.",
+      "Stojí 2 490 Kč.",
+      "Máme velikosti od M do XXL."
+     ],
+     "own": "Ano, kabinky jsou vzadu.",
+     "close": "Děkujeme za nákup."
+    },
+    "model": "Dobrý den, z jakého materiálu je ta černá bunda? Kolik stojí? Jaké máte velikosti? Můžu ji vyzkoušet?",
+    "dialog": [
+     [
+      "T",
+      "Dobrý den. Co pro vás můžu udělat?"
+     ],
+     [
+      "U",
+      "Dobrý den, z jakého materiálu je ta černá bunda?"
+     ],
+     [
+      "T",
+      "Bunda je z peří, je velmi teplá."
+     ],
+     [
+      "U",
+      "Kolik stojí?"
+     ],
+     [
+      "T",
+      "Stojí 2 490 Kč."
+     ],
+     [
+      "U",
+      "Jaké máte velikosti?"
+     ],
+     [
+      "T",
+      "Máme velikosti od M do XXL."
+     ],
+     [
+      "U",
+      "Můžu ji vyzkoušet?"
+     ],
+     [
+      "T",
+      "Ano, kabinky jsou vzadu."
+     ],
+     [
+      "U",
+      "Děkuju za informace. Na shledanou."
+     ],
+     [
+      "T",
+      "Děkujeme za nákup."
+     ]
+    ]
+   },
+   {
+    "situation": "Jste na nádraží u pokladny.",
+    "goal": "Chcete jet vlakem do Budapešti.",
+    "points": [
+     "Kč?",
+     "Nástupiště?",
+     "Přestup?",
+     "…? (vaše otázka)"
+    ],
+    "examiner": {
+     "open": "Dobrý den. Co pro vás můžu udělat?",
+     "replies": [
+      "Jízdenka stojí 890 Kč.",
+      "Vlak odjíždí z nástupiště číslo pět.",
+      "Ne, vlak jede přímo."
+     ],
+     "own": "Ano, jídelní vůz je uprostřed vlaku.",
+     "close": "Šťastnou cestu."
+    },
+    "model": "Dobrý den, kolik stojí jízdenka do Budapešti? Z jakého nástupiště jede vlak? Musím přestupovat? Je ve vlaku jídelní vůz?",
+    "dialog": [
+     [
+      "T",
+      "Dobrý den. Co pro vás můžu udělat?"
+     ],
+     [
+      "U",
+      "Dobrý den, kolik stojí jízdenka do Budapešti?"
+     ],
+     [
+      "T",
+      "Jízdenka stojí 890 Kč."
+     ],
+     [
+      "U",
+      "Z jakého nástupiště jede vlak?"
+     ],
+     [
+      "T",
+      "Vlak odjíždí z nástupiště číslo pět."
+     ],
+     [
+      "U",
+      "Musím přestupovat?"
+     ],
+     [
+      "T",
+      "Ne, vlak jede přímo."
+     ],
+     [
+      "U",
+      "Je ve vlaku jídelní vůz?"
+     ],
+     [
+      "T",
+      "Ano, jídelní vůz je uprostřed vlaku."
+     ],
+     [
+      "U",
+      "Děkuju za informace. Na shledanou."
+     ],
+     [
+      "T",
+      "Šťastnou cestu."
+     ]
+    ]
+   }
+  ],
+  "t3": {
+   "title": "Prázdná peněženka",
+   "q": "Co se stalo včera večer manželům Svobodovým?",
+   "pictures": [
+    "🍽️ Manželé Svobodovi přicházejí do restaurace.",
+    "🍝 Jedí večeři u stolu.",
+    "👛❓ Muž otevře peněženku a je prázdná.",
+    "📱💳 Žena platí mobilem u terminálu."
+   ],
+   "model": "Včera večer šli manželé Svobodovi do italské restaurace. Měli výročí svatby. Objednali si těstoviny, salát a víno. Jídlo bylo výborné a oba byli spokojení. Po večeři jim číšník přinesl účet. Pan Svoboda otevřel peněženku, ale byla prázdná. Zapomněl si peníze i kartu doma. Byl to trapný moment. Paní Svobodová se ale jen usmála, vzala mobil a zaplatila u terminálu.",
+   "om": [
+    [
+     "1F37D"
+    ],
+    [
+     "1F35D"
+    ],
+    [
+     "1F45B",
+     "2753"
+    ],
+    [
+     "1F4F1",
+     "1F4B3"
+    ]
+   ]
+  },
+  "t4": {
+   "situation": "Chceme spolu grilovat. Kdy to uděláme?",
+   "options": [
+    {
+     "icon": "🌙",
+     "label": "v pátek večer",
+     "om": [
+      "1F319"
+     ]
+    },
+    {
+     "icon": "☀️",
+     "label": "v sobotu odpoledne",
+     "om": [
+      "2600"
+     ]
+    },
+    {
+     "icon": "🍽️",
+     "label": "v neděli v poledne",
+     "om": [
+      "1F37D"
+     ]
+    }
+   ],
+   "examiner": [
+    "V pátek večer jsem po práci unavená.",
+    "V neděli jedu k babičce.",
+    "A proč chceš grilovat zrovna tehdy?"
+   ],
+   "model": "Co třeba v pátek večer? – Tak v neděli v poledne? – Tak v sobotu odpoledne. – Protože v sobotu máme všichni volno a odpoledne bude teplo. – Dobře, budeme grilovat v sobotu ve tři.",
+   "dialog": [
+    [
+     "T",
+     "Chceme spolu grilovat. Kdy to uděláme? Máš nějaký nápad? Můžeš vybírat z těchto možností."
+    ],
+    [
+     "U",
+     "Co třeba v pátek večer?"
+    ],
+    [
+     "T",
+     "V pátek večer jsem po práci unavená."
+    ],
+    [
+     "U",
+     "Tak v neděli v poledne?"
+    ],
+    [
+     "T",
+     "V neděli jedu k babičce."
+    ],
+    [
+     "U",
+     "Tak v sobotu odpoledne."
+    ],
+    [
+     "T",
+     "A proč chceš grilovat zrovna tehdy?"
+    ],
+    [
+     "U",
+     "Protože v sobotu máme všichni volno a odpoledne bude teplo."
+    ],
+    [
+     "T",
+     "Dobře, budeme grilovat v sobotu ve tři."
+    ]
+   ]
+  }
+ }
+}

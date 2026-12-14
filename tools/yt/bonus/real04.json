@@ -1,0 +1,329 @@
+{
+ "writing": {
+  "t1": {
+   "form": "Restaurace U Mlýna – dotazník spokojenosti",
+   "situation": "Byl/a jste v restauraci. Restaurace vás prosí, abyste vyplnil/a dotazník.",
+   "questions": [
+    "Proč jste si vybral/a naši restauraci?",
+    "Co jste jedl/a a jak vám chutnalo?",
+    "Co můžeme zlepšit?"
+   ],
+   "models": [
+    "Vybral/a jsem si vaši restauraci, protože mi ji doporučila kamarádka z práce.",
+    "Jedl/a jsem svíčkovou s knedlíkem a moc mi chutnala, byla výborná.",
+    "Myslím, že byste mohli mít víc vegetariánských jídel a dětské menu."
+   ]
+  },
+  "t2": {
+   "situation": "Chcete pozvat kamaráda na víkend na chatu. Napište mu e-mail.",
+   "to": "pavel.horak@email.cz",
+   "subject": "Víkend na chatě",
+   "prompts": [
+    {
+     "icon": "🏡",
+     "q": "KAM POJEDEME?",
+     "om": [
+      "1F3E1"
+     ]
+    },
+    {
+     "icon": "🚆",
+     "q": "ČÍM POJEDEME?",
+     "om": [
+      "1F686"
+     ]
+    },
+    {
+     "icon": "🕘",
+     "q": "KDY POJEDEME?",
+     "om": [
+      "1F558"
+     ]
+    },
+    {
+     "icon": "🎾",
+     "q": "CO BUDEME DĚLAT?",
+     "om": [
+      "1F3BE"
+     ]
+    },
+    {
+     "icon": "👟",
+     "q": "CO SI MÁ VZÍT?",
+     "om": [
+      "1F45F"
+     ]
+    }
+   ],
+   "model": "Ahoj Pavle,\nnechceš jet tento víkend s námi na chatu u Sázavy? Pojedeme vlakem v sobotu v devět ráno z hlavního nádraží. Odpoledne si můžeme zahrát tenis a večer budeme grilovat. Nezapomeň si vzít tenisky a teplou bundu. Napiš mi do čtvrtka, jestli pojedeš.\nAndrij"
+  }
+ },
+ "speaking": {
+  "t1": [
+   {
+    "topic": "Sport",
+    "questions": [
+     "Jaký sport jste dělal/a jako dítě?",
+     "Sportujete teď? Jak často?",
+     "Jaký sport je populární ve vaší zemi?",
+     "Jaký sport byste se chtěl/a naučit?"
+    ],
+    "answers": [
+     "Jako dítě jsem hrál/a fotbal a v zimě jsem jezdil/a na lyžích.",
+     "Teď chodím dvakrát týdně běhat do parku.",
+     "V mojí zemi je nejpopulárnější fotbal a box.",
+     "Chtěl/a bych se naučit hrát tenis."
+    ]
+   },
+   {
+    "topic": "Život v Česku",
+    "questions": [
+     "Jak dlouho žijete v Česku?",
+     "Co se vám v Česku líbí?",
+     "Co se vám v Česku nelíbí a proč?",
+     "Které místo v Česku chcete navštívit?"
+    ],
+    "answers": [
+     "V Česku žiju už pět let.",
+     "Líbí se mi, že je tady čisto a lidé chodí do přírody.",
+     "Nelíbí se mi, že je tady drahé bydlení.",
+     "Chci navštívit Krkonoše, protože jsem tam ještě nebyl/a."
+    ]
+   }
+  ],
+  "t2": [
+   {
+    "situation": "Jste na autobusovém nádraží.",
+    "goal": "Chcete jet do Bratislavy.",
+    "points": [
+     "Odjezd?",
+     "Kč?",
+     "Pes?",
+     "…? (vaše otázka)"
+    ],
+    "examiner": {
+     "open": "Dobrý den. Co pro vás můžu udělat?",
+     "replies": [
+      "Autobus odjíždí v 8:15 z nástupiště číslo tři.",
+      "Jízdenka stojí 390 Kč.",
+      "Malý pes může jet v tašce zdarma."
+     ],
+     "own": "Ano, Wi-Fi je zdarma.",
+     "close": "Šťastnou cestu."
+    },
+    "model": "Dobrý den, kdy odjíždí autobus do Bratislavy? Kolik stojí jízdenka? Může jet se mnou pes? Je v autobuse Wi-Fi?",
+    "dialog": [
+     [
+      "T",
+      "Dobrý den. Co pro vás můžu udělat?"
+     ],
+     [
+      "U",
+      "Dobrý den, kdy odjíždí autobus do Bratislavy?"
+     ],
+     [
+      "T",
+      "Autobus odjíždí v 8:15 z nástupiště číslo tři."
+     ],
+     [
+      "U",
+      "Kolik stojí jízdenka?"
+     ],
+     [
+      "T",
+      "Jízdenka stojí 390 Kč."
+     ],
+     [
+      "U",
+      "Může jet se mnou pes?"
+     ],
+     [
+      "T",
+      "Malý pes může jet v tašce zdarma."
+     ],
+     [
+      "U",
+      "Je v autobuse Wi-Fi?"
+     ],
+     [
+      "T",
+      "Ano, Wi-Fi je zdarma."
+     ],
+     [
+      "U",
+      "Děkuju za informace. Na shledanou."
+     ],
+     [
+      "T",
+      "Šťastnou cestu."
+     ]
+    ]
+   },
+   {
+    "situation": "Jste v tanečním studiu.",
+    "goal": "Chcete se přihlásit na kurz tance.",
+    "points": [
+     "Kč?",
+     "Kdy?",
+     "Co s sebou?",
+     "…? (vaše otázka)"
+    ],
+    "examiner": {
+     "open": "Dobrý den. Co pro vás můžu udělat?",
+     "replies": [
+      "Kurz stojí 1 800 Kč na měsíc.",
+      "Lekce jsou v úterý a ve čtvrtek od šesti.",
+      "Vezměte si pohodlné boty a vodu."
+     ],
+     "own": "Ano, páry mají slevu.",
+     "close": "Těšíme se na vás."
+    },
+    "model": "Dobrý den, kolik stojí kurz tance? Kdy jsou lekce? Co si mám vzít s sebou? Můžu přijít s manželkou?",
+    "dialog": [
+     [
+      "T",
+      "Dobrý den. Co pro vás můžu udělat?"
+     ],
+     [
+      "U",
+      "Dobrý den, kolik stojí kurz tance?"
+     ],
+     [
+      "T",
+      "Kurz stojí 1 800 Kč na měsíc."
+     ],
+     [
+      "U",
+      "Kdy jsou lekce?"
+     ],
+     [
+      "T",
+      "Lekce jsou v úterý a ve čtvrtek od šesti."
+     ],
+     [
+      "U",
+      "Co si mám vzít s sebou?"
+     ],
+     [
+      "T",
+      "Vezměte si pohodlné boty a vodu."
+     ],
+     [
+      "U",
+      "Můžu přijít s manželkou?"
+     ],
+     [
+      "T",
+      "Ano, páry mají slevu."
+     ],
+     [
+      "U",
+      "Děkuju za informace. Na shledanou."
+     ],
+     [
+      "T",
+      "Těšíme se na vás."
+     ]
+    ]
+   }
+  ],
+  "t3": {
+   "title": "Výlet k hradu",
+   "q": "Co se stalo minulou neděli rodině Kovalových?",
+   "pictures": [
+    "🚗🏰 Rodina jede autem na výlet k hradu.",
+    "🚗💨 Auto se porouchá na silnici.",
+    "🚌 Všichni nastupují do autobusu.",
+    "🏰📸 U hradu se procházejí a fotí."
+   ],
+   "model": "Minulou neděli jela rodina Kovalových autem na výlet k hradu. Svítilo slunce a všichni měli dobrou náladu. Ale asi deset kilometrů před hradem se auto porouchalo a z motoru šel kouř. Tatínek otevřel kapotu, ale nevěděl, co dělat. Naštěstí byla blízko zastávka. Rodina počkala na autobus a dojela k hradu autobusem. Tam se prošli kolem hradu a syn fotil věž. Odpoledne tatínek zavolal servis.",
+   "om": [
+    [
+     "1F697",
+     "1F3F0"
+    ],
+    [
+     "1F697",
+     "1F4A8"
+    ],
+    [
+     "1F68C"
+    ],
+    [
+     "1F3F0",
+     "1F4F8"
+    ]
+   ]
+  },
+  "t4": {
+   "situation": "Kamarádka bude mít narozeniny. Co jí koupíme?",
+   "options": [
+    {
+     "icon": "💐",
+     "label": "květiny",
+     "om": [
+      "1F490"
+     ]
+    },
+    {
+     "icon": "🧴",
+     "label": "parfém",
+     "om": [
+      "1F9F4"
+     ]
+    },
+    {
+     "icon": "🎟️",
+     "label": "poukaz",
+     "om": [
+      "1F39F"
+     ]
+    }
+   ],
+   "examiner": [
+    "Parfém ne, ten si vybírá sama.",
+    "Květiny jsme jí dávali minule.",
+    "A proč chceš koupit zrovna tohle?"
+   ],
+   "model": "Co třeba parfém? – Tak květiny? – Tak poukaz. – Protože si za poukaz může koupit, co sama chce. – Dobře, koupíme jí poukaz do knihkupectví.",
+   "dialog": [
+    [
+     "T",
+     "Kamarádka bude mít narozeniny. Co jí koupíme? Máš nějaký nápad? Můžeš vybírat z těchto možností."
+    ],
+    [
+     "U",
+     "Co třeba parfém?"
+    ],
+    [
+     "T",
+     "Parfém ne, ten si vybírá sama."
+    ],
+    [
+     "U",
+     "Tak květiny?"
+    ],
+    [
+     "T",
+     "Květiny jsme jí dávali minule."
+    ],
+    [
+     "U",
+     "Tak poukaz."
+    ],
+    [
+     "T",
+     "A proč chceš koupit zrovna tohle?"
+    ],
+    [
+     "U",
+     "Protože si za poukaz může koupit, co sama chce."
+    ],
+    [
+     "T",
+     "Dobře, koupíme jí poukaz do knihkupectví."
+    ]
+   ]
+  }
+ }
+}

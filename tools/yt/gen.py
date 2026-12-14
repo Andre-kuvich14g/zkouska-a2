@@ -23,7 +23,7 @@ NUM = {1: 'jedna', 2: 'dvě', 3: 'tři', 4: 'čtyři', 5: 'pět', 6: 'šest', 7:
 
 def cznum(n):
     if n in NUM: return NUM[n]
-    t = {2: 'dvacet', 3: 'třicet', 4: 'čtyřicet'}[n // 10]
+    t = {2: 'dvacet', 3: 'třicet', 4: 'čtyřicet', 5: 'padesát', 6: 'šedesát', 7: 'sedmdesát', 8: 'osmdesát', 9: 'devadesát'}[n // 10]
     return t + (' ' + ('dva' if n % 10 == 2 else NUM[n % 10]) if n % 10 else '')  # «dvacet dva», не «dvacet dvě»
 
 

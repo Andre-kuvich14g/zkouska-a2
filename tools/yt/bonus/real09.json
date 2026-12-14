@@ -1,0 +1,331 @@
+{
+ "writing": {
+  "t1": {
+   "form": "E-shop Dům a zahrada – dotazník",
+   "situation": "Nakoupil/a jste v e-shopu. E-shop vás prosí, abyste vyplnil/a krátký dotazník.",
+   "questions": [
+    "Jak jste se o našem e-shopu dozvěděl/a?",
+    "Proč u nás nakupujete?",
+    "Co bychom mohli zlepšit?"
+   ],
+   "models": [
+    "O vašem e-shopu jsem se dozvěděl/a z reklamy na internetu.",
+    "Nakupuju u vás, protože máte nízké ceny a zboží přijde rychle.",
+    "Mohli byste mít víc možností dopravy, například výdejní box u nás ve městě."
+   ]
+  },
+  "t2": {
+   "situation": "Vaše nová pračka nefunguje. Napište e-mail do obchodu.",
+   "to": "servis@elektrodum.cz",
+   "subject": "Reklamace pračky",
+   "prompts": [
+    {
+     "icon": "🧺",
+     "q": "CO JSTE KOUPIL/A A KDY?",
+     "om": [
+      "1F9FA"
+     ]
+    },
+    {
+     "icon": "💧",
+     "q": "CO SE STALO?",
+     "om": [
+      "1F4A7"
+     ]
+    },
+    {
+     "icon": "🔧",
+     "q": "CO CHCETE?",
+     "om": [
+      "1F527"
+     ]
+    },
+    {
+     "icon": "🏠",
+     "q": "KDE BYDLÍTE?",
+     "om": [
+      "1F3E0"
+     ]
+    },
+    {
+     "icon": "🅿️",
+     "q": "KDE MŮŽE TECHNIK PARKOVAT?",
+     "om": [
+      "1F17F"
+     ]
+    }
+   ],
+   "model": "Dobrý den,\nminulý měsíc jsem u vás koupil novou pračku. Včera z ní začala téct voda na podlahu. Prosím, pošlete technika, aby pračku opravil. Bydlím v Nádražní ulici číslo dvanáct v Mělníku. Technik může parkovat přímo před domem. Doma jsem každý den po třetí hodině.\nS pozdravem\nAndrij Kovalenko"
+  }
+ },
+ "speaking": {
+  "t1": [
+   {
+    "topic": "Dovolená a doprava",
+    "questions": [
+     "Kde jste byl/a naposledy na dovolené?",
+     "Jak jste se dostal/a dnes na zkoušku?",
+     "Jakou dopravu máte nejradši a proč?",
+     "Kam pojedete příští léto?"
+    ],
+    "answers": [
+     "Naposledy jsem byl/a na dovolené v Chorvatsku u moře.",
+     "Dnes jsem přijel/a na zkoušku vlakem a pak tramvají.",
+     "Nejradši jezdím vlakem, protože si můžu číst.",
+     "Příští léto pojedeme na hory na Šumavu."
+    ]
+   },
+   {
+    "topic": "Pošta a úřady",
+    "questions": [
+     "Jak často chodíte na poštu?",
+     "Co jste naposledy vyřizoval/a na úřadě?",
+     "Co děláte, když nerozumíte úředníkovi?",
+     "Kdy půjdete příště na úřad?"
+    ],
+    "answers": [
+     "Na poštu chodím asi jednou za měsíc pro balík.",
+     "Naposledy jsem na úřadě měnil/a adresu v dokladech.",
+     "Když nerozumím, poprosím úředníka, aby mluvil pomaleji.",
+     "Příště půjdu na úřad v lednu, až budu žádat o trvalý pobyt."
+    ]
+   }
+  ],
+  "t2": [
+   {
+    "situation": "Jste v cestovní kanceláři.",
+    "goal": "Chcete jet na zájezd k moři.",
+    "points": [
+     "Kč?",
+     "Hotel?",
+     "Doprava?",
+     "…? (vaše otázka)"
+    ],
+    "examiner": {
+     "open": "Dobrý den. Co pro vás můžu udělat?",
+     "replies": [
+      "Týden v Chorvatsku stojí 14 900 Kč.",
+      "Hotel je u pláže a má bazén.",
+      "Pojedete autobusem z Prahy."
+     ],
+     "own": "Ano, snídaně a večeře.",
+     "close": "Šťastnou cestu."
+    },
+    "model": "Dobrý den, kolik stojí týden u moře? Jaký je to hotel? Čím tam pojedeme? Je v ceně jídlo?",
+    "dialog": [
+     [
+      "T",
+      "Dobrý den. Co pro vás můžu udělat?"
+     ],
+     [
+      "U",
+      "Dobrý den, kolik stojí týden u moře?"
+     ],
+     [
+      "T",
+      "Týden v Chorvatsku stojí 14 900 Kč."
+     ],
+     [
+      "U",
+      "Jaký je to hotel?"
+     ],
+     [
+      "T",
+      "Hotel je u pláže a má bazén."
+     ],
+     [
+      "U",
+      "Čím tam pojedeme?"
+     ],
+     [
+      "T",
+      "Pojedete autobusem z Prahy."
+     ],
+     [
+      "U",
+      "Je v ceně jídlo?"
+     ],
+     [
+      "T",
+      "Ano, snídaně a večeře."
+     ],
+     [
+      "U",
+      "Děkuju za informace. Na shledanou."
+     ],
+     [
+      "T",
+      "Šťastnou cestu."
+     ]
+    ]
+   },
+   {
+    "situation": "Jste v kině u pokladny.",
+    "goal": "Chcete koupit lístky na film.",
+    "points": [
+     "Kč?",
+     "Místa?",
+     "Popcorn?",
+     "…? (vaše otázka)"
+    ],
+    "examiner": {
+     "open": "Dobrý den. Co pro vás můžu udělat?",
+     "replies": [
+      "Lístek stojí 220 Kč.",
+      "Volná místa jsou v sedmé řadě uprostřed.",
+      "Ano, popcorn koupíte u baru."
+     ],
+     "own": "Ano, můžete platit kartou.",
+     "close": "Příjemnou zábavu."
+    },
+    "model": "Dobrý den, kolik stojí lístek na film? Kde jsou volná místa? Máte popcorn? Můžu platit kartou?",
+    "dialog": [
+     [
+      "T",
+      "Dobrý den. Co pro vás můžu udělat?"
+     ],
+     [
+      "U",
+      "Dobrý den, kolik stojí lístek na film?"
+     ],
+     [
+      "T",
+      "Lístek stojí 220 Kč."
+     ],
+     [
+      "U",
+      "Kde jsou volná místa?"
+     ],
+     [
+      "T",
+      "Volná místa jsou v sedmé řadě uprostřed."
+     ],
+     [
+      "U",
+      "Máte popcorn?"
+     ],
+     [
+      "T",
+      "Ano, popcorn koupíte u baru."
+     ],
+     [
+      "U",
+      "Můžu platit kartou?"
+     ],
+     [
+      "T",
+      "Ano, můžete platit kartou."
+     ],
+     [
+      "U",
+      "Děkuju za informace. Na shledanou."
+     ],
+     [
+      "T",
+      "Příjemnou zábavu."
+     ]
+    ]
+   }
+  ],
+  "t3": {
+   "title": "Ztracená peněženka v tramvaji",
+   "q": "Co se stalo včera ráno studentovi Ivanovi?",
+   "pictures": [
+    "🎫❌ Automat na jízdenky na zastávce nefunguje.",
+    "🚋👛❓ V tramvaji Ivan hledá peněženku a nemůže ji najít.",
+    "👵👛 Starší paní najde peněženku na podlaze.",
+    "🙂🎫 Ivan děkuje a kupuje si jízdenku."
+   ],
+   "model": "Včera ráno chtěl student Ivan jet tramvají do školy. Na zastávce si chtěl koupit jízdenku, ale automat nefungoval. Nastoupil tedy do tramvaje, že si jízdenku koupí tam. V tramvaji ale zjistil, že nemá peněženku. Hledal ji v kapsách i v batohu a byl nervózní. Jedna starší paní ale uviděla peněženku na podlaze a podala mu ji. Ivan jí moc poděkoval a hned si koupil jízdenku.",
+   "om": [
+    [
+     "1F3AB",
+     "274C"
+    ],
+    [
+     "1F68B",
+     "1F45B",
+     "2753"
+    ],
+    [
+     "1F475",
+     "1F45B"
+    ],
+    [
+     "1F642",
+     "1F3AB"
+    ]
+   ]
+  },
+  "t4": {
+   "situation": "Chceme spolu jít v sobotu do zoo. Kde najdeme informace?",
+   "options": [
+    {
+     "icon": "🎟️",
+     "label": "u pokladny v zoo",
+     "om": [
+      "1F39F"
+     ]
+    },
+    {
+     "icon": "📖",
+     "label": "v průvodci po Praze",
+     "om": [
+      "1F4D6"
+     ]
+    },
+    {
+     "icon": "📱",
+     "label": "na internetu v mobilu",
+     "om": [
+      "1F4F1"
+     ]
+    }
+   ],
+   "examiner": [
+    "Průvodce je starý, informace tam nebudou aktuální.",
+    "K pokladně musíme jet až do zoo.",
+    "A proč myslíš, že je to nejlepší?"
+   ],
+   "model": "Co třeba v průvodci po Praze? – Tak u pokladny v zoo? – Tak na internetu v mobilu. – Protože na internetu je otevírací doba i ceny a je to hned. – Dobře, podívám se na web zoo v mobilu.",
+   "dialog": [
+    [
+     "T",
+     "Chceme spolu jít v sobotu do zoo. Kde najdeme informace? Máš nějaký nápad? Můžeš vybírat z těchto možností."
+    ],
+    [
+     "U",
+     "Co třeba v průvodci po Praze?"
+    ],
+    [
+     "T",
+     "Průvodce je starý, informace tam nebudou aktuální."
+    ],
+    [
+     "U",
+     "Tak u pokladny v zoo?"
+    ],
+    [
+     "T",
+     "K pokladně musíme jet až do zoo."
+    ],
+    [
+     "U",
+     "Tak na internetu v mobilu."
+    ],
+    [
+     "T",
+     "A proč myslíš, že je to nejlepší?"
+    ],
+    [
+     "U",
+     "Protože na internetu je otevírací doba i ceny a je to hned."
+    ],
+    [
+     "T",
+     "Dobře, podívám se na web zoo v mobilu."
+    ]
+   ]
+  }
+ }
+}

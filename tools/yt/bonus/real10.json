@@ -1,0 +1,328 @@
+{
+ "writing": {
+  "t1": {
+   "form": "Sportovní klub Sokol – přihláška",
+   "situation": "Chcete chodit do sportovního klubu. Vyplňte přihlášku.",
+   "questions": [
+    "Jaký sport jste dělal/a dřív?",
+    "Proč chcete chodit do našeho klubu?",
+    "Kdy máte čas na trénink?"
+   ],
+   "models": [
+    "Dřív jsem pět let hrál/a volejbal ve škole a v zimě jsem bruslil/a.",
+    "Do vašeho klubu chci chodit, protože chci být zdravý/á a poznat nové lidi.",
+    "Na trénink mám čas v pondělí a ve čtvrtek večer po šesté hodině."
+   ]
+  },
+  "t2": {
+   "situation": "Budete slavit narozeniny. Napište e-mail kamarádovi a pozvěte ho.",
+   "to": "petr.dvorak@email.cz",
+   "subject": "Pozvánka na oslavu",
+   "prompts": [
+    {
+     "icon": "🎉",
+     "q": "PROČ PÍŠETE?",
+     "om": [
+      "1F389"
+     ]
+    },
+    {
+     "icon": "📅",
+     "q": "KDY BUDE OSLAVA?",
+     "om": [
+      "1F4C5"
+     ]
+    },
+    {
+     "icon": "🏠",
+     "q": "KDE BUDE OSLAVA?",
+     "om": [
+      "1F3E0"
+     ]
+    },
+    {
+     "icon": "🍰",
+     "q": "CO BUDETE DĚLAT?",
+     "om": [
+      "1F370"
+     ]
+    },
+    {
+     "icon": "🥤",
+     "q": "CO MÁ PŘINÉST?",
+     "om": [
+      "1F964"
+     ]
+    }
+   ],
+   "model": "Ahoj Petře,\nv sobotu budu slavit narozeniny a chtěl bych tě pozvat. Oslava bude u mě doma v Nádražní ulici od pěti odpoledne. Dáme si dort, budeme grilovat a hrát hry. Přines prosím něco k pití, jídlo bude. Napiš mi, jestli přijdeš.\nTěším se!\nAndrij"
+  }
+ },
+ "speaking": {
+  "t1": [
+   {
+    "topic": "O sobě",
+    "questions": [
+     "Odkud jste?",
+     "Jak dlouho jste v Česku?",
+     "Kde teď bydlíte a s kým?",
+     "Co budete dělat po zkoušce?"
+    ],
+    "answers": [
+     "Jsem z Ukrajiny, z města Poltava.",
+     "V Česku jsem už pět let.",
+     "Teď bydlím v Mělníku s manželkou a se synem.",
+     "Po zkoušce půjdu s rodinou na oběd a budu odpočívat."
+    ]
+   },
+   {
+    "topic": "Oblečení",
+    "questions": [
+     "Co máte dnes na sobě?",
+     "Jaké oblečení si vezmete na dovolenou?",
+     "Co si oblečete na sport?",
+     "Kde nakupujete oblečení?"
+    ],
+    "answers": [
+     "Dnes mám na sobě modré džíny, bílou košili a černou bundu.",
+     "Na dovolenou si vezmu trička, kraťasy a plavky.",
+     "Na sport si obléknu tepláky, tričko a pohodlné boty.",
+     "Oblečení nakupuju v obchodním centru, když jsou slevy."
+    ]
+   }
+  ],
+  "t2": [
+   {
+    "situation": "Jste v obchodě se sportovní obuví.",
+    "goal": "Chcete koupit boty na běhání.",
+    "points": [
+     "Velikost?",
+     "Kč?",
+     "Barva?",
+     "…? (vaše otázka)"
+    ],
+    "examiner": {
+     "open": "Dobrý den. Co pro vás můžu udělat?",
+     "replies": [
+      "Máme velikosti od třiceti devíti do čtyřiceti šesti.",
+      "Boty stojí 1 990 Kč.",
+      "Máme je v černé a v modré barvě."
+     ],
+     "own": "Ano, do třiceti dnů.",
+     "close": "Děkujeme, hezký den."
+    },
+    "model": "Dobrý den, jaké máte velikosti bot na běhání? Kolik stojí? V jaké barvě je máte? Můžu je vrátit, když nebudou sedět?",
+    "dialog": [
+     [
+      "T",
+      "Dobrý den. Co pro vás můžu udělat?"
+     ],
+     [
+      "U",
+      "Dobrý den, jaké máte velikosti bot na běhání?"
+     ],
+     [
+      "T",
+      "Máme velikosti od třiceti devíti do čtyřiceti šesti."
+     ],
+     [
+      "U",
+      "Kolik stojí?"
+     ],
+     [
+      "T",
+      "Boty stojí 1 990 Kč."
+     ],
+     [
+      "U",
+      "V jaké barvě je máte?"
+     ],
+     [
+      "T",
+      "Máme je v černé a v modré barvě."
+     ],
+     [
+      "U",
+      "Můžu je vrátit, když nebudou sedět?"
+     ],
+     [
+      "T",
+      "Ano, do třiceti dnů."
+     ],
+     [
+      "U",
+      "Děkuju za informace. Na shledanou."
+     ],
+     [
+      "T",
+      "Děkujeme, hezký den."
+     ]
+    ]
+   },
+   {
+    "situation": "Jste v servisu mobilních telefonů.",
+    "goal": "Máte rozbitý displej telefonu.",
+    "points": [
+     "Kč?",
+     "Jak dlouho?",
+     "Záruka?",
+     "…? (vaše otázka)"
+    ],
+    "examiner": {
+     "open": "Dobrý den. Co pro vás můžu udělat?",
+     "replies": [
+      "Nový displej stojí 2 200 Kč.",
+      "Oprava bude hotová za dva dny.",
+      "Na opravu dáváme záruku šest měsíců."
+     ],
+     "own": "Ano, data se nesmažou.",
+     "close": "Na shledanou ve čtvrtek."
+    },
+    "model": "Dobrý den, mám rozbitý displej. Kolik stojí oprava? Jak dlouho bude oprava trvat? Dáváte na opravu záruku? Zůstanou mi v telefonu fotky?",
+    "dialog": [
+     [
+      "T",
+      "Dobrý den. Co pro vás můžu udělat?"
+     ],
+     [
+      "U",
+      "Dobrý den, mám rozbitý displej. Kolik stojí oprava?"
+     ],
+     [
+      "T",
+      "Nový displej stojí 2 200 Kč."
+     ],
+     [
+      "U",
+      "Jak dlouho bude oprava trvat?"
+     ],
+     [
+      "T",
+      "Oprava bude hotová za dva dny."
+     ],
+     [
+      "U",
+      "Dáváte na opravu záruku?"
+     ],
+     [
+      "T",
+      "Na opravu dáváme záruku šest měsíců."
+     ],
+     [
+      "U",
+      "Zůstanou mi v telefonu fotky?"
+     ],
+     [
+      "T",
+      "Ano, data se nesmažou."
+     ],
+     [
+      "U",
+      "Děkuju za informace. Na shledanou."
+     ],
+     [
+      "T",
+      "Na shledanou ve čtvrtek."
+     ]
+    ]
+   }
+  ],
+  "t3": {
+   "title": "Cesta do hotelu",
+   "q": "Co se stalo minulý pátek paní Marii?",
+   "pictures": [
+    "🚌 Paní Marie jede autobusem na víkend do hotelu.",
+    "🚌💨 Autobus se porouchá na silnici.",
+    "🚕 Zavolá si taxi.",
+    "🏨🔑 Na recepci hotelu dostane klíč."
+   ],
+   "model": "Minulý pátek jela paní Marie autobusem na víkend do hotelu na horách. Těšila se na odpočinek. Asi po hodině se ale autobus na silnici porouchal a řidič řekl, že dál nepojede. Lidé museli čekat na jiný autobus. Paní Marie nechtěla čekat dlouho, a tak si zavolala taxi. Taxi přijelo za dvacet minut a odvezlo ji do hotelu. Na recepci ukázala doklad, dostala klíč a šla do pokoje odpočívat.",
+   "om": [
+    [
+     "1F68C"
+    ],
+    [
+     "1F68C",
+     "1F4A8"
+    ],
+    [
+     "1F695"
+    ],
+    [
+     "1F3E8",
+     "1F511"
+    ]
+   ]
+  },
+  "t4": {
+   "situation": "Kamarádka hledá nový byt. Kde má bydlet?",
+   "options": [
+    {
+     "icon": "🏙️",
+     "label": "v centru města",
+     "om": [
+      "1F3D9"
+     ]
+    },
+    {
+     "icon": "🏡",
+     "label": "na vesnici",
+     "om": [
+      "1F3E1"
+     ]
+    },
+    {
+     "icon": "🏢",
+     "label": "na sídlišti",
+     "om": [
+      "1F3E2"
+     ]
+    }
+   ],
+   "examiner": [
+    "V centru je bydlení moc drahé.",
+    "Na vesnici nejezdí často autobus.",
+    "A proč myslíš, že je to dobré?"
+   ],
+   "model": "Co třeba v centru města? – Tak na vesnici? – Tak na sídlišti. – Protože na sídlišti je škola, obchody a dobrá doprava. – Dobře, budu hledat byt na sídlišti.",
+   "dialog": [
+    [
+     "T",
+     "Kamarádka hledá nový byt. Kde má bydlet? Máš nějaký nápad? Můžeš vybírat z těchto možností."
+    ],
+    [
+     "U",
+     "Co třeba v centru města?"
+    ],
+    [
+     "T",
+     "V centru je bydlení moc drahé."
+    ],
+    [
+     "U",
+     "Tak na vesnici?"
+    ],
+    [
+     "T",
+     "Na vesnici nejezdí často autobus."
+    ],
+    [
+     "U",
+     "Tak na sídlišti."
+    ],
+    [
+     "T",
+     "A proč myslíš, že je to dobré?"
+    ],
+    [
+     "U",
+     "Protože na sídlišti je škola, obchody a dobrá doprava."
+    ],
+    [
+     "T",
+     "Dobře, budu hledat byt na sídlišti."
+    ]
+   ]
+  }
+ }
+}

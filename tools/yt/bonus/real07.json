@@ -1,0 +1,328 @@
+{
+ "writing": {
+  "t1": {
+   "form": "Jazyková škola Most – hodnocení kurzu",
+   "situation": "Chodil/a jste na kurz češtiny. Škola vás prosí o hodnocení kurzu.",
+   "questions": [
+    "Proč se učíte česky?",
+    "Co se vám na kurzu líbilo?",
+    "S čím jste měl/a problémy?"
+   ],
+   "models": [
+    "Česky se učím, protože chci dostat trvalý pobyt a mluvit s kolegy v práci.",
+    "Na kurzu se mi líbilo, že jsme hodně mluvili a učitelka byla trpělivá.",
+    "Největší problémy jsem měl/a s gramatikou, hlavně s minulým časem."
+   ]
+  },
+  "t2": {
+   "situation": "Jedete na dovolenou se psem. Napište e-mail pojišťovně.",
+   "to": "info@pojistovna-jistota.cz",
+   "subject": "Cestovní pojištění",
+   "prompts": [
+    {
+     "icon": "✈️",
+     "q": "KAM POLETÍTE?",
+     "om": [
+      "2708"
+     ]
+    },
+    {
+     "icon": "📅",
+     "q": "NA JAK DLOUHO?",
+     "om": [
+      "1F4C5"
+     ]
+    },
+    {
+     "icon": "🏖️",
+     "q": "CO TAM BUDETE DĚLAT?",
+     "om": [
+      "1F3D6"
+     ]
+    },
+    {
+     "icon": "🐕",
+     "q": "NA CO SE CHCETE ZEPTAT?",
+     "om": [
+      "1F415"
+     ]
+    },
+    {
+     "icon": "📞",
+     "q": "JAK VÁS KONTAKTOVAT?",
+     "om": [
+      "1F4DE"
+     ]
+    }
+   ],
+   "model": "Dobrý den,\nv červenci letím s rodinou na dovolenou do Itálie. Budeme tam deset dní, od 5. do 15. července. Budeme se koupat v moři a jezdit na výlety. Potřebuju cestovní pojištění pro tři osoby. Můžu pojistit také svého psa? Pošlete mi prosím cenu na e-mail.\nDěkuji.\nAndrij Kovalenko"
+  }
+ },
+ "speaking": {
+  "t1": [
+   {
+    "topic": "Kultura a volný čas",
+    "questions": [
+     "Jaké filmy máte rád/a?",
+     "Kdy jste byl/a naposledy v divadle nebo na koncertě?",
+     "Jaký seriál teď sledujete?",
+     "Kam půjdete příští víkend?"
+    ],
+    "answers": [
+     "Mám rád/a komedie a filmy o historii.",
+     "Naposledy jsem byl/a na koncertě v létě na festivalu.",
+     "Teď sleduju jeden český seriál o nemocnici.",
+     "Příští víkend půjdeme s rodinou do muzea."
+    ]
+   },
+   {
+    "topic": "Rodina",
+    "questions": [
+     "Kolik je vás v rodině?",
+     "Co děláte s rodinou o víkendu?",
+     "Kde žijí vaši rodiče?",
+     "Kdy jste naposledy viděl/a svoje rodiče?"
+    ],
+    "answers": [
+     "V rodině jsme tři, já, manželka a syn.",
+     "O víkendu jezdíme s rodinou do přírody nebo k moři.",
+     "Moji rodiče žijí na Ukrajině ve vesnici.",
+     "Naposledy jsem je viděl/a minulé léto."
+    ]
+   }
+  ],
+  "t2": [
+   {
+    "situation": "Voláte do školy.",
+    "goal": "Vaše dítě pojede se třídou na výlet.",
+    "points": [
+     "Kdy?",
+     "Čím?",
+     "Program?",
+     "…? (vaše otázka)"
+    ],
+    "examiner": {
+     "open": "Dobrý den. Co pro vás můžu udělat?",
+     "replies": [
+      "Výlet bude ve čtvrtek 21. května.",
+      "Pojedou vlakem a potom autobusem.",
+      "Navštíví zoo a potom budou mít oběd."
+     ],
+     "own": "Ano, ale jen o přestávce.",
+     "close": "Děkuji, na shledanou."
+    },
+    "model": "Dobrý den, kdy bude školní výlet? Čím děti pojedou? Co budou na výletě dělat? Může mít dítě s sebou telefon?",
+    "dialog": [
+     [
+      "T",
+      "Dobrý den. Co pro vás můžu udělat?"
+     ],
+     [
+      "U",
+      "Dobrý den, kdy bude školní výlet?"
+     ],
+     [
+      "T",
+      "Výlet bude ve čtvrtek 21. května."
+     ],
+     [
+      "U",
+      "Čím děti pojedou?"
+     ],
+     [
+      "T",
+      "Pojedou vlakem a potom autobusem."
+     ],
+     [
+      "U",
+      "Co budou na výletě dělat?"
+     ],
+     [
+      "T",
+      "Navštíví zoo a potom budou mít oběd."
+     ],
+     [
+      "U",
+      "Může mít dítě s sebou telefon?"
+     ],
+     [
+      "T",
+      "Ano, ale jen o přestávce."
+     ],
+     [
+      "U",
+      "Děkuju za informace. Na shledanou."
+     ],
+     [
+      "T",
+      "Děkuji, na shledanou."
+     ]
+    ]
+   },
+   {
+    "situation": "Jste na zdravotní pojišťovně.",
+    "goal": "Potřebujete novou kartičku pojištěnce.",
+    "points": [
+     "Kč?",
+     "Doklady?",
+     "Jak dlouho?",
+     "…? (vaše otázka)"
+    ],
+    "examiner": {
+     "open": "Dobrý den. Co pro vás můžu udělat?",
+     "replies": [
+      "Nová kartička je zdarma.",
+      "Potřebujete pas a povolení k pobytu.",
+      "Kartičku pošleme poštou do dvou týdnů."
+     ],
+     "own": "Ano, dáme vám potvrzení.",
+     "close": "Hezký den."
+    },
+    "model": "Dobrý den, potřebuju novou kartičku pojištěnce. Kolik to stojí? Jaké doklady potřebuju? Jak dlouho to bude trvat? Můžu do té doby chodit k lékaři?",
+    "dialog": [
+     [
+      "T",
+      "Dobrý den. Co pro vás můžu udělat?"
+     ],
+     [
+      "U",
+      "Dobrý den, potřebuju novou kartičku pojištěnce. Kolik to stojí?"
+     ],
+     [
+      "T",
+      "Nová kartička je zdarma."
+     ],
+     [
+      "U",
+      "Jaké doklady potřebuju?"
+     ],
+     [
+      "T",
+      "Potřebujete pas a povolení k pobytu."
+     ],
+     [
+      "U",
+      "Jak dlouho to bude trvat?"
+     ],
+     [
+      "T",
+      "Kartičku pošleme poštou do dvou týdnů."
+     ],
+     [
+      "U",
+      "Můžu do té doby chodit k lékaři?"
+     ],
+     [
+      "T",
+      "Ano, dáme vám potvrzení."
+     ],
+     [
+      "U",
+      "Děkuju za informace. Na shledanou."
+     ],
+     [
+      "T",
+      "Hezký den."
+     ]
+    ]
+   }
+  ],
+  "t3": {
+   "title": "Dort",
+   "q": "Co se stalo včera Jakubovi?",
+   "pictures": [
+    "🎂 Jakub peče doma dort pro přítelkyni.",
+    "💥🎂 Cestou k ní mu dort spadne na zem.",
+    "💐 Koupí v květinářství kytici.",
+    "🍷🥰 Večer sedí s přítelkyní u stolu a pijí víno."
+   ],
+   "model": "Včera měla Jakubova přítelkyně narozeniny. Jakub jí ráno upekl čokoládový dort. Odpoledne šel s dortem k ní domů. Cestou ale zakopl a dort mu spadl na zem. Jakub byl smutný, protože dort byl zničený. Nechtěl přijít s prázdnýma rukama, proto koupil v květinářství velkou kytici růží. Přítelkyně měla z květin velkou radost. Večer spolu seděli u stolu, pili víno a smáli se.",
+   "om": [
+    [
+     "1F382"
+    ],
+    [
+     "1F4A5",
+     "1F382"
+    ],
+    [
+     "1F490"
+    ],
+    [
+     "1F377",
+     "1F970"
+    ]
+   ]
+  },
+  "t4": {
+   "situation": "Dcera kamarádky hledá brigádu na léto. Co jí poradíme?",
+   "options": [
+    {
+     "icon": "👩‍🍳",
+     "label": "kuchařka",
+     "om": [
+      "1F469-200D-1F373"
+     ]
+    },
+    {
+     "icon": "🌳",
+     "label": "práce na zahradě",
+     "om": [
+      "1F333"
+     ]
+    },
+    {
+     "icon": "🛒",
+     "label": "pokladní",
+     "om": [
+      "1F6D2"
+     ]
+    }
+   ],
+   "examiner": [
+    "V kuchyni je v létě moc horko.",
+    "Na zahradě to bude těžká práce.",
+    "A proč myslíš, že je to dobré?"
+   ],
+   "model": "Co třeba kuchařka? – Tak práce na zahradě? – Tak pokladní. – Protože v obchodě je klimatizace a naučí se mluvit s lidmi česky. – Dobře, řeknu jí, ať jde do supermarketu.",
+   "dialog": [
+    [
+     "T",
+     "Dcera kamarádky hledá brigádu na léto. Co jí poradíme? Máš nějaký nápad? Můžeš vybírat z těchto možností."
+    ],
+    [
+     "U",
+     "Co třeba kuchařka?"
+    ],
+    [
+     "T",
+     "V kuchyni je v létě moc horko."
+    ],
+    [
+     "U",
+     "Tak práce na zahradě?"
+    ],
+    [
+     "T",
+     "Na zahradě to bude těžká práce."
+    ],
+    [
+     "U",
+     "Tak pokladní."
+    ],
+    [
+     "T",
+     "A proč myslíš, že je to dobré?"
+    ],
+    [
+     "U",
+     "Protože v obchodě je klimatizace a naučí se mluvit s lidmi česky."
+    ],
+    [
+     "T",
+     "Dobře, řeknu jí, ať jde do supermarketu."
+    ]
+   ]
+  }
+ }
+}

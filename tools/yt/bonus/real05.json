@@ -1,0 +1,328 @@
+{
+ "writing": {
+  "t1": {
+   "form": "Obchodní centrum Galerie – anketa pro zákazníky",
+   "situation": "Obchodní centrum dělá anketu. Odpovězte na otázky.",
+   "questions": [
+    "Proč chodíte do našeho obchodního centra?",
+    "Co se vám tady nejvíc líbí?",
+    "Jaké služby vám tady chybí?"
+   ],
+   "models": [
+    "Do vašeho obchodního centra chodím, protože je blízko mé práce a má velké parkoviště.",
+    "Nejvíc se mi líbí, že tady najdu všechny obchody i restaurace na jednom místě.",
+    "Chybí mi tady dětský koutek a delší otevírací doba v neděli večer."
+   ]
+  },
+  "t2": {
+   "situation": "Budete mít svatbu. Napište e-mail kamarádce a pozvěte ji.",
+   "to": "jana.kralova@seznam.cz",
+   "subject": "Pozvánka na svatbu",
+   "prompts": [
+    {
+     "icon": "💍",
+     "q": "PROČ PÍŠETE?",
+     "om": [
+      "1F48D"
+     ]
+    },
+    {
+     "icon": "📅",
+     "q": "KDY BUDE SVATBA?",
+     "om": [
+      "1F4C5"
+     ]
+    },
+    {
+     "icon": "🏰",
+     "q": "KDE BUDE OBŘAD?",
+     "om": [
+      "1F3F0"
+     ]
+    },
+    {
+     "icon": "🍽️",
+     "q": "CO BUDE PO OBŘADU?",
+     "om": [
+      "1F37D"
+     ]
+    },
+    {
+     "icon": "✉️",
+     "q": "DO KDY MÁ ODPOVĚDĚT?",
+     "om": [
+      "2709"
+     ]
+    }
+   ],
+   "model": "Ahoj Jano,\nmám pro tebe velkou novinu: budu se ženit! Chtěl bych tě pozvat na naši svatbu. Bude v sobotu 13. června na zámku v Mělníku. Po obřadu půjdeme všichni na oběd do restaurace a večer bude zábava. Napiš mi prosím do konce dubna, jestli přijdeš.\nAndrij"
+  }
+ },
+ "speaking": {
+  "t1": [
+   {
+    "topic": "Práce",
+    "questions": [
+     "Kde pracujete?",
+     "Proč je vaše práce důležitá?",
+     "Jakou zkušenost potřebujete pro svoji práci?",
+     "Co chcete dělat za deset let?"
+    ],
+    "answers": [
+     "Pracuju ve velkém skladu jako skladník.",
+     "Moje práce je důležitá, protože díky nám mají obchody zboží.",
+     "Pro svoji práci potřebuju průkaz na vysokozdvižný vozík.",
+     "Za deset let bych chtěl/a mít vlastní malou firmu."
+    ]
+   },
+   {
+    "topic": "Volný čas",
+    "questions": [
+     "Co děláte ve volném čase?",
+     "Jakou hudbu posloucháte?",
+     "Kdy jste byl/a naposledy v kině?",
+     "Co budete dělat dnes večer?"
+    ],
+    "answers": [
+     "Ve volném čase čtu knihy a chodím na procházky se psem.",
+     "Poslouchám hlavně rock a ukrajinskou hudbu.",
+     "Naposledy jsem byl/a v kině minulý měsíc na komedii.",
+     "Dnes večer budu odpočívat doma a uvařím si čaj."
+    ]
+   }
+  ],
+  "t2": [
+   {
+    "situation": "Voláte do realitní kanceláře.",
+    "goal": "Chcete si pronajmout byt.",
+    "points": [
+     "Kč?",
+     "Poplatky?",
+     "Parkování?",
+     "…? (vaše otázka)"
+    ],
+    "examiner": {
+     "open": "Dobrý den. Co pro vás můžu udělat?",
+     "replies": [
+      "Nájem je 16 000 Kč měsíčně.",
+      "Poplatky jsou 3 500 Kč za energie.",
+      "Ano, k bytu patří parkovací místo."
+     ],
+     "own": "Ano, malý pes je v pořádku.",
+     "close": "Můžete přijít na prohlídku ve středu."
+    },
+    "model": "Dobrý den, kolik stojí nájem? Kolik jsou poplatky? Patří k bytu parkovací místo? Můžu mít psa?",
+    "dialog": [
+     [
+      "T",
+      "Dobrý den. Co pro vás můžu udělat?"
+     ],
+     [
+      "U",
+      "Dobrý den, kolik stojí nájem?"
+     ],
+     [
+      "T",
+      "Nájem je 16 000 Kč měsíčně."
+     ],
+     [
+      "U",
+      "Kolik jsou poplatky?"
+     ],
+     [
+      "T",
+      "Poplatky jsou 3 500 Kč za energie."
+     ],
+     [
+      "U",
+      "Patří k bytu parkovací místo?"
+     ],
+     [
+      "T",
+      "Ano, k bytu patří parkovací místo."
+     ],
+     [
+      "U",
+      "Můžu mít psa?"
+     ],
+     [
+      "T",
+      "Ano, malý pes je v pořádku."
+     ],
+     [
+      "U",
+      "Děkuju za informace. Na shledanou."
+     ],
+     [
+      "T",
+      "Můžete přijít na prohlídku ve středu."
+     ]
+    ]
+   },
+   {
+    "situation": "Jste v autoservisu.",
+    "goal": "Vaše auto dělá divný zvuk.",
+    "points": [
+     "Co je s autem?",
+     "Jak dlouho?",
+     "Kč?",
+     "…? (vaše otázka)"
+    ],
+    "examiner": {
+     "open": "Dobrý den. Co pro vás můžu udělat?",
+     "replies": [
+      "Musíme vyměnit brzdy.",
+      "Oprava bude hotová zítra odpoledne.",
+      "Bude to stát asi 4 000 Kč."
+     ],
+     "own": "Ano, zavoláme vám.",
+     "close": "Nashledanou zítra."
+    },
+    "model": "Dobrý den, moje auto dělá divný zvuk. Co s ním je? Jak dlouho bude oprava trvat? Kolik to bude stát? Můžete mi zavolat, až to bude hotové?",
+    "dialog": [
+     [
+      "T",
+      "Dobrý den. Co pro vás můžu udělat?"
+     ],
+     [
+      "U",
+      "Dobrý den, moje auto dělá divný zvuk. Co s ním je?"
+     ],
+     [
+      "T",
+      "Musíme vyměnit brzdy."
+     ],
+     [
+      "U",
+      "Jak dlouho bude oprava trvat?"
+     ],
+     [
+      "T",
+      "Oprava bude hotová zítra odpoledne."
+     ],
+     [
+      "U",
+      "Kolik to bude stát?"
+     ],
+     [
+      "T",
+      "Bude to stát asi 4 000 Kč."
+     ],
+     [
+      "U",
+      "Můžete mi zavolat, až to bude hotové?"
+     ],
+     [
+      "T",
+      "Ano, zavoláme vám."
+     ],
+     [
+      "U",
+      "Děkuju za informace. Na shledanou."
+     ],
+     [
+      "T",
+      "Nashledanou zítra."
+     ]
+    ]
+   }
+  ],
+  "t3": {
+   "title": "Piknik na pláži",
+   "q": "Co dělali minulou sobotu Petr a Lenka?",
+   "pictures": [
+    "🧺🏖️ Petr a Lenka mají piknik na pláži.",
+    "🏊 Koupou se v moři.",
+    "⛈️ Začne bouřka a prší.",
+    "☕🍺 Sedí v kavárně a dívají se z okna."
+   ],
+   "model": "Minulou sobotu jeli Petr a Lenka k moři. Na pláži si udělali piknik, jedli sendviče a ovoce. Potom se šli koupat. Voda byla teplá a moc se jim to líbilo. Odpoledne se ale najednou zatáhla obloha a začala bouřka. Hřmělo a hodně pršelo. Petr a Lenka rychle sbalili věci a běželi do kavárny. Tam si dali kávu a pivo a dívali se z okna na déšť.",
+   "om": [
+    [
+     "1F9FA",
+     "1F3D6"
+    ],
+    [
+     "1F3CA"
+    ],
+    [
+     "26C8"
+    ],
+    [
+     "2615",
+     "1F37A"
+    ]
+   ]
+  },
+  "t4": {
+   "situation": "Kamarádka hledá pro syna kroužek. Co mu vybereme?",
+   "options": [
+    {
+     "icon": "🏊",
+     "label": "plavání",
+     "om": [
+      "1F3CA"
+     ]
+    },
+    {
+     "icon": "🎾",
+     "label": "tenis",
+     "om": [
+      "1F3BE"
+     ]
+    },
+    {
+     "icon": "👨‍🍳",
+     "label": "kurz vaření",
+     "om": [
+      "1F468-200D-1F373"
+     ]
+    }
+   ],
+   "examiner": [
+    "Tenis je moc drahý.",
+    "Kurz vaření ho asi nebude bavit.",
+    "A proč myslíš, že je to dobré?"
+   ],
+   "model": "Co třeba tenis? – Tak kurz vaření? – Tak plavání. – Protože každé dítě by mělo umět plavat a je to zdravé. – Dobře, přihlásím ho na plavání.",
+   "dialog": [
+    [
+     "T",
+     "Kamarádka hledá pro syna kroužek. Co mu vybereme? Máš nějaký nápad? Můžeš vybírat z těchto možností."
+    ],
+    [
+     "U",
+     "Co třeba tenis?"
+    ],
+    [
+     "T",
+     "Tenis je moc drahý."
+    ],
+    [
+     "U",
+     "Tak kurz vaření?"
+    ],
+    [
+     "T",
+     "Kurz vaření ho asi nebude bavit."
+    ],
+    [
+     "U",
+     "Tak plavání."
+    ],
+    [
+     "T",
+     "A proč myslíš, že je to dobré?"
+    ],
+    [
+     "U",
+     "Protože každé dítě by mělo umět plavat a je to zdravé."
+    ],
+    [
+     "T",
+     "Dobře, přihlásím ho na plavání."
+    ]
+   ]
+  }
+ }
+}

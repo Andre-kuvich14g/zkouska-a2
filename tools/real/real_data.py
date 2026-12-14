@@ -303,7 +303,7 @@ dict(
                                 ('Co si oblečete na sport?', 'Na sport si obléknu tepláky, tričko a pohodlné boty.'),
                                 ('Kde nakupujete oblečení?', 'Oblečení nakupuju v obchodním centru, když jsou slevy.')])],
  s2=[dict(situation='Jste v obchodě se sportovní obuví.', goal='Chcete koupit boty na běhání.', points=['Velikost?', 'Kč?', 'Barva?'],
-          replies=['Máme velikosti od 39 do 46.', 'Boty stojí 1 990 Kč.', 'Máme je v černé a v modré barvě.'],
+          replies=['Máme velikosti od třiceti devíti do čtyřiceti šesti.', 'Boty stojí 1 990 Kč.', 'Máme je v černé a v modré barvě.'],
           own=('Můžu je vrátit, když nebudou sedět?', 'Ano, do třiceti dnů.'), close='Děkujeme, hezký den.'),
      dict(situation='Jste v servisu mobilních telefonů.', goal='Máte rozbitý displej telefonu.', points=['Kč?', 'Jak dlouho?', 'Záruka?'],
           replies=['Nový displej stojí 2 200 Kč.', 'Oprava bude hotová za dva dny.', 'Na opravu dáváme záruku šest měsíců.'],
