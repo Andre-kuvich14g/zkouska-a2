@@ -1,0 +1,335 @@
+1
+00:00:00,200 --> 00:00:10,699
+Real Exam 2026. Version 5. Topics people actually got in the exam. Writing and the whole speaking part.
+
+2
+00:00:11,433 --> 00:00:20,496
+When the timer runs, answer out loud. Need more time? Pause the video. Then you'll hear a model answer and score yourself.
+
+3
+00:00:21,233 --> 00:00:32,934
+Writing, task 1. Form. A shopping centre is running a survey. Answer the questions in full sentences, at least ten words each.
+
+4
+00:00:34,100 --> 00:00:36,423
+Why do you come to our shopping centre?
+
+5
+00:00:42,067 --> 00:00:47,315
+I come to your shopping centre because it's near my work and has a big car park.
+
+6
+00:00:48,367 --> 00:00:50,115
+What do you like most here?
+
+7
+00:00:55,767 --> 00:00:59,944
+I like most that I find all the shops and restaurants in one place.
+
+8
+00:01:01,000 --> 00:01:02,852
+What services are you missing here?
+
+9
+00:01:08,500 --> 00:01:12,338
+I miss a children's play corner and longer opening hours on Sunday evening.
+
+10
+00:01:13,400 --> 00:01:23,063
+How many points? Full ten-word sentences that answer the question give you up to eight points. One word, like 'I run', is not enough.
+
+11
+00:01:24,800 --> 00:01:36,814
+Writing, task 2. E-mail. You are getting married. Write an e-mail to a friend and invite her. One sentence per picture, at least thirty-five words in total.
+
+12
+00:01:44,967 --> 00:01:46,035
+Hi Jana,
+
+13
+00:01:46,300 --> 00:01:56,877
+How many points? The e-mail is worth up to twelve points. Careful: under thirty-five words means zero points. Write a full sentence for each picture.
+
+14
+00:01:58,633 --> 00:02:06,337
+Speaking, task one. The examiner will ask you eight questions on two topics. Answer in full sentences.
+
+15
+00:02:07,500 --> 00:02:09,248
+Topic one: Work.
+
+16
+00:02:10,000 --> 00:02:11,382
+Where do you work?
+
+17
+00:02:16,933 --> 00:02:19,204
+I work in a big warehouse as a warehouse worker.
+
+18
+00:02:19,967 --> 00:02:21,924
+Why is your job important?
+
+19
+00:02:27,467 --> 00:02:31,122
+My job is important because thanks to us the shops have goods.
+
+20
+00:02:31,867 --> 00:02:34,738
+What experience do you need for your job?
+
+21
+00:02:40,300 --> 00:02:43,459
+For my job I need a forklift licence.
+
+22
+00:02:44,200 --> 00:02:46,157
+What do you want to do in ten years?
+
+23
+00:02:51,700 --> 00:02:54,284
+In ten years I'd like to have my own small business.
+
+24
+00:02:55,033 --> 00:02:56,938
+Topic two: Free time.
+
+25
+00:02:57,700 --> 00:02:59,265
+What do you do in your free time?
+
+26
+00:03:04,800 --> 00:03:08,037
+In my free time I read books and walk the dog.
+
+27
+00:03:08,800 --> 00:03:10,470
+What music do you listen to?
+
+28
+00:03:16,033 --> 00:03:18,669
+I mainly listen to rock and Ukrainian music.
+
+29
+00:03:19,433 --> 00:03:21,234
+When were you last at the cinema?
+
+30
+00:03:26,800 --> 00:03:29,723
+I was last at the cinema last month, at a comedy.
+
+31
+00:03:30,467 --> 00:03:32,606
+What will you do this evening?
+
+32
+00:03:38,167 --> 00:03:41,169
+Tonight I'll relax at home and make myself some tea.
+
+33
+00:03:41,933 --> 00:03:51,257
+How many points? One point per question, eight in total. One word isn't enough – answer in a full sentence, ideally two.
+
+34
+00:03:53,000 --> 00:04:02,428
+Speaking, task two. You get two cards. For each card you ask four questions: three from the prompts and one of your own.
+
+35
+00:04:03,567 --> 00:04:08,946
+Card 1. You are calling an estate agency. You want to rent a flat.
+
+36
+00:04:09,700 --> 00:04:12,284
+Good afternoon. What can I do for you?
+
+37
+00:04:17,833 --> 00:04:19,999
+Hello, how much is the rent?
+
+38
+00:04:20,433 --> 00:04:23,409
+The rent is 16,000 CZK a month.
+
+39
+00:04:28,967 --> 00:04:30,349
+How much are the utilities?
+
+40
+00:04:30,800 --> 00:04:34,037
+The utilities are 3,500 CZK for energy.
+
+41
+00:04:39,600 --> 00:04:41,635
+Does the flat come with a parking space?
+
+42
+00:04:42,100 --> 00:04:44,788
+Yes, the flat comes with a parking space.
+
+43
+00:04:50,333 --> 00:04:51,585
+Can I have a dog?
+
+44
+00:04:52,033 --> 00:04:54,016
+Yes, a small dog is fine.
+
+45
+00:04:54,567 --> 00:04:57,673
+Thank you for the information. Goodbye.
+
+46
+00:04:58,233 --> 00:05:00,687
+You can come for a viewing on Wednesday.
+
+47
+00:05:01,233 --> 00:05:05,907
+Card 2. You are at a garage. Your car is making a strange noise.
+
+48
+00:05:06,667 --> 00:05:09,251
+Good afternoon. What can I do for you?
+
+49
+00:05:14,800 --> 00:05:18,612
+Hello, my car is making a strange noise. What's wrong with it?
+
+50
+00:05:19,067 --> 00:05:20,501
+We need to replace the brakes.
+
+51
+00:05:26,067 --> 00:05:27,971
+How long will the repair take?
+
+52
+00:05:28,433 --> 00:05:31,017
+The repair will be done tomorrow afternoon.
+
+53
+00:05:36,567 --> 00:05:38,053
+How much will it cost?
+
+54
+00:05:38,500 --> 00:05:41,136
+It will cost about 4,000 CZK.
+
+55
+00:05:46,700 --> 00:05:48,788
+Can you call me when it's ready?
+
+56
+00:05:49,233 --> 00:05:50,798
+Yes, we'll call you.
+
+57
+00:05:51,333 --> 00:05:54,440
+Thank you for the information. Goodbye.
+
+58
+00:05:55,000 --> 00:05:56,539
+See you tomorrow.
+
+59
+00:05:57,100 --> 00:06:04,699
+How many points? Both cards are worth up to twelve points. Don't just read the word on the card – turn it into a full polite question.
+
+60
+00:06:06,433 --> 00:06:12,518
+Speaking, task three. Tell a story from four pictures. Always in the past tense.
+
+61
+00:06:13,667 --> 00:06:16,303
+What did Petr and Lenka do last Saturday?
+
+62
+00:06:21,967 --> 00:06:24,433
+Last Saturday Petr and Lenka went to the seaside.
+
+63
+00:06:24,633 --> 00:06:28,100
+On the beach they had a picnic with sandwiches and fruit.
+
+64
+00:06:28,300 --> 00:06:29,800
+Then they went swimming.
+
+65
+00:06:30,000 --> 00:06:32,467
+The water was warm and they loved it.
+
+66
+00:06:32,667 --> 00:06:36,233
+But in the afternoon the sky suddenly clouded over and a storm started.
+
+67
+00:06:36,433 --> 00:06:38,200
+There was thunder and heavy rain.
+
+68
+00:06:38,400 --> 00:06:41,767
+Petr and Lenka quickly packed up and ran to a café.
+
+69
+00:06:41,967 --> 00:06:45,533
+There they had coffee and beer and watched the rain through the window.
+
+70
+00:06:45,733 --> 00:06:52,601
+How many points? The story is worth up to ten points. The key is the past tense and all four pictures.
+
+71
+00:06:54,367 --> 00:07:02,436
+Speaking, task four. Agree with the examiner. Here you use the informal 'ty'. Choose one option and say why.
+
+72
+00:07:03,600 --> 00:07:13,864
+Our friend is looking for an after-school club for her son. What shall we choose? Any ideas? You can choose from these options.
+
+73
+00:07:19,500 --> 00:07:20,830
+How about tennis?
+
+74
+00:07:21,267 --> 00:07:22,649
+Tennis is too expensive.
+
+75
+00:07:28,100 --> 00:07:29,534
+A cooking course then?
+
+76
+00:07:30,000 --> 00:07:32,088
+He probably won't enjoy a cooking course.
+
+77
+00:07:37,533 --> 00:07:38,785
+Then swimming.
+
+78
+00:07:39,233 --> 00:07:41,034
+And why do you think that's good?
+
+79
+00:07:46,500 --> 00:07:49,737
+Because every child should be able to swim and it's healthy.
+
+80
+00:07:50,200 --> 00:07:52,418
+OK, I'll sign him up for swimming.
+
+81
+00:07:52,867 --> 00:07:59,970
+How many points? The agreement task is worth up to seven points. And pronunciation across the whole speaking part gives up to three more.
+
+82
+00:08:01,733 --> 00:08:15,236
+Add up your points. Speaking gives up to forty points and you need at least twenty-four. Writing gives twenty – together with reading and listening you need at least forty-two of seventy in the written part.
+
+83
+00:08:17,000 --> 00:08:30,007
+How many points did you get? Write in the comments. You can buy the full audio course “Zkouška A2 do sluchátek” – the link is in the description. And subscribe – the next version is coming soon.
+
+84
+00:08:31,967 --> 00:08:38,364
+You can take the whole exam, including reading and listening, for free on the Zkouška A2 nanečisto website. The link is in the description.

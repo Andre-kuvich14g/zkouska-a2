@@ -1,0 +1,335 @@
+1
+00:00:00,200 --> 00:00:10,699
+Reálná zkouška dva tisíce dvacet šest. Varianta pět. Témata, která lidé na zkoušce opravdu dostali. Psaní a celá ústní zkouška.
+
+2
+00:00:11,433 --> 00:00:20,496
+Když běží čas, odpovídejte nahlas. Potřebujete víc času? Zastavte video. Potom uslyšíte vzorovou odpověď a dáte si body.
+
+3
+00:00:21,233 --> 00:00:32,934
+Psaní, úloha jedna. Formulář. Obchodní centrum dělá anketu. Odpovězte na otázky. Na každou otázku odpovězte celou větou, minimálně deset slov.
+
+4
+00:00:34,100 --> 00:00:36,423
+Proč chodíte do našeho obchodního centra?
+
+5
+00:00:42,067 --> 00:00:47,315
+Do vašeho obchodního centra chodím, protože je blízko mé práce a má velké parkoviště.
+
+6
+00:00:48,367 --> 00:00:50,115
+Co se vám tady nejvíc líbí?
+
+7
+00:00:55,767 --> 00:00:59,944
+Nejvíc se mi líbí, že tady najdu všechny obchody i restaurace na jednom místě.
+
+8
+00:01:01,000 --> 00:01:02,852
+Jaké služby vám tady chybí?
+
+9
+00:01:08,500 --> 00:01:12,338
+Chybí mi tady dětský koutek a delší otevírací doba v neděli večer.
+
+10
+00:01:13,400 --> 00:01:23,063
+Kolik bodů? Celé věty s deseti slovy, které odpovídají na otázku, vám dají až osm bodů. Jedno slovo, například „Běhám“, nestačí.
+
+11
+00:01:24,800 --> 00:01:36,814
+Psaní, úloha dvě. E-mail. Budete mít svatbu. Napište e-mail kamarádce a pozvěte ji. Ke každému obrázku napište jednu větu, celkem minimálně třicet pět slov.
+
+12
+00:01:44,967 --> 00:01:46,035
+Ahoj Jano,
+
+13
+00:01:46,300 --> 00:01:56,877
+Kolik bodů? Za e-mail je až dvanáct bodů. Pozor: když má e-mail méně než třicet pět slov, máte nula bodů. Ke každému obrázku napište celou větu.
+
+14
+00:01:58,633 --> 00:02:06,337
+Mluvení, úloha jedna. Zkoušející vám položí osm otázek ke dvěma tématům. Odpovídejte celou větou.
+
+15
+00:02:07,500 --> 00:02:09,248
+Téma jedna: Práce.
+
+16
+00:02:10,000 --> 00:02:11,382
+Kde pracujete?
+
+17
+00:02:16,933 --> 00:02:19,204
+Pracuju ve velkém skladu jako skladník.
+
+18
+00:02:19,967 --> 00:02:21,924
+Proč je vaše práce důležitá?
+
+19
+00:02:27,467 --> 00:02:31,122
+Moje práce je důležitá, protože díky nám mají obchody zboží.
+
+20
+00:02:31,867 --> 00:02:34,738
+Jakou zkušenost potřebujete pro svoji práci?
+
+21
+00:02:40,300 --> 00:02:43,459
+Pro svoji práci potřebuju průkaz na vysokozdvižný vozík.
+
+22
+00:02:44,200 --> 00:02:46,157
+Co chcete dělat za deset let?
+
+23
+00:02:51,700 --> 00:02:54,284
+Za deset let bych chtěl mít vlastní malou firmu.
+
+24
+00:02:55,033 --> 00:02:56,938
+Téma dvě: Volný čas.
+
+25
+00:02:57,700 --> 00:02:59,265
+Co děláte ve volném čase?
+
+26
+00:03:04,800 --> 00:03:08,037
+Ve volném čase čtu knihy a chodím na procházky se psem.
+
+27
+00:03:08,800 --> 00:03:10,470
+Jakou hudbu posloucháte?
+
+28
+00:03:16,033 --> 00:03:18,669
+Poslouchám hlavně rock a ukrajinskou hudbu.
+
+29
+00:03:19,433 --> 00:03:21,234
+Kdy jste byl naposledy v kině?
+
+30
+00:03:26,800 --> 00:03:29,723
+Naposledy jsem byl v kině minulý měsíc na komedii.
+
+31
+00:03:30,467 --> 00:03:32,606
+Co budete dělat dnes večer?
+
+32
+00:03:38,167 --> 00:03:41,169
+Dnes večer budu odpočívat doma a uvařím si čaj.
+
+33
+00:03:41,933 --> 00:03:51,257
+Kolik bodů? Za každou otázku máte jeden bod, celkem osm. Jedno slovo nestačí – odpovězte celou větou, nejlépe dvěma.
+
+34
+00:03:53,000 --> 00:04:02,428
+Mluvení, úloha dvě. Dostanete dvě karty. Na každé kartě položíte čtyři otázky: tři podle nápovědy a jednu vlastní.
+
+35
+00:04:03,567 --> 00:04:08,946
+Karta jedna. Voláte do realitní kanceláře. Chcete si pronajmout byt.
+
+36
+00:04:09,700 --> 00:04:12,284
+Dobrý den. Co pro vás můžu udělat?
+
+37
+00:04:17,833 --> 00:04:19,999
+Dobrý den, kolik stojí nájem?
+
+38
+00:04:20,433 --> 00:04:23,409
+Nájem je 16 000 Kč měsíčně.
+
+39
+00:04:28,967 --> 00:04:30,349
+Kolik jsou poplatky?
+
+40
+00:04:30,800 --> 00:04:34,037
+Poplatky jsou 3 500 Kč za energie.
+
+41
+00:04:39,600 --> 00:04:41,635
+Patří k bytu parkovací místo?
+
+42
+00:04:42,100 --> 00:04:44,788
+Ano, k bytu patří parkovací místo.
+
+43
+00:04:50,333 --> 00:04:51,585
+Můžu mít psa?
+
+44
+00:04:52,033 --> 00:04:54,016
+Ano, malý pes je v pořádku.
+
+45
+00:04:54,567 --> 00:04:57,673
+Děkuju za informace. Na shledanou.
+
+46
+00:04:58,233 --> 00:05:00,687
+Můžete přijít na prohlídku ve středu.
+
+47
+00:05:01,233 --> 00:05:05,907
+Karta dvě. Jste v autoservisu. Vaše auto dělá divný zvuk.
+
+48
+00:05:06,667 --> 00:05:09,251
+Dobrý den. Co pro vás můžu udělat?
+
+49
+00:05:14,800 --> 00:05:18,612
+Dobrý den, moje auto dělá divný zvuk. Co s ním je?
+
+50
+00:05:19,067 --> 00:05:20,501
+Musíme vyměnit brzdy.
+
+51
+00:05:26,067 --> 00:05:27,971
+Jak dlouho bude oprava trvat?
+
+52
+00:05:28,433 --> 00:05:31,017
+Oprava bude hotová zítra odpoledne.
+
+53
+00:05:36,567 --> 00:05:38,053
+Kolik to bude stát?
+
+54
+00:05:38,500 --> 00:05:41,136
+Bude to stát asi 4 000 Kč.
+
+55
+00:05:46,700 --> 00:05:48,788
+Můžete mi zavolat, až to bude hotové?
+
+56
+00:05:49,233 --> 00:05:50,798
+Ano, zavoláme vám.
+
+57
+00:05:51,333 --> 00:05:54,440
+Děkuju za informace. Na shledanou.
+
+58
+00:05:55,000 --> 00:05:56,539
+Nashledanou zítra.
+
+59
+00:05:57,100 --> 00:06:04,699
+Kolik bodů? Za obě karty je až dvanáct bodů. Nečtěte jen slovo z karty – udělejte z něj celou zdvořilou otázku.
+
+60
+00:06:06,433 --> 00:06:12,518
+Mluvení, úloha tři. Vyprávějte příběh podle čtyř obrázků. Vždycky v minulém čase.
+
+61
+00:06:13,667 --> 00:06:16,303
+Co dělali minulou sobotu Petr a Lenka?
+
+62
+00:06:21,967 --> 00:06:24,433
+Minulou sobotu jeli Petr a Lenka k moři.
+
+63
+00:06:24,633 --> 00:06:28,100
+Na pláži si udělali piknik, jedli sendviče a ovoce.
+
+64
+00:06:28,300 --> 00:06:29,800
+Potom se šli koupat.
+
+65
+00:06:30,000 --> 00:06:32,467
+Voda byla teplá a moc se jim to líbilo.
+
+66
+00:06:32,667 --> 00:06:36,233
+Odpoledne se ale najednou zatáhla obloha a začala bouřka.
+
+67
+00:06:36,433 --> 00:06:38,200
+Hřmělo a hodně pršelo.
+
+68
+00:06:38,400 --> 00:06:41,767
+Petr a Lenka rychle sbalili věci a běželi do kavárny.
+
+69
+00:06:41,967 --> 00:06:45,533
+Tam si dali kávu a pivo a dívali se z okna na déšť.
+
+70
+00:06:45,733 --> 00:06:52,601
+Kolik bodů? Za příběh je až deset bodů. Nejdůležitější je minulý čas a všechny čtyři obrázky.
+
+71
+00:06:54,367 --> 00:07:02,436
+Mluvení, úloha čtyři. Domluvte se se zkoušející. Tady si tykáte. Vyberte jednu možnost a řekněte proč.
+
+72
+00:07:03,600 --> 00:07:13,864
+Kamarádka hledá pro syna kroužek. Co mu vybereme? Máš nějaký nápad? Můžeš vybírat z těchto možností.
+
+73
+00:07:19,500 --> 00:07:20,830
+Co třeba tenis?
+
+74
+00:07:21,267 --> 00:07:22,649
+Tenis je moc drahý.
+
+75
+00:07:28,100 --> 00:07:29,534
+Tak kurz vaření?
+
+76
+00:07:30,000 --> 00:07:32,088
+Kurz vaření ho asi nebude bavit.
+
+77
+00:07:37,533 --> 00:07:38,785
+Tak plavání.
+
+78
+00:07:39,233 --> 00:07:41,034
+A proč myslíš, že je to dobré?
+
+79
+00:07:46,500 --> 00:07:49,737
+Protože každé dítě by mělo umět plavat a je to zdravé.
+
+80
+00:07:50,200 --> 00:07:52,418
+Dobře, přihlásím ho na plavání.
+
+81
+00:07:52,867 --> 00:07:59,970
+Kolik bodů? Za domluvu je až sedm bodů. A za výslovnost v celé ústní části dostanete ještě až tři body.
+
+82
+00:08:01,733 --> 00:08:15,236
+Sečtěte si body. Za Mluvení můžete mít čtyřicet bodů a potřebujete aspoň dvacet čtyři. Za Psaní je dvacet bodů – spolu se čtením a poslechem potřebujete z písemné části aspoň čtyřicet dva bodů ze sedmdesáti.
+
+83
+00:08:17,000 --> 00:08:30,007
+Kolik bodů máte? Napište do komentáře. Celý audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu videa. A odebírejte kanál – další varianta už brzy.
+
+84
+00:08:31,967 --> 00:08:38,364
+Celou zkoušku i se čtením a poslechem si můžete udělat zdarma na webu Zkouška A2 nanečisto. Odkaz je v popisu.
