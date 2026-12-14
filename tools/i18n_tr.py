@@ -938,3 +938,7 @@ T += [
 ("🔥 Reálná zkouška 2026 — реальні теми іспиту.", "🔥 Reálná zkouška 2026 — real exam topics.", "🔥 Reálná zkouška 2026 — реальные темы экзамена.", "🔥 Reálná zkouška 2026 — chủ đề thi thật."),
 ("← основні варіанти", "← main versions", "← основные варианты", "← các đề chính"),
 ]
+T += [
+("🐢 Понеділок: нова рубрика «Pomalá čeština» — діалог у лікаря повільно, крок за кроком і з нормальною швидкістю + урок 37 і збірка Mluvení 1 (теми 31–35).", "🐢 Monday: new series “Pomalá čeština” – a doctor's dialogue slowly, step by step and at normal speed + lesson 37 and a Speaking 1 review (topics 31–35).", "🐢 Понедельник: новая рубрика «Pomalá čeština» — диалог у врача медленно, шаг за шагом и с нормальной скоростью + урок 37 и сборник Mluvení 1 (темы 31–35).", "🐢 Thứ Hai: chuyên mục mới “Pomalá čeština” – hội thoại ở phòng khám chậm, từng câu và tốc độ bình thường + bài 37 và tổng hợp Nói 1 (chủ đề 31–35)."),
+("Новий пацієнт у ветклініці, посилка не прийшла, дім і прибирання, на поліції, неділя в зоопарку, колега святкує день народження. Ще 4 дні курс за 399 Kč.", "A new patient at the vet, the parcel didn't arrive, housework, at the police station, a Sunday at the zoo, a colleague's birthday. 4 more days: the course for 399 CZK.", "Новый пациент в ветклинике, посылка не пришла, дом и уборка, в полиции, воскресенье в зоопарке, коллега празднует день рождения. Ещё 4 дня курс за 399 Kč.", "Bệnh nhân mới ở thú y, bưu kiện không đến, việc nhà, ở đồn cảnh sát, chủ nhật ở sở thú, sinh nhật đồng nghiệp. Còn 4 ngày khóa học giá 399 Kč."),
+]
