@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,031
+Psaní, úloha jedna. Formulář číslo 38. Chcete rezervovat pokoj v hotelu. Vyplňte rezervační formulář. Odpovězte celou větou, minimálně deset slov.
+
+2
+00:00:12,867 --> 00:00:14,902
+Kdy přijedete a kdy odjedete?
+
+3
+00:00:20,567 --> 00:00:24,613
+Přijedeme v pátek dvanáctého července a odjedeme v neděli čtrnáctého.
+
+4
+00:00:25,667 --> 00:00:27,389
+Jaký pokoj potřebujete?
+
+5
+00:00:33,033 --> 00:00:37,341
+Potřebujeme pokoj pro dva dospělé a jedno dítě, nejlépe s balkonem.
+
+6
+00:00:38,400 --> 00:00:40,122
+Máte nějaké další přání?
+
+7
+00:00:45,767 --> 00:00:49,108
+Prosíme o snídani do pokoje a parkování pro naše auto.
+
+8
+00:00:50,167 --> 00:01:08,267
+Vyplňte formulář 38 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. Každý den nový kvíz najdete na našem Telegramu. A odebírejte kanál, každý den je tu nové video.

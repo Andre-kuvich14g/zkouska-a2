@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,031
+Viết, bài 1. Mẫu đơn số 38. Bạn muốn đặt phòng khách sạn. Hãy điền mẫu đặt phòng. Trả lời câu đầy đủ, ít nhất mười từ.
+
+2
+00:00:12,867 --> 00:00:14,902
+Khi nào bạn đến và khi nào đi?
+
+3
+00:00:20,567 --> 00:00:24,613
+Chúng tôi đến thứ Sáu ngày 12 tháng Bảy và đi Chủ nhật ngày 14.
+
+4
+00:00:25,667 --> 00:00:27,389
+Bạn cần phòng nào?
+
+5
+00:00:33,033 --> 00:00:37,341
+Chúng tôi cần phòng cho hai người lớn và một trẻ em, tốt nhất có ban công.
+
+6
+00:00:38,400 --> 00:00:40,122
+Bạn còn yêu cầu gì khác không?
+
+7
+00:00:45,767 --> 00:00:49,108
+Chúng tôi muốn ăn sáng tại phòng và chỗ đỗ xe.
+
+8
+00:00:50,167 --> 00:01:08,267
+Hãy điền mẫu đơn 38 trên trang Zkouška A2 nanečisto. Đường link có trong phần mô tả video. Bạn có thể mua khóa học audio “Zkouška A2 do sluchátek”, link trong phần mô tả. Mỗi ngày có câu đố mới trên Telegram của chúng tôi. Và hãy đăng ký kênh, mỗi ngày đều có video mới.

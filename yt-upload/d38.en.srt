@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:09,471
+Speaking, task 2. Card no. 38. You're at a hotel reception. There's a problem in your room. Ask four questions.
+
+2
+00:00:10,333 --> 00:00:13,570
+You're at a hotel reception. There's a problem in your room.
+
+3
+00:00:14,433 --> 00:00:17,017
+Good afternoon. What can I do for you?
+
+4
+00:00:22,667 --> 00:00:26,922
+Hello, the shower in my room doesn't work. Do you have another room?
+
+5
+00:00:27,467 --> 00:00:29,685
+Yes, we have a free room on the third floor.
+
+6
+00:00:35,333 --> 00:00:36,663
+When will you fix it?
+
+7
+00:00:37,200 --> 00:00:38,948
+We'll send a repairman in an hour.
+
+8
+00:00:44,600 --> 00:00:45,930
+Will I get a discount?
+
+9
+00:00:46,467 --> 00:00:48,633
+Yes, we'll give you a 10% discount.
+
+10
+00:00:54,267 --> 00:00:56,067
+Can you bring me some towels?
+
+11
+00:00:56,633 --> 00:00:58,355
+Yes, we'll bring them right away.
+
+12
+00:00:59,000 --> 00:01:02,106
+Thank you for the information. Goodbye.
+
+13
+00:01:02,767 --> 00:01:04,097
+We apologise.
+
+14
+00:01:04,733 --> 00:01:22,599
+Practise card 38 on the Zkouška A2 nanečisto website. The link is in the video description. You can buy the audio course “Zkouška A2 do sluchátek” – the link is in the description. A new quiz every day on our Telegram. And subscribe – there is a new video here every day.

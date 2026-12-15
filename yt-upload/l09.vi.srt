@@ -1,0 +1,431 @@
+1
+00:00:00,200 --> 00:00:11,430
+Nghe. Bài thi thử số 9. Bạn sẽ nghe năm bài. Mỗi đoạn nghe hai lần. Hãy chuẩn bị giấy bút.
+
+2
+00:00:12,367 --> 00:00:23,728
+Bài một. Bạn sẽ nghe năm đoạn hội thoại ngắn. Với mỗi đoạn, chọn một đáp án đúng A, B, C hoặc D.
+
+3
+00:00:24,667 --> 00:00:25,866
+Câu 1.
+
+4
+00:00:31,300 --> 00:00:32,970
+Bạn đi đâu? Đi cửa hàng à?
+
+5
+00:00:33,567 --> 00:00:37,509
+Không, tôi mua sáng rồi. Tôi phải lấy thư ở bưu điện.
+
+6
+00:00:38,100 --> 00:00:39,482
+Rồi bạn có đi ngân hàng không?
+
+7
+00:00:40,067 --> 00:00:41,736
+Không, hôm nay ngân hàng đóng cửa.
+
+8
+00:00:44,100 --> 00:00:45,770
+Bạn đi đâu? Đi cửa hàng à?
+
+9
+00:00:46,367 --> 00:00:50,309
+Không, tôi mua sáng rồi. Tôi phải lấy thư ở bưu điện.
+
+10
+00:00:50,900 --> 00:00:52,282
+Rồi bạn có đi ngân hàng không?
+
+11
+00:00:52,867 --> 00:00:54,536
+Không, hôm nay ngân hàng đóng cửa.
+
+12
+00:01:08,922 --> 00:01:09,625
+Câu 2.
+
+13
+00:01:15,089 --> 00:01:18,065
+Xin lỗi, mấy giờ rồi? Đồng hồ tôi hỏng.
+
+14
+00:01:18,656 --> 00:01:21,866
+Bảy giờ mười lăm... không, khoan, tám giờ kém mười lăm.
+
+15
+00:01:22,456 --> 00:01:25,039
+Cảm ơn, tôi vẫn kịp xe buýt tám giờ.
+
+16
+00:01:27,389 --> 00:01:30,365
+Xin lỗi, mấy giờ rồi? Đồng hồ tôi hỏng.
+
+17
+00:01:30,956 --> 00:01:34,166
+Bảy giờ mười lăm... không, khoan, tám giờ kém mười lăm.
+
+18
+00:01:34,756 --> 00:01:37,339
+Cảm ơn, tôi vẫn kịp xe buýt tám giờ.
+
+19
+00:01:51,511 --> 00:01:52,293
+Câu 3.
+
+20
+00:01:57,744 --> 00:01:59,179
+Anh bị sao?
+
+21
+00:01:59,778 --> 00:02:02,466
+Từ hôm qua tôi đau tai trái.
+
+22
+00:02:03,078 --> 00:02:04,695
+Còn đầu có đau không?
+
+23
+00:02:05,311 --> 00:02:07,999
+Không, chỉ tai thôi. Và tôi nghe hơi kém.
+
+24
+00:02:10,344 --> 00:02:11,779
+Anh bị sao?
+
+25
+00:02:12,378 --> 00:02:15,066
+Từ hôm qua tôi đau tai trái.
+
+26
+00:02:15,678 --> 00:02:17,295
+Còn đầu có đau không?
+
+27
+00:02:17,911 --> 00:02:20,599
+Không, chỉ tai thôi. Và tôi nghe hơi kém.
+
+28
+00:02:34,278 --> 00:02:35,138
+Câu 4.
+
+29
+00:02:40,578 --> 00:02:42,482
+Petr ơi, cuộc họp hôm nay ở đâu?
+
+30
+00:02:43,078 --> 00:02:47,386
+Phòng sếp chật. Họp ở phòng họp.
+
+31
+00:02:47,978 --> 00:02:49,047
+Lúc mấy giờ?
+
+32
+00:02:49,644 --> 00:02:50,609
+Lúc hai giờ.
+
+33
+00:02:52,944 --> 00:02:54,849
+Petr ơi, cuộc họp hôm nay ở đâu?
+
+34
+00:02:55,444 --> 00:02:59,752
+Phòng sếp chật. Họp ở phòng họp.
+
+35
+00:03:00,344 --> 00:03:01,413
+Lúc mấy giờ?
+
+36
+00:03:02,011 --> 00:03:02,975
+Lúc hai giờ.
+
+37
+00:03:16,778 --> 00:03:17,585
+Câu 5.
+
+38
+00:03:23,044 --> 00:03:24,662
+Chúng ta đi biển bằng ô tô nhé?
+
+39
+00:03:25,278 --> 00:03:29,272
+Xa quá, bạn sẽ mệt. Vé máy bay thì đắt.
+
+40
+00:03:29,878 --> 00:03:31,129
+Vậy đi tàu?
+
+41
+00:03:31,744 --> 00:03:35,974
+Không có tàu đến đó. Đi xe buýt, đi thẳng và rẻ.
+
+42
+00:03:38,311 --> 00:03:39,928
+Chúng ta đi biển bằng ô tô nhé?
+
+43
+00:03:40,544 --> 00:03:44,539
+Xa quá, bạn sẽ mệt. Vé máy bay thì đắt.
+
+44
+00:03:45,144 --> 00:03:46,396
+Vậy đi tàu?
+
+45
+00:03:47,011 --> 00:03:51,241
+Không có tàu đến đó. Đi xe buýt, đi thẳng và rẻ.
+
+46
+00:04:05,800 --> 00:04:17,266
+Bài hai. Bạn sẽ nghe năm thông báo ngắn. Với mỗi thông báo, chọn một đáp án đúng A, B, C hoặc D.
+
+47
+00:04:18,200 --> 00:04:19,060
+Câu 6.
+
+48
+00:04:24,500 --> 00:04:34,059
+Chào mừng đến lâu đài Křivoklát. Vé tham quan 180 korun, trẻ em 120. Lên tháp thêm 50 korun.
+
+49
+00:04:36,400 --> 00:04:45,959
+Chào mừng đến lâu đài Křivoklát. Vé tham quan 180 korun, trẻ em 120. Lên tháp thêm 50 korun.
+
+50
+00:04:59,811 --> 00:05:00,723
+Câu 7.
+
+51
+00:05:06,178 --> 00:05:15,867
+Thông tin giao thông. Đường số 9 gần Mělník đóng để sửa cầu. Đường vòng qua Mělník. Gần Kladno và Slaný xe chạy bình thường.
+
+52
+00:05:18,211 --> 00:05:27,900
+Thông tin giao thông. Đường số 9 gần Mělník đóng để sửa cầu. Đường vòng qua Mělník. Gần Kladno và Slaný xe chạy bình thường.
+
+53
+00:05:42,156 --> 00:05:43,146
+Câu 8.
+
+54
+00:05:48,589 --> 00:05:59,114
+Chào đồng nghiệp. Thực đơn căng tin hôm nay: súp khoai tây và goulash bò với knedlík. Schnitzel và risotto vào ngày mai.
+
+55
+00:06:01,456 --> 00:06:11,981
+Chào đồng nghiệp. Thực đơn căng tin hôm nay: súp khoai tây và goulash bò với knedlík. Schnitzel và risotto vào ngày mai.
+
+56
+00:06:25,811 --> 00:06:26,749
+Câu 9.
+
+57
+00:06:32,211 --> 00:06:43,389
+Đại hạ giá mùa đông bắt đầu thứ Hai! Giảm đến 70 % áo khoác, giày và mũ. Hôm nay và mai chúng tôi chuẩn bị cửa hàng.
+
+58
+00:06:45,744 --> 00:06:56,923
+Đại hạ giá mùa đông bắt đầu thứ Hai! Giảm đến 70 % áo khoác, giày và mũ. Hôm nay và mai chúng tôi chuẩn bị cửa hàng.
+
+59
+00:07:10,722 --> 00:07:11,660
+Câu 10.
+
+60
+00:07:17,122 --> 00:07:32,532
+Thông tin cho người nước ngoài: cần giúp đỡ hãy gọi số khẩn cấp châu Âu 112, có nói tiếng Anh. Cấp cứu 155, cứu hỏa 150, cảnh sát 158.
+
+61
+00:07:34,889 --> 00:07:50,299
+Thông tin cho người nước ngoài: cần giúp đỡ hãy gọi số khẩn cấp châu Âu 112, có nói tiếng Anh. Cấp cứu 155, cứu hỏa 150, cảnh sát 158.
+
+62
+00:08:05,567 --> 00:08:15,125
+Bài ba. Bạn sẽ nghe năm đoạn ngắn. Với mỗi đoạn, chọn phương án đúng từ A đến G. Có hai phương án thừa.
+
+63
+00:08:16,067 --> 00:08:17,083
+Câu 11.
+
+64
+00:08:22,533 --> 00:08:31,543
+Tôi là Natálie. Tôi muốn nuôi chó nhưng nhà nhỏ. Chúng tôi có mèo tên Micka, nó ngủ cả ngày.
+
+65
+00:08:33,900 --> 00:08:42,910
+Tôi là Natálie. Tôi muốn nuôi chó nhưng nhà nhỏ. Chúng tôi có mèo tên Micka, nó ngủ cả ngày.
+
+66
+00:08:56,089 --> 00:08:57,105
+Câu 12.
+
+67
+00:09:02,556 --> 00:09:10,625
+Tôi là Oleh. Con trai dị ứng lông nên không nuôi chó mèo được. Chúng tôi có con rùa hai mươi tuổi.
+
+68
+00:09:12,989 --> 00:09:21,058
+Tôi là Oleh. Con trai dị ứng lông nên không nuôi chó mèo được. Chúng tôi có con rùa hai mươi tuổi.
+
+69
+00:09:34,244 --> 00:09:35,313
+Câu 13.
+
+70
+00:09:40,778 --> 00:09:47,045
+Tôi là Rita. Tôi có con vẹt biết nói xin chào bằng tiếng Séc! Sáng nào nó cũng đánh thức tôi.
+
+71
+00:09:49,411 --> 00:09:55,678
+Tôi là Rita. Tôi có con vẹt biết nói xin chào bằng tiếng Séc! Sáng nào nó cũng đánh thức tôi.
+
+72
+00:10:08,311 --> 00:10:09,406
+Câu 14.
+
+73
+00:10:14,844 --> 00:10:22,653
+Tôi là Martin. Tôi thích động vật nhưng hay đi công tác. Ở nhà không nuôi con gì, không ai chăm.
+
+74
+00:10:25,011 --> 00:10:32,819
+Tôi là Martin. Tôi thích động vật nhưng hay đi công tác. Ở nhà không nuôi con gì, không ai chăm.
+
+75
+00:10:46,156 --> 00:10:47,250
+Câu 15.
+
+76
+00:10:52,689 --> 00:10:59,008
+Tôi là Aliya. Phòng khách có bể cá lớn với mười con cá màu sắc.
+
+77
+00:11:01,356 --> 00:11:07,675
+Tôi là Aliya. Phòng khách có bể cá lớn với mười con cá màu sắc.
+
+78
+00:11:20,333 --> 00:11:30,258
+Bài bốn. Bạn sẽ nghe năm đoạn hội thoại ngắn. Với mỗi đoạn, chọn hình đúng từ A đến F. Có một hình thừa.
+
+79
+00:11:31,200 --> 00:11:32,478
+Câu 16.
+
+80
+00:11:37,933 --> 00:11:42,189
+Tóc tôi dài, muốn cắt. Tôi nên đi đâu?
+
+81
+00:11:42,800 --> 00:11:44,835
+Tiệm cắt tóc ở tầng một.
+
+82
+00:11:47,200 --> 00:11:51,456
+Tóc tôi dài, muốn cắt. Tôi nên đi đâu?
+
+83
+00:11:52,067 --> 00:11:54,102
+Tiệm cắt tóc ở tầng một.
+
+84
+00:12:06,956 --> 00:12:07,946
+Câu 17.
+
+85
+00:12:13,389 --> 00:12:16,965
+Tôi muốn tập thể hình. Ở đây có phòng gym không?
+
+86
+00:12:17,556 --> 00:12:19,356
+Có, phòng gym cạnh bể bơi.
+
+87
+00:12:21,722 --> 00:12:25,299
+Tôi muốn tập thể hình. Ở đây có phòng gym không?
+
+88
+00:12:25,889 --> 00:12:27,689
+Có, phòng gym cạnh bể bơi.
+
+89
+00:12:40,656 --> 00:12:41,803
+Câu 18.
+
+90
+00:12:47,256 --> 00:12:50,832
+Tôi có hẹn khám với bác sĩ Malý. Ông ấy khám ở đâu?
+
+91
+00:12:51,422 --> 00:12:54,111
+Trong tòa nhà này, tầng hai.
+
+92
+00:12:56,456 --> 00:13:00,032
+Tôi có hẹn khám với bác sĩ Malý. Ông ấy khám ở đâu?
+
+93
+00:13:00,622 --> 00:13:03,311
+Trong tòa nhà này, tầng hai.
+
+94
+00:13:16,344 --> 00:13:17,439
+Câu 19.
+
+95
+00:13:22,878 --> 00:13:26,402
+Chúng tôi muốn mua quần áo và giày. Trung tâm thương mại ở đâu?
+
+96
+00:13:27,011 --> 00:13:29,151
+Đi xe buýt đến bến cuối.
+
+97
+00:13:31,511 --> 00:13:35,035
+Chúng tôi muốn mua quần áo và giày. Trung tâm thương mại ở đâu?
+
+98
+00:13:35,644 --> 00:13:37,784
+Đi xe buýt đến bến cuối.
+
+99
+00:13:50,856 --> 00:13:51,637
+Câu 20.
+
+100
+00:13:57,089 --> 00:14:00,613
+Tôi đói. Gần đây có nhà hàng không?
+
+101
+00:14:01,222 --> 00:14:04,015
+Có, ở góc phố có quán nấu món Séc rất ngon.
+
+102
+00:14:06,356 --> 00:14:09,880
+Tôi đói. Gần đây có nhà hàng không?
+
+103
+00:14:10,489 --> 00:14:13,282
+Có, ở góc phố có quán nấu món Séc rất ngon.
+
+104
+00:14:26,200 --> 00:14:30,926
+Bài năm. Bạn sẽ nghe một tin nhắn thoại. Điền năm thông tin.
+
+105
+00:14:36,867 --> 00:15:11,137
+Chào chị Hrytsenková, tôi là Jan Bureš từ bảo hiểm Kooperativa. Tôi gọi về vụ tai nạn của chị. Chúng tôi cần thêm ảnh xe bị hỏng. Vui lòng gửi e-mail trước thứ Sáu 20 tháng Hai. Kỹ thuật viên sẽ xem xe thứ Tư lúc 3 giờ chiều. Bảo hiểm trả tiền sửa, chị chỉ trả mức khấu trừ 5 000 korun. E-mail: bures@koop.cz. Bureš viết là B-U-R-E-Š. Số điện thoại 737 200 416. Tạm biệt.
+
+106
+00:15:11,900 --> 00:15:13,334
+Nghe lại lần nữa.
+
+107
+00:15:14,100 --> 00:15:48,370
+Chào chị Hrytsenková, tôi là Jan Bureš từ bảo hiểm Kooperativa. Tôi gọi về vụ tai nạn của chị. Chúng tôi cần thêm ảnh xe bị hỏng. Vui lòng gửi e-mail trước thứ Sáu 20 tháng Hai. Kỹ thuật viên sẽ xem xe thứ Tư lúc 3 giờ chiều. Bảo hiểm trả tiền sửa, chị chỉ trả mức khấu trừ 5 000 korun. E-mail: bures@koop.cz. Bureš viết là B-U-R-E-Š. Số điện thoại 737 200 416. Tạm biệt.
+
+108
+00:16:04,133 --> 00:16:29,496
+Bài thi kết thúc. Hãy tính điểm: mỗi câu đúng một điểm. Bạn có thể thi thử toàn bộ miễn phí trên trang Zkouška A2 nanečisto, link trong mô tả. Có thể mua khóa audio “Zkouška A2 do sluchátek”, link trong mô tả. Mỗi ngày một câu đố mới trên Telegram. Và hãy đăng ký kênh! Đường link có trong phần mô tả video. Bạn có thể mua khóa học audio “Zkouška A2 do sluchátek”, link trong phần mô tả. Mỗi ngày có câu đố mới trên Telegram của chúng tôi. Và hãy đăng ký kênh, mỗi ngày đều có video mới.

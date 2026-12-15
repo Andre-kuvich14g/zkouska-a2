@@ -1,0 +1,431 @@
+1
+00:00:00,200 --> 00:00:11,430
+Poslech. Cvičný test číslo devět. Uslyšíte pět úloh. Každou nahrávku uslyšíte dvakrát. Připravte si papír a tužku.
+
+2
+00:00:12,367 --> 00:00:23,728
+Úloha jedna. Uslyšíte pět krátkých dialogů. Ke každému dialogu vyberte jednu správnou odpověď A, B, C nebo D.
+
+3
+00:00:24,667 --> 00:00:25,866
+Číslo 1.
+
+4
+00:00:31,300 --> 00:00:32,970
+Kam jdeš? Do obchodu?
+
+5
+00:00:33,567 --> 00:00:37,509
+Ne, nakoupil jsem už ráno. Musím vyzvednout dopis na poště.
+
+6
+00:00:38,100 --> 00:00:39,482
+A půjdeš potom do banky?
+
+7
+00:00:40,067 --> 00:00:41,736
+Ne, banka je dnes zavřená.
+
+8
+00:00:44,100 --> 00:00:45,770
+Kam jdeš? Do obchodu?
+
+9
+00:00:46,367 --> 00:00:50,309
+Ne, nakoupil jsem už ráno. Musím vyzvednout dopis na poště.
+
+10
+00:00:50,900 --> 00:00:52,282
+A půjdeš potom do banky?
+
+11
+00:00:52,867 --> 00:00:54,536
+Ne, banka je dnes zavřená.
+
+12
+00:01:08,922 --> 00:01:09,625
+Číslo 2.
+
+13
+00:01:15,089 --> 00:01:18,065
+Promiňte, kolik je hodin? Mám rozbité hodinky.
+
+14
+00:01:18,656 --> 00:01:21,866
+Je čtvrt na osm... ne, počkejte, je za čtvrt osm.
+
+15
+00:01:22,456 --> 00:01:25,039
+Děkuju, ještě stihnu autobus v osm.
+
+16
+00:01:27,389 --> 00:01:30,365
+Promiňte, kolik je hodin? Mám rozbité hodinky.
+
+17
+00:01:30,956 --> 00:01:34,166
+Je čtvrt na osm... ne, počkejte, je za čtvrt osm.
+
+18
+00:01:34,756 --> 00:01:37,339
+Děkuju, ještě stihnu autobus v osm.
+
+19
+00:01:51,511 --> 00:01:52,293
+Číslo 3.
+
+20
+00:01:57,744 --> 00:01:59,179
+Co vás trápí?
+
+21
+00:01:59,778 --> 00:02:02,466
+Od včera mě bolí ucho, levé.
+
+22
+00:02:03,078 --> 00:02:04,695
+A hlava vás nebolí?
+
+23
+00:02:05,311 --> 00:02:07,999
+Ne, jenom ucho. A trochu špatně slyším.
+
+24
+00:02:10,344 --> 00:02:11,779
+Co vás trápí?
+
+25
+00:02:12,378 --> 00:02:15,066
+Od včera mě bolí ucho, levé.
+
+26
+00:02:15,678 --> 00:02:17,295
+A hlava vás nebolí?
+
+27
+00:02:17,911 --> 00:02:20,599
+Ne, jenom ucho. A trochu špatně slyším.
+
+28
+00:02:34,278 --> 00:02:35,138
+Číslo 4.
+
+29
+00:02:40,578 --> 00:02:42,482
+Petře, kde bude dnešní porada?
+
+30
+00:02:43,078 --> 00:02:47,386
+V kanceláři u šéfa je málo místa. Bude v zasedací místnosti.
+
+31
+00:02:47,978 --> 00:02:49,047
+V kolik?
+
+32
+00:02:49,644 --> 00:02:50,609
+Ve dvě.
+
+33
+00:02:52,944 --> 00:02:54,849
+Petře, kde bude dnešní porada?
+
+34
+00:02:55,444 --> 00:02:59,752
+V kanceláři u šéfa je málo místa. Bude v zasedací místnosti.
+
+35
+00:03:00,344 --> 00:03:01,413
+V kolik?
+
+36
+00:03:02,011 --> 00:03:02,975
+Ve dvě.
+
+37
+00:03:16,778 --> 00:03:17,585
+Číslo 5.
+
+38
+00:03:23,044 --> 00:03:24,662
+Pojedeme k moři autem?
+
+39
+00:03:25,278 --> 00:03:29,272
+Je to moc daleko, budeš unavený. Letenky jsou drahé.
+
+40
+00:03:29,878 --> 00:03:31,129
+Tak vlakem?
+
+41
+00:03:31,744 --> 00:03:35,974
+Vlak tam nejede. Pojedeme autobusem, je přímý a levný.
+
+42
+00:03:38,311 --> 00:03:39,928
+Pojedeme k moři autem?
+
+43
+00:03:40,544 --> 00:03:44,539
+Je to moc daleko, budeš unavený. Letenky jsou drahé.
+
+44
+00:03:45,144 --> 00:03:46,396
+Tak vlakem?
+
+45
+00:03:47,011 --> 00:03:51,241
+Vlak tam nejede. Pojedeme autobusem, je přímý a levný.
+
+46
+00:04:05,800 --> 00:04:17,266
+Úloha dvě. Uslyšíte pět krátkých oznámení. Ke každému vyberte jednu správnou odpověď A, B, C nebo D.
+
+47
+00:04:18,200 --> 00:04:19,060
+Číslo 6.
+
+48
+00:04:24,500 --> 00:04:34,059
+Vítejte na hradě Křivoklát. Prohlídka hradu stojí sto osmdesát korun, pro děti sto dvacet. Prohlídka věže stojí navíc padesát korun.
+
+49
+00:04:36,400 --> 00:04:45,959
+Vítejte na hradě Křivoklát. Prohlídka hradu stojí sto osmdesát korun, pro děti sto dvacet. Prohlídka věže stojí navíc padesát korun.
+
+50
+00:04:59,811 --> 00:05:00,723
+Číslo 7.
+
+51
+00:05:06,178 --> 00:05:15,867
+Dopravní informace. Silnice číslo devět u Mělníka je zavřená kvůli opravě mostu. Objížďka vede přes Mělník. U Kladna a Slaného jezdí auta bez problémů.
+
+52
+00:05:18,211 --> 00:05:27,900
+Dopravní informace. Silnice číslo devět u Mělníka je zavřená kvůli opravě mostu. Objížďka vede přes Mělník. U Kladna a Slaného jezdí auta bez problémů.
+
+53
+00:05:42,156 --> 00:05:43,146
+Číslo 8.
+
+54
+00:05:48,589 --> 00:05:59,114
+Dobrý den, kolegové. Dnešní menu v jídelně: polévka bramborová a hlavní jídlo hovězí guláš s knedlíkem. Řízek a rizoto budou zítra.
+
+55
+00:06:01,456 --> 00:06:11,981
+Dobrý den, kolegové. Dnešní menu v jídelně: polévka bramborová a hlavní jídlo hovězí guláš s knedlíkem. Řízek a rizoto budou zítra.
+
+56
+00:06:25,811 --> 00:06:26,749
+Číslo 9.
+
+57
+00:06:32,211 --> 00:06:43,389
+Velký zimní výprodej začíná v pondělí! Slevy až sedmdesát procent na zimní bundy, boty a čepice. Dnes a zítra připravujeme obchod.
+
+58
+00:06:45,744 --> 00:06:56,923
+Velký zimní výprodej začíná v pondělí! Slevy až sedmdesát procent na zimní bundy, boty a čepice. Dnes a zítra připravujeme obchod.
+
+59
+00:07:10,722 --> 00:07:11,660
+Číslo 10.
+
+60
+00:07:17,122 --> 00:07:32,532
+Informace pro cizince: když potřebujete pomoc, volejte jednotné evropské číslo sto dvanáct. Tam mluví i anglicky. Záchranka má číslo sto padesát pět, hasiči sto padesát a policie sto padesát osm.
+
+61
+00:07:34,889 --> 00:07:50,299
+Informace pro cizince: když potřebujete pomoc, volejte jednotné evropské číslo sto dvanáct. Tam mluví i anglicky. Záchranka má číslo sto padesát pět, hasiči sto padesát a policie sto padesát osm.
+
+62
+00:08:05,567 --> 00:08:15,125
+Úloha tři. Uslyšíte pět krátkých textů. Ke každému textu vyberte správnou možnost A až G. Dvě možnosti jsou navíc.
+
+63
+00:08:16,067 --> 00:08:17,083
+Číslo 11.
+
+64
+00:08:22,533 --> 00:08:31,543
+Jsem Natálie. Psa bych chtěla, ale bydlíme v malém bytě. Máme kočku, jmenuje se Micka a celý den spí.
+
+65
+00:08:33,900 --> 00:08:42,910
+Jsem Natálie. Psa bych chtěla, ale bydlíme v malém bytě. Máme kočku, jmenuje se Micka a celý den spí.
+
+66
+00:08:56,089 --> 00:08:57,105
+Číslo 12.
+
+67
+00:09:02,556 --> 00:09:10,625
+Jsem Oleh. Můj syn má alergii na srst, proto nemůžeme mít psa ani kočku. Máme želvu, je jí dvacet let.
+
+68
+00:09:12,989 --> 00:09:21,058
+Jsem Oleh. Můj syn má alergii na srst, proto nemůžeme mít psa ani kočku. Máme želvu, je jí dvacet let.
+
+69
+00:09:34,244 --> 00:09:35,313
+Číslo 13.
+
+70
+00:09:40,778 --> 00:09:47,045
+Jsem Rita. Mám papouška, který umí říct dobrý den česky! Každé ráno mě budí.
+
+71
+00:09:49,411 --> 00:09:55,678
+Jsem Rita. Mám papouška, který umí říct dobrý den česky! Každé ráno mě budí.
+
+72
+00:10:08,311 --> 00:10:09,406
+Číslo 14.
+
+73
+00:10:14,844 --> 00:10:22,653
+Jsem Martin. Zvířata mám rád, ale pořád cestuju za prací. Doma nemám žádné zvíře, nikdo by se o něj nestaral.
+
+74
+00:10:25,011 --> 00:10:32,819
+Jsem Martin. Zvířata mám rád, ale pořád cestuju za prací. Doma nemám žádné zvíře, nikdo by se o něj nestaral.
+
+75
+00:10:46,156 --> 00:10:47,250
+Číslo 15.
+
+76
+00:10:52,689 --> 00:10:59,008
+Jsem Aliya. V obýváku máme velké akvárium. Máme v něm deset barevných rybiček.
+
+77
+00:11:01,356 --> 00:11:07,675
+Jsem Aliya. V obýváku máme velké akvárium. Máme v něm deset barevných rybiček.
+
+78
+00:11:20,333 --> 00:11:30,258
+Úloha čtyři. Uslyšíte pět krátkých dialogů. Ke každému dialogu vyberte správný obrázek A až F. Jeden obrázek je navíc.
+
+79
+00:11:31,200 --> 00:11:32,478
+Číslo 16.
+
+80
+00:11:37,933 --> 00:11:42,189
+Mám dlouhé vlasy, chci je ostříhat. Kam mám jít?
+
+81
+00:11:42,800 --> 00:11:44,835
+Kadeřnictví je v prvním patře.
+
+82
+00:11:47,200 --> 00:11:51,456
+Mám dlouhé vlasy, chci je ostříhat. Kam mám jít?
+
+83
+00:11:52,067 --> 00:11:54,102
+Kadeřnictví je v prvním patře.
+
+84
+00:12:06,956 --> 00:12:07,946
+Číslo 17.
+
+85
+00:12:13,389 --> 00:12:16,965
+Chci začít cvičit a posilovat. Je tady nějaká posilovna?
+
+86
+00:12:17,556 --> 00:12:19,356
+Ano, fitko je vedle bazénu.
+
+87
+00:12:21,722 --> 00:12:25,299
+Chci začít cvičit a posilovat. Je tady nějaká posilovna?
+
+88
+00:12:25,889 --> 00:12:27,689
+Ano, fitko je vedle bazénu.
+
+89
+00:12:40,656 --> 00:12:41,803
+Číslo 18.
+
+90
+00:12:47,256 --> 00:12:50,832
+Mám objednanou prohlídku u doktora Malého. Kde ordinuje?
+
+91
+00:12:51,422 --> 00:12:54,111
+V tomhle domě, ve druhém patře.
+
+92
+00:12:56,456 --> 00:13:00,032
+Mám objednanou prohlídku u doktora Malého. Kde ordinuje?
+
+93
+00:13:00,622 --> 00:13:03,311
+V tomhle domě, ve druhém patře.
+
+94
+00:13:16,344 --> 00:13:17,439
+Číslo 19.
+
+95
+00:13:22,878 --> 00:13:26,402
+Chceme nakoupit oblečení a boty. Kde je obchodní centrum?
+
+96
+00:13:27,011 --> 00:13:29,151
+Jeďte autobusem až na konečnou.
+
+97
+00:13:31,511 --> 00:13:35,035
+Chceme nakoupit oblečení a boty. Kde je obchodní centrum?
+
+98
+00:13:35,644 --> 00:13:37,784
+Jeďte autobusem až na konečnou.
+
+99
+00:13:50,856 --> 00:13:51,637
+Číslo 20.
+
+100
+00:13:57,089 --> 00:14:00,613
+Mám hlad. Je tady blízko nějaká restaurace?
+
+101
+00:14:01,222 --> 00:14:04,015
+Ano, za rohem vaří výborná česká jídla.
+
+102
+00:14:06,356 --> 00:14:09,880
+Mám hlad. Je tady blízko nějaká restaurace?
+
+103
+00:14:10,489 --> 00:14:13,282
+Ano, za rohem vaří výborná česká jídla.
+
+104
+00:14:26,200 --> 00:14:30,926
+Úloha pět. Uslyšíte hlasovou zprávu. Doplňte pět informací.
+
+105
+00:14:36,867 --> 00:15:11,137
+Dobrý den, paní Hrytsenková, tady Jan Bureš z pojišťovny Kooperativa. Volám kvůli vaší nehodě. Potřebujeme ještě fotky poškozeného auta. Pošlete je prosím e-mailem do pátku dvacátého února. Náš technik se podívá na auto ve středu ve tři hodiny odpoledne. Opravu zaplatí pojišťovna, vy zaplatíte jen spoluúčast pět tisíc korun. Můj e-mail je bureš zavináč koop tečka cé zet. Bureš se píše bé u er e eš. Moje číslo je sedm tři sedm, dva nula nula, čtyři jedna šest. Na shledanou.
+
+106
+00:15:11,900 --> 00:15:13,334
+Ještě jednou.
+
+107
+00:15:14,100 --> 00:15:48,370
+Dobrý den, paní Hrytsenková, tady Jan Bureš z pojišťovny Kooperativa. Volám kvůli vaší nehodě. Potřebujeme ještě fotky poškozeného auta. Pošlete je prosím e-mailem do pátku dvacátého února. Náš technik se podívá na auto ve středu ve tři hodiny odpoledne. Opravu zaplatí pojišťovna, vy zaplatíte jen spoluúčast pět tisíc korun. Můj e-mail je bureš zavináč koop tečka cé zet. Bureš se píše bé u er e eš. Moje číslo je sedm tři sedm, dva nula nula, čtyři jedna šest. Na shledanou.
+
+108
+00:16:04,133 --> 00:16:29,496
+To je konec testu. Spočítejte si body. Za každou správnou odpověď máte jeden bod. Celou zkoušku si můžete zdarma vyzkoušet na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. Každý den nový kvíz najdete na našem Telegramu. A odebírejte kanál, každý den je tu nové video.
