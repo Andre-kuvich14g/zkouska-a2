@@ -28,6 +28,7 @@ def clean(t):
 P = Plan(f'z{N:02d}'); P.id = f'zk{N:02d}'; P.k = 'z'; P.side = None
 RN = int(os.environ.get('REAL', 0))  # Reálná zkouška 2026: číslo varianty 1–10
 ZK = dict(zk=RN or N, real=1) if RN else dict(zk=N)
+if RN and V.get('term'): ZK['term'] = V['term']
 chapters = []
 
 
@@ -62,7 +63,7 @@ def score(i, items, bad, good, uk, text):
 # ---------- ІНТРО ----------
 chap('Úvod')
 add(dict(kind='zk-intro', parts=[(nm, what, pts) for _, nm, what, pts in PARTS]),
-    (f'Reálná zkouška dva tisíce dvacet šest. Varianta {cznum(RN)}. Témata, která lidé na zkoušce opravdu dostali. Psaní a celá ústní zkouška.' if RN else f'Zkouška A2 nanečisto. Varianta {cznum(N)}. Psaní a celá ústní zkouška – jako na skutečné zkoušce.'), pad=0.6)
+    (f'Reálná zkouška dva tisíce dvacet šest. Termín {cznum(RN)}. {("Takhle vypadá zkouška " + V["say"] + ".") if V["say"].startswith("podle") else ("Takhle vypadala zkouška " + V["say"] + " podle lidí, kteří ji dělali.")} Psaní a celá ústní zkouška.' if RN and V.get('say') else f'Reálná zkouška dva tisíce dvacet šest. Varianta {cznum(RN)}. Témata, která lidé na zkoušce opravdu dostali. Psaní a celá ústní zkouška.' if RN else f'Zkouška A2 nanečisto. Varianta {cznum(N)}. Psaní a celá ústní zkouška – jako na skutečné zkoušce.'), pad=0.6)
 add(dict(kind='zk-how', items=['⏱ Když běží čas – odpovídejte nahlas', '⏸ Potřebujete víc času? Zastavte video', '✅ Potom vzorová odpověď a body'],
          uk='Коли йде таймер — відповідайте вголос · потрібно більше часу — зупиніть відео · потім зразок і бали'),
     'Když běží čas, odpovídejte nahlas. Potřebujete víc času? Zastavte video. Potom uslyšíte vzorovou odpověď a dáte si body.', pad=0.6)
@@ -107,6 +108,12 @@ sec_slide(2, '2 témata · 4 otázky ke každému', 'Na zkoušce: celé Mluvení
           '2 теми по 4 питання. Відповідайте повним реченням, у тому ж часі, що й питання',
           'Mluvení, úloha jedna. Zkoušející vám položí osm otázek ke dvěma tématům. Odpovídejte celou větou.')
 qn = 0
+if S.get('warm'):
+    wq, wa = S['warm']; wa = clean(masc(wa))
+    base = dict(kind='m-q', k=0, tot=8, q=wq, cz='Rozcvička', wu=1)
+    add(base, 'Na začátku se zkoušející skoro vždycky zeptá: ' + wq, v=EL_F, pad=0.4, sec='m', part='Mluvení 1 · rozcvička')
+    wait(dict(base, kind='m'), 5, 'Teď vy! Odpovězte nahlas.', 'm', 'Mluvení 1 · rozcvička')
+    add(dict(base, kind='m-a', a=wa), wa, pad=0.6, sec='m', part='Mluvení 1 · rozcvička')
 for ti, tp in enumerate(S['t1'], 1):
     add(dict(kind='zk-topic', i=ti, top=tp['topic']), f"Téma {cznum(ti) if ti > 1 else 'jedna'}: {tp['topic']}.", v=EL_F, pad=0.6, sec='m', part='Mluvení 1 · Otázky')
     for q, a in zip(tp['questions'], tp['answers']):
@@ -130,6 +137,11 @@ for ci, cd in enumerate(S['t2'], 1):
     add(dict(kind='d-chat', sit=sit, goal=goal, cues=cues, k=0, lines=list(lines), name=nm), fem(dl[0][1]), v=EL_F, pad=0.4, sec='d', part=f'Mluvení 2 · karta {ci}')
     k = 0
     for r, t in dl[1:]:
+        if r == 'u':
+            wait(dict(kind='d-chat', sit=sit, goal=goal, cues=cues, k=k, lines=list(lines), name=nm), 5, 'Odpovězte zkoušející!', 'd', f'Mluvení 2 · karta {ci}')
+            lines.append(['U', masc(t)]); lines = lines[-3:]
+            add(dict(kind='d-chat', sit=sit, goal=goal, cues=cues, k=k, lines=list(lines), name=nm), masc(t), pad=0.3, sec='d', part=f'Mluvení 2 · karta {ci}')
+            continue
         if r == 'U' and k < 4:
             k += 1
             wait(dict(kind='d-cue', sit=sit, goal=goal, cues=cues, k=k, lines=[], name=nm), 5, 'Teď vy! Zeptejte se.', 'd', f'Mluvení 2 · karta {ci}')
