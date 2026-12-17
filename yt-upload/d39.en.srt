@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:13,442
+Speaking, task 2. Card number 39. You're at the foreign police office. You want to apply for permanent residence. Ask four questions.
+
+2
+00:00:14,300 --> 00:00:20,201
+You're at the foreign police office. You want to apply for permanent residence.
+
+3
+00:00:21,067 --> 00:00:23,651
+Good afternoon. What can I do for you?
+
+4
+00:00:29,300 --> 00:00:31,701
+Hello, what documents do I need?
+
+5
+00:00:32,267 --> 00:00:36,026
+You need a passport, a photo and the exam certificate.
+
+6
+00:00:41,667 --> 00:00:43,049
+What's the fee?
+
+7
+00:00:43,600 --> 00:00:45,870
+The fee is 2,500 CZK.
+
+8
+00:00:51,533 --> 00:00:53,203
+How long will I wait?
+
+9
+00:00:53,767 --> 00:00:55,985
+The decision will be within 60 days.
+
+10
+00:01:01,633 --> 00:01:03,172
+Do I have to come in person?
+
+11
+00:01:03,733 --> 00:01:06,239
+Yes, you must submit the application in person.
+
+12
+00:01:06,900 --> 00:01:10,006
+Thank you for the information. Goodbye.
+
+13
+00:01:10,667 --> 00:01:11,918
+Goodbye.
+
+14
+00:01:12,567 --> 00:01:29,335
+Practise card 39 on the Zkouška A2 nanečisto website. Link in the description. You can buy the audio course “Zkouška A2 do sluchátek” — link in the description. A new quiz every day on our Telegram. Subscribe — a new video every day.

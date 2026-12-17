@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:13,154
+Psaní, úloha jedna. Formulář číslo 40. Město dělá průzkum o dopravě. Vyplňte dotazník. Odpovězte celou větou, minimálně deset slov.
+
+2
+00:00:14,000 --> 00:00:15,539
+Jak jezdíte po městě?
+
+3
+00:00:21,200 --> 00:00:24,620
+Po městě jezdím nejčastěji autobusem a někdy jezdím na kole.
+
+4
+00:00:25,667 --> 00:00:27,806
+Co se vám na dopravě ve městě nelíbí?
+
+5
+00:00:33,467 --> 00:00:38,010
+Nelíbí se mi, že autobusy večer jezdí málo a často mají zpoždění.
+
+6
+00:00:39,067 --> 00:00:40,736
+Co by ve městě pomohlo?
+
+7
+00:00:46,400 --> 00:00:50,812
+Ve městě by pomohly nové cyklostezky a víc parkovacích míst u nádraží.
+
+8
+00:00:51,867 --> 00:01:09,732
+Vyplňte formulář 40 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. Každý den nový kvíz najdete na našem Telegramu. A odebírejte kanál, každý den je tu nové video.

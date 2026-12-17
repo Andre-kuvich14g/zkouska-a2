@@ -1,0 +1,31 @@
+1
+00:00:00,200 --> 00:00:12,319
+Psaní, úloha jedna. Formulář číslo 39. Chcete v létě pracovat na brigádě. Vyplňte přihlášku. Odpovězte celou větou, minimálně deset slov.
+
+2
+00:00:13,167 --> 00:00:14,836
+Jakou práci chcete dělat?
+
+3
+00:00:20,500 --> 00:00:24,129
+Chci pracovat v kuchyni nebo jako pomocník v obchodě s ovocem.
+
+4
+00:00:25,167 --> 00:00:26,314
+Kdy můžete pracovat?
+
+5
+00:00:31,967 --> 00:00:35,177
+Pracovat můžu celý červenec a první dva týdny v srpnu.
+
+6
+00:00:36,233 --> 00:00:37,720
+Proč chcete brigádu?
+
+7
+00:00:43,367 --> 00:00:48,014
+Chci brigádu, protože potřebuju peníze na dovolenou a chci mluvit víc česky.
+
+8
+00:00:49,067 --> 00:01:07,533
+Vyplňte formulář 39 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. Každý den nový kvíz najdete na našem Telegramu. A odebírejte kanál, každý den je tu nové video.

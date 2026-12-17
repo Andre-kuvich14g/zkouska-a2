@@ -1,0 +1,87 @@
+1
+00:00:00,200 --> 00:00:10,124
+Speaking, task 1. Topic 40: Books and reading. Ten questions. Listen to the question and answer aloud.
+
+2
+00:00:10,967 --> 00:00:12,166
+Do you like reading?
+
+3
+00:00:17,800 --> 00:00:21,089
+Yes, I like reading, especially in the evening before bed.
+
+4
+00:00:21,933 --> 00:00:23,420
+What books do you read?
+
+5
+00:00:29,067 --> 00:00:31,442
+I read detective stories and books about history.
+
+6
+00:00:32,300 --> 00:00:35,171
+Do you read paper books or on your phone?
+
+7
+00:00:40,833 --> 00:00:44,175
+I mostly read on my phone, but I prefer paper books.
+
+8
+00:00:45,033 --> 00:00:46,781
+Where do you borrow books?
+
+9
+00:00:52,433 --> 00:00:54,756
+I borrow books from the town library.
+
+10
+00:00:55,600 --> 00:00:57,583
+How many books do you read a year?
+
+11
+00:01:03,233 --> 00:01:05,138
+I read about ten books a year.
+
+12
+00:01:06,000 --> 00:01:07,670
+Do you listen to audiobooks?
+
+13
+00:01:13,333 --> 00:01:16,675
+Yes, I listen to audiobooks in the car on the way to work.
+
+14
+00:01:17,533 --> 00:01:19,516
+What book did you read last?
+
+15
+00:01:25,167 --> 00:01:28,169
+The last thing I read was an Agatha Christie mystery.
+
+16
+00:01:29,033 --> 00:01:31,173
+What book did you like as a child?
+
+17
+00:01:36,833 --> 00:01:39,574
+As a child I loved the Brothers Grimm fairy tales.
+
+18
+00:01:40,433 --> 00:01:41,998
+What will you read next?
+
+19
+00:01:47,633 --> 00:01:50,426
+Next I'll read a Czech book for beginners.
+
+20
+00:01:51,267 --> 00:01:53,589
+Which book would you recommend to a friend?
+
+21
+00:01:59,233 --> 00:02:02,627
+I'd recommend The Little Prince, it's short and wise.
+
+22
+00:02:03,467 --> 00:02:22,220
+Great! Practise topic 40 on the Zkouška A2 nanečisto website. Link in the description. You can buy the audio course “Zkouška A2 do sluchátek” — link in the description. A new quiz every day on our Telegram. Subscribe — a new video every day.

@@ -1,0 +1,43 @@
+1
+00:00:00,200 --> 00:00:10,542
+Mluvení, úloha čtyři. Situace číslo 39. Zkoušející vám řekne situaci. Domluvte se s ní, vyberte jednu možnost a řekněte proč.
+
+2
+00:00:11,400 --> 00:00:19,522
+Zítra letíme na dovolenou. Jak pojedeme na letiště? Máš nějaký nápad? Můžeš vybírat z těchto možností.
+
+3
+00:00:25,167 --> 00:00:26,784
+Pojedeme taxíkem.
+
+4
+00:00:27,233 --> 00:00:28,720
+Taxík je moc drahý.
+
+5
+00:00:29,167 --> 00:00:30,706
+Tak pojedeme vlakem.
+
+6
+00:00:31,167 --> 00:00:32,836
+Vlak na letiště nejede.
+
+7
+00:00:33,300 --> 00:00:34,970
+Tak pojedeme autobusem.
+
+8
+00:00:35,433 --> 00:00:37,469
+A proč myslíš, že je to nejlepší?
+
+9
+00:00:37,933 --> 00:00:40,517
+Protože jezdí přímo na letiště a je levný.
+
+10
+00:00:40,967 --> 00:00:43,289
+Dobře, autobus jede v šest ráno.
+
+11
+00:00:43,733 --> 00:01:01,573
+Procvičte si situaci 39 na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. Každý den nový kvíz najdete na našem Telegramu. A odebírejte kanál, každý den je tu nové video.
