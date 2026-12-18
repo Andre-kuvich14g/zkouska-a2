@@ -24,7 +24,19 @@ P = gen.Plan('c01'); P.id = ID; P.k = 'c'; P.n = N; P.side = None
 chapters = []
 def T(): return round(sum(s['dur'] for s in P.segs), 2)
 def chap(t): chapters.append((T(), t))
+import re as _re
+from tts_cs import say_cs as _say
+_FIX = [('ve dva. patře', 've druhém patře'), ('patnáct. den', 'patnáctý den'), ('do sedm oznámit', 'do sedmi hodin oznámit'),
+        ('od sedm do patnáct třicet', 'od sedmi do patnácti třiceti'), ('deset %', 'deset procent'), ('Pozor!.', 'Pozor!'),
+        ('Po + St sedmnáct:', 'pondělí a středa v sedmnáct hodin:'), ('Út + Čt osmnáct:', 'úterý a čtvrtek v osmnáct hodin:'),
+        (' / lekce', ' za lekci'), ('… něco … Kč.', '… něco … korun.')]
+def _fix(t):
+    if not t: return t
+    t = _say(t)
+    for a, b in _FIX: t = t.replace(a, b)
+    return _re.sub(r'(ledna|února|března|dubna|května|června|července|srpna|září|října|listopadu|prosince) ([A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ])', r'\1. \2', t)
 def add(slide, text=None, v=EL_M, pad=0.8, sec='c'):
+    text = _fix(text)
     P.add(dict(slide, cela=1, bonus=LABEL), text, v=v, pad=pad, side='')
     P.segs[-1]['slide']['sec'] = sec
 def wait(slide, n=5, msg='Vyberte odpověď'):
