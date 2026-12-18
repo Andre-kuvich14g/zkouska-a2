@@ -16,12 +16,12 @@ OUTD = os.environ.get('TERM_OUT', '/home/claude/kurz_out/3_Bonus/Realna_zkouska'
 V = json.load(open(os.path.join(ROOT, 'tools', 'yt', 'bonus', f'term{N:02d}.json'), encoding='utf-8'))
 TMP = f'/tmp/term_audio_{N}'; os.makedirs(TMP, exist_ok=True)
 FAST = 1.15
-name = f"Realna_zkouska_Termin_{N:02d}_{V['term'].replace('.', '').replace(' ', '_').replace('(', '').replace(')', '')}"
+name = f"Realna_zkouska_Varianta_{N:02d}"
 
 if not HARD:
     mp4 = os.path.join(ROOT, 'yt-upload', f'zk{60 + N}.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mp4, '-vn', '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '44100', '-ac', '1', '-b:a', '96k',
-                    '-metadata', f"title=Reálná zkouška 2026 · Termín {N} ({V['term']})", '-metadata', 'artist=Zkouška A2 nanečisto', f'{OUTD}/{name}.mp3'], check=True)
+                    '-metadata', f"title=Reálná zkouška 2026 · Varianta {N}", '-metadata', 'artist=Zkouška A2 nanečisto', f'{OUTD}/{name}.mp3'], check=True)
     print(f'{OUTD}/{name}.mp3'); sys.exit()
 
 SEQ = []  # (voice, text, pad, fast) | ('wait', n)
@@ -31,7 +31,7 @@ def me(t, pad=0.6): say(masc(t), EL_M, pad, False)
 def wait(n=3): SEQ.append(('wait', n))
 
 S = V['speaking']
-say(f"Těžký režim. Termín {cznum(N) if N > 1 else 'jedna'}. Zkoušející mluví rychleji a ptá se dál. Na odpověď máte jen tři sekundy. Když potřebujete víc času, zastavte nahrávku.", pad=1.0)
+say(f"Těžký režim. Varianta {cznum(N) if N > 1 else 'jedna'}. Zkoušející mluví rychleji a ptá se dál. Na odpověď máte jen tři sekundy. Když potřebujete víc času, zastavte nahrávku.", pad=1.0)
 say('Mluvení, úloha jedna.', pad=0.5)
 wq, wa = S['warm']; ex(wq); wait(); me(wa)
 xs = S.get('x', [])
@@ -89,5 +89,5 @@ for it in SEQ:
 lst = f'{TMP}/list.txt'; open(lst, 'w').write(''.join(f"file '{x}'\n" for x in parts))
 out = f'{OUTD}/{name}_tezky_rezim.mp3'
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '44100', '-ac', '1', '-b:a', '96k',
-                '-metadata', f"title=Reálná zkouška 2026 · Termín {N} · těžký režim", '-metadata', 'artist=Zkouška A2 nanečisto', out], check=True)
+                '-metadata', f"title=Reálná zkouška 2026 · Varianta {N} · těžký režim", '-metadata', 'artist=Zkouška A2 nanečisto', out], check=True)
 print(out, round(voice.dur(out)), 's')

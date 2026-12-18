@@ -28,7 +28,7 @@ def clean(t):
 P = Plan(f'z{N:02d}'); P.id = f'zk{N:02d}'; P.k = 'z'; P.side = None
 RN = int(os.environ.get('REAL', 0))  # Reálná zkouška 2026: číslo varianty 1–10
 ZK = dict(zk=RN or N, real=1) if RN else dict(zk=N)
-if RN and V.get('term'): ZK['term'] = V['term']
+# дати термінів не показуємо (рішення Андре 18.12)
 chapters = []
 
 
@@ -63,7 +63,7 @@ def score(i, items, bad, good, uk, text):
 # ---------- ІНТРО ----------
 chap('Úvod')
 add(dict(kind='zk-intro', parts=[(nm, what, pts) for _, nm, what, pts in PARTS]),
-    (f'Reálná zkouška dva tisíce dvacet šest. Termín {cznum(RN)}. {("Takhle vypadá zkouška " + V["say"] + ".") if V["say"].startswith("podle") else ("Takhle vypadala zkouška " + V["say"] + " podle lidí, kteří ji dělali.")} Psaní a celá ústní zkouška.' if RN and V.get('say') else f'Reálná zkouška dva tisíce dvacet šest. Varianta {cznum(RN)}. Témata, která lidé na zkoušce opravdu dostali. Psaní a celá ústní zkouška.' if RN else f'Zkouška A2 nanečisto. Varianta {cznum(N)}. Psaní a celá ústní zkouška – jako na skutečné zkoušce.'), pad=0.6)
+    (f'Reálná zkouška dva tisíce dvacet šest. Termín {cznum(RN)}. {("Takhle vypadá zkouška " + V["say"] + ".") if V["say"].startswith("podle") else ("Takhle vypadala zkouška " + V["say"] + " podle lidí, kteří ji dělali.")} Psaní a celá ústní zkouška.' if False else f'Reálná zkouška dva tisíce dvacet šest. Varianta {cznum(RN)}. Témata, která lidé na zkoušce opravdu dostali. Psaní a celá ústní zkouška.' if RN else f'Zkouška A2 nanečisto. Varianta {cznum(N)}. Psaní a celá ústní zkouška – jako na skutečné zkoušce.'), pad=0.6)
 add(dict(kind='zk-how', items=['⏱ Když běží čas – odpovídejte nahlas', '⏸ Potřebujete víc času? Zastavte video', '✅ Potom vzorová odpověď a body'],
          uk='Коли йде таймер — відповідайте вголос · потрібно більше часу — зупиніть відео · потім зразок і бали'),
     'Když běží čas, odpovídejte nahlas. Potřebujete víc času? Zastavte video. Potom uslyšíte vzorovou odpověď a dáte si body.', pad=0.6)
