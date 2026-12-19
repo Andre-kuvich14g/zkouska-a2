@@ -7,10 +7,31 @@ import json, os, re, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 U = 'https://zkouska-a2.cz/kurz/?utm_source=youtube&utm_medium=video&utm_campaign=kurz&utm_content={k}'
-CS = '🎧 Audiokurz Zkouška A2 do sluchátek si můžete koupit (MP3 + PDF + 2 exkluzivní zkoušky) – vánoční cena 449 Kč do 6. 1.: ' + U
-TR = {'uk': '🎧 Аудіокурс «Zkouška A2 do sluchátek» можна купити (MP3 + PDF) – різдвяна ціна 449 Kč до 6.01: ' + U,
-      'ru': '🎧 Аудиокурс «Zkouška A2 do sluchátek» можно купить (MP3 + PDF) – рождественская цена 449 Kč до 6.01: ' + U,
-      'en': '🎧 Buy the audio course “Zkouška A2 do sluchátek” (MP3 + PDF) – Christmas price 449 CZK until 6 Jan: ' + U,
+import datetime as _dt
+# Розклад цін (правило Андре 19.12.2026): діє акція → її ціна й дата; акції немає → стандартна ціна без дати.
+PROMOS = [  # (від, до включно, ціна, cs, uk/ru, en)
+    ('2026-12-19', '2027-01-06', 449, 'vánoční cena 449 Kč do 6. 1.', ('різдвяна ціна 449 Kč до 6.01', 'рождественская цена 449 Kč до 6.01'), 'Christmas price 449 CZK until 6 Jan'),
+]
+STANDARD = [('2027-01-07', 499), ('2027-01-15', 699)]  # стандартна ціна з дати
+
+
+def price_note(day=None):
+    d = (day or _dt.date.today()).isoformat()
+    for a, b, _, cs, (uk, ru), en in PROMOS:
+        if a <= d <= b: return {'cs': cs, 'uk': uk, 'ru': ru, 'en': en}
+    pr = None
+    for a, v in STANDARD:
+        if d >= a: pr = v
+    if pr is None: return None
+    return {'cs': f'{pr} Kč', 'uk': f'{pr} Kč', 'ru': f'{pr} Kč', 'en': f'{pr} CZK'}
+
+
+_N = price_note()
+_t = lambda l: (' – ' + _N[l]) if _N else ''
+CS = '🎧 Audiokurz Zkouška A2 do sluchátek si můžete koupit (MP3 + PDF + 2 exkluzivní zkoušky)' + _t('cs') + ': ' + U
+TR = {'uk': '🎧 Аудіокурс «Zkouška A2 do sluchátek» можна купити (MP3 + PDF)' + _t('uk') + ': ' + U,
+      'ru': '🎧 Аудиокурс «Zkouška A2 do sluchátek» можно купить (MP3 + PDF)' + _t('ru') + ': ' + U,
+      'en': '🎧 Buy the audio course “Zkouška A2 do sluchátek” (MP3 + PDF)' + _t('en') + ': ' + U,
       'vi': '🎧 Mua khóa học audio “Zkouška A2 do sluchátek” (MP3 + PDF): ' + U}
 
 
