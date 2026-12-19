@@ -28,11 +28,11 @@ def price_note(day=None):
 
 _N = price_note()
 _t = lambda l: (' – ' + _N[l]) if _N else ''
-CS = '🎧 Audiokurz Zkouška A2 do sluchátek si můžete koupit (MP3 + PDF + 2 exkluzivní zkoušky)' + _t('cs') + ': ' + U
-TR = {'uk': '🎧 Аудіокурс «Zkouška A2 do sluchátek» можна купити (MP3 + PDF)' + _t('uk') + ': ' + U,
-      'ru': '🎧 Аудиокурс «Zkouška A2 do sluchátek» можно купить (MP3 + PDF)' + _t('ru') + ': ' + U,
-      'en': '🎧 Buy the audio course “Zkouška A2 do sluchátek” (MP3 + PDF)' + _t('en') + ': ' + U,
-      'vi': '🎧 Mua khóa học audio “Zkouška A2 do sluchátek” (MP3 + PDF): ' + U}
+CS = '🎧 Audiokurz Zkouška A2 do sluchátek si můžete koupit (MP3 + PDF + 2 exkluzivní zkoušky + 🆕 Reálná zkouška 2026: 15 variant)' + _t('cs') + ': ' + U
+TR = {'uk': '🎧 Аудіокурс «Zkouška A2 do sluchátek» можна купити (MP3 + PDF + 🆕 Reálná zkouška 2026: 15 варіантів)' + _t('uk') + ': ' + U,
+      'ru': '🎧 Аудиокурс «Zkouška A2 do sluchátek» можно купить (MP3 + PDF + 🆕 Reálná zkouška 2026: 15 вариантов)' + _t('ru') + ': ' + U,
+      'en': '🎧 Buy the audio course “Zkouška A2 do sluchátek” (MP3 + PDF + 🆕 Reálná zkouška 2026: 15 versions)' + _t('en') + ': ' + U,
+      'vi': '🎧 Mua khóa học audio “Zkouška A2 do sluchátek” (MP3 + PDF + Reálná zkouška 2026): ' + U}
 
 
 def add(desc, line):
