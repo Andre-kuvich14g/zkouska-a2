@@ -7,10 +7,10 @@ import json, os, re, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 U = 'https://zkouska-a2.cz/kurz/?utm_source=youtube&utm_medium=video&utm_campaign=kurz&utm_content={k}'
-CS = '🎧 Audiokurz Zkouška A2 do sluchátek si můžete koupit (MP3 + PDF + 2 exkluzivní zkoušky): ' + U
-TR = {'uk': '🎧 Аудіокурс «Zkouška A2 do sluchátek» можна купити (MP3 + PDF): ' + U,
-      'ru': '🎧 Аудиокурс «Zkouška A2 do sluchátek» можно купить (MP3 + PDF): ' + U,
-      'en': '🎧 Buy the audio course “Zkouška A2 do sluchátek” (MP3 + PDF): ' + U,
+CS = '🎧 Audiokurz Zkouška A2 do sluchátek si můžete koupit (MP3 + PDF + 2 exkluzivní zkoušky) – vánoční cena 449 Kč do 6. 1.: ' + U
+TR = {'uk': '🎧 Аудіокурс «Zkouška A2 do sluchátek» можна купити (MP3 + PDF) – різдвяна ціна 449 Kč до 6.01: ' + U,
+      'ru': '🎧 Аудиокурс «Zkouška A2 do sluchátek» можно купить (MP3 + PDF) – рождественская цена 449 Kč до 6.01: ' + U,
+      'en': '🎧 Buy the audio course “Zkouška A2 do sluchátek” (MP3 + PDF) – Christmas price 449 CZK until 6 Jan: ' + U,
       'vi': '🎧 Mua khóa học audio “Zkouška A2 do sluchátek” (MP3 + PDF): ' + U}
 
 

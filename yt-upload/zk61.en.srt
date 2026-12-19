@@ -7,329 +7,377 @@ Real Exam 2026. Version 1. Topics people actually got in the exam. Writing and t
 When the timer runs, answer out loud. Need more time? Pause the video. Then you'll hear a model answer and score yourself.
 
 3
-00:00:20,833 --> 00:00:35,277
-Writing, task one. Form. You spent a weekend in a hotel. The hotel asks you for a review. Answer the questions in the questionnaire. Answer each question in a full sentence, at least ten words.
+00:00:20,833 --> 00:00:34,676
+Writing, task 1. Form. You had lunch in a restaurant. The restaurant asks you to fill in a short questionnaire. Answer each question in a full sentence, at least ten words.
 
 4
-00:00:36,433 --> 00:00:39,017
-How did you find out about our hotel?
+00:00:35,833 --> 00:00:37,973
+Why did you choose our restaurant?
 
 5
-00:00:44,667 --> 00:00:48,322
-I found out about your hotel from a colleague who was here last summer.
+00:00:43,633 --> 00:00:48,647
+I chose your restaurant because it's close to my work and a colleague recommended it.
 
 6
-00:00:49,367 --> 00:00:51,271
-What did you like most about the hotel?
+00:00:49,700 --> 00:00:51,239
+What did you eat here?
 
 7
-00:00:56,933 --> 00:01:00,745
-I liked the big breakfast and the nice view of the forest from the room the most.
+00:00:56,900 --> 00:01:01,992
+I had chicken soup and then svíčková with dumplings, and lemonade to drink.
 
 8
-00:01:01,800 --> 00:01:03,522
-What could we do better?
+00:01:03,033 --> 00:01:04,598
+What could we improve?
 
 9
-00:01:09,167 --> 00:01:12,978
-I think you could have faster internet and a quieter fridge in the room.
+00:01:10,233 --> 00:01:14,907
+I think you could have more vegetarian dishes and faster service at lunchtime.
 
 10
-00:01:14,033 --> 00:01:23,696
+00:01:15,967 --> 00:01:25,630
 How many points? Full ten-word sentences that answer the question give you up to eight points. One word, like 'I run', is not enough.
 
 11
-00:01:25,433 --> 00:01:40,608
-Writing, task 2. E-mail. A friend invited you to her birthday party but you can't come. Write her an e-mail and apologise. One sentence per picture, at least thirty-five words in total.
+00:01:27,367 --> 00:01:41,810
+Writing, task 2. E-mail. Your friend Jana invited you to her birthday on Saturday. You can't come. Write her an e-mail and apologise. One sentence per picture, at least thirty-five words in total.
 
 12
-00:01:48,767 --> 00:01:49,966
-Hi Petra,
+00:01:49,967 --> 00:01:51,035
+Hi Jana,
 
 13
-00:01:50,200 --> 00:02:00,777
-How many points? The e-mail is worth up to twelve points. Careful: under thirty-five words means zero points. Write a full sentence for each picture.
+00:01:51,300 --> 00:01:53,884
+thank you very much for the invitation to your birthday.
 
 14
-00:02:02,533 --> 00:02:10,237
-Speaking, task one. The examiner will ask you eight questions on two topics. Answer in full sentences.
+00:01:54,133 --> 00:01:56,116
+Unfortunately I can't come on Saturday.
 
 15
-00:02:11,400 --> 00:02:13,017
-Topic 1: Weather.
+00:01:56,367 --> 00:01:58,820
+My family and I are going to Olomouc by bus.
 
 16
-00:02:13,767 --> 00:02:15,306
-What's the weather like today?
+00:01:59,067 --> 00:02:04,211
+In the morning we'll go to a museum and in the afternoon to the zoo, because my son loves animals.
 
 17
-00:02:20,867 --> 00:02:24,077
-Today it's cold and a bit windy, but it isn't snowing.
+00:02:04,467 --> 00:02:06,424
+Can we meet next week?
 
 18
-00:02:24,833 --> 00:02:27,339
-What weather do you like best and why?
+00:02:06,667 --> 00:02:08,101
+I have a present for you.
 
 19
-00:02:32,900 --> 00:02:36,424
-I like warm spring best because I can go out without a jacket.
+00:02:08,367 --> 00:02:18,944
+How many points? The e-mail is worth up to twelve points. Careful: under thirty-five words means zero points. Write a full sentence for each picture.
 
 20
-00:02:37,167 --> 00:02:39,751
-When do you check the weather forecast?
+00:02:20,700 --> 00:02:28,404
+Speaking, task one. The examiner will ask you eight questions on two topics. Answer in full sentences.
 
 21
-00:02:45,300 --> 00:02:48,641
-I check the forecast on my phone in the evening when I plan the next day.
+00:02:29,567 --> 00:02:34,632
+At the start the examiner almost always asks: Where are you from?
 
 22
-00:02:49,400 --> 00:02:52,088
-What will you do at the weekend if it rains?
+00:02:40,167 --> 00:02:44,422
+I'm from Ukraine, from Kharkiv. I've lived in Czechia for four years.
 
 23
-00:02:57,633 --> 00:03:01,158
-If it rains, we'll stay at home and watch a film.
+00:02:45,167 --> 00:02:46,784
+Topic 1: Weather.
 
 24
-00:03:01,900 --> 00:03:03,570
-Topic 2: Housing.
+00:02:47,533 --> 00:02:49,255
+What weather do you like?
 
 25
-00:03:04,333 --> 00:03:05,585
-Where do you live?
+00:02:54,800 --> 00:02:58,377
+I like sunny weather when it's around twenty degrees.
 
 26
-00:03:11,133 --> 00:03:14,292
-I live in a small flat in Mělník, near the station.
+00:02:59,133 --> 00:03:00,672
+What was the weather like yesterday?
 
 27
-00:03:15,033 --> 00:03:16,468
-What is your flat like?
+00:03:06,233 --> 00:03:09,052
+Yesterday it was cloudy and it rained a little in the afternoon.
 
 28
-00:03:22,033 --> 00:03:25,244
-My flat has two rooms plus a kitchen, a balcony and a new kitchen.
+00:03:09,800 --> 00:03:12,384
+When do you check the weather forecast?
 
 29
-00:03:26,000 --> 00:03:28,401
-What would you like to change in your flat?
+00:03:17,933 --> 00:03:21,640
+I check the forecast on my mobile in the evening when I plan the next day.
 
 30
-00:03:33,967 --> 00:03:36,969
-I'd like a new sofa and a bigger table for the living room.
+00:03:22,400 --> 00:03:25,271
+What will you do if it rains all weekend?
 
 31
-00:03:37,733 --> 00:03:40,108
-Where would you like to live in ten years?
+00:03:30,833 --> 00:03:34,044
+I'll stay at home, cook and watch a film.
 
 32
-00:03:45,667 --> 00:03:48,407
-In ten years I'd like to live in a house with a garden.
+00:03:34,800 --> 00:03:36,470
+Topic 2: Sport.
 
 33
-00:03:49,167 --> 00:03:58,490
-How many points? One point per question, eight in total. One word isn't enough – answer in a full sentence, ideally two.
+00:03:37,233 --> 00:03:38,798
+What sport do you like?
 
 34
-00:04:00,233 --> 00:04:09,661
-Speaking, task two. You get two cards. For each card you ask four questions: three from the prompts and one of your own.
+00:03:44,333 --> 00:03:46,708
+I like football, and in summer I like swimming.
 
 35
-00:04:10,800 --> 00:04:16,231
-Card 1. You are at a language school. You want to sign up for a Czech course.
+00:03:47,467 --> 00:03:49,789
+What sport did you do as a child?
 
 36
-00:04:16,967 --> 00:04:19,551
-Good afternoon. What can I do for you?
+00:03:55,333 --> 00:03:57,891
+As a child I played football and rode a bike.
 
 37
-00:04:25,100 --> 00:04:27,658
-Hello, when does the Czech course start?
+00:03:58,633 --> 00:04:01,034
+What sport would you like to learn?
 
 38
-00:04:28,100 --> 00:04:30,919
-The course starts on Monday 12 January.
+00:04:06,600 --> 00:04:09,941
+I'd like to learn to ski because there are beautiful mountains in Czechia.
 
 39
-00:04:36,467 --> 00:04:37,901
-How much is the course?
+00:04:10,700 --> 00:04:13,153
+Where can you do sport in your town?
 
 40
-00:04:38,367 --> 00:04:42,257
-The course costs 4,500 CZK for ten lessons.
+00:04:18,700 --> 00:04:22,277
+I can do sport in the park, at the stadium or at the pool.
 
 41
-00:04:47,800 --> 00:04:49,783
-Will I get a certificate at the end?
+00:04:23,033 --> 00:04:32,357
+How many points? One point per question, eight in total. One word isn't enough – answer in a full sentence, ideally two.
 
 42
-00:04:50,233 --> 00:04:52,974
-Yes, you'll get a certificate at the end of the course.
+00:04:34,100 --> 00:04:43,528
+Speaking, task two. You get two cards. For each card you ask four questions: three from the prompts and one of your own.
 
 43
-00:04:58,533 --> 00:05:00,203
-How many people are in the group?
+00:04:44,667 --> 00:04:49,575
+Card 1. You are in a clothes shop. You want to buy a winter jacket.
 
 44
-00:05:00,667 --> 00:05:03,303
-There are at most ten people in the group.
+00:04:50,333 --> 00:04:52,891
+Hello, can I help you?
 
 45
-00:05:03,867 --> 00:05:06,973
-Thank you for the information. Goodbye.
+00:04:58,433 --> 00:05:02,480
+Hello, I'm looking for a winter jacket. Do you have it in black?
 
 46
-00:05:07,533 --> 00:05:09,020
-Thank you, goodbye.
+00:05:02,933 --> 00:05:07,006
+Yes, we have black and blue. What size do you need?
 
 47
-00:05:09,567 --> 00:05:14,528
-Card 2. You are at the post office. You want to send a parcel to Ukraine.
+00:05:12,567 --> 00:05:14,289
+I need size L.
 
 48
-00:05:15,267 --> 00:05:17,851
-Good afternoon. What can I do for you?
+00:05:14,733 --> 00:05:16,220
+Just a moment… yes, here it is.
 
 49
-00:05:23,400 --> 00:05:27,812
-Hello, I want to send a parcel to Ukraine. How much does it cost?
+00:05:21,767 --> 00:05:23,750
+Do you also have it in XL?
 
 50
-00:05:28,267 --> 00:05:32,261
-A parcel up to five kilos costs 690 CZK.
+00:05:24,200 --> 00:05:26,105
+We only have XL in blue.
 
 51
-00:05:37,800 --> 00:05:39,417
-How long will it take?
+00:05:31,667 --> 00:05:33,206
+How much is the black one?
 
 52
-00:05:39,867 --> 00:05:41,824
-The parcel will get there in about a week.
+00:05:33,667 --> 00:05:36,120
+It costs 2,400 CZK.
 
 53
-00:05:47,367 --> 00:05:48,932
-What am I not allowed to put in the parcel?
+00:05:41,667 --> 00:05:43,754
+Can I return it if it doesn't fit?
 
 54
-00:05:49,367 --> 00:05:52,107
-You can't send medicines or alcohol.
+00:05:44,200 --> 00:05:46,418
+Yes, within thirty days with the receipt.
 
 55
-00:05:57,667 --> 00:05:59,232
-Can I pay by card?
+00:05:46,967 --> 00:05:48,871
+Thank you, I'll take it.
 
 56
-00:05:59,667 --> 00:06:01,467
-Yes, you can pay by card.
+00:05:49,433 --> 00:05:51,651
+Great, you can pay at the till.
 
 57
-00:06:02,033 --> 00:06:05,140
-Thank you for the information. Goodbye.
+00:05:52,200 --> 00:05:58,101
+Card 2. You're calling an estate agency. You want to rent a flat from an advert.
 
 58
-00:06:05,700 --> 00:06:08,388
-Here's your receipt. Goodbye.
+00:05:58,867 --> 00:06:01,686
+Domov estate agency, good afternoon.
 
 59
-00:06:08,933 --> 00:06:16,533
-How many points? Both cards are worth up to twelve points. Don't just read the word on the card – turn it into a full polite question.
+00:06:07,233 --> 00:06:11,280
+Hello, I'm calling about the flat in the advert. How many rooms does it have?
 
 60
-00:06:18,267 --> 00:06:24,351
-Speaking, task three. Tell a story from four pictures. Always in the past tense.
+00:06:11,733 --> 00:06:15,362
+It's a 2+kk flat. How long would you like it for?
 
 61
-00:06:25,500 --> 00:06:27,953
-What happened to Mr Novotný yesterday?
+00:06:20,900 --> 00:06:22,805
+For a year, maybe longer.
 
 62
-00:06:33,600 --> 00:06:36,300
-Yesterday morning Mr Novotný got a stomach ache.
+00:06:23,267 --> 00:06:24,571
+That's fine.
 
 63
-00:06:36,500 --> 00:06:39,200
-He was sitting at home in an armchair and his wife was worried about him.
+00:06:30,133 --> 00:06:31,385
+How much is the rent?
 
 64
-00:06:39,400 --> 00:06:40,833
-So he went to the doctor.
+00:06:31,833 --> 00:06:34,626
+The rent is 15,000 CZK a month.
 
 65
-00:06:41,033 --> 00:06:45,067
-But when he got to the surgery, there was a sign on the door saying it was closed today.
+00:06:40,167 --> 00:06:42,150
+And how much are the energy charges?
 
 66
-00:06:45,267 --> 00:06:47,367
-Then Mr Novotný went to the pharmacy.
+00:06:42,600 --> 00:06:44,583
+About 3,000 CZK a month.
 
 67
-00:06:47,567 --> 00:06:51,133
-The pharmacist gave him medicine and told him to drink a lot and rest.
+00:06:50,133 --> 00:06:51,516
+Can I have a dog there?
 
 68
-00:06:51,333 --> 00:06:53,333
-At home he took the medicine and lay down.
+00:06:51,967 --> 00:06:53,349
+A small dog, yes.
 
 69
-00:06:53,533 --> 00:06:56,867
-In the evening he felt better, ate a banana and smiled.
+00:06:53,900 --> 00:06:57,111
+Great. Thank you, goodbye.
 
 70
-00:06:57,067 --> 00:07:03,935
-How many points? The story is worth up to ten points. The key is the past tense and all four pictures.
+00:06:57,667 --> 00:06:58,918
+Goodbye.
 
 71
-00:07:05,700 --> 00:07:13,770
-Speaking, task four. Agree with the examiner. Here you use the informal 'ty'. Choose one option and say why.
+00:06:59,467 --> 00:07:07,066
+How many points? Both cards are worth up to twelve points. Don't just read the word on the card – turn it into a full polite question.
 
 72
-00:07:14,933 --> 00:07:22,350
-We want to go on a trip to Brno together on Saturday. How shall we travel? Any ideas? You can choose from these options.
+00:07:08,800 --> 00:07:14,884
+Speaking, task three. Tell a story from four pictures. Always in the past tense.
 
 73
-00:07:28,000 --> 00:07:29,565
-How about by motorbike?
+00:07:16,033 --> 00:07:18,487
+What happened to Mr Novotný yesterday?
 
 74
-00:07:30,000 --> 00:07:32,375
-Not by motorbike, it's dangerous in winter.
+00:07:24,133 --> 00:07:26,833
+Yesterday morning Mr Novotný got a stomach ache.
 
 75
-00:07:37,833 --> 00:07:39,216
-Then by bus?
+00:07:27,033 --> 00:07:29,633
+He sat in the armchair and his wife was worried about him.
 
 76
-00:07:39,667 --> 00:07:41,833
-I always feel sick on the bus.
+00:07:29,833 --> 00:07:32,933
+So he went to the doctor, but the surgery was closed.
 
 77
-00:07:47,267 --> 00:07:48,414
-Then by train.
+00:07:33,133 --> 00:07:36,333
+Then he went to the pharmacy and the pharmacist gave him tablets.
 
 78
-00:07:48,867 --> 00:07:50,406
-And why do you want to go this way?
+00:07:36,533 --> 00:07:38,800
+At home he took them and rested.
 
 79
-00:07:55,867 --> 00:07:59,339
-Because there's enough room on the train and we can have a coffee on the way.
+00:07:39,000 --> 00:07:40,667
+In the evening he felt better.
 
 80
-00:07:59,800 --> 00:08:02,802
-OK, we'll go by train. I'll buy the tickets.
+00:07:40,867 --> 00:07:44,233
+He sat in the armchair eating a banana and his wife was happy.
 
 81
-00:08:03,267 --> 00:08:10,370
-How many points? The agreement task is worth up to seven points. And pronunciation across the whole speaking part gives up to three more.
+00:07:44,433 --> 00:07:51,301
+How many points? The story is worth up to ten points. The key is the past tense and all four pictures.
 
 82
-00:08:12,133 --> 00:08:25,636
-Add up your points. Speaking gives up to forty points and you need at least twenty-four. Writing gives twenty – together with reading and listening you need at least forty-two of seventy in the written part.
+00:07:53,067 --> 00:08:01,136
+Speaking, task four. Agree with the examiner. Here you use the informal 'ty'. Choose one option and say why.
 
 83
-00:08:27,400 --> 00:08:40,407
-How many points did you get? Write in the comments. You can buy the full audio course “Zkouška A2 do sluchátek” – the link is in the description. And subscribe – the next version is coming soon.
+00:08:02,300 --> 00:08:06,608
+We want to go to Brno on Saturday. How will we get there? Any ideas?
 
 84
-00:08:42,367 --> 00:08:48,764
+00:08:12,267 --> 00:08:13,884
+What if we went by car?
+
+85
+00:08:14,333 --> 00:08:17,022
+Not by car, there are traffic jams on the motorway on Saturdays.
+
+86
+00:08:22,467 --> 00:08:23,849
+Then by bus?
+
+87
+00:08:24,300 --> 00:08:26,466
+I always feel sick on the bus.
+
+88
+00:08:31,900 --> 00:08:33,439
+Then let's take the train.
+
+89
+00:08:33,900 --> 00:08:35,230
+And why by train?
+
+90
+00:08:40,667 --> 00:08:45,680
+Because it's fast and comfortable. We can have coffee on the way and we don't have to drive.
+
+91
+00:08:46,133 --> 00:08:48,404
+OK, by train then. Will you buy the tickets?
+
+92
+00:08:53,867 --> 00:08:56,242
+Sure, I'll buy them in the app.
+
+93
+00:08:56,700 --> 00:09:03,803
+How many points? The agreement task is worth up to seven points. And pronunciation across the whole speaking part gives up to three more.
+
+94
+00:09:05,567 --> 00:09:19,070
+Add up your points. Speaking gives up to forty points and you need at least twenty-four. Writing gives twenty – together with reading and listening you need at least forty-two of seventy in the written part.
+
+95
+00:09:20,833 --> 00:09:33,840
+How many points did you get? Write in the comments. You can buy the full audio course “Zkouška A2 do sluchátek” – the link is in the description. And subscribe – the next version is coming soon.
+
+96
+00:09:35,800 --> 00:09:42,198
 You can take the whole exam, including reading and listening, for free on the Zkouška A2 nanečisto website. The link is in the description.

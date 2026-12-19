@@ -1,0 +1,439 @@
+1
+00:00:00,200 --> 00:00:09,628
+Poslech. Cvičný test číslo deset. Uslyšíte pět úloh. Každou nahrávku uslyšíte dvakrát. Připravte si papír a tužku.
+
+2
+00:00:10,567 --> 00:00:21,928
+Úloha jedna. Uslyšíte pět krátkých dialogů. Ke každému dialogu vyberte jednu správnou odpověď A, B, C nebo D.
+
+3
+00:00:22,867 --> 00:00:24,066
+Číslo 1.
+
+4
+00:00:29,500 --> 00:00:31,222
+Budeš v sobotu pracovat?
+
+5
+00:00:31,833 --> 00:00:37,500
+Ne, tento týden mám volno. Chtěl jsem hrát fotbal, ale kamarád nemůže.
+
+6
+00:00:38,100 --> 00:00:39,404
+Tak můžeš uklízet.
+
+7
+00:00:40,000 --> 00:00:42,401
+To ne. Pojedeme s rodinou na chatu.
+
+8
+00:00:44,767 --> 00:00:46,489
+Budeš v sobotu pracovat?
+
+9
+00:00:47,100 --> 00:00:52,766
+Ne, tento týden mám volno. Chtěl jsem hrát fotbal, ale kamarád nemůže.
+
+10
+00:00:53,367 --> 00:00:54,671
+Tak můžeš uklízet.
+
+11
+00:00:55,267 --> 00:00:57,668
+To ne. Pojedeme s rodinou na chatu.
+
+12
+00:01:12,433 --> 00:01:13,136
+Číslo 2.
+
+13
+00:01:18,600 --> 00:01:20,270
+Jaká je vaše nová adresa?
+
+14
+00:01:20,867 --> 00:01:22,432
+Husova dvacet jedna.
+
+15
+00:01:23,033 --> 00:01:24,102
+Hálkova?
+
+16
+00:01:24,700 --> 00:01:27,937
+Ne, Husova. Hus. A číslo dvacet jedna.
+
+17
+00:01:30,300 --> 00:01:31,970
+Jaká je vaše nová adresa?
+
+18
+00:01:32,567 --> 00:01:34,132
+Husova dvacet jedna.
+
+19
+00:01:34,733 --> 00:01:35,802
+Hálkova?
+
+20
+00:01:36,400 --> 00:01:39,637
+Ne, Husova. Hus. A číslo dvacet jedna.
+
+21
+00:01:53,156 --> 00:01:53,937
+Číslo 3.
+
+22
+00:01:59,389 --> 00:02:01,111
+Kolik stojí kurz vaření?
+
+23
+00:02:01,722 --> 00:02:03,993
+Celý kurz stojí tři tisíce korun.
+
+24
+00:02:04,589 --> 00:02:06,154
+A máte nějakou slevu?
+
+25
+00:02:06,756 --> 00:02:10,384
+Když zaplatíte do pátku, máte slevu pět set korun.
+
+26
+00:02:12,722 --> 00:02:14,444
+Kolik stojí kurz vaření?
+
+27
+00:02:15,056 --> 00:02:17,326
+Celý kurz stojí tři tisíce korun.
+
+28
+00:02:17,922 --> 00:02:19,487
+A máte nějakou slevu?
+
+29
+00:02:20,089 --> 00:02:23,718
+Když zaplatíte do pátku, máte slevu pět set korun.
+
+30
+00:02:38,033 --> 00:02:38,893
+Číslo 4.
+
+31
+00:02:44,333 --> 00:02:46,238
+Kde je Ben? Na zahradě není.
+
+32
+00:02:46,833 --> 00:02:49,835
+V kuchyni taky ne. Asi utekl k sousedovi.
+
+33
+00:02:50,433 --> 00:02:52,599
+Počkej, tady je! Spí pod postelí.
+
+34
+00:02:53,200 --> 00:02:54,634
+Bojí se bouřky.
+
+35
+00:02:57,000 --> 00:02:58,905
+Kde je Ben? Na zahradě není.
+
+36
+00:02:59,500 --> 00:03:02,502
+V kuchyni taky ne. Asi utekl k sousedovi.
+
+37
+00:03:03,100 --> 00:03:05,266
+Počkej, tady je! Spí pod postelí.
+
+38
+00:03:05,867 --> 00:03:07,301
+Bojí se bouřky.
+
+39
+00:03:21,400 --> 00:03:22,208
+Číslo 5.
+
+40
+00:03:27,667 --> 00:03:29,284
+Dáš si rohlík s máslem?
+
+41
+00:03:29,900 --> 00:03:32,693
+Rohlíky došly. Udělám si vajíčka.
+
+42
+00:03:33,300 --> 00:03:34,970
+Nechceš raději müsli?
+
+43
+00:03:35,567 --> 00:03:37,236
+Ne, mám hlad, chci vajíčka.
+
+44
+00:03:39,600 --> 00:03:41,217
+Dáš si rohlík s máslem?
+
+45
+00:03:41,833 --> 00:03:44,626
+Rohlíky došly. Udělám si vajíčka.
+
+46
+00:03:45,233 --> 00:03:46,903
+Nechceš raději müsli?
+
+47
+00:03:47,500 --> 00:03:49,170
+Ne, mám hlad, chci vajíčka.
+
+48
+00:04:02,978 --> 00:04:14,443
+Úloha dvě. Uslyšíte pět krátkých oznámení. Ke každému vyberte jednu správnou odpověď A, B, C nebo D.
+
+49
+00:04:15,378 --> 00:04:16,238
+Číslo 6.
+
+50
+00:04:21,678 --> 00:04:32,621
+Dovolali jste se do nemocnice Mělník. Ambulance jsou otevřené od sedmi do devatenácti hodin. Pohotovost je otevřená nonstop, i o víkendech a svátcích.
+
+51
+00:04:34,978 --> 00:04:45,921
+Dovolali jste se do nemocnice Mělník. Ambulance jsou otevřené od sedmi do devatenácti hodin. Pohotovost je otevřená nonstop, i o víkendech a svátcích.
+
+52
+00:05:00,189 --> 00:05:01,101
+Číslo 7.
+
+53
+00:05:06,556 --> 00:05:15,461
+Od pondělí začíná oprava hlavní silnice v centru. Práce budou trvat dva měsíce, do konce června. Autobusy pojedou objížďkou.
+
+54
+00:05:17,822 --> 00:05:26,728
+Od pondělí začíná oprava hlavní silnice v centru. Práce budou trvat dva měsíce, do konce června. Autobusy pojedou objížďkou.
+
+55
+00:05:40,400 --> 00:05:41,390
+Číslo 8.
+
+56
+00:05:46,833 --> 00:05:55,504
+Charita pořádá v sobotu sbírku. Přineste prosím čisté oblečení a boty. Jídlo a hračky tentokrát nepotřebujeme. Děkujeme.
+
+57
+00:05:57,867 --> 00:06:06,537
+Charita pořádá v sobotu sbírku. Přineste prosím čisté oblečení a boty. Jídlo a hračky tentokrát nepotřebujeme. Děkujeme.
+
+58
+00:06:20,144 --> 00:06:21,083
+Číslo 9.
+
+59
+00:06:26,544 --> 00:06:36,234
+Rychlík z Brna přijede na nástupiště číslo pět, kolej desátá. Pozor, ne na nástupiště tři. Vlak do Ostravy odjíždí z nástupiště sedm.
+
+60
+00:06:38,578 --> 00:06:48,267
+Rychlík z Brna přijede na nástupiště číslo pět, kolej desátá. Pozor, ne na nástupiště tři. Vlak do Ostravy odjíždí z nástupiště sedm.
+
+61
+00:07:02,122 --> 00:07:03,060
+Číslo 10.
+
+62
+00:07:08,522 --> 00:07:18,447
+V galerii začíná nová výstava fotografií. Tento týden je vstup zdarma. Od příštího týdne bude vstupné osmdesát korun, studenti padesát.
+
+63
+00:07:20,789 --> 00:07:30,713
+V galerii začíná nová výstava fotografií. Tento týden je vstup zdarma. Od příštího týdne bude vstupné osmdesát korun, studenti padesát.
+
+64
+00:07:44,633 --> 00:07:54,192
+Úloha tři. Uslyšíte pět krátkých textů. Ke každému textu vyberte správnou možnost A až G. Dvě možnosti jsou navíc.
+
+65
+00:07:55,133 --> 00:07:56,150
+Číslo 11.
+
+66
+00:08:01,600 --> 00:08:09,121
+Jsem Petro. Anglicky mluvím dobře, ale potřebuju češtinu na zkoušku pro trvalý pobyt. Chodím na kurz dvakrát týdně.
+
+67
+00:08:11,467 --> 00:08:18,988
+Jsem Petro. Anglicky mluvím dobře, ale potřebuju češtinu na zkoušku pro trvalý pobyt. Chodím na kurz dvakrát týdně.
+
+68
+00:08:32,444 --> 00:08:33,461
+Číslo 12.
+
+69
+00:08:38,911 --> 00:08:45,074
+Jsem Karolína. Chci jet na rok do Mexika, proto se učím španělsky. Němčinu jsem měla ve škole.
+
+70
+00:08:47,411 --> 00:08:53,574
+Jsem Karolína. Chci jet na rok do Mexika, proto se učím španělsky. Němčinu jsem měla ve škole.
+
+71
+00:09:06,578 --> 00:09:07,647
+Číslo 13.
+
+72
+00:09:13,111 --> 00:09:18,830
+Jsem Ali. Moje firma má hodně zákazníků v Rakousku, proto se učím německy.
+
+73
+00:09:21,178 --> 00:09:26,896
+Jsem Ali. Moje firma má hodně zákazníků v Rakousku, proto se učím německy.
+
+74
+00:09:39,444 --> 00:09:40,539
+Číslo 14.
+
+75
+00:09:45,978 --> 00:09:52,193
+Jsem Věra. Miluju italské jídlo a hudbu. Teď se učím italsky, v létě pojedu do Říma.
+
+76
+00:09:54,544 --> 00:10:00,759
+Jsem Věra. Miluju italské jídlo a hudbu. Teď se učím italsky, v létě pojedu do Říma.
+
+77
+00:10:13,556 --> 00:10:14,650
+Číslo 15.
+
+78
+00:10:20,089 --> 00:10:26,408
+Jsem Jan. Budu pracovat v Šanghaji, takže se učím čínsky. Je to velmi těžké.
+
+79
+00:10:28,756 --> 00:10:35,075
+Jsem Jan. Budu pracovat v Šanghaji, takže se učím čínsky. Je to velmi těžké.
+
+80
+00:10:47,667 --> 00:10:57,591
+Úloha čtyři. Uslyšíte pět krátkých dialogů. Ke každému dialogu vyberte správný obrázek A až F. Jeden obrázek je navíc.
+
+81
+00:10:58,533 --> 00:10:59,811
+Číslo 16.
+
+82
+00:11:05,267 --> 00:11:08,060
+Venku prší a já nemám deštník. Neviděl jsi ho?
+
+83
+00:11:08,667 --> 00:11:10,336
+Je v předsíni za dveřmi.
+
+84
+00:11:12,700 --> 00:11:15,493
+Venku prší a já nemám deštník. Neviděl jsi ho?
+
+85
+00:11:16,100 --> 00:11:17,770
+Je v předsíni za dveřmi.
+
+86
+00:11:30,444 --> 00:11:31,435
+Číslo 17.
+
+87
+00:11:36,878 --> 00:11:39,618
+Můžeš mi zavolat? Nevím, kde mám mobil.
+
+88
+00:11:40,211 --> 00:11:42,612
+Už volám... Zvoní v kuchyni.
+
+89
+00:11:44,978 --> 00:11:47,718
+Můžeš mi zavolat? Nevím, kde mám mobil.
+
+90
+00:11:48,311 --> 00:11:50,712
+Už volám... Zvoní v kuchyni.
+
+91
+00:12:03,322 --> 00:12:04,469
+Číslo 18.
+
+92
+00:12:09,922 --> 00:12:12,846
+Nemůžu zamknout byt. Kde jsou klíče?
+
+93
+00:12:13,456 --> 00:12:15,177
+Visí na háčku u dveří.
+
+94
+00:12:17,522 --> 00:12:20,446
+Nemůžu zamknout byt. Kde jsou klíče?
+
+95
+00:12:21,056 --> 00:12:22,777
+Visí na háčku u dveří.
+
+96
+00:12:35,167 --> 00:12:36,262
+Číslo 19.
+
+97
+00:12:41,700 --> 00:12:45,407
+Nemůžu číst noviny, nevidím. Kde mám brýle?
+
+98
+00:12:46,000 --> 00:12:47,800
+Máš je na stole vedle knihy.
+
+99
+00:12:50,167 --> 00:12:53,874
+Nemůžu číst noviny, nevidím. Kde mám brýle?
+
+100
+00:12:54,467 --> 00:12:56,267
+Máš je na stole vedle knihy.
+
+101
+00:13:08,967 --> 00:13:09,748
+Číslo 20.
+
+102
+00:13:15,200 --> 00:13:19,456
+Je zima, potřebuju něco teplého. Kde je moje zimní bunda?
+
+103
+00:13:20,067 --> 00:13:21,632
+Ve skříni v ložnici.
+
+104
+00:13:23,967 --> 00:13:28,222
+Je zima, potřebuju něco teplého. Kde je moje zimní bunda?
+
+105
+00:13:28,833 --> 00:13:30,398
+Ve skříni v ložnici.
+
+106
+00:13:43,200 --> 00:13:47,926
+Úloha pět. Uslyšíte hlasovou zprávu. Doplňte pět informací.
+
+107
+00:13:53,867 --> 00:14:24,454
+Ahoj Serhiji, tady Tomáš. Chci tě pozvat na grilování. Bude to v sobotu dvanáctého července u nás na chatě. Začínáme ve dvě odpoledne. Chata je ve vesnici Libčice. Píše se to velké el i bé čé s háčkem i cé e. Maso a pivo budeme mít, ty prosím přines chleba. Z Mělníka tam jede autobus číslo tři sta dvacet. Zavolej mi, jestli přijdeš, moje číslo je sedm dva pět, osm osm jedna, tři nula šest. Ahoj.
+
+108
+00:14:25,200 --> 00:14:26,634
+Ještě jednou.
+
+109
+00:14:27,400 --> 00:14:57,987
+Ahoj Serhiji, tady Tomáš. Chci tě pozvat na grilování. Bude to v sobotu dvanáctého července u nás na chatě. Začínáme ve dvě odpoledne. Chata je ve vesnici Libčice. Píše se to velké el i bé čé s háčkem i cé e. Maso a pivo budeme mít, ty prosím přines chleba. Z Mělníka tam jede autobus číslo tři sta dvacet. Zavolej mi, jestli přijdeš, moje číslo je sedm dva pět, osm osm jedna, tři nula šest. Ahoj.
+
+110
+00:15:13,733 --> 00:15:39,096
+To je konec testu. Spočítejte si body. Za každou správnou odpověď máte jeden bod. Celou zkoušku si můžete zdarma vyzkoušet na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. Každý den nový kvíz najdete na našem Telegramu. A odebírejte kanál, každý den je tu nové video.

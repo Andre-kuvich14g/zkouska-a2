@@ -1,0 +1,439 @@
+1
+00:00:00,200 --> 00:00:09,628
+Nghe. Bài thi luyện tập số mười. Bạn sẽ nghe năm bài. Mỗi đoạn ghi âm được nghe hai lần. Hãy chuẩn bị giấy và bút.
+
+2
+00:00:10,567 --> 00:00:21,928
+Bài một. Bạn sẽ nghe năm đoạn hội thoại ngắn. Với mỗi đoạn, chọn một đáp án đúng A, B, C hoặc D.
+
+3
+00:00:22,867 --> 00:00:24,066
+Câu 1.
+
+4
+00:00:29,500 --> 00:00:31,222
+Thứ Bảy cậu có đi làm không?
+
+5
+00:00:31,833 --> 00:00:37,500
+Không, tuần này mình được nghỉ. Mình định đá bóng nhưng bạn mình không đi được.
+
+6
+00:00:38,100 --> 00:00:39,404
+Vậy cậu có thể dọn dẹp.
+
+7
+00:00:40,000 --> 00:00:42,401
+Không đâu. Cả nhà mình sẽ đi về nhà nghỉ.
+
+8
+00:00:44,767 --> 00:00:46,489
+Thứ Bảy cậu có đi làm không?
+
+9
+00:00:47,100 --> 00:00:52,766
+Không, tuần này mình được nghỉ. Mình định đá bóng nhưng bạn mình không đi được.
+
+10
+00:00:53,367 --> 00:00:54,671
+Vậy cậu có thể dọn dẹp.
+
+11
+00:00:55,267 --> 00:00:57,668
+Không đâu. Cả nhà mình sẽ đi về nhà nghỉ.
+
+12
+00:01:12,433 --> 00:01:13,136
+Câu 2.
+
+13
+00:01:18,600 --> 00:01:20,270
+Địa chỉ mới của bạn là gì?
+
+14
+00:01:20,867 --> 00:01:22,432
+Husova hai mươi mốt.
+
+15
+00:01:23,033 --> 00:01:24,102
+Hálkova à?
+
+16
+00:01:24,700 --> 00:01:27,937
+Không, Husova. Hus. Và số hai mươi mốt.
+
+17
+00:01:30,300 --> 00:01:31,970
+Địa chỉ mới của bạn là gì?
+
+18
+00:01:32,567 --> 00:01:34,132
+Husova hai mươi mốt.
+
+19
+00:01:34,733 --> 00:01:35,802
+Hálkova à?
+
+20
+00:01:36,400 --> 00:01:39,637
+Không, Husova. Hus. Và số hai mươi mốt.
+
+21
+00:01:53,156 --> 00:01:53,937
+Câu 3.
+
+22
+00:01:59,389 --> 00:02:01,111
+Khóa học nấu ăn giá bao nhiêu?
+
+23
+00:02:01,722 --> 00:02:03,993
+Cả khóa học giá ba nghìn korun.
+
+24
+00:02:04,589 --> 00:02:06,154
+Có giảm giá không ạ?
+
+25
+00:02:06,756 --> 00:02:10,384
+Nếu bạn trả trước thứ Sáu, bạn được giảm năm trăm korun.
+
+26
+00:02:12,722 --> 00:02:14,444
+Khóa học nấu ăn giá bao nhiêu?
+
+27
+00:02:15,056 --> 00:02:17,326
+Cả khóa học giá ba nghìn korun.
+
+28
+00:02:17,922 --> 00:02:19,487
+Có giảm giá không ạ?
+
+29
+00:02:20,089 --> 00:02:23,718
+Nếu bạn trả trước thứ Sáu, bạn được giảm năm trăm korun.
+
+30
+00:02:38,033 --> 00:02:38,893
+Câu 4.
+
+31
+00:02:44,333 --> 00:02:46,238
+Ben đâu rồi? Không có ở ngoài vườn.
+
+32
+00:02:46,833 --> 00:02:49,835
+Trong bếp cũng không. Chắc nó chạy sang nhà hàng xóm rồi.
+
+33
+00:02:50,433 --> 00:02:52,599
+Khoan, nó đây rồi! Nó đang ngủ dưới gầm giường.
+
+34
+00:02:53,200 --> 00:02:54,634
+Nó sợ giông bão.
+
+35
+00:02:57,000 --> 00:02:58,905
+Ben đâu rồi? Không có ở ngoài vườn.
+
+36
+00:02:59,500 --> 00:03:02,502
+Trong bếp cũng không. Chắc nó chạy sang nhà hàng xóm rồi.
+
+37
+00:03:03,100 --> 00:03:05,266
+Khoan, nó đây rồi! Nó đang ngủ dưới gầm giường.
+
+38
+00:03:05,867 --> 00:03:07,301
+Nó sợ giông bão.
+
+39
+00:03:21,400 --> 00:03:22,208
+Câu 5.
+
+40
+00:03:27,667 --> 00:03:29,284
+Cậu ăn bánh mì cuộn với bơ không?
+
+41
+00:03:29,900 --> 00:03:32,693
+Hết bánh mì cuộn rồi. Mình sẽ làm trứng.
+
+42
+00:03:33,300 --> 00:03:34,970
+Hay ăn ngũ cốc muesli đi?
+
+43
+00:03:35,567 --> 00:03:37,236
+Không, mình đói, mình muốn ăn trứng.
+
+44
+00:03:39,600 --> 00:03:41,217
+Cậu ăn bánh mì cuộn với bơ không?
+
+45
+00:03:41,833 --> 00:03:44,626
+Hết bánh mì cuộn rồi. Mình sẽ làm trứng.
+
+46
+00:03:45,233 --> 00:03:46,903
+Hay ăn ngũ cốc muesli đi?
+
+47
+00:03:47,500 --> 00:03:49,170
+Không, mình đói, mình muốn ăn trứng.
+
+48
+00:04:02,978 --> 00:04:14,443
+Bài hai. Bạn sẽ nghe năm thông báo ngắn. Với mỗi thông báo, chọn một đáp án đúng A, B, C hoặc D.
+
+49
+00:04:15,378 --> 00:04:16,238
+Câu 6.
+
+50
+00:04:21,678 --> 00:04:32,621
+Bạn đã gọi đến bệnh viện Mělník. Các phòng khám mở cửa từ bảy giờ đến mười chín giờ. Phòng cấp cứu mở cửa liên tục, cả cuối tuần và ngày lễ.
+
+51
+00:04:34,978 --> 00:04:45,921
+Bạn đã gọi đến bệnh viện Mělník. Các phòng khám mở cửa từ bảy giờ đến mười chín giờ. Phòng cấp cứu mở cửa liên tục, cả cuối tuần và ngày lễ.
+
+52
+00:05:00,189 --> 00:05:01,101
+Câu 7.
+
+53
+00:05:06,556 --> 00:05:15,461
+Từ thứ Hai bắt đầu sửa đường chính ở trung tâm. Công việc kéo dài hai tháng, đến cuối tháng Sáu. Xe buýt sẽ đi đường vòng.
+
+54
+00:05:17,822 --> 00:05:26,728
+Từ thứ Hai bắt đầu sửa đường chính ở trung tâm. Công việc kéo dài hai tháng, đến cuối tháng Sáu. Xe buýt sẽ đi đường vòng.
+
+55
+00:05:40,400 --> 00:05:41,390
+Câu 8.
+
+56
+00:05:46,833 --> 00:05:55,504
+Tổ chức từ thiện tổ chức quyên góp vào thứ Bảy. Vui lòng mang quần áo và giày sạch. Lần này chúng tôi không cần đồ ăn và đồ chơi. Cảm ơn.
+
+57
+00:05:57,867 --> 00:06:06,537
+Tổ chức từ thiện tổ chức quyên góp vào thứ Bảy. Vui lòng mang quần áo và giày sạch. Lần này chúng tôi không cần đồ ăn và đồ chơi. Cảm ơn.
+
+58
+00:06:20,144 --> 00:06:21,083
+Câu 9.
+
+59
+00:06:26,544 --> 00:06:36,234
+Tàu nhanh từ Brno sẽ đến sân ga số năm, đường ray số mười. Chú ý, không phải sân ga ba. Tàu đi Ostrava khởi hành từ sân ga bảy.
+
+60
+00:06:38,578 --> 00:06:48,267
+Tàu nhanh từ Brno sẽ đến sân ga số năm, đường ray số mười. Chú ý, không phải sân ga ba. Tàu đi Ostrava khởi hành từ sân ga bảy.
+
+61
+00:07:02,122 --> 00:07:03,060
+Câu 10.
+
+62
+00:07:08,522 --> 00:07:18,447
+Phòng tranh bắt đầu triển lãm ảnh mới. Tuần này vào cửa miễn phí. Từ tuần sau vé vào cửa là tám mươi korun, sinh viên năm mươi.
+
+63
+00:07:20,789 --> 00:07:30,713
+Phòng tranh bắt đầu triển lãm ảnh mới. Tuần này vào cửa miễn phí. Từ tuần sau vé vào cửa là tám mươi korun, sinh viên năm mươi.
+
+64
+00:07:44,633 --> 00:07:54,192
+Bài ba. Bạn sẽ nghe năm đoạn ngắn. Với mỗi đoạn, chọn phương án đúng từ A đến G. Có hai phương án thừa.
+
+65
+00:07:55,133 --> 00:07:56,150
+Câu 11.
+
+66
+00:08:01,600 --> 00:08:09,121
+Tôi là Petro. Tôi nói tiếng Anh tốt, nhưng cần tiếng Séc cho kỳ thi thường trú. Tôi đi học hai lần một tuần.
+
+67
+00:08:11,467 --> 00:08:18,988
+Tôi là Petro. Tôi nói tiếng Anh tốt, nhưng cần tiếng Séc cho kỳ thi thường trú. Tôi đi học hai lần một tuần.
+
+68
+00:08:32,444 --> 00:08:33,461
+Câu 12.
+
+69
+00:08:38,911 --> 00:08:45,074
+Tôi là Karolína. Tôi muốn sang Mexico một năm nên đang học tiếng Tây Ban Nha. Tiếng Đức tôi đã học ở trường.
+
+70
+00:08:47,411 --> 00:08:53,574
+Tôi là Karolína. Tôi muốn sang Mexico một năm nên đang học tiếng Tây Ban Nha. Tiếng Đức tôi đã học ở trường.
+
+71
+00:09:06,578 --> 00:09:07,647
+Câu 13.
+
+72
+00:09:13,111 --> 00:09:18,830
+Tôi là Ali. Công ty tôi có nhiều khách hàng ở Áo nên tôi học tiếng Đức.
+
+73
+00:09:21,178 --> 00:09:26,896
+Tôi là Ali. Công ty tôi có nhiều khách hàng ở Áo nên tôi học tiếng Đức.
+
+74
+00:09:39,444 --> 00:09:40,539
+Câu 14.
+
+75
+00:09:45,978 --> 00:09:52,193
+Tôi là Věra. Tôi yêu đồ ăn và âm nhạc Ý. Giờ tôi đang học tiếng Ý, mùa hè tôi sẽ đi Rome.
+
+76
+00:09:54,544 --> 00:10:00,759
+Tôi là Věra. Tôi yêu đồ ăn và âm nhạc Ý. Giờ tôi đang học tiếng Ý, mùa hè tôi sẽ đi Rome.
+
+77
+00:10:13,556 --> 00:10:14,650
+Câu 15.
+
+78
+00:10:20,089 --> 00:10:26,408
+Tôi là Jan. Tôi sẽ làm việc ở Thượng Hải nên tôi học tiếng Trung. Rất khó.
+
+79
+00:10:28,756 --> 00:10:35,075
+Tôi là Jan. Tôi sẽ làm việc ở Thượng Hải nên tôi học tiếng Trung. Rất khó.
+
+80
+00:10:47,667 --> 00:10:57,591
+Bài bốn. Bạn sẽ nghe năm đoạn hội thoại ngắn. Với mỗi đoạn, chọn hình đúng từ A đến F. Có một hình thừa.
+
+81
+00:10:58,533 --> 00:10:59,811
+Câu 16.
+
+82
+00:11:05,267 --> 00:11:08,060
+Ngoài trời đang mưa mà mình không có ô. Cậu có thấy cái ô không?
+
+83
+00:11:08,667 --> 00:11:10,336
+Nó ở hành lang sau cánh cửa.
+
+84
+00:11:12,700 --> 00:11:15,493
+Ngoài trời đang mưa mà mình không có ô. Cậu có thấy cái ô không?
+
+85
+00:11:16,100 --> 00:11:17,770
+Nó ở hành lang sau cánh cửa.
+
+86
+00:11:30,444 --> 00:11:31,435
+Câu 17.
+
+87
+00:11:36,878 --> 00:11:39,618
+Cậu gọi cho mình được không? Mình không biết điện thoại ở đâu.
+
+88
+00:11:40,211 --> 00:11:42,612
+Đang gọi đây... Nó đổ chuông trong bếp.
+
+89
+00:11:44,978 --> 00:11:47,718
+Cậu gọi cho mình được không? Mình không biết điện thoại ở đâu.
+
+90
+00:11:48,311 --> 00:11:50,712
+Đang gọi đây... Nó đổ chuông trong bếp.
+
+91
+00:12:03,322 --> 00:12:04,469
+Câu 18.
+
+92
+00:12:09,922 --> 00:12:12,846
+Mình không khóa được cửa căn hộ. Chìa khóa đâu rồi?
+
+93
+00:12:13,456 --> 00:12:15,177
+Treo trên móc cạnh cửa.
+
+94
+00:12:17,522 --> 00:12:20,446
+Mình không khóa được cửa căn hộ. Chìa khóa đâu rồi?
+
+95
+00:12:21,056 --> 00:12:22,777
+Treo trên móc cạnh cửa.
+
+96
+00:12:35,167 --> 00:12:36,262
+Câu 19.
+
+97
+00:12:41,700 --> 00:12:45,407
+Mình không đọc báo được, không nhìn thấy. Kính của mình đâu?
+
+98
+00:12:46,000 --> 00:12:47,800
+Ở trên bàn cạnh quyển sách.
+
+99
+00:12:50,167 --> 00:12:53,874
+Mình không đọc báo được, không nhìn thấy. Kính của mình đâu?
+
+100
+00:12:54,467 --> 00:12:56,267
+Ở trên bàn cạnh quyển sách.
+
+101
+00:13:08,967 --> 00:13:09,748
+Câu 20.
+
+102
+00:13:15,200 --> 00:13:19,456
+Trời lạnh, mình cần cái gì đó ấm. Áo khoác mùa đông của mình đâu?
+
+103
+00:13:20,067 --> 00:13:21,632
+Trong tủ ở phòng ngủ.
+
+104
+00:13:23,967 --> 00:13:28,222
+Trời lạnh, mình cần cái gì đó ấm. Áo khoác mùa đông của mình đâu?
+
+105
+00:13:28,833 --> 00:13:30,398
+Trong tủ ở phòng ngủ.
+
+106
+00:13:43,200 --> 00:13:47,926
+Bài năm. Bạn sẽ nghe một tin nhắn thoại. Điền năm thông tin.
+
+107
+00:13:53,867 --> 00:14:24,454
+Chào Serhiy, mình là Tomáš. Mình muốn mời cậu đi tiệc nướng. Vào thứ Bảy ngày mười hai tháng Bảy ở nhà nghỉ của bọn mình. Bắt đầu lúc hai giờ chiều. Nhà nghỉ ở làng Libčice. Viết là chữ L hoa, i, b, č có dấu háček, i, c, e. Thịt và bia bọn mình có rồi, cậu mang bánh mì nhé. Từ Mělník có xe buýt số ba trăm hai mươi đi đến đó. Gọi cho mình xem cậu có đến không, số của mình là bảy hai năm, tám tám một, ba không sáu. Chào nhé.
+
+108
+00:14:25,200 --> 00:14:26,634
+Nghe lại lần nữa.
+
+109
+00:14:27,400 --> 00:14:57,987
+Chào Serhiy, mình là Tomáš. Mình muốn mời cậu đi tiệc nướng. Vào thứ Bảy ngày mười hai tháng Bảy ở nhà nghỉ của bọn mình. Bắt đầu lúc hai giờ chiều. Nhà nghỉ ở làng Libčice. Viết là chữ L hoa, i, b, č có dấu háček, i, c, e. Thịt và bia bọn mình có rồi, cậu mang bánh mì nhé. Từ Mělník có xe buýt số ba trăm hai mươi đi đến đó. Gọi cho mình xem cậu có đến không, số của mình là bảy hai năm, tám tám một, ba không sáu. Chào nhé.
+
+110
+00:15:13,733 --> 00:15:39,096
+Bài thi kết thúc. Hãy tính điểm: mỗi câu đúng một điểm. Bạn có thể thi thử toàn bộ miễn phí trên trang Zkouška A2 nanečisto, link trong mô tả. Có thể mua khóa audio “Zkouška A2 do sluchátek”, link trong mô tả. Mỗi ngày một câu đố mới trên Telegram. Và hãy đăng ký kênh! Đường link có trong phần mô tả video. Bạn có thể mua khóa học audio “Zkouška A2 do sluchátek”, link trong phần mô tả. Mỗi ngày có câu đố mới trên Telegram của chúng tôi. Và hãy đăng ký kênh, mỗi ngày đều có video mới.
