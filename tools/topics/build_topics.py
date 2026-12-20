@@ -95,7 +95,7 @@ def page(title, desc, canon, h1, inner, ld):
 </head>
 <body><main>
 {inner}
-</main></body></html>
+</main><script src="/winter.js" defer></script></body></html>
 '''
 
 def cta(sec, n):
