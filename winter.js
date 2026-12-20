@@ -16,6 +16,10 @@
     }[lang] || null;
     T = T || ['🎄 Веселих свят і щасливого Нового року!', 'Аудіокурс + 🔥 супербонус «Reálná zkouška 2026» — різдвяна ціна 449 Kč до 6.01', 'Детальніше', 'Сніг: увімк./вимк.', 'Закрити'];
     var kurz = '/kurz/';
+    if (now > new Date('2027-01-06T23:59:59')) {  // після різдвяної акції — стандартна ціна 499 Kč (до 14.01)
+      var P = { uk: 'Аудіокурс + 🔥 супербонус «Reálná zkouška 2026» — 499 Kč', ru: 'Аудиокурс + 🔥 супербонус «Reálná zkouška 2026» — 499 Kč', en: 'Audio course + 🔥 superbonus “Reálná zkouška 2026” – 499 CZK', vi: 'Khóa học audio + 🔥 quà “Reálná zkouška 2026” – 499 Kč', cs: 'Audiokurz + 🔥 SUPERBONUS „Reálná zkouška 2026“ – 499 Kč' };
+      T[1] = P[lang] || P.uk; T[0] = T[0].replace(/^🎄/, '❄');
+    }
     var LS = function (k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } };
 
     var css = '' +
