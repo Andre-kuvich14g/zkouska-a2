@@ -1,0 +1,782 @@
+{
+"Jak úloha funguje? Zkoušející vybere dvě témata. Z každého tématu se zeptá na čtyři otázky. Celkem je to osm otázek a za každou dobrou odpověď dostanete jeden bod.": {
+"uk": "Як працює завдання? Екзаменатор обирає дві теми. З кожної теми ставить чотири питання. Разом вісім питань, і за кожну добру відповідь ви отримуєте один бал.",
+"ru": "Как устроено задание? Экзаменатор выбирает две темы. По каждой теме задаёт четыре вопроса. Всего восемь вопросов, и за каждый хороший ответ вы получаете один балл.",
+"en": "How does the task work? The examiner chooses two topics and asks four questions on each. That is eight questions in total, and each good answer gets one point.",
+"vi": "Bài thi diễn ra thế nào? Giám khảo chọn hai chủ đề, mỗi chủ đề hỏi bốn câu. Tổng cộng tám câu, mỗi câu trả lời tốt được một điểm."
+},
+"Témata znáte předem, ale otázky ne. Proto si teď projdeme všech deset otázek z každého tématu. Odpovídejte celou větou, nejlépe dvěma větami, a dobře poslouchejte čas.": {
+"uk": "Теми ви знаєте заздалегідь, а питання — ні. Тому зараз пройдемо всі десять питань з кожної теми. Відповідайте повним реченням, краще двома, і уважно слухайте час.",
+"ru": "Темы вы знаете заранее, а вопросы — нет. Поэтому сейчас пройдём все десять вопросов по каждой теме. Отвечайте полным предложением, лучше двумя, и внимательно слушайте время.",
+"en": "You know the topics in advance, but not the questions. So now we will go through all ten questions of each topic. Answer with a full sentence, ideally two, and listen to the tense.",
+"vi": "Bạn biết trước chủ đề nhưng không biết câu hỏi. Vì vậy bây giờ chúng ta sẽ đi qua cả mười câu hỏi của mỗi chủ đề. Hãy trả lời bằng câu đầy đủ, tốt nhất là hai câu, và chú ý thì."
+},
+"Máte řidičský průkaz?": {
+"uk": "У вас є водійське посвідчення?",
+"ru": "У вас есть водительские права?",
+"en": "Do you have a driving licence?",
+"vi": "Bạn có bằng lái xe không?"
+},
+"Ano, mám řidičský průkaz už patnáct let.": {
+"uk": "Так, маю водійське посвідчення вже п’ятнадцять років.",
+"ru": "Да, у меня права уже пятнадцать лет.",
+"en": "Yes, I've had a driving licence for fifteen years.",
+"vi": "Có, tôi đã có bằng lái mười lăm năm rồi."
+},
+"Jaké máte auto?": {
+"uk": "Яке у вас авто?",
+"ru": "Какая у вас машина?",
+"en": "What car do you have?",
+"vi": "Bạn có xe gì?"
+},
+"Mám starší Škodu Octavii, je modrá.": {
+"uk": "У мене старша Škoda Octavia, синя.",
+"ru": "У меня старая Škoda Octavia, синяя.",
+"en": "I have an older Škoda Octavia, it's blue.",
+"vi": "Tôi có một chiếc Škoda Octavia cũ, màu xanh."
+},
+"Jak často jezdíte autem?": {
+"uk": "Як часто ви їздите авто?",
+"ru": "Как часто вы ездите на машине?",
+"en": "How often do you drive?",
+"vi": "Bạn lái xe thường xuyên không?"
+},
+"Autem jezdím každý den do práce a o víkendu na nákup.": {
+"uk": "Авто їжджу щодня на роботу, а на вихідних — по покупки.",
+"ru": "На машине езжу каждый день на работу, а в выходные — за покупками.",
+"en": "I drive to work every day and to the shops at the weekend.",
+"vi": "Tôi lái xe đi làm hằng ngày và cuối tuần đi mua sắm."
+},
+"Kolik stojí benzín?": {
+"uk": "Скільки коштує бензин?",
+"ru": "Сколько стоит бензин?",
+"en": "How much does petrol cost?",
+"vi": "Xăng giá bao nhiêu?"
+},
+"Benzín stojí asi třicet osm korun za litr.": {
+"uk": "Бензин коштує приблизно тридцять вісім крон за літр.",
+"ru": "Бензин стоит примерно тридцать восемь крон за литр.",
+"en": "Petrol costs about thirty-eight crowns a litre.",
+"vi": "Xăng khoảng ba mươi tám korun một lít."
+},
+"Kde parkujete?": {
+"uk": "Де ви паркуєтеся?",
+"ru": "Где вы паркуетесь?",
+"en": "Where do you park?",
+"vi": "Bạn đỗ xe ở đâu?"
+},
+"Parkuju před domem, kde je parkoviště pro obyvatele.": {
+"uk": "Паркуюся біля будинку, де є парковка для мешканців.",
+"ru": "Паркуюсь перед домом, где есть парковка для жильцов.",
+"en": "I park in front of the building, where there is residents' parking.",
+"vi": "Tôi đỗ trước nhà, ở đó có bãi đỗ cho cư dân."
+},
+"Kdy jste dělal řidičák?": {
+"uk": "Коли ви отримали права?",
+"ru": "Когда вы сдавали на права?",
+"en": "When did you get your driving licence?",
+"vi": "Bạn thi bằng lái khi nào?"
+},
+"Řidičák jsem dělal na Ukrajině, když mi bylo dvacet.": {
+"uk": "Права я отримав в Україні, коли мені було двадцять.",
+"ru": "Права я получал в Украине, когда мне было двадцать.",
+"en": "I got my licence in Ukraine when I was twenty.",
+"vi": "Tôi thi bằng lái ở Ukraina khi hai mươi tuổi."
+},
+"Měl jste někdy nehodu?": {
+"uk": "У вас колись була аварія?",
+"ru": "У вас когда-нибудь была авария?",
+"en": "Have you ever had an accident?",
+"vi": "Bạn đã bao giờ gặp tai nạn chưa?"
+},
+"Ano, jednou jsem měl malou nehodu na parkovišti, nikomu se nic nestalo.": {
+"uk": "Так, одного разу я мав невелику аварію на парковці, ніхто не постраждав.",
+"ru": "Да, однажды у меня была небольшая авария на парковке, никто не пострадал.",
+"en": "Yes, once I had a small accident in a car park; nobody was hurt.",
+"vi": "Có, một lần tôi gặp va chạm nhỏ ở bãi đỗ xe, không ai bị sao."
+},
+"Zastavila vás někdy policie?": {
+"uk": "Вас колись зупиняла поліція?",
+"ru": "Вас когда-нибудь останавливала полиция?",
+"en": "Have the police ever stopped you?",
+"vi": "Cảnh sát đã bao giờ dừng xe bạn chưa?"
+},
+"Jednou mě zastavila policie a chtěla vidět doklady.": {
+"uk": "Одного разу мене зупинила поліція й хотіла побачити документи.",
+"ru": "Однажды меня остановила полиция и хотела увидеть документы.",
+"en": "Once the police stopped me and wanted to see my documents.",
+"vi": "Một lần cảnh sát dừng tôi lại và muốn xem giấy tờ."
+},
+"Kdy pojedete do servisu?": {
+"uk": "Коли ви поїдете в автосервіс?",
+"ru": "Когда вы поедете в автосервис?",
+"en": "When will you take the car to the garage?",
+"vi": "Khi nào bạn mang xe đi bảo dưỡng?"
+},
+"Do servisu pojedu příští týden přezout pneumatiky na zimu.": {
+"uk": "У сервіс поїду наступного тижня перевзути шини на зимові.",
+"ru": "В сервис поеду на следующей неделе переобуть шины на зимние.",
+"en": "Next week I'll go to the garage to change to winter tyres.",
+"vi": "Tuần sau tôi sẽ đi thay lốp mùa đông."
+},
+"Jaké auto byste si chtěl koupit?": {
+"uk": "Яке авто ви хотіли б купити?",
+"ru": "Какую машину вы хотели бы купить?",
+"en": "What car would you like to buy?",
+"vi": "Bạn muốn mua xe gì?"
+},
+"Chtěl bych si koupit velké rodinné auto.": {
+"uk": "Я хотів би купити велике сімейне авто.",
+"ru": "Я хотел бы купить большую семейную машину.",
+"en": "I'd like to buy a big family car.",
+"vi": "Tôi muốn mua một chiếc xe gia đình lớn."
+},
+"Kdo u vás doma uklízí?": {
+"uk": "Хто у вас удома прибирає?",
+"ru": "Кто у вас дома убирает?",
+"en": "Who does the cleaning in your home?",
+"vi": "Ở nhà bạn ai dọn dẹp?"
+},
+"Doma uklízíme všichni, každý má svou práci.": {
+"uk": "Удома прибираємо всі, кожен має свою роботу.",
+"ru": "Дома убираем все, у каждого своя работа.",
+"en": "We all clean at home, everyone has their own job.",
+"vi": "Ở nhà ai cũng dọn, mỗi người có việc riêng."
+},
+"Co děláte doma nejraději?": {
+"uk": "Що ви найбільше любите робити вдома?",
+"ru": "Что вы больше всего любите делать дома?",
+"en": "What do you like doing most at home?",
+"vi": "Ở nhà bạn thích làm gì nhất?"
+},
+"Nejraději vařím, nerad žehlím.": {
+"uk": "Найбільше люблю готувати, не люблю прасувати.",
+"ru": "Больше всего люблю готовить, не люблю гладить.",
+"en": "I like cooking most, I don't like ironing.",
+"vi": "Tôi thích nấu ăn nhất, không thích là quần áo."
+},
+"Jak často uklízíte?": {
+"uk": "Як часто ви прибираєте?",
+"ru": "Как часто вы убираете?",
+"en": "How often do you clean?",
+"vi": "Bạn dọn dẹp bao lâu một lần?"
+},
+"Velký úklid děláme jednou týdně, v sobotu.": {
+"uk": "Велике прибирання робимо раз на тиждень, у суботу.",
+"ru": "Большую уборку делаем раз в неделю, в субботу.",
+"en": "We do a big clean once a week, on Saturday.",
+"vi": "Chúng tôi tổng vệ sinh mỗi tuần một lần, vào thứ Bảy."
+},
+"Co dělají děti doma?": {
+"uk": "Що роблять діти вдома?",
+"ru": "Что делают дети дома?",
+"en": "What do the children do at home?",
+"vi": "Ở nhà bọn trẻ làm gì?"
+},
+"Syn si uklízí pokoj a vynáší odpadky.": {
+"uk": "Син прибирає свою кімнату й виносить сміття.",
+"ru": "Сын убирает свою комнату и выносит мусор.",
+"en": "My son tidies his room and takes out the rubbish.",
+"vi": "Con trai dọn phòng và đổ rác."
+},
+"Kdo u vás pere prádlo?": {
+"uk": "Хто у вас пере білизну?",
+"ru": "Кто у вас стирает бельё?",
+"en": "Who does the laundry in your home?",
+"vi": "Ở nhà bạn ai giặt quần áo?"
+},
+"Prádlo pere manželka, já ho věším.": {
+"uk": "Пере дружина, а я розвішую.",
+"ru": "Стирает жена, а я развешиваю.",
+"en": "My wife does the washing and I hang it up.",
+"vi": "Vợ tôi giặt, tôi phơi."
+},
+"Třídíte odpad?": {
+"uk": "Ви сортуєте сміття?",
+"ru": "Вы сортируете мусор?",
+"en": "Do you sort your rubbish?",
+"vi": "Bạn có phân loại rác không?"
+},
+"Ano, třídíme papír, plast a sklo.": {
+"uk": "Так, сортуємо папір, пластик і скло.",
+"ru": "Да, сортируем бумагу, пластик и стекло.",
+"en": "Yes, we sort paper, plastic and glass.",
+"vi": "Có, chúng tôi phân loại giấy, nhựa và thủy tinh."
+},
+"Co jste dělal doma včera?": {
+"uk": "Що ви робили вдома вчора?",
+"ru": "Что вы делали дома вчера?",
+"en": "What did you do at home yesterday?",
+"vi": "Hôm qua bạn làm gì ở nhà?"
+},
+"Včera jsem umyl okna a vyluxoval jsem.": {
+"uk": "Учора я помив вікна й пропилососив.",
+"ru": "Вчера я помыл окна и пропылесосил.",
+"en": "Yesterday I washed the windows and vacuumed.",
+"vi": "Hôm qua tôi lau cửa sổ và hút bụi."
+},
+"Co jste opravoval doma naposledy?": {
+"uk": "Що ви востаннє ремонтували вдома?",
+"ru": "Что вы в последний раз ремонтировали дома?",
+"en": "What did you last repair at home?",
+"vi": "Lần gần nhất bạn sửa gì ở nhà?"
+},
+"Naposledy jsem opravoval kapající kohoutek v kuchyni.": {
+"uk": "Востаннє я ремонтував кран на кухні, який капав.",
+"ru": "В последний раз я чинил капающий кран на кухне.",
+"en": "Last time I fixed a dripping tap in the kitchen.",
+"vi": "Lần gần nhất tôi sửa vòi nước bị rỉ trong bếp."
+},
+"Co musíte doma udělat zítra?": {
+"uk": "Що вам треба зробити вдома завтра?",
+"ru": "Что вам нужно сделать дома завтра?",
+"en": "What do you have to do at home tomorrow?",
+"vi": "Ngày mai bạn phải làm gì ở nhà?"
+},
+"Zítra musím vyžehlit košile a nakoupit.": {
+"uk": "Завтра мені треба попрасувати сорочки й зробити покупки.",
+"ru": "Завтра мне нужно погладить рубашки и сходить за покупками.",
+"en": "Tomorrow I have to iron shirts and do the shopping.",
+"vi": "Ngày mai tôi phải là áo sơ mi và đi chợ."
+},
+"Jakou domácí práci byste nechtěl dělat?": {
+"uk": "Яку домашню роботу ви не хотіли б робити?",
+"ru": "Какую домашнюю работу вы не хотели бы делать?",
+"en": "What housework would you not like to do?",
+"vi": "Bạn không muốn làm việc nhà nào?"
+},
+"Nechtěl bych mýt nádobí, proto chci myčku.": {
+"uk": "Я не хотів би мити посуд, тому хочу посудомийку.",
+"ru": "Я не хотел бы мыть посуду, поэтому хочу посудомойку.",
+"en": "I wouldn't want to wash the dishes, so I want a dishwasher.",
+"vi": "Tôi không muốn rửa bát, vì thế tôi muốn có máy rửa bát."
+},
+"Žijete zdravě?": {
+"uk": "Ви живете здорово?",
+"ru": "Вы живёте здорово?",
+"en": "Do you live healthily?",
+"vi": "Bạn có sống lành mạnh không?"
+},
+"Snažím se žít zdravě, ale ne vždycky to jde.": {
+"uk": "Намагаюся жити здорово, але не завжди виходить.",
+"ru": "Стараюсь жить здорово, но не всегда получается.",
+"en": "I try to live healthily, but it's not always possible.",
+"vi": "Tôi cố sống lành mạnh nhưng không phải lúc nào cũng được."
+},
+"Co jíte zdravého?": {
+"uk": "Що здорового ви їсте?",
+"ru": "Что полезного вы едите?",
+"en": "What healthy food do you eat?",
+"vi": "Bạn ăn gì tốt cho sức khỏe?"
+},
+"Jím hodně zeleniny, ovoce a piju vodu.": {
+"uk": "Їм багато овочів, фруктів і п’ю воду.",
+"ru": "Ем много овощей, фруктов и пью воду.",
+"en": "I eat lots of vegetables and fruit and drink water.",
+"vi": "Tôi ăn nhiều rau, trái cây và uống nước."
+},
+"Kolik hodin spíte?": {
+"uk": "Скільки годин ви спите?",
+"ru": "Сколько часов вы спите?",
+"en": "How many hours do you sleep?",
+"vi": "Bạn ngủ mấy tiếng?"
+},
+"Spím asi sedm hodin, ale chtěl bych víc.": {
+"uk": "Сплю приблизно сім годин, але хотів би більше.",
+"ru": "Сплю около семи часов, но хотел бы больше.",
+"en": "I sleep about seven hours, but I'd like more.",
+"vi": "Tôi ngủ khoảng bảy tiếng nhưng muốn ngủ nhiều hơn."
+},
+"Kouříte?": {
+"uk": "Ви курите?",
+"ru": "Вы курите?",
+"en": "Do you smoke?",
+"vi": "Bạn có hút thuốc không?"
+},
+"Ne, nekouřím, přestal jsem před třemi lety.": {
+"uk": "Ні, не курю, кинув три роки тому.",
+"ru": "Нет, не курю, бросил три года назад.",
+"en": "No, I don't smoke, I quit three years ago.",
+"vi": "Không, tôi bỏ thuốc ba năm trước."
+},
+"Jak odpočíváte po práci?": {
+"uk": "Як ви відпочиваєте після роботи?",
+"ru": "Как вы отдыхаете после работы?",
+"en": "How do you relax after work?",
+"vi": "Bạn nghỉ ngơi thế nào sau giờ làm?"
+},
+"Po práci si lehnu, poslouchám hudbu nebo jdu na procházku.": {
+"uk": "Після роботи лягаю, слухаю музику або йду на прогулянку.",
+"ru": "После работы ложусь, слушаю музыку или иду гулять.",
+"en": "After work I lie down, listen to music or go for a walk.",
+"vi": "Sau giờ làm tôi nằm nghỉ, nghe nhạc hoặc đi dạo."
+},
+"Kolik chodíte denně pěšky?": {
+"uk": "Скільки ви щодня ходите пішки?",
+"ru": "Сколько вы ходите пешком в день?",
+"en": "How much do you walk every day?",
+"vi": "Mỗi ngày bạn đi bộ bao nhiêu?"
+},
+"Denně chodím asi pět kilometrů, mám to v telefonu.": {
+"uk": "Щодня проходжу приблизно п’ять кілометрів, бачу це в телефоні.",
+"ru": "Каждый день прохожу около пяти километров, вижу это в телефоне.",
+"en": "I walk about five kilometres a day, it's on my phone.",
+"vi": "Mỗi ngày tôi đi khoảng năm cây số, điện thoại có ghi."
+},
+"Co jste změnil, abyste byl zdravější?": {
+"uk": "Що ви змінили, щоб бути здоровішим?",
+"ru": "Что вы изменили, чтобы быть здоровее?",
+"en": "What have you changed to be healthier?",
+"vi": "Bạn đã thay đổi gì để khỏe hơn?"
+},
+"Přestal jsem pít sladké limonády a začal jsem plavat.": {
+"uk": "Перестав пити солодкі лимонади й почав плавати.",
+"ru": "Перестал пить сладкие лимонады и начал плавать.",
+"en": "I stopped drinking sweet soft drinks and started swimming.",
+"vi": "Tôi bỏ nước ngọt và bắt đầu đi bơi."
+},
+"Kdy jste naposledy byl na preventivní prohlídce?": {
+"uk": "Коли ви востаннє були на профілактичному огляді?",
+"ru": "Когда вы в последний раз были на профилактическом осмотре?",
+"en": "When did you last have a check-up?",
+"vi": "Lần cuối bạn khám định kỳ là khi nào?"
+},
+"Na prohlídce jsem byl letos v březnu.": {
+"uk": "На огляді я був цього року в березні.",
+"ru": "На осмотре я был в этом году в марте.",
+"en": "I had a check-up this March.",
+"vi": "Tôi đi khám vào tháng Ba năm nay."
+},
+"Co pro své zdraví uděláte tento týden?": {
+"uk": "Що ви зробите для свого здоров’я цього тижня?",
+"ru": "Что вы сделаете для своего здоровья на этой неделе?",
+"en": "What will you do for your health this week?",
+"vi": "Tuần này bạn sẽ làm gì cho sức khỏe?"
+},
+"Tento týden budu chodit spát dřív a nebudu jíst sladké.": {
+"uk": "Цього тижня лягатиму спати раніше й не їстиму солодкого.",
+"ru": "На этой неделе буду ложиться спать раньше и не буду есть сладкое.",
+"en": "This week I'll go to bed earlier and won't eat sweets.",
+"vi": "Tuần này tôi sẽ đi ngủ sớm hơn và không ăn đồ ngọt."
+},
+"Co je podle vás nejdůležitější pro zdraví?": {
+"uk": "Що, на вашу думку, найважливіше для здоров’я?",
+"ru": "Что, по-вашему, самое важное для здоровья?",
+"en": "What do you think is most important for health?",
+"vi": "Theo bạn điều gì quan trọng nhất cho sức khỏe?"
+},
+"Podle mě je nejdůležitější dobrý spánek a pohyb.": {
+"uk": "На мою думку, найважливіше — добрий сон і рух.",
+"ru": "По-моему, самое важное — хороший сон и движение.",
+"en": "I think the most important things are good sleep and exercise.",
+"vi": "Theo tôi quan trọng nhất là ngủ ngon và vận động."
+},
+"Jaké je číslo na záchrannou službu?": {
+"uk": "Який номер швидкої допомоги?",
+"ru": "Какой номер скорой помощи?",
+"en": "What's the number for the ambulance?",
+"vi": "Số gọi cấp cứu là gì?"
+},
+"Číslo na záchrannou službu je 155, na policii 158 a evropské číslo 112.": {
+"uk": "Швидка — 155, поліція — 158, європейський номер — 112.",
+"ru": "Скорая — 155, полиция — 158, европейский номер — 112.",
+"en": "The ambulance is 155, the police 158 and the European number 112.",
+"vi": "Cấp cứu 155, cảnh sát 158, số châu Âu 112."
+},
+"Komu voláte, když máte problém v bytě?": {
+"uk": "Кому ви телефонуєте, коли проблема в квартирі?",
+"ru": "Кому вы звоните, когда проблема в квартире?",
+"en": "Who do you call when there's a problem in your flat?",
+"vi": "Khi căn hộ có vấn đề bạn gọi ai?"
+},
+"Když mám problém v bytě, volám majiteli bytu.": {
+"uk": "Коли проблема в квартирі, телефоную власникові.",
+"ru": "Когда проблема в квартире, звоню владельцу.",
+"en": "When there's a problem in the flat, I call the landlord.",
+"vi": "Khi căn hộ có vấn đề, tôi gọi chủ nhà."
+},
+"Co děláte, když se ztratíte?": {
+"uk": "Що ви робите, коли заблукаєте?",
+"ru": "Что вы делаете, когда заблудитесь?",
+"en": "What do you do when you get lost?",
+"vi": "Khi bị lạc bạn làm gì?"
+},
+"Když se ztratím, podívám se do mapy v telefonu nebo se zeptám lidí.": {
+"uk": "Коли заблукаю, дивлюся мапу в телефоні або питаю людей.",
+"ru": "Когда заблужусь, смотрю карту в телефоне или спрашиваю людей.",
+"en": "When I get lost, I check the map on my phone or ask people.",
+"vi": "Khi bị lạc tôi xem bản đồ trên điện thoại hoặc hỏi người khác."
+},
+"Kdo vám pomáhá, když něčemu nerozumíte?": {
+"uk": "Хто вам допомагає, коли ви чогось не розумієте?",
+"ru": "Кто вам помогает, когда вы чего-то не понимаете?",
+"en": "Who helps you when you don't understand something?",
+"vi": "Ai giúp bạn khi bạn không hiểu điều gì?"
+},
+"Pomáhá mi kolegyně Češka nebo překladač v telefonu.": {
+"uk": "Мені допомагає колега-чешка або перекладач у телефоні.",
+"ru": "Мне помогает коллега-чешка или переводчик в телефоне.",
+"en": "A Czech colleague helps me, or a translator app on my phone.",
+"vi": "Một đồng nghiệp người Séc hoặc ứng dụng dịch giúp tôi."
+},
+"Co děláte, když ztratíte doklady?": {
+"uk": "Що ви робите, коли загубите документи?",
+"ru": "Что вы делаете, когда потеряете документы?",
+"en": "What do you do if you lose your documents?",
+"vi": "Khi mất giấy tờ bạn làm gì?"
+},
+"Když ztratím doklady, jdu na policii a nahlásím to.": {
+"uk": "Коли загублю документи, іду в поліцію і повідомляю про це.",
+"ru": "Когда потеряю документы, иду в полицию и сообщаю об этом.",
+"en": "If I lose my documents, I go to the police and report it.",
+"vi": "Khi mất giấy tờ tôi đến công an trình báo."
+},
+"Volal jste někdy záchranku?": {
+"uk": "Ви колись викликали швидку?",
+"ru": "Вы когда-нибудь вызывали скорую?",
+"en": "Have you ever called an ambulance?",
+"vi": "Bạn đã bao giờ gọi cấp cứu chưa?"
+},
+"Ano, jednou jsem volal záchranku, když se babičce udělalo špatně.": {
+"uk": "Так, одного разу викликав швидку, коли бабусі стало погано.",
+"ru": "Да, однажды вызывал скорую, когда бабушке стало плохо.",
+"en": "Yes, I once called an ambulance when my grandmother felt ill.",
+"vi": "Có, có lần tôi gọi cấp cứu khi bà bị mệt."
+},
+"Ztratil jste někdy něco důležitého?": {
+"uk": "Ви колись губили щось важливе?",
+"ru": "Вы когда-нибудь теряли что-то важное?",
+"en": "Have you ever lost something important?",
+"vi": "Bạn đã bao giờ làm mất thứ quan trọng chưa?"
+},
+"Ano, ztratil jsem peněženku v autobuse, ale řidič ji našel.": {
+"uk": "Так, загубив гаманець в автобусі, але водій його знайшов.",
+"ru": "Да, потерял кошелёк в автобусе, но водитель его нашёл.",
+"en": "Yes, I lost my wallet on a bus, but the driver found it.",
+"vi": "Có, tôi làm rơi ví trên xe buýt nhưng tài xế tìm thấy."
+},
+"Kdo vám pomohl, když jste přijel do Česka?": {
+"uk": "Хто вам допоміг, коли ви приїхали до Чехії?",
+"ru": "Кто вам помог, когда вы приехали в Чехию?",
+"en": "Who helped you when you came to Czechia?",
+"vi": "Ai giúp bạn khi bạn mới đến Séc?"
+},
+"Když jsem přijel, pomohli mi příbuzní a integrační centrum.": {
+"uk": "Коли я приїхав, мені допомогли родичі й інтеграційний центр.",
+"ru": "Когда я приехал, мне помогли родственники и интеграционный центр.",
+"en": "When I arrived, my relatives and the integration centre helped me.",
+"vi": "Khi tôi đến, họ hàng và trung tâm hội nhập đã giúp tôi."
+},
+"Co uděláte, když se vám rozbije auto?": {
+"uk": "Що ви зробите, коли зламається машина?",
+"ru": "Что вы сделаете, если сломается машина?",
+"en": "What will you do if your car breaks down?",
+"vi": "Nếu xe hỏng bạn sẽ làm gì?"
+},
+"Zavolám asistenční službu a odvezou auto do servisu.": {
+"uk": "Зателефоную в асистанс, і машину відвезуть у сервіс.",
+"ru": "Позвоню в ассистанс, и машину отвезут в сервис.",
+"en": "I'll call roadside assistance and they'll take the car to a garage.",
+"vi": "Tôi gọi dịch vụ cứu hộ và họ kéo xe về gara."
+},
+"Jak byste pomohl člověku, který nemluví česky?": {
+"uk": "Як би ви допомогли людині, яка не говорить чеською?",
+"ru": "Как бы вы помогли человеку, который не говорит по-чешски?",
+"en": "How would you help someone who doesn't speak Czech?",
+"vi": "Bạn sẽ giúp người không nói tiếng Séc thế nào?"
+},
+"Pomohl bych mu přeložit a ukázal bych mu cestu.": {
+"uk": "Я допоміг би перекласти й показав би дорогу.",
+"ru": "Я помог бы перевести и показал бы дорогу.",
+"en": "I'd help translate and show them the way.",
+"vi": "Tôi sẽ giúp dịch và chỉ đường cho họ."
+},
+"Čtete rád?": {
+"uk": "Ви любите читати?",
+"ru": "Вы любите читать?",
+"en": "Do you like reading?",
+"vi": "Bạn có thích đọc sách không?"
+},
+"Ano, čtu rád, hlavně večer před spaním.": {
+"uk": "Так, люблю читати, особливо ввечері перед сном.",
+"ru": "Да, люблю читать, особенно вечером перед сном.",
+"en": "Yes, I like reading, especially in the evening before bed.",
+"vi": "Có, tôi thích đọc, nhất là buổi tối trước khi ngủ."
+},
+"Jaké knihy čtete?": {
+"uk": "Які книжки ви читаєте?",
+"ru": "Какие книги вы читаете?",
+"en": "What books do you read?",
+"vi": "Bạn đọc sách gì?"
+},
+"Čtu detektivky a knihy o historii.": {
+"uk": "Читаю детективи й книжки про історію.",
+"ru": "Читаю детективы и книги об истории.",
+"en": "I read detective stories and books about history.",
+"vi": "Tôi đọc truyện trinh thám và sách lịch sử."
+},
+"Čtete papírové knihy, nebo v telefonu?": {
+"uk": "Ви читаєте паперові книжки чи в телефоні?",
+"ru": "Вы читаете бумажные книги или в телефоне?",
+"en": "Do you read paper books or on your phone?",
+"vi": "Bạn đọc sách giấy hay trên điện thoại?"
+},
+"Čtu hlavně v telefonu, ale papírové knihy mám radši.": {
+"uk": "Читаю здебільшого в телефоні, але паперові книжки люблю більше.",
+"ru": "Читаю в основном в телефоне, но бумажные книги люблю больше.",
+"en": "I mostly read on my phone, but I prefer paper books.",
+"vi": "Tôi chủ yếu đọc trên điện thoại nhưng thích sách giấy hơn."
+},
+"Kde si půjčujete knihy?": {
+"uk": "Де ви берете книжки?",
+"ru": "Где вы берёте книги?",
+"en": "Where do you borrow books?",
+"vi": "Bạn mượn sách ở đâu?"
+},
+"Knihy si půjčuju v městské knihovně.": {
+"uk": "Книжки беру в міській бібліотеці.",
+"ru": "Книги беру в городской библиотеке.",
+"en": "I borrow books from the town library.",
+"vi": "Tôi mượn sách ở thư viện thành phố."
+},
+"Kolik knih přečtete za rok?": {
+"uk": "Скільки книжок ви прочитуєте за рік?",
+"ru": "Сколько книг вы прочитываете за год?",
+"en": "How many books do you read a year?",
+"vi": "Một năm bạn đọc bao nhiêu cuốn?"
+},
+"Za rok přečtu asi deset knih.": {
+"uk": "За рік прочитую приблизно десять книжок.",
+"ru": "За год прочитываю примерно десять книг.",
+"en": "I read about ten books a year.",
+"vi": "Một năm tôi đọc khoảng mười cuốn."
+},
+"Posloucháte audioknihy?": {
+"uk": "Ви слухаєте аудіокниги?",
+"ru": "Вы слушаете аудиокниги?",
+"en": "Do you listen to audiobooks?",
+"vi": "Bạn có nghe sách nói không?"
+},
+"Ano, audioknihy poslouchám v autě cestou do práce.": {
+"uk": "Так, аудіокниги слухаю в машині дорогою на роботу.",
+"ru": "Да, аудиокниги слушаю в машине по дороге на работу.",
+"en": "Yes, I listen to audiobooks in the car on the way to work.",
+"vi": "Có, tôi nghe sách nói trên xe khi đi làm."
+},
+"Jakou knihu jste četl naposledy?": {
+"uk": "Яку книжку ви читали останньою?",
+"ru": "Какую книгу вы читали последней?",
+"en": "What book did you read last?",
+"vi": "Cuốn sách gần nhất bạn đọc là gì?"
+},
+"Naposledy jsem četl detektivku od Agathy Christie.": {
+"uk": "Останнім я читав детектив Агати Крісті.",
+"ru": "Последним я читал детектив Агаты Кристи.",
+"en": "The last thing I read was an Agatha Christie mystery.",
+"vi": "Gần nhất tôi đọc truyện trinh thám của Agatha Christie."
+},
+"Jakou knihu jste měl rád jako dítě?": {
+"uk": "Яку книжку ви любили в дитинстві?",
+"ru": "Какую книгу вы любили в детстве?",
+"en": "What book did you like as a child?",
+"vi": "Hồi nhỏ bạn thích cuốn sách nào?"
+},
+"Jako dítě jsem měl rád pohádky bratří Grimmů.": {
+"uk": "У дитинстві я любив казки братів Грімм.",
+"ru": "В детстве я любил сказки братьев Гримм.",
+"en": "As a child I loved the Brothers Grimm fairy tales.",
+"vi": "Hồi nhỏ tôi thích truyện cổ tích anh em Grimm."
+},
+"Co budete číst příště?": {
+"uk": "Що ви читатимете наступним?",
+"ru": "Что вы будете читать дальше?",
+"en": "What will you read next?",
+"vi": "Tiếp theo bạn sẽ đọc gì?"
+},
+"Příště budu číst českou knihu pro začátečníky.": {
+"uk": "Наступною читатиму чеську книжку для початківців.",
+"ru": "Дальше буду читать чешскую книгу для начинающих.",
+"en": "Next I'll read a Czech book for beginners.",
+"vi": "Tiếp theo tôi sẽ đọc sách tiếng Séc cho người mới học."
+},
+"Jakou knihu byste doporučil kamarádovi?": {
+"uk": "Яку книжку ви порадили б другові?",
+"ru": "Какую книгу вы посоветовали бы другу?",
+"en": "Which book would you recommend to a friend?",
+"vi": "Bạn sẽ giới thiệu cuốn sách nào cho bạn bè?"
+},
+"Doporučil bych Malého prince, je krátký a moudrý.": {
+"uk": "Порадив би «Маленького принца», він короткий і мудрий.",
+"ru": "Посоветовал бы «Маленького принца», он короткий и мудрый.",
+"en": "I'd recommend The Little Prince, it's short and wise.",
+"vi": "Tôi sẽ giới thiệu Hoàng tử bé, ngắn mà sâu sắc."
+},
+"Teď dvanáct nejdůležitějších frází. Poslouchejte a opakujte nahlas.": {
+"uk": "Тепер дванадцять найважливіших фраз. Слухайте й повторюйте вголос.",
+"ru": "Теперь двенадцать самых важных фраз. Слушайте и повторяйте вслух.",
+"en": "Now the twelve most important phrases. Listen and repeat out loud.",
+"vi": "Bây giờ là mười hai câu quan trọng nhất. Hãy nghe và nhắc lại thành tiếng."
+},
+"Pět typických chyb, kvůli kterým lidé ztrácejí body.": {
+"uk": "П’ять типових помилок, через які люди втрачають бали.",
+"ru": "Пять типичных ошибок, из-за которых люди теряют баллы.",
+"en": "Five typical mistakes that cost people points.",
+"vi": "Năm lỗi thường gặp khiến mọi người mất điểm."
+},
+"Správně: Bydlím v Kralupech nad Vltavou. Odpovídejte celou větou, ne jedním slovem.": {
+"uk": "Правильно: Bydlím v Kralupech nad Vltavou. Відповідайте повним реченням, а не одним словом.",
+"ru": "Правильно: Bydlím v Kralupech nad Vltavou. Отвечайте полным предложением, а не одним словом.",
+"en": "Correct: Bydlím v Kralupech nad Vltavou. Answer with a full sentence, not one word.",
+"vi": "Đúng: Bydlím v Kralupech nad Vltavou. Hãy trả lời bằng câu đầy đủ, không phải một từ."
+},
+"Správně: Jsem z Ukrajiny. Po předložce z je druhý pád: z Ukrajiny, z Kyjeva.": {
+"uk": "Правильно: Jsem z Ukrajiny. Після прийменника z — другий відмінок: z Ukrajiny, z Kyjeva.",
+"ru": "Правильно: Jsem z Ukrajiny. После предлога z — второй падеж: z Ukrajiny, z Kyjeva.",
+"en": "Correct: Jsem z Ukrajiny. After the preposition z we use the 2nd case: z Ukrajiny, z Kyjeva.",
+"vi": "Đúng: Jsem z Ukrajiny. Sau giới từ z dùng cách 2: z Ukrajiny, z Kyjeva."
+},
+"Správně: Bydlím v Praze. Po předložce v je šestý pád: v Praze, v Brně.": {
+"uk": "Правильно: Bydlím v Praze. Після прийменника v — шостий відмінок: v Praze, v Brně.",
+"ru": "Правильно: Bydlím v Praze. После предлога v — шестой падеж: v Praze, v Brně.",
+"en": "Correct: Bydlím v Praze. After the preposition v we use the 6th case: v Praze, v Brně.",
+"vi": "Đúng: Bydlím v Praze. Sau giới từ v dùng cách 6: v Praze, v Brně."
+},
+"Správně: Je mi čtyřicet let. Věk říkáme takhle: je mi čtyřicet let.": {
+"uk": "Правильно: Je mi čtyřicet let. Вік кажемо так: je mi … let.",
+"ru": "Правильно: Je mi čtyřicet let. Возраст говорим так: je mi … let.",
+"en": "Correct: Je mi čtyřicet let. This is how we say age: je mi … let.",
+"vi": "Đúng: Je mi čtyřicet let. Nói tuổi như sau: je mi … let."
+},
+"Správně: Rodiče jsem naposledy viděl loni v létě. Otázka je v minulém čase, odpověď musí být taky v minulém čase.": {
+"uk": "Правильно: Rodiče jsem naposledy viděl loni v létě. Питання в минулому часі — відповідь теж має бути в минулому.",
+"ru": "Правильно: Rodiče jsem naposledy viděl loni v létě. Вопрос в прошедшем времени — ответ тоже должен быть в прошедшем.",
+"en": "Correct: Rodiče jsem naposledy viděl loni v létě. The question is in the past tense, so the answer must be too.",
+"vi": "Đúng: Rodiče jsem naposledy viděl loni v létě. Câu hỏi ở thì quá khứ thì câu trả lời cũng phải ở quá khứ."
+},
+"Shrnutí. Za prvé: odpovídejte celou větou, nejlépe dvěma větami. Za druhé: poslouchejte čas v otázce a odpovězte ve stejném čase. Za třetí: pozor na pády – z Ukrajiny, v Praze. A za čtvrté: mluvte konkrétně – čísla, místa, jména.": {
+"uk": "Підсумок. Перше: відповідайте повним реченням, краще двома. Друге: слухайте час у питанні й відповідайте в тому самому часі. Третє: увага на відмінки — z Ukrajiny, v Praze. І четверте: говоріть конкретно — числа, місця, імена.",
+"ru": "Итог. Первое: отвечайте полным предложением, лучше двумя. Второе: слушайте время в вопросе и отвечайте в том же времени. Третье: внимание к падежам — z Ukrajiny, v Praze. И четвёртое: говорите конкретно — числа, места, имена.",
+"en": "Summary. First: answer with a full sentence, ideally two. Second: listen to the tense of the question and answer in the same tense. Third: watch the cases — z Ukrajiny, v Praze. And fourth: be specific — numbers, places, names.",
+"vi": "Tóm tắt. Thứ nhất: trả lời bằng câu đầy đủ, tốt nhất là hai câu. Thứ hai: nghe thì của câu hỏi và trả lời cùng thì. Thứ ba: chú ý cách — z Ukrajiny, v Praze. Và thứ tư: nói cụ thể — số, nơi chốn, tên."
+},
+"Které téma je pro vás nejtěžší? Napište do komentáře odpověď celou větou. Celý audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu videa. A jestli vám video pomáhá, odebírejte kanál – každý den je tu nové video.": {
+"uk": "Яка тема для вас найважча? Напишіть відповідь у коментарі повним реченням. Повний аудіокурс «Zkouška A2 do sluchátek» можна купити, посилання в описі. І якщо відео допомагає — підписуйтеся, тут щодня нове відео.",
+"ru": "Какая тема для вас самая трудная? Напишите ответ в комментарии полным предложением. Полный аудиокурс «Zkouška A2 do sluchátek» можно купить, ссылка в описании. И если видео помогает — подписывайтесь, здесь каждый день новое видео.",
+"en": "Which topic is the hardest for you? Write your answer in a full sentence in the comments. You can buy the full audio course “Zkouška A2 do sluchátek” – link in the description. And if the video helps, subscribe – a new video every day.",
+"vi": "Chủ đề nào khó nhất với bạn? Hãy viết câu trả lời đầy đủ trong bình luận. Bạn có thể mua khóa audio “Zkouška A2 do sluchátek”, link trong mô tả. Nếu video có ích, hãy đăng ký kênh – mỗi ngày có video mới."
+},
+"Na webu Zkouška A2 nanečisto si můžete všechny otázky procvičit zdarma – web vás poslouchá a kontroluje odpověď. Odkaz je v popisu. Zítra: velké opakování Mluvení, úloha dvě.": {
+"uk": "На сайті Zkouška A2 nanečisto можна безкоштовно потренувати всі питання — сайт слухає вас і перевіряє відповідь. Посилання — в описі. Завтра: велике повторення Mluvení, завдання друге.",
+"ru": "На сайте Zkouška A2 nanečisto можно бесплатно потренировать все вопросы — сайт слушает вас и проверяет ответ. Ссылка — в описании. Завтра: большое повторение Mluvení, задание второе.",
+"en": "On the Zkouška A2 nanečisto website you can practise all the questions for free — it listens to you and checks your answer. The link is in the description. Tomorrow: the big review of Speaking, task two.",
+"vi": "Trên trang Zkouška A2 nanečisto bạn có thể luyện miễn phí mọi câu hỏi — trang web nghe và kiểm tra câu trả lời. Đường link ở phần mô tả. Ngày mai: ôn tập lớn phần Nói, bài hai."
+},
+"Všech padesát otázek z témat třicet šest až čtyřicet, se vzorovými odpověďmi – přesně tak, jak se ptá zkoušející. A navíc dvanáct nejdůležitějších frází a pět chyb, kvůli kterým lidé ztrácejí body. Připravte se a odpovídejte nahlas!": {
+"uk": "Усі 50 питань тем 36–40 зі зразковими відповідями — саме так, як питає екзаменатор. А ще 12 найважливіших фраз і 5 помилок, через які люди втрачають бали. Готуйтеся й відповідайте вголос!",
+"ru": "Все 50 вопросов тем 36–40 с образцами ответов — именно так, как спрашивает экзаменатор. А ещё 12 самых важных фраз и 5 ошибок, из-за которых теряют баллы. Готовьтесь и отвечайте вслух!",
+"en": "All 50 questions from topics 36–40 with model answers – exactly as the examiner asks. Plus the 12 most important phrases and 5 mistakes that cost people points. Get ready and answer out loud!",
+"vi": "Đủ 50 câu hỏi của chủ đề 36–40 kèm câu trả lời mẫu – đúng như giám khảo hỏi. Thêm 12 câu quan trọng nhất và 5 lỗi khiến người thi mất điểm. Hãy chuẩn bị và trả lời thành tiếng!"
+},
+"Téma třicet šest: Auto a řízení. Deset otázek.": {
+"uk": "Тема 36: автомобіль і водіння. 10 питань.",
+"ru": "Тема 36: автомобиль и вождение. 10 вопросов.",
+"en": "Topic 36: cars and driving. 10 questions.",
+"vi": "Chủ đề 36: ô tô và lái xe. 10 câu hỏi."
+},
+"Téma třicet sedm: Domácí práce. Deset otázek.": {
+"uk": "Тема 37: хатня робота. 10 питань.",
+"ru": "Тема 37: домашние дела. 10 вопросов.",
+"en": "Topic 37: housework. 10 questions.",
+"vi": "Chủ đề 37: việc nhà. 10 câu hỏi."
+},
+"Téma třicet osm: Zdravý životní styl. Deset otázek.": {
+"uk": "Тема 38: здоровий спосіб життя. 10 питань.",
+"ru": "Тема 38: здоровый образ жизни. 10 вопросов.",
+"en": "Topic 38: healthy lifestyle. 10 questions.",
+"vi": "Chủ đề 38: lối sống lành mạnh. 10 câu hỏi."
+},
+"Téma třicet devět: Problémy a pomoc. Deset otázek.": {
+"uk": "Тема 39: проблеми й допомога. 10 питань.",
+"ru": "Тема 39: проблемы и помощь. 10 вопросов.",
+"en": "Topic 39: problems and help. 10 questions.",
+"vi": "Chủ đề 39: khó khăn và giúp đỡ. 10 câu hỏi."
+},
+"Téma čtyřicet: Knihy a čtení. Deset otázek.": {
+"uk": "Тема 40: книжки й читання. 10 питань.",
+"ru": "Тема 40: книги и чтение. 10 вопросов.",
+"en": "Topic 40: books and reading. 10 questions.",
+"vi": "Chủ đề 40: sách và đọc sách. 10 câu hỏi."
+},
+"Řidičský průkaz mám deset let.": {
+"uk": "Посвідчення водія маю десять років.",
+"ru": "Водительские права у меня десять лет.",
+"en": "I've had my driving licence for ten years.",
+"vi": "Tôi có bằng lái xe được mười năm."
+},
+"Autem jezdím do práce a na nákup.": {
+"uk": "Машиною їжджу на роботу й по покупки.",
+"ru": "На машине езжу на работу и за покупками.",
+"en": "I drive to work and to the shops.",
+"vi": "Tôi lái ô tô đi làm và đi mua sắm."
+},
+"Doma vařím a vysávám.": {
+"uk": "Удома я готую й пилососю.",
+"ru": "Дома я готовлю и пылесошу.",
+"en": "At home I cook and vacuum.",
+"vi": "Ở nhà tôi nấu ăn và hút bụi."
+},
+"Domácí práce si dělíme s manželkou.": {
+"uk": "Хатню роботу ми ділимо з дружиною.",
+"ru": "Домашние дела мы делим с женой.",
+"en": "My wife and I share the housework.",
+"vi": "Tôi và vợ chia nhau việc nhà."
+},
+"Nerad žehlím a myju okna.": {
+"uk": "Не люблю прасувати й мити вікна.",
+"ru": "Не люблю гладить и мыть окна.",
+"en": "I don't like ironing and washing windows.",
+"vi": "Tôi không thích ủi đồ và lau cửa sổ."
+},
+"Snažím se jíst hodně zeleniny.": {
+"uk": "Намагаюся їсти багато овочів.",
+"ru": "Стараюсь есть много овощей.",
+"en": "I try to eat lots of vegetables.",
+"vi": "Tôi cố ăn nhiều rau."
+},
+"Chodím spát v deset, protože brzy vstávám.": {
+"uk": "Лягаю спати о десятій, бо рано встаю.",
+"ru": "Ложусь спать в десять, потому что рано встаю.",
+"en": "I go to bed at ten because I get up early.",
+"vi": "Tôi đi ngủ lúc mười giờ vì dậy sớm."
+},
+"Když mám problém, zavolám kamarádovi.": {
+"uk": "Коли маю проблему, дзвоню другові.",
+"ru": "Когда у меня проблема, звоню другу.",
+"en": "When I have a problem, I call a friend.",
+"vi": "Khi có chuyện, tôi gọi cho bạn."
+},
+"Když se mi porouchalo auto, pomohl mi soused.": {
+"uk": "Коли в мене зламалася машина, мені допоміг сусід.",
+"ru": "Когда у меня сломалась машина, мне помог сосед.",
+"en": "When my car broke down, my neighbour helped me.",
+"vi": "Khi xe tôi bị hỏng, hàng xóm đã giúp tôi."
+},
+"Při nehodě bych zavolal záchranku.": {
+"uk": "У разі аварії я викликав би швидку.",
+"ru": "При аварии я бы вызвал скорую.",
+"en": "In an accident I would call an ambulance.",
+"vi": "Khi có tai nạn tôi sẽ gọi cấp cứu."
+},
+"Rád čtu detektivky a historické knihy.": {
+"uk": "Люблю читати детективи й історичні книжки.",
+"ru": "Люблю читать детективы и исторические книги.",
+"en": "I like reading detective stories and history books.",
+"vi": "Tôi thích đọc truyện trinh thám và sách lịch sử."
+},
+"Naposledy jsem četl knihu o Praze.": {
+"uk": "Останнім я читав книжку про Прагу.",
+"ru": "Последней я читал книгу о Праге.",
+"en": "The last book I read was about Prague.",
+"vi": "Cuốn sách gần đây nhất tôi đọc là về Praha."
+}
+}
