@@ -11,3 +11,8 @@ tools/yt/kurz_pdf.py
 tools/yt/slovesa200.py
 tools/el/miss_slovesa200.json
 tools/yt/slovesa_pdf.py
+
+# платний супербонус / реальні теми — не публікуємо (21.12)
+data/termin_meta.json
+tools/real/
+tools/yt/bonus/term*.json
