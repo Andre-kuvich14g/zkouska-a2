@@ -13,7 +13,7 @@ const html = `<!doctype html><html><head><meta charset="utf-8"><style>*{margin:0
 .pr{margin-top:26px;display:flex;align-items:center;gap:18px;font-size:84px;font-weight:900;line-height:1}
 .pr b{color:#ffd500;text-shadow:0 6px 0 rgba(0,0,0,.3)}.pr i{font-style:normal;font-size:70px}.pr s{color:#ffe1e1;text-decoration-color:#ffd500;text-decoration-thickness:6px;font-size:64px}
 .f{margin-top:auto;font-size:32px;font-weight:900;color:#ffd500}</style></head><body><div class="bg">${scene}</div><div class="p"></div>
-<div class="c"><div class="t">ČEŠTINA PRO UKRAJINCE</div><div class="h">15 slov, která<br>chápete špatně</div>
+<div class="c"><div class="t">ČEŠTINA PRO UKRAJINCE</div><div class="h">${n>1?"Dalších 15 slov,<br>která chápete špatně":"15 slov, která<br>chápete špatně"}</div>
 ${pairs.map(p => { const [a, b] = p.split('|'); return `<div class="pr"><b>${esc(a)}</b><i>≠</i><s>${esc(b)}</s></div>`; }).join('')}
 <div class="f">🪤 PASTI ČEŠTINY · DÍL ${n}</div></div></body></html>`;
 (async () => { const b = await chromium.launch(); const pg = await b.newPage({ viewport: { width: 1280, height: 720 } });

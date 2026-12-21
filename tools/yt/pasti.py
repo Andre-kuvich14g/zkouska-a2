@@ -26,6 +26,27 @@ PARTS = {1: dict(
         ('obchod', 'обхід', 'обхід', 'obchod = магазин', 'Obchod není cesta kolem. Obchod je místo, kde nakupujete.', 'Jdu do obchodu pro mléko.', 'Іду в магазин по молоко.', 'магазин'),
         ('život', 'живіт', 'живіт', 'život = життя', 'Život není břicho. Život je všechno, co žijeme.', 'Život v Česku se mi líbí.', 'Життя в Чехії мені подобається.', 'життя'),
         ('zápas', 'запас', 'запас', 'zápas = матч, змагання', 'Zápas není rezerva. Zápas je sportovní utkání.', 'Večer se díváme na fotbalový zápas.', 'Увечері дивимося футбольний матч.', 'матч'),
+    ]),
+    2: dict(
+    title='Dalších 15 slov, která Ukrajinci chápou špatně',
+    next='Příští pondělí: Pomalá čeština 2 – poslouchejte a rozumějte',
+    syn=['místo, kde bydlíte', 'účet v bance nebo papír s cenou', 'říct, že se to nesmí', 'místnost, kde se pracuje', 'volno od práce', 'věci, které prodává obchod', 'věci k jídlu, které kupujeme', 'lékař v noci a o víkendu', 'pátý měsíc v roce', 'opak pomalý', 'velký cit mezi lidmi', 'kus papíru nebo část stromu', 'nepamatovat si', 'člověk, který všechno umí', 'malovaný obrázek'],
+    words=[
+        ('byt', 'бити / бути', 'бути (дієслово)', 'byt = квартира', 'Byt není sloveso být. Byt je místo, kde bydlíte.', 'Hledám byt v Mělníku.', 'Я шукаю квартиру в Мельнику.', 'квартира'),
+        ('účet', 'учот', 'облік', 'účet = рахунок (у банку, у ресторані)', 'Účet je účet v bance nebo papír, kde je cena jídla.', 'Pane vrchní, přineste mi prosím účet.', 'Пане офіціанте, принесіть, будь ласка, рахунок.', 'рахунок'),
+        ('zakázat', 'заказати', 'замовити', 'zakázat = заборонити', 'Zakázat neznamená objednat. Zakázat znamená říct, že se to nesmí.', 'Kouření je tady zakázané.', 'Палити тут заборонено.', 'заборонити'),
+        ('kancelář', 'канцелярія', 'канцтовари', 'kancelář = офіс', 'Kancelář je místnost, kde lidé pracují u počítače.', 'Můj kamarád pracuje v kanceláři.', 'Мій друг працює в офісі.', 'офіс'),
+        ('dovolená', 'довольна', 'задоволена', 'dovolená = відпустка', 'Dovolená není spokojená. Dovolená je volno od práce.', 'V létě jedeme na dovolenou k moři.', 'Влітку їдемо у відпустку на море.', 'відпустка'),
+        ('zboží', 'збіжжя', 'зерно', 'zboží = товар', 'Zboží není obilí. Zboží jsou věci, které prodává obchod.', 'Zboží můžete vrátit do čtrnácti dnů.', 'Товар можна повернути протягом 14 днів.', 'товар'),
+        ('potraviny', 'потрава', 'страва', 'potraviny = продукти харчування', 'Potraviny nejsou jedno jídlo. Potraviny jsou chleba, mléko, maso a další věci k jídlu.', 'Potraviny kupuju v supermarketu.', 'Продукти я купую в супермаркеті.', 'продукти'),
+        ('pohotovost', 'готовність', 'готовність', 'pohotovost = невідкладна допомога', 'Pohotovost je lékař, který pracuje v noci a o víkendu.', 'V noci jsme jeli se synem na pohotovost.', 'Уночі ми з сином поїхали в невідкладну.', 'невідкладна'),
+        ('květen', 'квітень', 'квітень (April)', 'květen = травень', 'Květen není duben. Květen je pátý měsíc v roce.', 'Zkoušku mám v květnu.', 'Іспит у мене в травні.', 'травень'),
+        ('rychlý', 'рихлий', 'пухкий', 'rychlý = швидкий', 'Rychlý neznamená měkký. Rychlý je opak pomalý.', 'Do Prahy jedu rychlým vlakem.', 'До Праги їду швидким поїздом.', 'швидкий'),
+        ('láska', 'ласка', 'ласка, ніжність', 'láska = кохання, любов', 'Láska je velký cit mezi lidmi.', 'Moje největší láska je moje rodina.', 'Моя найбільша любов — моя родина.', 'кохання'),
+        ('list', 'лист', 'лист (пошта)', 'list = аркуш, листок', 'List není dopis. List je kus papíru nebo zelený list na stromě.', 'Dejte mi prosím list papíru.', 'Дайте, будь ласка, аркуш паперу.', 'аркуш'),
+        ('zapomenout', 'запам’ятати', 'запам’ятати', 'zapomenout = забути', 'Zapomenout je opak pamatovat si.', 'Zapomněl jsem klíče doma.', 'Я забув ключі вдома.', 'забути'),
+        ('šikovný', 'шикарний', 'шикарний', 'šikovný = вправний, умілий', 'Šikovný neznamená drahý a luxusní. Šikovný člověk umí dobře pracovat rukama.', 'Můj soused je šikovný, opraví všechno.', 'Мій сусід вправний, полагодить усе.', 'вправний'),
+        ('obraz', 'образ', 'образ, ікона', 'obraz = картина', 'Obraz je hlavně malovaný obrázek na zdi.', 'Na zdi v obýváku visí velký obraz.', 'На стіні у вітальні висить велика картина.', 'картина'),
     ])}
 
 
@@ -45,11 +66,14 @@ def build(n):
         P.add(dict(b, kind='pt-a'), expl, pad=0.5)
         P.add(dict(b, kind='pt-ex'), ex, v=EL_F, pad=0.5)
         P.wait(dict(b, kind='pt-ex'), 3, 'Zopakujte nahlas')
+        if i == 3 and n >= 2:
+            P.add(dict(base, kind='sb-cta', t='Každé pondělí nové pasti češtiny', uk='Підпишіться на канал 🔔 — щодня нове відео до іспиту A2, щопонеділка нові «пастки»', sub='Odebírejte kanál – každý den nové video ke zkoušce'),
+                  'Než budeme pokračovat: jestli vám tato slova pomáhají, odebírejte kanál. Každý den tu je nové video ke zkoušce a každé pondělí nové pasti češtiny.', pad=0.8)
     t = sum(s['dur'] for s in P.segs); ch.append([t, 'Opakování všech slov'])
     items = [[w[0], w[7]] for w in W]
     P.add(dict(base, kind='pt-recap', items=items, hi=-1), 'A teď rychlé opakování. Poslouchejte a opakujte.', pad=0.6)
     for j, w in enumerate(W):
-        P.add(dict(base, kind='pt-recap', items=items, hi=j), f"{w[0].capitalize()} {'znamenají' if w[0] == 'jahody' else 'znamená'} {D['syn'][j]}.", pad=1.4)
+        P.add(dict(base, kind='pt-recap', items=items, hi=j), f"{w[0].capitalize()} {'znamenají' if w[0] in ('jahody', 'potraviny') else 'znamená'} {D['syn'][j]}.", pad=1.4)
     t = sum(s['dur'] for s in P.segs); ch.append([t, 'Kolik jste uhodli?'])
     P.add(dict(base, kind='pt-score'), 'Kolik slov jste uhodli z patnácti? Napište číslo do komentáře. A napište, jaké české slovo vás někdy překvapilo.', pad=1.2)
     P.add(dict(base, kind='pt-outro', next=D['next']), 'Celou cvičnou zkoušku A2 k trvalému pobytu najdete zdarma na webu Zkouška A2 nanečisto, odkaz je v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. A odebírejte kanál!', pad=2.0)

@@ -1,0 +1,392 @@
+{
+"Pasti češtiny pro Ukrajince. Patnáct českých slov, která znějí jako ukrajinská, ale znamenají něco úplně jiného. U každého slova se zastavíme: zkuste hádat, co znamená. Pak uslyšíte správný význam a větu ze života. Kolik jich uhodnete?": {
+"uk": "Пастки чеської для українців. П'ятнадцять чеських слів, які звучать як українські, але означають зовсім інше. На кожному слові зупинимося: спробуйте вгадати, що воно означає. Потім почуєте правильне значення і речення з життя. Скільки вгадаєте?",
+"ru": "Ловушки чешского для украинцев. Пятнадцать чешских слов, которые звучат как украинские, но значат совсем другое. На каждом слове остановимся: попробуйте угадать, что оно значит. Потом услышите правильное значение и фразу из жизни. Сколько угадаете?",
+"en": "Czech traps for Ukrainians. Fifteen Czech words that sound like Ukrainian words but mean something completely different. We'll stop at each word: try to guess what it means. Then you'll hear the real meaning and an everyday sentence. How many will you guess?",
+"vi": "Bẫy tiếng Séc cho người Ukraina. Mười lăm từ tiếng Séc nghe giống tiếng Ukraina nhưng nghĩa hoàn toàn khác. Ở mỗi từ chúng ta sẽ dừng lại: hãy thử đoán nghĩa. Sau đó bạn sẽ nghe nghĩa đúng và một câu đời thường. Bạn sẽ đoán đúng bao nhiêu?"
+},
+"A teď rychlé opakování. Poslouchejte a opakujte.": {
+"uk": "А тепер швидке повторення. Слухайте й повторюйте.",
+"ru": "А теперь быстрое повторение. Слушайте и повторяйте.",
+"en": "And now a quick review. Listen and repeat.",
+"vi": "Và bây giờ ôn tập nhanh. Hãy nghe và nhắc lại."
+},
+"Kolik slov jste uhodli z patnácti? Napište číslo do komentáře. A napište, jaké české slovo vás někdy překvapilo.": {
+"uk": "Скільки слів ви вгадали з п'ятнадцяти? Напишіть число в коментарях. І напишіть, яке чеське слово вас колись здивувало.",
+"ru": "Сколько слов вы угадали из пятнадцати? Напишите число в комментариях. И напишите, какое чешское слово вас когда-то удивило.",
+"en": "How many of the fifteen words did you guess? Write the number in the comments. And tell us which Czech word once surprised you.",
+"vi": "Bạn đoán đúng bao nhiêu từ trong mười lăm từ? Hãy viết con số trong bình luận. Và cho biết từ tiếng Séc nào từng làm bạn bất ngờ."
+},
+"Celou cvičnou zkoušku A2 k trvalému pobytu najdete zdarma na webu Zkouška A2 nanečisto, odkaz je v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. A odebírejte kanál!": {
+"uk": "Повний пробний іспит A2 на ПМЖ безкоштовно на сайті Zkouška A2 nanečisto, посилання в описі. Аудіокурс «Zkouška A2 do sluchátek» можна купити, посилання в описі. І підписуйтеся на канал!",
+"ru": "Полный пробный экзамен A2 на ПМЖ бесплатно на сайте Zkouška A2 nanečisto, ссылка в описании. Аудиокурс «Zkouška A2 do sluchátek» можно купить, ссылка в описании. И подписывайтесь на канал!",
+"en": "The full A2 mock exam for permanent residence is free on the Zkouška A2 nanečisto website, link in the description. You can buy the audio course “Zkouška A2 do sluchátek”, link in the description. And subscribe!",
+"vi": "Bài thi thử A2 đầy đủ cho thường trú miễn phí trên trang Zkouška A2 nanečisto, link trong mô tả. Bạn có thể mua khóa audio “Zkouška A2 do sluchátek”, link trong mô tả. Và hãy đăng ký kênh!"
+},
+"Slovo číslo jedna: byt.": {
+"uk": "Слово номер один: byt.",
+"ru": "Слово номер один: byt.",
+"en": "Word number one: byt.",
+"vi": "Từ số 1: byt."
+},
+"Slovo číslo dvě: účet.": {
+"uk": "Слово номер два: účet.",
+"ru": "Слово номер два: účet.",
+"en": "Word number two: účet.",
+"vi": "Từ số 2: účet."
+},
+"Slovo číslo tři: zakázat.": {
+"uk": "Слово номер три: zakázat.",
+"ru": "Слово номер три: zakázat.",
+"en": "Word number three: zakázat.",
+"vi": "Từ số 3: zakázat."
+},
+"Slovo číslo čtyři: kancelář.": {
+"uk": "Слово номер чотири: kancelář.",
+"ru": "Слово номер четыре: kancelář.",
+"en": "Word number four: kancelář.",
+"vi": "Từ số 4: kancelář."
+},
+"Slovo číslo pět: dovolená.": {
+"uk": "Слово номер п’ять: dovolená.",
+"ru": "Слово номер пять: dovolená.",
+"en": "Word number five: dovolená.",
+"vi": "Từ số 5: dovolená."
+},
+"Slovo číslo šest: zboží.": {
+"uk": "Слово номер шість: zboží.",
+"ru": "Слово номер шесть: zboží.",
+"en": "Word number six: zboží.",
+"vi": "Từ số 6: zboží."
+},
+"Slovo číslo sedm: potraviny.": {
+"uk": "Слово номер сім: potraviny.",
+"ru": "Слово номер семь: potraviny.",
+"en": "Word number seven: potraviny.",
+"vi": "Từ số 7: potraviny."
+},
+"Slovo číslo osm: pohotovost.": {
+"uk": "Слово номер вісім: pohotovost.",
+"ru": "Слово номер восемь: pohotovost.",
+"en": "Word number eight: pohotovost.",
+"vi": "Từ số 8: pohotovost."
+},
+"Slovo číslo devět: květen.": {
+"uk": "Слово номер дев’ять: květen.",
+"ru": "Слово номер девять: květen.",
+"en": "Word number nine: květen.",
+"vi": "Từ số 9: květen."
+},
+"Slovo číslo deset: rychlý.": {
+"uk": "Слово номер десять: rychlý.",
+"ru": "Слово номер десять: rychlý.",
+"en": "Word number ten: rychlý.",
+"vi": "Từ số 10: rychlý."
+},
+"Slovo číslo jedenáct: láska.": {
+"uk": "Слово номер одинадцять: láska.",
+"ru": "Слово номер одиннадцать: láska.",
+"en": "Word number eleven: láska.",
+"vi": "Từ số 11: láska."
+},
+"Slovo číslo dvanáct: list.": {
+"uk": "Слово номер дванадцять: list.",
+"ru": "Слово номер двенадцать: list.",
+"en": "Word number twelve: list.",
+"vi": "Từ số 12: list."
+},
+"Slovo číslo třináct: zapomenout.": {
+"uk": "Слово номер тринадцять: zapomenout.",
+"ru": "Слово номер тринадцать: zapomenout.",
+"en": "Word number thirteen: zapomenout.",
+"vi": "Từ số 13: zapomenout."
+},
+"Slovo číslo čtrnáct: šikovný.": {
+"uk": "Слово номер чотирнадцять: šikovný.",
+"ru": "Слово номер четырнадцать: šikovný.",
+"en": "Word number fourteen: šikovný.",
+"vi": "Từ số 14: šikovný."
+},
+"Slovo číslo patnáct: obraz.": {
+"uk": "Слово номер п’ятнадцять: obraz.",
+"ru": "Слово номер пятнадцать: obraz.",
+"en": "Word number fifteen: obraz.",
+"vi": "Từ số 15: obraz."
+},
+"Byt není sloveso být. Byt je místo, kde bydlíte.": {
+"uk": "Byt — це не дієслово být. Byt — це місце, де ви живете.",
+"ru": "Byt — это не глагол být. Byt — это место, где вы живёте.",
+"en": "Byt is not the verb být. Byt is the place where you live.",
+"vi": "Byt không phải động từ být. Byt là nơi bạn ở."
+},
+"Hledám byt v Mělníku.": {
+"uk": "Я шукаю квартиру в Мельнику.",
+"ru": "Я ищу квартиру в Мельнике.",
+"en": "I am looking for a flat in Mělník.",
+"vi": "Tôi đang tìm căn hộ ở Mělník."
+},
+"Účet je účet v bance nebo papír, kde je cena jídla.": {
+"uk": "Účet — це рахунок у банку або папірець, де ціна за їжу.",
+"ru": "Účet — это счёт в банке или бумажка, где цена за еду.",
+"en": "Účet is a bank account or the paper with the price of your meal.",
+"vi": "Účet là tài khoản ngân hàng hoặc tờ hóa đơn tiền ăn."
+},
+"Pane vrchní, přineste mi prosím účet.": {
+"uk": "Пане офіціанте, принесіть, будь ласка, рахунок.",
+"ru": "Официант, принесите, пожалуйста, счёт.",
+"en": "Waiter, please bring me the bill.",
+"vi": "Anh phục vụ ơi, cho tôi xin hóa đơn."
+},
+"Zakázat neznamená objednat. Zakázat znamená říct, že se to nesmí.": {
+"uk": "Zakázat не означає замовити. Zakázat означає сказати, що так не можна.",
+"ru": "Zakázat не значит заказать. Zakázat значит запретить.",
+"en": "Zakázat does not mean to order. Zakázat means to say it is not allowed.",
+"vi": "Zakázat không có nghĩa là đặt hàng. Zakázat nghĩa là cấm."
+},
+"Kouření je tady zakázané.": {
+"uk": "Палити тут заборонено.",
+"ru": "Курить здесь запрещено.",
+"en": "Smoking is forbidden here.",
+"vi": "Ở đây cấm hút thuốc."
+},
+"Než budeme pokračovat: jestli vám tato slova pomáhají, odebírejte kanál. Každý den tu je nové video ke zkoušce a každé pondělí nové pasti češtiny.": {
+"uk": "Перш ніж продовжити: якщо ці слова вам допомагають, підпишіться на канал. Щодня тут нове відео до іспиту, а щопонеділка — нові пастки чеської.",
+"ru": "Прежде чем продолжить: если эти слова вам помогают, подпишитесь на канал. Каждый день здесь новое видео к экзамену, а каждый понедельник — новые ловушки чешского.",
+"en": "Before we go on: if these words help you, subscribe to the channel. There is a new exam video every day and new Czech traps every Monday.",
+"vi": "Trước khi tiếp tục: nếu những từ này giúp bạn, hãy đăng ký kênh. Mỗi ngày có video mới cho kỳ thi, mỗi thứ Hai có những “bẫy” tiếng Séc mới."
+},
+"Kancelář je místnost, kde lidé pracují u počítače.": {
+"uk": "Kancelář — це кімната, де люди працюють за комп’ютером.",
+"ru": "Kancelář — это комната, где люди работают за компьютером.",
+"en": "Kancelář is a room where people work at a computer.",
+"vi": "Kancelář là căn phòng nơi mọi người làm việc với máy tính."
+},
+"Můj kamarád pracuje v kanceláři.": {
+"uk": "Мій друг працює в офісі.",
+"ru": "Мой друг работает в офисе.",
+"en": "My friend works in an office.",
+"vi": "Bạn tôi làm việc ở văn phòng."
+},
+"Dovolená není spokojená. Dovolená je volno od práce.": {
+"uk": "Dovolená — це не «задоволена». Dovolená — це відпочинок від роботи.",
+"ru": "Dovolená — это не «довольная». Dovolená — это отпуск.",
+"en": "Dovolená does not mean satisfied. Dovolená is time off work.",
+"vi": "Dovolená không phải “hài lòng”. Dovolená là kỳ nghỉ phép."
+},
+"V létě jedeme na dovolenou k moři.": {
+"uk": "Влітку їдемо у відпустку на море.",
+"ru": "Летом едем в отпуск на море.",
+"en": "In summer we are going on holiday to the sea.",
+"vi": "Mùa hè chúng tôi đi nghỉ ở biển."
+},
+"Zboží není obilí. Zboží jsou věci, které prodává obchod.": {
+"uk": "Zboží — це не зерно. Zboží — це речі, які продає магазин.",
+"ru": "Zboží — это не зерно. Zboží — это вещи, которые продаёт магазин.",
+"en": "Zboží is not grain. Zboží are the things a shop sells.",
+"vi": "Zboží không phải ngũ cốc. Zboží là hàng hóa cửa hàng bán."
+},
+"Zboží můžete vrátit do čtrnácti dnů.": {
+"uk": "Товар можна повернути протягом 14 днів.",
+"ru": "Товар можно вернуть в течение 14 дней.",
+"en": "You can return the goods within fourteen days.",
+"vi": "Bạn có thể trả lại hàng trong vòng 14 ngày."
+},
+"Potraviny nejsou jedno jídlo. Potraviny jsou chleba, mléko, maso a další věci k jídlu.": {
+"uk": "Potraviny — це не одна страва. Potraviny — це хліб, молоко, м’ясо та інші продукти.",
+"ru": "Potraviny — это не одно блюдо. Potraviny — это хлеб, молоко, мясо и другие продукты.",
+"en": "Potraviny is not one dish. Potraviny are bread, milk, meat and other food.",
+"vi": "Potraviny không phải một món ăn. Potraviny là bánh mì, sữa, thịt và các thực phẩm khác."
+},
+"Potraviny kupuju v supermarketu.": {
+"uk": "Продукти я купую в супермаркеті.",
+"ru": "Продукты я покупаю в супермаркете.",
+"en": "I buy groceries in the supermarket.",
+"vi": "Tôi mua thực phẩm ở siêu thị."
+},
+"Pohotovost je lékař, který pracuje v noci a o víkendu.": {
+"uk": "Pohotovost — це лікар, який працює вночі й у вихідні.",
+"ru": "Pohotovost — это врач, который работает ночью и в выходные.",
+"en": "Pohotovost is a doctor who works at night and at weekends.",
+"vi": "Pohotovost là bác sĩ trực đêm và cuối tuần."
+},
+"V noci jsme jeli se synem na pohotovost.": {
+"uk": "Уночі ми з сином поїхали в невідкладну.",
+"ru": "Ночью мы с сыном поехали в неотложку.",
+"en": "At night my son and I went to the emergency service.",
+"vi": "Đêm qua tôi cùng con trai đi cấp cứu."
+},
+"Květen není duben. Květen je pátý měsíc v roce.": {
+"uk": "Květen — це не квітень. Květen — це п’ятий місяць року, травень.",
+"ru": "Květen — это не апрель. Květen — это пятый месяц, май.",
+"en": "Květen is not April. Květen is the fifth month, May.",
+"vi": "Květen không phải tháng Tư. Květen là tháng thứ năm, tháng Năm."
+},
+"Zkoušku mám v květnu.": {
+"uk": "Іспит у мене в травні.",
+"ru": "Экзамен у меня в мае.",
+"en": "My exam is in May.",
+"vi": "Tôi thi vào tháng Năm."
+},
+"Rychlý neznamená měkký. Rychlý je opak pomalý.": {
+"uk": "Rychlý не означає «рихлий». Rychlý — протилежність до «повільний».",
+"ru": "Rychlý не значит «рыхлый». Rychlý — противоположность «медленный».",
+"en": "Rychlý does not mean soft. Rychlý is the opposite of slow.",
+"vi": "Rychlý không có nghĩa là mềm. Rychlý là ngược với chậm."
+},
+"Do Prahy jedu rychlým vlakem.": {
+"uk": "До Праги їду швидким поїздом.",
+"ru": "В Прагу еду скорым поездом.",
+"en": "I am taking a fast train to Prague.",
+"vi": "Tôi đi Praha bằng tàu nhanh."
+},
+"Láska je velký cit mezi lidmi.": {
+"uk": "Láska — це велике почуття між людьми.",
+"ru": "Láska — это большое чувство между людьми.",
+"en": "Láska is a big feeling between people.",
+"vi": "Láska là tình cảm lớn giữa con người."
+},
+"Moje největší láska je moje rodina.": {
+"uk": "Моя найбільша любов — моя родина.",
+"ru": "Моя самая большая любовь — моя семья.",
+"en": "My greatest love is my family.",
+"vi": "Tình yêu lớn nhất của tôi là gia đình."
+},
+"List není dopis. List je kus papíru nebo zelený list na stromě.": {
+"uk": "List — це не лист поштою. List — це аркуш паперу або зелений листок на дереві.",
+"ru": "List — это не письмо. List — это лист бумаги или зелёный лист на дереве.",
+"en": "List is not a letter. List is a sheet of paper or a green leaf on a tree.",
+"vi": "List không phải lá thư. List là tờ giấy hoặc chiếc lá xanh trên cây."
+},
+"Dejte mi prosím list papíru.": {
+"uk": "Дайте, будь ласка, аркуш паперу.",
+"ru": "Дайте, пожалуйста, лист бумаги.",
+"en": "Please give me a sheet of paper.",
+"vi": "Làm ơn cho tôi một tờ giấy."
+},
+"Zapomenout je opak pamatovat si.": {
+"uk": "Zapomenout — протилежність до «пам’ятати».",
+"ru": "Zapomenout — противоположность «помнить».",
+"en": "Zapomenout is the opposite of remembering.",
+"vi": "Zapomenout là ngược với nhớ."
+},
+"Zapomněl jsem klíče doma.": {
+"uk": "Я забув ключі вдома.",
+"ru": "Я забыл ключи дома.",
+"en": "I forgot my keys at home.",
+"vi": "Tôi quên chìa khóa ở nhà."
+},
+"Šikovný neznamená drahý a luxusní. Šikovný člověk umí dobře pracovat rukama.": {
+"uk": "Šikovný не означає дорогий і розкішний. Šikovný — це людина, яка вміє добре працювати руками.",
+"ru": "Šikovný не значит дорогой и шикарный. Šikovný человек умеет хорошо работать руками.",
+"en": "Šikovný does not mean expensive or luxurious. A šikovný person is good with their hands.",
+"vi": "Šikovný không có nghĩa là đắt tiền, sang trọng. Người šikovný là người khéo tay."
+},
+"Můj soused je šikovný, opraví všechno.": {
+"uk": "Мій сусід вправний, полагодить усе.",
+"ru": "Мой сосед мастер на все руки, всё починит.",
+"en": "My neighbour is handy, he can fix anything.",
+"vi": "Hàng xóm tôi rất khéo tay, sửa được mọi thứ."
+},
+"Obraz je hlavně malovaný obrázek na zdi.": {
+"uk": "Obraz — це насамперед намальована картина на стіні.",
+"ru": "Obraz — это прежде всего картина на стене.",
+"en": "Obraz is mainly a painted picture on the wall.",
+"vi": "Obraz chủ yếu là bức tranh treo tường."
+},
+"Na zdi v obýváku visí velký obraz.": {
+"uk": "На стіні у вітальні висить велика картина.",
+"ru": "На стене в гостиной висит большая картина.",
+"en": "A big painting hangs on the living-room wall.",
+"vi": "Trên tường phòng khách treo một bức tranh lớn."
+},
+"Byt znamená místo, kde bydlíte.": {
+"uk": "Byt означає місце, де ви живете.",
+"ru": "Byt значит место, где вы живёте.",
+"en": "Byt means the place where you live.",
+"vi": "Byt nghĩa là nơi bạn ở."
+},
+"Účet znamená účet v bance nebo papír s cenou.": {
+"uk": "Účet означає рахунок у банку або папірець із ціною.",
+"ru": "Účet значит счёт в банке или бумажка с ценой.",
+"en": "Účet means a bank account or a bill.",
+"vi": "Účet nghĩa là tài khoản ngân hàng hoặc hóa đơn."
+},
+"Zakázat znamená říct, že se to nesmí.": {
+"uk": "Zakázat означає заборонити.",
+"ru": "Zakázat значит запретить.",
+"en": "Zakázat means to forbid.",
+"vi": "Zakázat nghĩa là cấm."
+},
+"Kancelář znamená místnost, kde se pracuje.": {
+"uk": "Kancelář означає офіс.",
+"ru": "Kancelář значит офис.",
+"en": "Kancelář means an office.",
+"vi": "Kancelář nghĩa là văn phòng."
+},
+"Dovolená znamená volno od práce.": {
+"uk": "Dovolená означає відпустка.",
+"ru": "Dovolená значит отпуск.",
+"en": "Dovolená means holiday, time off work.",
+"vi": "Dovolená nghĩa là kỳ nghỉ phép."
+},
+"Zboží znamená věci, které prodává obchod.": {
+"uk": "Zboží означає товар.",
+"ru": "Zboží значит товар.",
+"en": "Zboží means goods.",
+"vi": "Zboží nghĩa là hàng hóa."
+},
+"Potraviny znamenají věci k jídlu, které kupujeme.": {
+"uk": "Potraviny означає продукти харчування.",
+"ru": "Potraviny значит продукты питания.",
+"en": "Potraviny means groceries.",
+"vi": "Potraviny nghĩa là thực phẩm."
+},
+"Pohotovost znamená lékař v noci a o víkendu.": {
+"uk": "Pohotovost означає невідкладна допомога.",
+"ru": "Pohotovost значит неотложная помощь.",
+"en": "Pohotovost means the emergency service.",
+"vi": "Pohotovost nghĩa là cấp cứu."
+},
+"Květen znamená pátý měsíc v roce.": {
+"uk": "Květen означає травень.",
+"ru": "Květen значит май.",
+"en": "Květen means May.",
+"vi": "Květen nghĩa là tháng Năm."
+},
+"Rychlý znamená opak pomalý.": {
+"uk": "Rychlý означає швидкий.",
+"ru": "Rychlý значит быстрый.",
+"en": "Rychlý means fast.",
+"vi": "Rychlý nghĩa là nhanh."
+},
+"Láska znamená velký cit mezi lidmi.": {
+"uk": "Láska означає кохання.",
+"ru": "Láska значит любовь.",
+"en": "Láska means love.",
+"vi": "Láska nghĩa là tình yêu."
+},
+"List znamená kus papíru nebo část stromu.": {
+"uk": "List означає аркуш або листок.",
+"ru": "List значит лист бумаги или листок.",
+"en": "List means a sheet of paper or a leaf.",
+"vi": "List nghĩa là tờ giấy hoặc chiếc lá."
+},
+"Zapomenout znamená nepamatovat si.": {
+"uk": "Zapomenout означає забути.",
+"ru": "Zapomenout значит забыть.",
+"en": "Zapomenout means to forget.",
+"vi": "Zapomenout nghĩa là quên."
+},
+"Šikovný znamená člověk, který všechno umí.": {
+"uk": "Šikovný означає вправний.",
+"ru": "Šikovný значит умелый.",
+"en": "Šikovný means handy, skilful.",
+"vi": "Šikovný nghĩa là khéo tay."
+},
+"Obraz znamená malovaný obrázek.": {
+"uk": "Obraz означає картина.",
+"ru": "Obraz значит картина.",
+"en": "Obraz means a painting.",
+"vi": "Obraz nghĩa là bức tranh."
+}
+}
