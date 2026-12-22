@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"><defs><linearGradient id="g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f6ff"/><stop offset="1" stop-color="#d0ecff"/></linearGradient><linearGradient id="g6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9aa4b8"/><stop offset="1" stop-color="#9c6435"/></linearGradient></defs><rect width="1280" height="720" fill="url(#g5)"/>
+ <rect y="540" width="1280" height="180" fill="url(#g6)"/><rect y="530" width="1280" height="14" fill="rgba(0,0,0,.12)"/>
+ <g transform="translate(1120,380) scale(-1,1)">
+ <ellipse cx="0" cy="190" rx="70" ry="14" fill="rgba(0,0,0,.16)"/>
+ 
+ <path d="M-55 182 Q-60 70 0 62 Q60 70 55 182 Z" fill="#6d3fc0"/><path d="M-20 66 L0 90 L20 66" stroke="#fff" stroke-width="8" fill="none"/>
+ <path d="M-52 115 Q-70 150 -30 150" stroke="#6d3fc0" stroke-width="26" stroke-linecap="round" fill="none"/><path d="M52 115 Q70 150 30 150" stroke="#6d3fc0" stroke-width="26" stroke-linecap="round" fill="none"/><circle cx="-26" cy="150" r="16" fill="#f1d0b5"/><circle cx="26" cy="150" r="16" fill="#f1d0b5"/>
+ <rect x="-14" y="38" width="28" height="30" rx="10" fill="#f1d0b5"/>
+ <circle cx="0" cy="0" r="52" fill="#f1d0b5"/><circle cx="-52" cy="6" r="9" fill="#f1d0b5"/><circle cx="52" cy="6" r="9" fill="#f1d0b5"/>
+ <circle cx="0" cy="-66" r="24" fill="#4a3426"/><path d="M-54 -4 Q-56 -62 0 -60 Q58 -62 54 -4 Q44 -36 0 -40 Q-42 -36 -54 -4Z" fill="#4a3426"/>
+ 
+ <circle cx="-18" cy="2" r="6.5" fill="#1d2433"/><circle cx="18" cy="2" r="6.5" fill="#1d2433"/><circle cx="-16" cy="0" r="2.2" fill="#fff"/><circle cx="20" cy="0" r="2.2" fill="#fff"/>
+ <g fill="none" stroke="#1d2433" stroke-width="4"><circle cx="-18" cy="2" r="14"/><circle cx="18" cy="2" r="14"/><path d="M-4 2 h8"/></g>
+ <circle cx="-32" cy="18" r="8" fill="#ff8a8a" opacity=".55"/><circle cx="32" cy="18" r="8" fill="#ff8a8a" opacity=".55"/>
+ <path d="M-14 24 Q0 36 14 24" stroke="#7a1f2b" stroke-width="5" fill="none" stroke-linecap="round"/>
+ 
+ 
+ 
+ </g><rect x="860" y="530" width="420" height="190" fill="#1f5fbf"/><rect x="850" y="512" width="440" height="26" rx="8" fill="#1d2433" opacity=".85"/>
+  <g transform="translate(760,420) scale(0.95,0.95)">
+ <ellipse cx="0" cy="190" rx="70" ry="14" fill="rgba(0,0,0,.16)"/>
+ 
+ <path d="M-55 182 Q-60 70 0 62 Q60 70 55 182 Z" fill="#2bb673"/>
+ <path d="M-52 115 Q-70 150 -30 150" stroke="#2bb673" stroke-width="26" stroke-linecap="round" fill="none"/><path d="M52 115 Q70 150 30 150" stroke="#2bb673" stroke-width="26" stroke-linecap="round" fill="none"/><circle cx="-26" cy="150" r="16" fill="#e9b48f"/><circle cx="26" cy="150" r="16" fill="#e9b48f"/>
+ <rect x="-14" y="38" width="28" height="30" rx="10" fill="#e9b48f"/>
+ <circle cx="0" cy="0" r="52" fill="#e9b48f"/><circle cx="-52" cy="6" r="9" fill="#e9b48f"/><circle cx="52" cy="6" r="9" fill="#e9b48f"/>
+ <path d="M-54 -6 Q-56 -62 0 -60 Q58 -62 54 -8 Q40 -40 0 -38 Q-38 -40 -54 -6Z" fill="#1d2433"/>
+ 
+ <circle cx="-18" cy="2" r="6.5" fill="#1d2433"/><circle cx="18" cy="2" r="6.5" fill="#1d2433"/><circle cx="-16" cy="0" r="2.2" fill="#fff"/><circle cx="20" cy="0" r="2.2" fill="#fff"/>
+ 
+ <circle cx="-32" cy="18" r="8" fill="#ff8a8a" opacity=".55"/><circle cx="32" cy="18" r="8" fill="#ff8a8a" opacity=".55"/>
+ <path d="M-15 22 Q0 46 15 22 Z" fill="#7a1f2b"/><path d="M-9 34 Q0 40 9 34" fill="#ff8a8a"/>
+ 
+ 
+ 
+ </g><g transform="translate(980,420) rotate(10) scale(0.5)"><rect width="150" height="200" rx="14" fill="#7a1f3d" stroke="#1d2433" stroke-width="5"/><circle cx="75" cy="80" r="34" fill="none" stroke="#ffd500" stroke-width="6"/><path d="M41 80 h68 M75 46 v68" stroke="#ffd500" stroke-width="4"/><text x="75" y="165" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="34" fill="#ffd500">PAS</text></g><g transform="translate(640,110) rotate(-8) scale(1)"><rect x="0" y="0" width="260" height="70" rx="35" fill="#ff7a1a" stroke="#1d2433" stroke-width="5"/><rect x="80" y="8" width="100" height="54" rx="12" fill="#fff" stroke="#1d2433" stroke-width="4"/><text x="130" y="50" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="40" fill="#1d2433">17</text></g><g transform="translate(960,150)"><rect width="270" height="82" rx="41" fill="#fff" stroke="#1d2433" stroke-width="5"/>
+ <path d="M200 79 l48 34 l-18 -34" fill="#fff" stroke="#1d2433" stroke-width="5" stroke-linejoin="round"/>
+ <rect x="186" y="72" width="58" height="10" fill="#fff"/><text x="135" y="50" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="42" fill="#1d2433">Číslo 17</text></g></svg>
