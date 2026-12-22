@@ -1,0 +1,39 @@
+1
+00:00:00,267 --> 00:00:04,862
+Chuyện 1: Đau bụng. Đã ra ba lần trong kỳ thi.
+
+2
+00:00:05,600 --> 00:00:13,539
+Trước tiên bốn từ: tôi đau bụng · phòng khám · nhà thuốc, dược sĩ · thuốc viên.
+
+3
+00:00:14,500 --> 00:00:18,573
+Hãy kể chuyện gì đã xảy ra với ông Novák. Nói ở thì quá khứ.
+
+4
+00:00:24,133 --> 00:00:26,169
+Hôm qua ông Novák bị đau bụng.
+
+5
+00:00:26,567 --> 00:00:29,360
+Ông đi khám bác sĩ, nhưng phòng khám đóng cửa.
+
+6
+00:00:29,767 --> 00:00:32,742
+Trên cửa ghi: Hôm nay đóng cửa.
+
+7
+00:00:33,133 --> 00:00:36,057
+Vì vậy ông đến nhà thuốc và dược sĩ đưa cho ông thuốc.
+
+8
+00:00:36,467 --> 00:00:38,215
+Buổi tối ông đã thấy khỏe hơn.
+
+9
+00:00:38,600 --> 00:00:42,542
+Ông ngồi ở nhà trên ghế sofa, ăn chuối và vợ ông mỉm cười.
+
+10
+00:00:42,933 --> 00:00:57,690
+Chú ý ba lỗi. Không nói «bolí»: ta nói về quá khứ nên là «bolelo». Không nói «šel do lékárna», mà là «do lékárny». Và «ordinace» là giống cái, nên: «ordinace byla zavřená».

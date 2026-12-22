@@ -1,0 +1,39 @@
+1
+00:00:00,267 --> 00:00:04,862
+Story 1: Stomach ache. It came up three times at the exam.
+
+2
+00:00:05,600 --> 00:00:13,539
+First, four words: my stomach hurts · doctor's surgery · pharmacy, pharmacist · pills.
+
+3
+00:00:14,500 --> 00:00:18,573
+Tell us what happened to Mr Novák. Speak in the past tense.
+
+4
+00:00:24,133 --> 00:00:26,169
+Yesterday Mr Novák had a stomach ache.
+
+5
+00:00:26,567 --> 00:00:29,360
+He went to the doctor, but the surgery was closed.
+
+6
+00:00:29,767 --> 00:00:32,742
+The sign on the door said: Closed today.
+
+7
+00:00:33,133 --> 00:00:36,057
+So he went to the pharmacy and the pharmacist gave him some pills.
+
+8
+00:00:36,467 --> 00:00:38,215
+In the evening he was already feeling better.
+
+9
+00:00:38,600 --> 00:00:42,542
+He sat at home on the sofa eating a banana and his wife was smiling.
+
+10
+00:00:42,933 --> 00:00:57,690
+Watch out for three mistakes. Not «bolí»: we're talking about the past, so «bolelo». Not «šel do lékárna», but «do lékárny». And «ordinace» is feminine, so: «ordinace byla zavřená».

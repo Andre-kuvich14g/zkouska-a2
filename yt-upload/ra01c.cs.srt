@@ -1,0 +1,39 @@
+1
+00:00:00,267 --> 00:00:04,862
+Příběh 1: Bolí ho břicho. U zkoušky padl třikrát.
+
+2
+00:00:05,600 --> 00:00:13,539
+Nejdřív čtyři slova. bolí mě břicho. ordinace. lékárna, lékárnice. prášky.
+
+3
+00:00:14,500 --> 00:00:18,573
+Vyprávějte, co se stalo panu Novákovi. Mluvte v minulém čase.
+
+4
+00:00:24,133 --> 00:00:26,169
+Včera pana Nováka bolelo břicho.
+
+5
+00:00:26,567 --> 00:00:29,360
+Šel k lékaři, ale ordinace byla zavřená.
+
+6
+00:00:29,767 --> 00:00:32,742
+Na dveřích bylo napsáno: Dnes zavřeno.
+
+7
+00:00:33,133 --> 00:00:36,057
+Tak šel do lékárny a lékárnice mu dala prášky.
+
+8
+00:00:36,467 --> 00:00:38,215
+Večer mu už bylo lépe.
+
+9
+00:00:38,600 --> 00:00:42,542
+Seděl doma na gauči, jedl banán a jeho žena se usmívala.
+
+10
+00:00:42,933 --> 00:00:57,690
+Pozor na tři chyby. Ne: pana Nováka bolí břicho. Mluvíme o minulosti, takže: bolelo. Ne: šel do lékárna, ale: do lékárny. A ordinace je ona, takže: ordinace byla zavřená.
