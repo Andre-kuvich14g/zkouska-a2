@@ -981,3 +981,7 @@ T += [
 ("🪤 Понеділок: «Pasti češtiny 2» — ще 15 чеських слів, які звучать як українські, але означають інше (byt, účet, zakázat, květen…).", "🪤 Monday: “Czech traps 2” – 15 more Czech words that sound Slavic but mean something else (byt, účet, zakázat, květen…).", "🪤 Понедельник: «Ловушки чешского 2» — ещё 15 чешских слов, которые звучат как русские или украинские, но значат другое (byt, účet, zakázat, květen…).", "🪤 Thứ Hai: “Bẫy tiếng Séc 2” – thêm 15 từ tiếng Séc dễ hiểu nhầm (byt, účet, zakázat, květen…)."),
 ("Вгадайте значення і повторюйте вголос — 6 хвилин.", "Guess the meaning and repeat aloud – 6 minutes.", "Угадайте значение и повторяйте вслух — 6 минут.", "Đoán nghĩa và lặp lại to – 6 phút."),
 ]
+T += [
+("🎧 Вівторок: Poslech-тест 11/20 — 5 завдань, 25 питань, кожен запис двічі, з відповідями й текстом.", "🎧 Tuesday: Listening test 11/20 – 5 tasks, 25 questions, each recording twice, with answers and transcript.", "🎧 Вторник: Poslech-тест 11/20 — 5 заданий, 25 вопросов, каждая запись дважды, с ответами и текстом.", "🎧 Thứ Ba: Bài nghe 11/20 – 5 bài, 25 câu hỏi, mỗi đoạn nghe hai lần, có đáp án và lời thoại."),
+("Візьміть папір і ручку — 17 хвилин, як на справжньому іспиті.", "Get paper and a pen – 17 minutes, just like the real exam.", "Возьмите бумагу и ручку — 17 минут, как на настоящем экзамене.", "Chuẩn bị giấy bút – 17 phút, giống như kỳ thi thật."),
+]
