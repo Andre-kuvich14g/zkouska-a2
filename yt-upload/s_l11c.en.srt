@@ -1,0 +1,15 @@
+1
+00:00:00,344 --> 00:00:05,070
+Task five. You will hear a voice message. Fill in five pieces of information.
+
+2
+00:00:11,011 --> 00:00:45,151
+Hello Mr Romanenko, this is Petra Dušková from Komerční banka. Your new payment card is ready. You can collect it at the Mělník branch Monday to Friday. The branch is at Riegrova street number eight. Riegrova is spelled capital R, i, e, g, r, o, v, a. Bring your passport. Please bring your old card, we will destroy it. The new card is valid until 2030. If you have questions, call 734 720 115. Goodbye.
+
+3
+00:00:45,911 --> 00:00:47,346
+Once more.
+
+4
+00:00:48,111 --> 00:01:22,251
+Hello Mr Romanenko, this is Petra Dušková from Komerční banka. Your new payment card is ready. You can collect it at the Mělník branch Monday to Friday. The branch is at Riegrova street number eight. Riegrova is spelled capital R, i, e, g, r, o, v, a. Bring your passport. Please bring your old card, we will destroy it. The new card is valid until 2030. If you have questions, call 734 720 115. Goodbye.

@@ -2,8 +2,8 @@
 // node tools/yt/short.js d19 "V hotelu" "4 otázky v hotelu – zvládnete to? 🏨"   -> yt-upload/s_d19.mp4 (+ s_d19.cs.srt = субтитри уроку)
 const { chromium } = require('playwright'); const fs = require('fs'); const path = require('path'); const { execFileSync } = require('child_process');
 const [id, topic, hook] = process.argv.slice(2); const Y = path.join(__dirname, '..', '..', 'yt-upload');
-const C = { x: '#b91c1c', f: '#15803d', p: '#15803d', m: '#1f5fbf', d: '#0f766e', v: '#c2410c', r: '#6d3fc0' };
-const LAB = { x: 'PASTI ČEŠTINY', f: 'PSANÍ 1', p: 'PSANÍ 2', m: 'MLUVENÍ 1', d: 'MLUVENÍ 2', v: 'MLUVENÍ 3', r: 'MLUVENÍ 4' };
+const C = { x: '#b91c1c', l: '#7c3aed', f: '#15803d', p: '#15803d', m: '#1f5fbf', d: '#0f766e', v: '#c2410c', r: '#6d3fc0' };
+const LAB = { x: 'PASTI ČEŠTINY', l: 'POSLECH', f: 'PSANÍ 1', p: 'PSANÍ 2', m: 'MLUVENÍ 1', d: 'MLUVENÍ 2', v: 'MLUVENÍ 3', r: 'MLUVENÍ 4' };
 const K = id.startsWith('pt') ? 'x' : id[0];
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const html = `<!doctype html><html><head><meta charset="utf-8"><style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;background:${C[K]};font-family:Inter,sans-serif;color:#fff;position:relative}
