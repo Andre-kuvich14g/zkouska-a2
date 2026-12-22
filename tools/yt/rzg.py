@@ -46,6 +46,18 @@ add(dict(kind='pr-txt', chip='POSLECH · KAŽDÁ NAHRÁVKA 2×', t='1. poslech: 
 add(dict(kind='pr-txt', chip='PSANÍ · 25 MINUT · ČASU JE MÁLO', t='Pište rovnou načisto. Chybu přeškrtněte – to je povoleno.'),
     'Psaní. Tady lidé píšou nejčastěji: času je málo. Dvacet pět minut na dvě úlohy. Nejdřív formulář: tři odpovědi, každá aspoň deset slov. Potom e-mail podle zadání. Rada: nepište dlouho nanečisto. Pište rovnou načisto. Když se spletete, chybu jednoduše přeškrtněte. To je povoleno. A pište ve svém rodě: muž napíše byl jsem, žena napíše byla jsem.', g='g06', pad=1.0)
 
+# Реальний приклад (рішення 22.12: у кожному відео — приклад із реального іспиту)
+put('Ukázka – skutečné zadání Psaní 1')
+add(dict(kind='pr-txt', chip='SKUTEČNÉ ZADÁNÍ · PSANÍ 1 · PADLO 3×', t='Dotazník jazykového kurzu: 1. Proč se učíte česky? 2. Co se vám líbilo na kurzu? 3. Co bylo těžké?'),
+    'A takhle vypadalo skutečné zadání. Psaní, úloha jedna. Dotazník jazykového kurzu. Tři otázky: Proč se učíte česky? Co se vám líbilo na kurzu? A co bylo těžké? Každá odpověď musí mít aspoň deset slov. Tady je vzor.', g='g06')
+for i, (cz, uk, w) in enumerate([
+        ('Učím se česky, protože žiju v Česku a potřebuju mluvit v práci i v obchodě.', 'Я вчу чеську, бо живу в Чехії й мушу говорити на роботі та в магазині.', 15),
+        ('Na kurzu se mi nejvíc líbilo, že jsme hodně mluvili a hráli zajímavé hry.', 'На курсі мені найбільше сподобалося, що ми багато говорили й грали в цікаві ігри.', 14),
+        ('Nejtěžší pro mě byla česká gramatika, hlavně pády a správná výslovnost slov.', 'Найважчою для мене була чеська граматика, особливо відмінки й правильна вимова.', 12)], 1):
+    add(dict(kind='pr-item', chip=f'ODPOVĚĎ {i} / 3 · {w} SLOV ✅', t=cz, uk=uk), cz, g='g06', pad=1.0)
+add(dict(kind='pr-txt', chip='TRIK · ODPOVĚĎ NA 10+ SLOV', t='Otázka + protože / hlavně / a + konkrétní detail'),
+    'Trik je jednoduchý: zopakujte slova z otázky a přidejte protože, hlavně nebo a, a jeden konkrétní detail. Tak máte deset slov skoro vždycky.', g='g06')
+
 # Заклик посередині
 add(dict(kind='sb-cta', t='25 dílů · jen skutečná témata', sub='🔔 Odebírejte kanál, ať vám nic neuteče', uk='Серія з 25 випусків — тільки реальні теми з іспиту. Підпишіться, щоб нічого не пропустити 🔔'),
     'Než budeme pokračovat: tahle řada má dvacet pět dílů a každý díl je skutečné téma ze zkoušky. Jestli nechcete nic zmeškat, odebírejte kanál. Pomůžete tím i ostatním, kteří se připravují.', g='g12')
