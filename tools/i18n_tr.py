@@ -985,3 +985,9 @@ T += [
 ("🎧 Вівторок: Poslech-тест 11/20 — 5 завдань, 25 питань, кожен запис двічі, з відповідями й текстом.", "🎧 Tuesday: Listening test 11/20 – 5 tasks, 25 questions, each recording twice, with answers and transcript.", "🎧 Вторник: Poslech-тест 11/20 — 5 заданий, 25 вопросов, каждая запись дважды, с ответами и текстом.", "🎧 Thứ Ba: Bài nghe 11/20 – 5 bài, 25 câu hỏi, mỗi đoạn nghe hai lần, có đáp án và lời thoại."),
 ("Візьміть папір і ручку — 17 хвилин, як на справжньому іспиті.", "Get paper and a pen – 17 minutes, just like the real exam.", "Возьмите бумагу и ручку — 17 минут, как на настоящем экзамене.", "Chuẩn bị giấy bút – 17 phút, giống như kỳ thi thật."),
 ]
+T += [
+("🔥 Нова рубрика «Reálná zkouška 2026»: 25 відео з реальними завданнями іспиту, без повторів.", "🔥 New series “Reálná zkouška 2026”: 25 videos with real exam tasks, no repeats.", "🔥 Новая рубрика «Reálná zkouška 2026»: 25 видео с реальными заданиями экзамена, без повторов.", "🔥 Chuyên mục mới «Reálná zkouška 2026»: 25 video với đề thi thật, không lặp lại."),
+("Випуск 1 — як насправді проходить іспит (6 кроків + реальне завдання Psaní 1), випуск 2 — 4 історії Mluvení 3, які реально були на іспиті.", "Episode 1 – what the exam is really like (6 steps + a real Psaní 1 task), episode 2 – 4 Mluvení 3 stories that really came up.", "Выпуск 1 — как на самом деле проходит экзамен (6 шагов + реальное задание Psaní 1), выпуск 2 — 4 истории Mluvení 3, которые реально были на экзамене.", "Tập 1 – kỳ thi thực sự diễn ra thế nào (6 bước + đề Psaní 1 thật), tập 2 – 4 câu chuyện Mluvení 3 đã thật sự ra thi."),
+("🔥 Рубрика", "🔥 Series", "🔥 Рубрика", "🔥 Chuyên mục"),
+("Реальні завдання з іспиту: 25 відео зі зразками й помилками", "Real exam tasks: 25 videos with models and mistakes", "Реальные задания экзамена: 25 видео с образцами и ошибками", "Đề thi thật: 25 video có bài mẫu và lỗi thường gặp"),
+]

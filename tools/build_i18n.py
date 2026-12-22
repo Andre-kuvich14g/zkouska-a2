@@ -56,6 +56,7 @@ def sitemap():
     alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{BASE}{p}"/>' for h, p in [('uk', ''), ('en', 'en/'), ('ru', 'ru/'), ('vi', 'vi/'), ('x-default', '')])
     urls = ''.join(f'  <url><loc>{BASE}{p}</loc><lastmod>{today}</lastmod>{alts}</url>\n' for p in ['', 'en/', 'ru/', 'vi/'])
     urls += f'  <url><loc>{BASE}learn/</loc><lastmod>{today}</lastmod></url>\n'
+    urls += f'  <url><loc>{BASE}realna/</loc><lastmod>{today}</lastmod></url>\n'  # 22.12: рубрика Reálná zkouška 2026
     urls += f'  <url><loc>{BASE}faq/</loc><lastmod>{today}</lastmod></url>\n  <url><loc>{BASE}ru/faq/</loc><lastmod>{today}</lastmod></url>\n  <url><loc>{BASE}en/faq/</loc><lastmod>{today}</lastmod></url>\n  <url><loc>{BASE}vi/faq/</loc><lastmod>{today}</lastmod></url>\n'
     try: urls += ''.join(f'  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n' for u in json.load(open('tools/topics/urls.json')))  # 23.11: окремі сторінки тем
     except Exception: pass
