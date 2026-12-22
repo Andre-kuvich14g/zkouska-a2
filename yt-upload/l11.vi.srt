@@ -1,0 +1,439 @@
+1
+00:00:00,200 --> 00:00:09,576
+Nghe. Bài thi thử số mười một. Bạn sẽ nghe năm bài. Mỗi đoạn ghi âm được phát hai lần. Hãy chuẩn bị giấy và bút.
+
+2
+00:00:10,533 --> 00:00:21,894
+Bài một. Bạn sẽ nghe năm đoạn hội thoại ngắn. Với mỗi đoạn, chọn một đáp án đúng A, B, C hoặc D.
+
+3
+00:00:22,833 --> 00:00:24,033
+Câu 1.
+
+4
+00:00:29,467 --> 00:00:31,032
+Bạn cần cỡ số mấy?
+
+5
+00:00:31,633 --> 00:00:35,158
+Bình thường tôi đi cỡ 38, nhưng đôi giày này nhỏ.
+
+6
+00:00:35,767 --> 00:00:37,436
+Vậy thử cỡ 39 xem.
+
+7
+00:00:38,033 --> 00:00:39,337
+Vâng, đôi này vừa.
+
+8
+00:00:41,700 --> 00:00:43,265
+Bạn cần cỡ số mấy?
+
+9
+00:00:43,867 --> 00:00:47,391
+Bình thường tôi đi cỡ 38, nhưng đôi giày này nhỏ.
+
+10
+00:00:48,000 --> 00:00:49,670
+Vậy thử cỡ 39 xem.
+
+11
+00:00:50,267 --> 00:00:51,571
+Vâng, đôi này vừa.
+
+12
+00:01:05,711 --> 00:01:06,414
+Câu 2.
+
+13
+00:01:11,878 --> 00:01:13,678
+Tối nay đi xem phim với mình không?
+
+14
+00:01:14,278 --> 00:01:18,455
+Mình không đi được, mình có vé xem hòa nhạc. Ban nhạc yêu thích của mình biểu diễn.
+
+15
+00:01:19,044 --> 00:01:20,374
+Thế mai đi xem kịch nhé?
+
+16
+00:01:20,978 --> 00:01:22,282
+Mai thì được.
+
+17
+00:01:24,644 --> 00:01:26,445
+Tối nay đi xem phim với mình không?
+
+18
+00:01:27,044 --> 00:01:31,222
+Mình không đi được, mình có vé xem hòa nhạc. Ban nhạc yêu thích của mình biểu diễn.
+
+19
+00:01:31,811 --> 00:01:33,141
+Thế mai đi xem kịch nhé?
+
+20
+00:01:33,744 --> 00:01:35,048
+Mai thì được.
+
+21
+00:01:49,144 --> 00:01:49,926
+Câu 3.
+
+22
+00:01:55,378 --> 00:01:56,917
+Bạn sẽ ở đây bao lâu?
+
+23
+00:01:57,511 --> 00:02:00,382
+Bác sĩ nói sau phẫu thuật tôi ở lại ba ngày.
+
+24
+00:02:00,978 --> 00:02:02,229
+Chỉ ba ngày thôi à?
+
+25
+00:02:02,844 --> 00:02:04,645
+Vâng, rồi một tuần ở nhà.
+
+26
+00:02:07,011 --> 00:02:08,550
+Bạn sẽ ở đây bao lâu?
+
+27
+00:02:09,144 --> 00:02:12,016
+Bác sĩ nói sau phẫu thuật tôi ở lại ba ngày.
+
+28
+00:02:12,611 --> 00:02:13,863
+Chỉ ba ngày thôi à?
+
+29
+00:02:14,478 --> 00:02:16,278
+Vâng, rồi một tuần ở nhà.
+
+30
+00:02:30,000 --> 00:02:30,860
+Câu 4.
+
+31
+00:02:36,300 --> 00:02:38,257
+Monika vẫn làm ở ngân hàng à?
+
+32
+00:02:38,867 --> 00:02:41,973
+Không, cô ấy có em bé, đang nghỉ thai sản.
+
+33
+00:02:42,567 --> 00:02:44,106
+Sau đó cô ấy sẽ quay lại chứ?
+
+34
+00:02:44,700 --> 00:02:46,082
+Chắc khoảng hai năm nữa.
+
+35
+00:02:48,433 --> 00:02:50,390
+Monika vẫn làm ở ngân hàng à?
+
+36
+00:02:51,000 --> 00:02:54,106
+Không, cô ấy có em bé, đang nghỉ thai sản.
+
+37
+00:02:54,700 --> 00:02:56,239
+Sau đó cô ấy sẽ quay lại chứ?
+
+38
+00:02:56,833 --> 00:02:58,216
+Chắc khoảng hai năm nữa.
+
+39
+00:03:12,078 --> 00:03:12,885
+Câu 5.
+
+40
+00:03:18,344 --> 00:03:20,092
+Tiệc tổ chức ở đâu? Ở nhà à?
+
+41
+00:03:20,678 --> 00:03:23,680
+Ở nhà chật. Ở quán thì đắt.
+
+42
+00:03:24,278 --> 00:03:25,399
+Vậy ở đâu?
+
+43
+00:03:26,011 --> 00:03:28,517
+Ở nhà nghỉ của Petr, anh ấy có vườn rộng.
+
+44
+00:03:30,878 --> 00:03:32,626
+Tiệc tổ chức ở đâu? Ở nhà à?
+
+45
+00:03:33,211 --> 00:03:36,213
+Ở nhà chật. Ở quán thì đắt.
+
+46
+00:03:36,811 --> 00:03:37,932
+Vậy ở đâu?
+
+47
+00:03:38,544 --> 00:03:41,050
+Ở nhà nghỉ của Petr, anh ấy có vườn rộng.
+
+48
+00:03:54,944 --> 00:04:06,410
+Bài hai. Bạn sẽ nghe năm thông báo ngắn. Với mỗi thông báo, chọn một đáp án đúng A, B, C hoặc D.
+
+49
+00:04:07,344 --> 00:04:08,204
+Câu 6.
+
+50
+00:04:13,644 --> 00:04:25,293
+Đăng ký vào lớp một năm nay vào tháng Tư, ngày 12 và 13. Năm học bắt đầu vào tháng Chín. Thông tin có trên trang web của trường.
+
+51
+00:04:27,644 --> 00:04:39,293
+Đăng ký vào lớp một năm nay vào tháng Tư, ngày 12 và 13. Năm học bắt đầu vào tháng Chín. Thông tin có trên trang web của trường.
+
+52
+00:04:53,200 --> 00:04:54,112
+Câu 7.
+
+53
+00:04:59,567 --> 00:05:09,595
+Tuần này tất cả cửa hàng giảm giá cà phê 25%. Sữa và trái cây bán giá thường. Bia sẽ giảm giá vào tuần sau.
+
+54
+00:05:11,933 --> 00:05:21,962
+Tuần này tất cả cửa hàng giảm giá cà phê 25%. Sữa và trái cây bán giá thường. Bia sẽ giảm giá vào tuần sau.
+
+55
+00:05:36,278 --> 00:05:37,268
+Câu 8.
+
+56
+00:05:42,711 --> 00:05:53,576
+Thông tin giao thông: cao tốc D7 đóng do tai nạn. Tài xế vui lòng đi đường vòng qua Slaný. Qua Kladno đang tắc nặng.
+
+57
+00:05:55,911 --> 00:06:06,776
+Thông tin giao thông: cao tốc D7 đóng do tai nạn. Tài xế vui lòng đi đường vòng qua Slaný. Qua Kladno đang tắc nặng.
+
+58
+00:06:20,556 --> 00:06:21,494
+Câu 9.
+
+59
+00:06:26,956 --> 00:06:38,944
+Kính chào quý khách lên máy bay. Xin lưu ý trong chuyến bay cấm hút thuốc, kể cả thuốc lá điện tử. Chúng tôi sẽ sớm phục vụ đồ ăn và đồ uống.
+
+60
+00:06:41,289 --> 00:06:53,277
+Kính chào quý khách lên máy bay. Xin lưu ý trong chuyến bay cấm hút thuốc, kể cả thuốc lá điện tử. Chúng tôi sẽ sớm phục vụ đồ ăn và đồ uống.
+
+61
+00:07:07,511 --> 00:07:08,449
+Câu 10.
+
+62
+00:07:13,911 --> 00:07:29,687
+Bảo tàng thành phố mở cửa từ thứ Ba đến Chủ nhật. Vé 100 korun, sinh viên 50. Chủ nhật đầu tiên mỗi tháng vào cửa miễn phí. Chủ nhật này là Chủ nhật đầu tháng.
+
+63
+00:07:32,044 --> 00:07:47,820
+Bảo tàng thành phố mở cửa từ thứ Ba đến Chủ nhật. Vé 100 korun, sinh viên 50. Chủ nhật đầu tiên mỗi tháng vào cửa miễn phí. Chủ nhật này là Chủ nhật đầu tháng.
+
+64
+00:08:02,378 --> 00:08:11,936
+Bài ba. Bạn sẽ nghe năm đoạn ngắn. Với mỗi đoạn, chọn phương án đúng từ A đến G. Có hai phương án thừa.
+
+65
+00:08:12,878 --> 00:08:13,894
+Câu 11.
+
+66
+00:08:19,344 --> 00:08:26,160
+Tôi là Olga. Cuối tuần bạn tôi lấy chồng. Chúng tôi nhảy đến sáng, đám cưới rất đẹp.
+
+67
+00:08:28,511 --> 00:08:35,327
+Tôi là Olga. Cuối tuần bạn tôi lấy chồng. Chúng tôi nhảy đến sáng, đám cưới rất đẹp.
+
+68
+00:08:48,344 --> 00:08:49,361
+Câu 12.
+
+69
+00:08:54,811 --> 00:09:02,410
+Tôi là Vasyl. Tôi định đi chơi nhưng thứ Sáu bị sốt. Cả cuối tuần tôi nằm trên giường.
+
+70
+00:09:04,744 --> 00:09:12,344
+Tôi là Vasyl. Tôi định đi chơi nhưng thứ Sáu bị sốt. Cả cuối tuần tôi nằm trên giường.
+
+71
+00:09:25,522 --> 00:09:26,591
+Câu 13.
+
+72
+00:09:32,056 --> 00:09:38,976
+Tôi là Eva. Thứ Bảy tôi ở trung tâm thương mại cả ngày. Tôi mua giày mới và quà cho các con.
+
+73
+00:09:41,322 --> 00:09:48,242
+Tôi là Eva. Thứ Bảy tôi ở trung tâm thương mại cả ngày. Tôi mua giày mới và quà cho các con.
+
+74
+00:10:01,411 --> 00:10:02,506
+Câu 14.
+
+75
+00:10:07,944 --> 00:10:15,283
+Tôi là Marek. Thứ Bảy gia đình tôi đến lâu đài Karlštejn. Chúng tôi đi bộ qua rừng, rất đẹp.
+
+76
+00:10:17,644 --> 00:10:24,983
+Tôi là Marek. Thứ Bảy gia đình tôi đến lâu đài Karlštejn. Chúng tôi đi bộ qua rừng, rất đẹp.
+
+77
+00:10:38,056 --> 00:10:39,150
+Câu 15.
+
+78
+00:10:44,589 --> 00:10:50,072
+Tôi là Yuki. Chủ nhật bố mẹ đến chơi nên cả cuối tuần tôi dọn nhà.
+
+79
+00:10:52,422 --> 00:10:57,906
+Tôi là Yuki. Chủ nhật bố mẹ đến chơi nên cả cuối tuần tôi dọn nhà.
+
+80
+00:11:10,544 --> 00:11:20,469
+Bài bốn. Bạn sẽ nghe năm đoạn hội thoại ngắn. Với mỗi đoạn, chọn hình đúng từ A đến F. Có một hình thừa.
+
+81
+00:11:21,411 --> 00:11:22,689
+Câu 16.
+
+82
+00:11:28,144 --> 00:11:31,146
+Chủ nhật tôi muốn đi lễ. Nhà thờ ở đâu?
+
+83
+00:11:31,744 --> 00:11:34,328
+Nhà thờ Thánh Václav ở quảng trường.
+
+84
+00:11:36,678 --> 00:11:39,680
+Chủ nhật tôi muốn đi lễ. Nhà thờ ở đâu?
+
+85
+00:11:40,278 --> 00:11:42,862
+Nhà thờ Thánh Václav ở quảng trường.
+
+86
+00:11:55,789 --> 00:11:56,779
+Câu 17.
+
+87
+00:12:02,222 --> 00:12:04,780
+Tôi đi nghe giảng ở khoa. Có phải ở đây không?
+
+88
+00:12:05,389 --> 00:12:07,424
+Trường đại học ở phía sau công viên.
+
+89
+00:12:09,789 --> 00:12:12,347
+Tôi đi nghe giảng ở khoa. Có phải ở đây không?
+
+90
+00:12:12,956 --> 00:12:14,991
+Trường đại học ở phía sau công viên.
+
+91
+00:12:27,600 --> 00:12:28,747
+Câu 18.
+
+92
+00:12:34,200 --> 00:12:37,724
+Tôi cần gặp ông thị trưởng. Tòa thị chính ở đâu?
+
+93
+00:12:38,333 --> 00:12:41,126
+Tòa thị chính cũ có tháp, ở giữa quảng trường.
+
+94
+00:12:43,467 --> 00:12:46,991
+Tôi cần gặp ông thị trưởng. Tòa thị chính ở đâu?
+
+95
+00:12:47,600 --> 00:12:50,393
+Tòa thị chính cũ có tháp, ở giữa quảng trường.
+
+96
+00:13:03,422 --> 00:13:04,517
+Câu 19.
+
+97
+00:13:09,956 --> 00:13:13,767
+Tôi cần mua tem và gửi thư. Bưu điện ở đâu?
+
+98
+00:13:14,356 --> 00:13:15,895
+Ngay cạnh ngân hàng.
+
+99
+00:13:18,256 --> 00:13:22,067
+Tôi cần mua tem và gửi thư. Bưu điện ở đâu?
+
+100
+00:13:22,656 --> 00:13:24,195
+Ngay cạnh ngân hàng.
+
+101
+00:13:36,867 --> 00:13:37,648
+Câu 20.
+
+102
+00:13:43,100 --> 00:13:46,859
+Tôi đi thăm bố, bố tôi mổ. Đường nào đến bệnh viện?
+
+103
+00:13:47,467 --> 00:13:51,409
+Đi thẳng, rồi rẽ trái, bạn sẽ thấy tòa nhà trắng lớn.
+
+104
+00:13:53,767 --> 00:13:57,526
+Tôi đi thăm bố, bố tôi mổ. Đường nào đến bệnh viện?
+
+105
+00:13:58,133 --> 00:14:02,076
+Đi thẳng, rồi rẽ trái, bạn sẽ thấy tòa nhà trắng lớn.
+
+106
+00:14:15,344 --> 00:14:20,070
+Bài năm. Bạn sẽ nghe một tin nhắn thoại. Điền năm thông tin.
+
+107
+00:14:26,011 --> 00:15:00,151
+Xin chào ông Romanenko, tôi là Petra Dušková từ ngân hàng Komerční banka. Thẻ thanh toán mới của ông đã sẵn sàng. Ông có thể nhận tại chi nhánh Mělník từ thứ Hai đến thứ Sáu. Chi nhánh ở phố Riegrova số tám. Riegrova đánh vần: R hoa, i, e, g, r, o, v, a. Hãy mang theo hộ chiếu. Xin mang thẻ cũ đến, chúng tôi sẽ hủy. Thẻ mới có hạn đến năm 2030. Nếu có câu hỏi, gọi 734 720 115. Tạm biệt.
+
+108
+00:15:00,911 --> 00:15:02,346
+Nghe lại lần nữa.
+
+109
+00:15:03,111 --> 00:15:37,251
+Xin chào ông Romanenko, tôi là Petra Dušková từ ngân hàng Komerční banka. Thẻ thanh toán mới của ông đã sẵn sàng. Ông có thể nhận tại chi nhánh Mělník từ thứ Hai đến thứ Sáu. Chi nhánh ở phố Riegrova số tám. Riegrova đánh vần: R hoa, i, e, g, r, o, v, a. Hãy mang theo hộ chiếu. Xin mang thẻ cũ đến, chúng tôi sẽ hủy. Thẻ mới có hạn đến năm 2030. Nếu có câu hỏi, gọi 734 720 115. Tạm biệt.
+
+110
+00:15:53,011 --> 00:16:18,374
+Bài thi kết thúc. Hãy tính điểm: mỗi câu đúng một điểm. Bạn có thể thi thử toàn bộ miễn phí trên trang Zkouška A2 nanečisto, link trong mô tả. Có thể mua khóa audio “Zkouška A2 do sluchátek”, link trong mô tả. Mỗi ngày một câu đố mới trên Telegram. Và hãy đăng ký kênh! Đường link có trong phần mô tả video. Bạn có thể mua khóa học audio “Zkouška A2 do sluchátek”, link trong phần mô tả. Mỗi ngày có câu đố mới trên Telegram của chúng tôi. Và hãy đăng ký kênh, mỗi ngày đều có video mới.

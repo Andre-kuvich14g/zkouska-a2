@@ -1,0 +1,439 @@
+1
+00:00:00,200 --> 00:00:09,576
+Poslech. Cvičný test číslo jedenáct. Uslyšíte pět úloh. Každou nahrávku uslyšíte dvakrát. Připravte si papír a tužku.
+
+2
+00:00:10,533 --> 00:00:21,894
+Úloha jedna. Uslyšíte pět krátkých dialogů. Ke každému dialogu vyberte jednu správnou odpověď A, B, C nebo D.
+
+3
+00:00:22,833 --> 00:00:24,033
+Číslo 1.
+
+4
+00:00:29,467 --> 00:00:31,032
+Jaké číslo potřebujete?
+
+5
+00:00:31,633 --> 00:00:35,158
+Normálně nosím třicet osm, ale tyhle boty jsou malé.
+
+6
+00:00:35,767 --> 00:00:37,436
+Tak zkuste třicet devět.
+
+7
+00:00:38,033 --> 00:00:39,337
+Ano, ty jsou přesně.
+
+8
+00:00:41,700 --> 00:00:43,265
+Jaké číslo potřebujete?
+
+9
+00:00:43,867 --> 00:00:47,391
+Normálně nosím třicet osm, ale tyhle boty jsou malé.
+
+10
+00:00:48,000 --> 00:00:49,670
+Tak zkuste třicet devět.
+
+11
+00:00:50,267 --> 00:00:51,571
+Ano, ty jsou přesně.
+
+12
+00:01:05,711 --> 00:01:06,414
+Číslo 2.
+
+13
+00:01:11,878 --> 00:01:13,678
+Půjdeš večer se mnou do kina?
+
+14
+00:01:14,278 --> 00:01:18,455
+Nemůžu, mám lístky na koncert. Hraje moje oblíbená skupina.
+
+15
+00:01:19,044 --> 00:01:20,374
+A zítra divadlo?
+
+16
+00:01:20,978 --> 00:01:22,282
+Zítra klidně.
+
+17
+00:01:24,644 --> 00:01:26,445
+Půjdeš večer se mnou do kina?
+
+18
+00:01:27,044 --> 00:01:31,222
+Nemůžu, mám lístky na koncert. Hraje moje oblíbená skupina.
+
+19
+00:01:31,811 --> 00:01:33,141
+A zítra divadlo?
+
+20
+00:01:33,744 --> 00:01:35,048
+Zítra klidně.
+
+21
+00:01:49,144 --> 00:01:49,926
+Číslo 3.
+
+22
+00:01:55,378 --> 00:01:56,917
+Jak dlouho tady budete?
+
+23
+00:01:57,511 --> 00:02:00,382
+Doktor řekl, že po operaci zůstanu tři dny.
+
+24
+00:02:00,978 --> 00:02:02,229
+Jen tři dny?
+
+25
+00:02:02,844 --> 00:02:04,645
+Ano, a pak týden doma.
+
+26
+00:02:07,011 --> 00:02:08,550
+Jak dlouho tady budete?
+
+27
+00:02:09,144 --> 00:02:12,016
+Doktor řekl, že po operaci zůstanu tři dny.
+
+28
+00:02:12,611 --> 00:02:13,863
+Jen tři dny?
+
+29
+00:02:14,478 --> 00:02:16,278
+Ano, a pak týden doma.
+
+30
+00:02:30,000 --> 00:02:30,860
+Číslo 4.
+
+31
+00:02:36,300 --> 00:02:38,257
+Monika ještě pracuje v bance?
+
+32
+00:02:38,867 --> 00:02:41,973
+Ne, má malé miminko, je na mateřské dovolené.
+
+33
+00:02:42,567 --> 00:02:44,106
+A potom se vrátí?
+
+34
+00:02:44,700 --> 00:02:46,082
+Asi za dva roky.
+
+35
+00:02:48,433 --> 00:02:50,390
+Monika ještě pracuje v bance?
+
+36
+00:02:51,000 --> 00:02:54,106
+Ne, má malé miminko, je na mateřské dovolené.
+
+37
+00:02:54,700 --> 00:02:56,239
+A potom se vrátí?
+
+38
+00:02:56,833 --> 00:02:58,216
+Asi za dva roky.
+
+39
+00:03:12,078 --> 00:03:12,885
+Číslo 5.
+
+40
+00:03:18,344 --> 00:03:20,092
+Kde bude oslava? Doma?
+
+41
+00:03:20,678 --> 00:03:23,680
+Doma je málo místa. V hospodě je to drahé.
+
+42
+00:03:24,278 --> 00:03:25,399
+Tak kde?
+
+43
+00:03:26,011 --> 00:03:28,517
+Na chatě u Petra, má velkou zahradu.
+
+44
+00:03:30,878 --> 00:03:32,626
+Kde bude oslava? Doma?
+
+45
+00:03:33,211 --> 00:03:36,213
+Doma je málo místa. V hospodě je to drahé.
+
+46
+00:03:36,811 --> 00:03:37,932
+Tak kde?
+
+47
+00:03:38,544 --> 00:03:41,050
+Na chatě u Petra, má velkou zahradu.
+
+48
+00:03:54,944 --> 00:04:06,410
+Úloha dvě. Uslyšíte pět krátkých oznámení. Ke každému vyberte jednu správnou odpověď A, B, C nebo D.
+
+49
+00:04:07,344 --> 00:04:08,204
+Číslo 6.
+
+50
+00:04:13,644 --> 00:04:25,293
+Zápis do prvních tříd základní školy bude letos v dubnu, dvanáctého a třináctého. Výuka začne v září. Informace najdete na webu školy.
+
+51
+00:04:27,644 --> 00:04:39,293
+Zápis do prvních tříd základní školy bude letos v dubnu, dvanáctého a třináctého. Výuka začne v září. Informace najdete na webu školy.
+
+52
+00:04:53,200 --> 00:04:54,112
+Číslo 7.
+
+53
+00:04:59,567 --> 00:05:09,595
+Tento týden je ve všech našich prodejnách sleva na kávu, dvacet pět procent. Mléko a ovoce prodáváme za normální ceny. Pivo bude ve slevě až příští týden.
+
+54
+00:05:11,933 --> 00:05:21,962
+Tento týden je ve všech našich prodejnách sleva na kávu, dvacet pět procent. Mléko a ovoce prodáváme za normální ceny. Pivo bude ve slevě až příští týden.
+
+55
+00:05:36,278 --> 00:05:37,268
+Číslo 8.
+
+56
+00:05:42,711 --> 00:05:53,576
+Dopravní informace: dálnice D7 je kvůli nehodě zavřená. Řidiči, jeďte prosím objížďkou přes Slaný. Přes Kladno jsou velké kolony.
+
+57
+00:05:55,911 --> 00:06:06,776
+Dopravní informace: dálnice D7 je kvůli nehodě zavřená. Řidiči, jeďte prosím objížďkou přes Slaný. Přes Kladno jsou velké kolony.
+
+58
+00:06:20,556 --> 00:06:21,494
+Číslo 9.
+
+59
+00:06:26,956 --> 00:06:38,944
+Vážení cestující, vítáme vás na palubě. Upozorňujeme, že během letu je zakázáno kouřit, i elektronické cigarety. Za chvíli vám nabídneme jídlo a pití.
+
+60
+00:06:41,289 --> 00:06:53,277
+Vážení cestující, vítáme vás na palubě. Upozorňujeme, že během letu je zakázáno kouřit, i elektronické cigarety. Za chvíli vám nabídneme jídlo a pití.
+
+61
+00:07:07,511 --> 00:07:08,449
+Číslo 10.
+
+62
+00:07:13,911 --> 00:07:29,687
+Městské muzeum je otevřené od úterý do neděle. Vstupné je sto korun, studenti padesát. Každou první neděli v měsíci je vstup zdarma. Tuto neděli je první v měsíci.
+
+63
+00:07:32,044 --> 00:07:47,820
+Městské muzeum je otevřené od úterý do neděle. Vstupné je sto korun, studenti padesát. Každou první neděli v měsíci je vstup zdarma. Tuto neděli je první v měsíci.
+
+64
+00:08:02,378 --> 00:08:11,936
+Úloha tři. Uslyšíte pět krátkých textů. Ke každému textu vyberte správnou možnost A až G. Dvě možnosti jsou navíc.
+
+65
+00:08:12,878 --> 00:08:13,894
+Číslo 11.
+
+66
+00:08:19,344 --> 00:08:26,160
+Jsem Olga. O víkendu se vdávala moje kamarádka. Tancovali jsme do rána, byla to krásná svatba.
+
+67
+00:08:28,511 --> 00:08:35,327
+Jsem Olga. O víkendu se vdávala moje kamarádka. Tancovali jsme do rána, byla to krásná svatba.
+
+68
+00:08:48,344 --> 00:08:49,361
+Číslo 12.
+
+69
+00:08:54,811 --> 00:09:02,410
+Jsem Vasyl. Chtěl jsem jet na výlet, ale v pátek jsem dostal horečku. Celý víkend jsem ležel v posteli.
+
+70
+00:09:04,744 --> 00:09:12,344
+Jsem Vasyl. Chtěl jsem jet na výlet, ale v pátek jsem dostal horečku. Celý víkend jsem ležel v posteli.
+
+71
+00:09:25,522 --> 00:09:26,591
+Číslo 13.
+
+72
+00:09:32,056 --> 00:09:38,976
+Jsem Eva. V sobotu jsem byla celý den v obchodním centru. Koupila jsem si nové boty a dárky pro děti.
+
+73
+00:09:41,322 --> 00:09:48,242
+Jsem Eva. V sobotu jsem byla celý den v obchodním centru. Koupila jsem si nové boty a dárky pro děti.
+
+74
+00:10:01,411 --> 00:10:02,506
+Číslo 14.
+
+75
+00:10:07,944 --> 00:10:15,283
+Jsem Marek. V sobotu jsme jeli s rodinou na hrad Karlštejn. Šli jsme pěšky lesem, bylo to krásné.
+
+76
+00:10:17,644 --> 00:10:24,983
+Jsem Marek. V sobotu jsme jeli s rodinou na hrad Karlštejn. Šli jsme pěšky lesem, bylo to krásné.
+
+77
+00:10:38,056 --> 00:10:39,150
+Číslo 15.
+
+78
+00:10:44,589 --> 00:10:50,072
+Jsem Yuki. V neděli k nám přijedou rodiče, tak jsem celý víkend uklízela byt.
+
+79
+00:10:52,422 --> 00:10:57,906
+Jsem Yuki. V neděli k nám přijedou rodiče, tak jsem celý víkend uklízela byt.
+
+80
+00:11:10,544 --> 00:11:20,469
+Úloha čtyři. Uslyšíte pět krátkých dialogů. Ke každému dialogu vyberte správný obrázek A až F. Jeden obrázek je navíc.
+
+81
+00:11:21,411 --> 00:11:22,689
+Číslo 16.
+
+82
+00:11:28,144 --> 00:11:31,146
+V neděli chci jít na mši. Kde je tady kostel?
+
+83
+00:11:31,744 --> 00:11:34,328
+Kostel svatého Václava je na náměstí.
+
+84
+00:11:36,678 --> 00:11:39,680
+V neděli chci jít na mši. Kde je tady kostel?
+
+85
+00:11:40,278 --> 00:11:42,862
+Kostel svatého Václava je na náměstí.
+
+86
+00:11:55,789 --> 00:11:56,779
+Číslo 17.
+
+87
+00:12:02,222 --> 00:12:04,780
+Jdu na přednášku na fakultu. Je to tady?
+
+88
+00:12:05,389 --> 00:12:07,424
+Univerzita je až za parkem.
+
+89
+00:12:09,789 --> 00:12:12,347
+Jdu na přednášku na fakultu. Je to tady?
+
+90
+00:12:12,956 --> 00:12:14,991
+Univerzita je až za parkem.
+
+91
+00:12:27,600 --> 00:12:28,747
+Číslo 18.
+
+92
+00:12:34,200 --> 00:12:37,724
+Musím mluvit s panem starostou. Kde je radnice?
+
+93
+00:12:38,333 --> 00:12:41,126
+Stará radnice s věží, uprostřed náměstí.
+
+94
+00:12:43,467 --> 00:12:46,991
+Musím mluvit s panem starostou. Kde je radnice?
+
+95
+00:12:47,600 --> 00:12:50,393
+Stará radnice s věží, uprostřed náměstí.
+
+96
+00:13:03,422 --> 00:13:04,517
+Číslo 19.
+
+97
+00:13:09,956 --> 00:13:13,767
+Potřebuju koupit známky a poslat dopis. Kde je pošta?
+
+98
+00:13:14,356 --> 00:13:15,895
+Hned vedle banky.
+
+99
+00:13:18,256 --> 00:13:22,067
+Potřebuju koupit známky a poslat dopis. Kde je pošta?
+
+100
+00:13:22,656 --> 00:13:24,195
+Hned vedle banky.
+
+101
+00:13:36,867 --> 00:13:37,648
+Číslo 20.
+
+102
+00:13:43,100 --> 00:13:46,859
+Jdu navštívit tátu, má operaci. Kudy do nemocnice?
+
+103
+00:13:47,467 --> 00:13:51,409
+Rovně, pak doleva, uvidíte velkou bílou budovu.
+
+104
+00:13:53,767 --> 00:13:57,526
+Jdu navštívit tátu, má operaci. Kudy do nemocnice?
+
+105
+00:13:58,133 --> 00:14:02,076
+Rovně, pak doleva, uvidíte velkou bílou budovu.
+
+106
+00:14:15,344 --> 00:14:20,070
+Úloha pět. Uslyšíte hlasovou zprávu. Doplňte pět informací.
+
+107
+00:14:26,011 --> 00:15:00,151
+Dobrý den, pane Romanenko, tady Petra Dušková z Komerční banky. Vaše nová platební karta je připravená. Můžete si ji vyzvednout na pobočce v Mělníku od pondělí do pátku. Pobočka je v ulici Riegrova číslo osm. Riegrova se píše velké er i e gé er o vé á. Vezměte si s sebou pas. Starou kartu prosím přineste, my ji zničíme. Nová karta platí do roku dva tisíce třicet. Kdybyste měl otázky, volejte na číslo sedm tři čtyři, sedm dva nula, jedna jedna pět. Na shledanou.
+
+108
+00:15:00,911 --> 00:15:02,346
+Ještě jednou.
+
+109
+00:15:03,111 --> 00:15:37,251
+Dobrý den, pane Romanenko, tady Petra Dušková z Komerční banky. Vaše nová platební karta je připravená. Můžete si ji vyzvednout na pobočce v Mělníku od pondělí do pátku. Pobočka je v ulici Riegrova číslo osm. Riegrova se píše velké er i e gé er o vé á. Vezměte si s sebou pas. Starou kartu prosím přineste, my ji zničíme. Nová karta platí do roku dva tisíce třicet. Kdybyste měl otázky, volejte na číslo sedm tři čtyři, sedm dva nula, jedna jedna pět. Na shledanou.
+
+110
+00:15:53,011 --> 00:16:18,374
+To je konec testu. Spočítejte si body. Za každou správnou odpověď máte jeden bod. Celou zkoušku si můžete zdarma vyzkoušet na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. Každý den nový kvíz najdete na našem Telegramu. A odebírejte kanál, každý den je tu nové video.
