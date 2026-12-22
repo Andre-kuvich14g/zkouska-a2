@@ -139,6 +139,8 @@ body.hasside .cues,body.hasside .pics{flex-wrap:wrap;justify-content:center}body
 body.hasside .field{width:100% !important;max-width:1060px !important}body.hasside .main>*{max-width:100%}
 body.hasside .x-out .title,body.hasside .title.out{font-size:60px !important}
 body.hasside .bub{max-width:960px;font-size:44px}
+body.hasside .stats{gap:22px}body.hasside .stat{width:auto;flex:1;padding:30px 14px}body.hasside .stat b{font-size:84px;white-space:nowrap}body.hasside .stat span{font-size:34px}
+body.hasside .tns{gap:12px}body.hasside .tns div{font-size:38px !important;padding:10px 26px}
 body.hasside .pics{flex-wrap:nowrap !important;gap:14px}body.hasside .pics .pic{width:196px;padding:14px 8px}body.hasside .pics .pic img{width:90px;height:90px}body.hasside .pics .pic span{font-size:21px}
 .cg{display:grid;grid-template-columns:1fr 1fr;gap:18px 26px;margin-top:22px}
 .cp{position:relative;width:560px;border-radius:22px;overflow:hidden;border:5px solid #fff;box-shadow:0 6px 0 rgba(0,0,0,.12);background:#fff}
@@ -207,7 +209,8 @@ const SEC = {
   c: ['#a16207', '#fef3c7', 'ČTENÍ', 'Test'],
   x: ['#b91c1c', '#fde4e4', 'PASTI ČEŠTINY', 'Díl'],
   o: ['#c2410c', '#fdeadf', 'NOVINKA · REÁLNÁ ZKOUŠKA 2026', 'Promo'],
-  y: ['#0f766e', '#d5f2ee', 'POMALÁ ČEŠTINA', 'Díl'] };
+  y: ['#0f766e', '#d5f2ee', 'POMALÁ ČEŠTINA', 'Díl'],
+  g: ['#9a2a0c', '#fdeadf', 'REÁLNÁ ZKOUŠKA 2026', 'Díl'] };
 function frame(p, s, body) {
   const k = s.sec || s.kind[0]; const [c, cs, badge, lab] = SEC[k];
   const nm = s.name || s.cz || s.subj;
