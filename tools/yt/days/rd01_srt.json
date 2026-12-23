@@ -1,0 +1,224 @@
+{
+"Mluvení, úloha jedna. Zkoušející se vás ptá na krátké otázky o vašem životě. Dnes máte 15 otázek o zdraví a jídle, které lidé u zkoušky opravdu dostali. U každé uvidíte, kolikrát padla. Poslouchejte otázku, odpovězte nahlas a pak si poslechněte vzor.": {
+"uk": "Мовлення, завдання перше. Екзаменатор ставить короткі питання про ваше життя. Сьогодні — 15 питань про здоров’я та їжу, які люди справді отримали на іспиті. Біля кожного побачите, скільки разів воно траплялося. Слухайте питання, відповідайте вголос, а потім послухайте зразок.",
+"ru": "Говорение, задание первое. Экзаменатор задаёт короткие вопросы о вашей жизни. Сегодня — 15 вопросов о здоровье и еде, которые люди действительно получили на экзамене. У каждого увидите, сколько раз он попадался. Слушайте вопрос, отвечайте вслух, а потом послушайте образец.",
+"en": "Speaking, task one. The examiner asks short questions about your life. Today: 15 questions about health and food that people really got at the exam. For each you'll see how often it came up. Listen to the question, answer out loud, then listen to the model.",
+"vi": "Nói, bài một. Giám khảo hỏi những câu ngắn về cuộc sống của bạn. Hôm nay có 15 câu hỏi về sức khỏe và ăn uống mà thí sinh thật sự gặp. Mỗi câu có ghi số lần ra thi. Nghe câu hỏi, trả lời to, rồi nghe bài mẫu."
+},
+"Jeden trik, který vám ušetří body. Poslouchejte čas v otázce. Kdy jste byl? Odpovězte v minulém čase: byl jsem. Jak často chodíte? V přítomném čase: chodím. Co budete dělat? V budoucím čase: budu. A ke každé odpovědi přidejte jeden detail.": {
+"uk": "Одна хитрість, яка збереже вам бали. Слухайте час у питанні. «Kdy jste byl?» — відповідайте в минулому часі: «byl jsem». «Jak často chodíte?» — у теперішньому: «chodím». «Co budete dělat?» — у майбутньому: «budu». І до кожної відповіді додайте одну деталь.",
+"ru": "Одна хитрость, которая сохранит вам баллы. Слушайте время в вопросе. «Kdy jste byl?» — отвечайте в прошедшем времени: «byl jsem». «Jak často chodíte?» — в настоящем: «chodím». «Co budete dělat?» — в будущем: «budu». И к каждому ответу добавьте одну деталь.",
+"en": "One trick that will save you points. Listen to the tense in the question. «Kdy jste byl?» — answer in the past: «byl jsem». «Jak často chodíte?» — in the present: «chodím». «Co budete dělat?» — in the future: «budu». And add one detail to every answer.",
+"vi": "Một mẹo giúp bạn giữ điểm. Hãy nghe thì trong câu hỏi. «Kdy jste byl?» — trả lời ở thì quá khứ: «byl jsem». «Jak často chodíte?» — thì hiện tại: «chodím». «Co budete dělat?» — thì tương lai: «budu». Và thêm một chi tiết vào mỗi câu trả lời."
+},
+"Téma: Zdraví.": {
+"uk": "Тема: Здоров’я.",
+"ru": "Тема: Здоровье.",
+"en": "Topic: Health.",
+"vi": "Chủ đề: Sức khỏe."
+},
+"Jak často chodíte k lékaři?": {
+"uk": "Як часто ви ходите до лікаря?",
+"ru": "Как часто вы ходите к врачу?",
+"en": "How often do you go to the doctor?",
+"vi": "Bạn đi khám bác sĩ bao lâu một lần?"
+},
+"K lékaři chodím jen jednou za rok na preventivní prohlídku. Když jsem nemocný, jdu samozřejmě dřív.": {
+"uk": "До лікаря я ходжу лише раз на рік на профілактичний огляд. Коли я хворий, звісно, іду раніше.",
+"ru": "К врачу я хожу только раз в год на профилактический осмотр. Когда болею, конечно, иду раньше.",
+"en": "I go to the doctor only once a year for a check-up. When I'm ill, I go sooner, of course.",
+"vi": "Tôi đi khám mỗi năm một lần để kiểm tra định kỳ. Khi bị ốm thì tất nhiên tôi đi sớm hơn."
+},
+"Kdy jste byl naposledy u zubaře?": {
+"uk": "Коли ви востаннє були в стоматолога?",
+"ru": "Когда вы в последний раз были у стоматолога?",
+"en": "When were you last at the dentist?",
+"vi": "Lần cuối bạn đi nha sĩ là khi nào?"
+},
+"U zubaře jsem byl naposledy v říjnu na kontrole. Všechno bylo v pořádku.": {
+"uk": "У стоматолога я востаннє був у жовтні на контролі. Усе було гаразд.",
+"ru": "У стоматолога я в последний раз был в октябре на осмотре. Всё было в порядке.",
+"en": "I was last at the dentist in October for a check-up. Everything was fine.",
+"vi": "Lần cuối tôi đi nha sĩ là tháng mười để kiểm tra. Mọi thứ đều ổn."
+},
+"Co budete dělat, když vás bolí záda?": {
+"uk": "Що ви робитимете, коли болить спина?",
+"ru": "Что вы будете делать, если болит спина?",
+"en": "What will you do if your back hurts?",
+"vi": "Bạn sẽ làm gì khi bị đau lưng?"
+},
+"Když mě bolí záda, budu odpočívat a vezmu si prášek. Když to nepřejde, půjdu k lékaři.": {
+"uk": "Коли в мене болить спина, я відпочиватиму й вип’ю таблетку. Якщо не мине, піду до лікаря.",
+"ru": "Когда у меня болит спина, я буду отдыхать и выпью таблетку. Если не пройдёт, пойду к врачу.",
+"en": "When my back hurts, I'll rest and take a pill. If it doesn't go away, I'll see a doctor.",
+"vi": "Khi đau lưng, tôi sẽ nghỉ ngơi và uống thuốc. Nếu không đỡ, tôi sẽ đi bác sĩ."
+},
+"Kde kupujete léky?": {
+"uk": "Де ви купуєте ліки?",
+"ru": "Где вы покупаете лекарства?",
+"en": "Where do you buy medicine?",
+"vi": "Bạn mua thuốc ở đâu?"
+},
+"Léky kupuju v lékárně blízko domu. Vitamíny si někdy koupím i v supermarketu.": {
+"uk": "Ліки я купую в аптеці біля дому. Вітаміни іноді купую й у супермаркеті.",
+"ru": "Лекарства я покупаю в аптеке рядом с домом. Витамины иногда покупаю и в супермаркете.",
+"en": "I buy medicine at the pharmacy near my home. Sometimes I buy vitamins in the supermarket too.",
+"vi": "Tôi mua thuốc ở nhà thuốc gần nhà. Vitamin đôi khi tôi mua ở siêu thị."
+},
+"Kdy jste byl naposledy u lékaře?": {
+"uk": "Коли ви востаннє були в лікаря?",
+"ru": "Когда вы в последний раз были у врача?",
+"en": "When were you last at the doctor?",
+"vi": "Lần cuối bạn đi bác sĩ là khi nào?"
+},
+"U lékaře jsem byl naposledy v létě, protože jsem měl chřipku. Dostal jsem léky a za týden mi bylo lépe.": {
+"uk": "У лікаря я востаннє був улітку, бо в мене був грип. Я отримав ліки, і за тиждень мені стало краще.",
+"ru": "У врача я в последний раз был летом, потому что у меня был грипп. Я получил лекарства, и через неделю мне стало лучше.",
+"en": "I was last at the doctor in summer because I had the flu. I got medicine and a week later I felt better.",
+"vi": "Lần cuối tôi đi bác sĩ là mùa hè vì bị cúm. Tôi được kê thuốc và một tuần sau thì khỏe hơn."
+},
+"Víte, jak se jmenuje vaše zdravotní pojišťovna?": {
+"uk": "Ви знаєте, як називається ваша медична страхова компанія?",
+"ru": "Вы знаете, как называется ваша медицинская страховая?",
+"en": "Do you know the name of your health insurance company?",
+"vi": "Bạn có biết tên công ty bảo hiểm y tế của mình không?"
+},
+"Ano, moje zdravotní pojišťovna je VZP. Kartičku pojišťovny mám vždycky v peněžence.": {
+"uk": "Так, моя медична страхова — VZP. Картку страхової я завжди ношу в гаманці.",
+"ru": "Да, моя медицинская страховая — VZP. Карточку страховой я всегда ношу в кошельке.",
+"en": "Yes, my health insurance company is VZP. I always keep the insurance card in my wallet.",
+"vi": "Có, bảo hiểm y tế của tôi là VZP. Tôi luôn để thẻ bảo hiểm trong ví."
+},
+"Co uděláte, když vás bolí zub?": {
+"uk": "Що ви зробите, коли болить зуб?",
+"ru": "Что вы сделаете, если болит зуб?",
+"en": "What will you do if you have toothache?",
+"vi": "Bạn sẽ làm gì khi bị đau răng?"
+},
+"Když mě bolí zub, zavolám zubaři a objednám se. Do té doby si vezmu prášek proti bolesti.": {
+"uk": "Коли в мене болить зуб, я зателефоную стоматологу й запишуся. А поки що вип’ю знеболювальне.",
+"ru": "Когда у меня болит зуб, я позвоню стоматологу и запишусь. А пока выпью обезболивающее.",
+"en": "When I have toothache, I'll call the dentist and make an appointment. Until then I'll take a painkiller.",
+"vi": "Khi đau răng, tôi sẽ gọi nha sĩ và đặt lịch. Trong lúc chờ, tôi uống thuốc giảm đau."
+},
+"Proč lidé chodí na pohotovost?": {
+"uk": "Чому люди звертаються до невідкладної допомоги?",
+"ru": "Почему люди обращаются в неотложную помощь?",
+"en": "Why do people go to the emergency service?",
+"vi": "Vì sao mọi người đến phòng cấp cứu?"
+},
+"Lidé chodí na pohotovost, když mají vážný problém v noci nebo o víkendu. Třeba když mají vysokou horečku nebo úraz.": {
+"uk": "Люди йдуть до невідкладної допомоги, коли в них серйозна проблема вночі чи у вихідні. Наприклад, висока температура або травма.",
+"ru": "Люди идут в неотложную помощь, когда у них серьёзная проблема ночью или в выходные. Например, высокая температура или травма.",
+"en": "People go to the emergency service when they have a serious problem at night or at the weekend. For example, a high fever or an injury.",
+"vi": "Mọi người đến cấp cứu khi có vấn đề nghiêm trọng vào ban đêm hoặc cuối tuần. Ví dụ sốt cao hoặc bị thương."
+},
+"Než budeme pokračovat: jakou otázku jste dostali u zkoušky vy? Napište ji do komentáře. A jestli vám tahle řada pomáhá, odebírejte kanál.": {
+"uk": "Перш ніж продовжимо: яке питання отримали на іспиті ви? Напишіть у коментарі. А якщо ця серія вам допомагає, підпишіться на канал.",
+"ru": "Прежде чем продолжить: какой вопрос получили на экзамене вы? Напишите в комментарии. А если эта серия вам помогает, подпишитесь на канал.",
+"en": "Before we continue: which question did you get at the exam? Write it in the comments. And if this series helps you, subscribe to the channel.",
+"vi": "Trước khi tiếp tục: bạn gặp câu hỏi nào trong kỳ thi? Hãy viết vào bình luận. Và nếu loạt video này hữu ích, hãy đăng ký kênh."
+},
+"Téma: Jídlo.": {
+"uk": "Тема: Їжа.",
+"ru": "Тема: Еда.",
+"en": "Topic: Food.",
+"vi": "Chủ đề: Ăn uống."
+},
+"Jak často chodíte do restaurace?": {
+"uk": "Як часто ви ходите в ресторан?",
+"ru": "Как часто вы ходите в ресторан?",
+"en": "How often do you go to a restaurant?",
+"vi": "Bạn đi nhà hàng bao lâu một lần?"
+},
+"Do restaurace chodím asi jednou za měsíc s rodinou. Většinou vaříme doma, protože je to levnější.": {
+"uk": "У ресторан я ходжу приблизно раз на місяць із родиною. Здебільшого ми готуємо вдома, бо так дешевше.",
+"ru": "В ресторан я хожу примерно раз в месяц с семьёй. В основном мы готовим дома, потому что так дешевле.",
+"en": "I go to a restaurant about once a month with my family. Mostly we cook at home because it's cheaper.",
+"vi": "Tôi đi nhà hàng khoảng mỗi tháng một lần với gia đình. Phần lớn chúng tôi nấu ở nhà vì rẻ hơn."
+},
+"Jaké je vaše oblíbené české jídlo?": {
+"uk": "Яка ваша улюблена чеська страва?",
+"ru": "Какое ваше любимое чешское блюдо?",
+"en": "What's your favourite Czech dish?",
+"vi": "Món Séc yêu thích của bạn là gì?"
+},
+"Moje oblíbené české jídlo je svíčková s knedlíkem. Nejvíc mi chutná v restauraci u nás ve městě.": {
+"uk": "Моя улюблена чеська страва — свічкова з кнедликом. Найбільше вона мені смакує в ресторані в нашому місті.",
+"ru": "Моё любимое чешское блюдо — свичкова с кнедликом. Больше всего она мне нравится в ресторане у нас в городе.",
+"en": "My favourite Czech dish is svíčková with dumplings. I like it best at a restaurant in our town.",
+"vi": "Món Séc yêu thích của tôi là svíčková với knedlík. Tôi thích ăn nhất ở nhà hàng trong thành phố mình."
+},
+"Co jste dnes snídal?": {
+"uk": "Що ви сьогодні снідали?",
+"ru": "Что вы сегодня ели на завтрак?",
+"en": "What did you have for breakfast today?",
+"vi": "Hôm nay bạn ăn sáng gì?"
+},
+"Dnes jsem snídal chleba s máslem a sýrem a k tomu kávu. O víkendu snídám déle, třeba vajíčka.": {
+"uk": "Сьогодні я снідав хлібом з маслом і сиром, а до цього кава. У вихідні снідаю довше, наприклад яйцями.",
+"ru": "Сегодня я завтракал хлебом с маслом и сыром, а к этому кофе. В выходные завтракаю дольше, например яйцами.",
+"en": "Today I had bread with butter and cheese and coffee. At weekends I have a longer breakfast, for example eggs.",
+"vi": "Hôm nay tôi ăn bánh mì bơ, phô mai và uống cà phê. Cuối tuần tôi ăn sáng lâu hơn, ví dụ trứng."
+},
+"Co budete dnes večeřet?": {
+"uk": "Що ви сьогодні вечерятимете?",
+"ru": "Что вы сегодня будете ужинать?",
+"en": "What will you have for dinner today?",
+"vi": "Tối nay bạn sẽ ăn gì?"
+},
+"Dnes budu večeřet těstoviny s kuřetem. Uvaříme je doma, až přijdu z práce.": {
+"uk": "Сьогодні на вечерю будуть макарони з куркою. Приготуємо їх удома, коли я прийду з роботи.",
+"ru": "Сегодня на ужин будут макароны с курицей. Приготовим их дома, когда я приду с работы.",
+"en": "Tonight I'll have pasta with chicken. We'll cook it at home when I get back from work.",
+"vi": "Tối nay tôi ăn mì Ý với gà. Chúng tôi sẽ nấu ở nhà khi tôi đi làm về."
+},
+"Co si obvykle objednáváte v restauraci?": {
+"uk": "Що ви зазвичай замовляєте в ресторані?",
+"ru": "Что вы обычно заказываете в ресторане?",
+"en": "What do you usually order at a restaurant?",
+"vi": "Bạn thường gọi món gì ở nhà hàng?"
+},
+"Obvykle si objednávám polévku a řízek s bramborem. K pití si dám limonádu nebo pivo.": {
+"uk": "Зазвичай я замовляю суп і шніцель з картоплею. Пити беру лимонад або пиво.",
+"ru": "Обычно я заказываю суп и шницель с картошкой. Пить беру лимонад или пиво.",
+"en": "I usually order soup and schnitzel with potatoes. To drink I have lemonade or beer.",
+"vi": "Tôi thường gọi súp và thịt tẩm bột chiên với khoai tây. Đồ uống thì nước chanh hoặc bia."
+},
+"Jaké je vaše oblíbené jídlo a proč?": {
+"uk": "Яка ваша улюблена страва і чому?",
+"ru": "Какое ваше любимое блюдо и почему?",
+"en": "What's your favourite food and why?",
+"vi": "Món ăn yêu thích của bạn là gì và tại sao?"
+},
+"Moje oblíbené jídlo je pizza, protože je rychlá a chutná. Nejradši mám pizzu se šunkou a sýrem.": {
+"uk": "Моя улюблена страва — піца, бо вона швидка й смачна. Найбільше люблю піцу з шинкою та сиром.",
+"ru": "Моё любимое блюдо — пицца, потому что она быстрая и вкусная. Больше всего люблю пиццу с ветчиной и сыром.",
+"en": "My favourite food is pizza because it's quick and tasty. I like ham and cheese pizza best.",
+"vi": "Món tôi thích nhất là pizza vì nhanh và ngon. Tôi thích nhất pizza giăm bông và phô mai."
+},
+"Kde budete večeřet?": {
+"uk": "Де ви вечерятимете?",
+"ru": "Где вы будете ужинать?",
+"en": "Where will you have dinner?",
+"vi": "Bạn sẽ ăn tối ở đâu?"
+},
+"Dnes budu večeřet doma s rodinou. V sobotu možná půjdeme do restaurace.": {
+"uk": "Сьогодні я вечерятиму вдома з родиною. У суботу, можливо, підемо в ресторан.",
+"ru": "Сегодня я буду ужинать дома с семьёй. В субботу, возможно, пойдём в ресторан.",
+"en": "Tonight I'll have dinner at home with my family. On Saturday we might go to a restaurant.",
+"vi": "Tối nay tôi ăn tối ở nhà với gia đình. Thứ bảy có thể chúng tôi đi nhà hàng."
+},
+"Shrnutí. Slova, která se vám u těchto otázek budou hodit: lékař, zubař, lékárna, pojišťovna, pohotovost. Snídaně, oběd, večeře, restaurace, oblíbené jídlo. A výrazy času: jednou za rok, jednou za měsíc, naposledy.": {
+"uk": "Підсумок. Слова, які вам знадобляться для цих питань: лікар, стоматолог, аптека, страхова, невідкладна допомога. Сніданок, обід, вечеря, ресторан, улюблена страва. І вирази часу: раз на рік, раз на місяць, востаннє.",
+"ru": "Итог. Слова, которые вам пригодятся для этих вопросов: врач, стоматолог, аптека, страховая, неотложная помощь. Завтрак, обед, ужин, ресторан, любимое блюдо. И выражения времени: раз в год, раз в месяц, в последний раз.",
+"en": "Summary. Words you'll need for these questions: doctor, dentist, pharmacy, insurance company, emergency service. Breakfast, lunch, dinner, restaurant, favourite food. And time expressions: once a year, once a month, last time.",
+"vi": "Tóm tắt. Những từ bạn sẽ cần cho các câu hỏi này: bác sĩ, nha sĩ, nhà thuốc, bảo hiểm, cấp cứu. Bữa sáng, bữa trưa, bữa tối, nhà hàng, món yêu thích. Và các cụm thời gian: mỗi năm một lần, mỗi tháng một lần, lần cuối."
+},
+"V příštím díle: Mluvení dva, karty, které u zkoušky opravdu padly. Negarantujeme, že dostanete přesně tyto otázky, ale pravidelný trénink vám pomůže u každého zadání. Na webu Zkouška A2 nanečisto vás web poslouchá a kontroluje odpověď. Odkaz je v popisu. Hodně štěstí!": {
+"uk": "У наступному випуску: Мовлення 2, картки, які реально були на іспиті. Ми не гарантуємо, що ви отримаєте саме ці питання, але регулярне тренування допоможе з будь-яким завданням. На сайті Zkouška A2 nanečisto сайт слухає й перевіряє вашу відповідь. Посилання в описі. Успіху!",
+"ru": "В следующем выпуске: Говорение 2, карточки, которые реально были на экзамене. Мы не гарантируем, что вы получите именно эти вопросы, но регулярная тренировка поможет с любым заданием. На сайте Zkouška A2 nanečisto сайт слушает и проверяет ваш ответ. Ссылка в описании. Удачи!",
+"en": "Next episode: Speaking 2, cards that really came up at the exam. We can't guarantee you'll get exactly these questions, but regular practice helps with any task. On the Zkouška A2 nanečisto website, the site listens and checks your answer. Link in the description. Good luck!",
+"vi": "Tập sau: Nói 2, những thẻ câu hỏi đã thật sự ra thi. Chúng tôi không đảm bảo bạn sẽ gặp đúng các câu này, nhưng luyện tập đều đặn giúp bạn với mọi đề. Trên trang Zkouška A2 nanečisto, trang web nghe và kiểm tra câu trả lời của bạn. Link trong phần mô tả. Chúc may mắn!"
+}
+}

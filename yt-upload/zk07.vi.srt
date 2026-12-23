@@ -1,0 +1,367 @@
+1
+00:00:00,200 --> 00:00:08,008
+Thi thử A2. Đề số bảy. Phần viết và toàn bộ phần nói — như kỳ thi thật.
+
+2
+00:00:08,767 --> 00:00:17,829
+Khi đồng hồ chạy, hãy trả lời thành tiếng. Cần thêm thời gian? Hãy dừng video. Sau đó bạn nghe câu trả lời mẫu và tự chấm điểm.
+
+3
+00:00:18,567 --> 00:00:31,469
+Viết, bài một. Mẫu đơn. Bạn muốn thuê ô tô ở cửa hàng cho thuê xe. Trả lời các câu hỏi trong mẫu đơn. Mỗi câu trả lời là một câu đầy đủ, ít nhất mười từ.
+
+4
+00:00:32,633 --> 00:00:34,773
+Bạn muốn thuê xe mấy ngày và khi nào?
+
+5
+00:00:40,433 --> 00:00:45,577
+Tôi muốn thuê xe bốn ngày, từ thứ sáu ngày mười hai đến thứ hai ngày mười lăm tháng bảy.
+
+6
+00:00:46,633 --> 00:00:47,911
+Bạn sẽ đi đâu và tại sao?
+
+7
+00:00:53,567 --> 00:00:57,744
+Chúng tôi sẽ cùng gia đình đến Šumava vì muốn ngắm núi và đi dã ngoại.
+
+8
+00:00:58,800 --> 00:01:00,652
+Bạn cần xe gì và tại sao?
+
+9
+00:01:06,300 --> 00:01:11,313
+Tôi cần xe lớn cho năm người vì chúng tôi có ba con và nhiều hành lý.
+
+10
+00:01:12,367 --> 00:01:22,030
+Bao nhiêu điểm? Câu hoàn chỉnh mười từ trả lời đúng câu hỏi cho bạn tối đa tám điểm. Một từ, ví dụ „Tôi chạy“, là không đủ.
+
+11
+00:01:23,767 --> 00:01:34,762
+Viết, bài hai. E-mail. Bạn muốn đăng ký khóa học tiếng Séc. Viết e-mail cho trường ngôn ngữ. Mỗi bức tranh viết một câu, tổng cộng ít nhất ba mươi lăm từ.
+
+12
+00:01:42,900 --> 00:01:44,099
+Xin chào,
+
+13
+00:01:44,333 --> 00:01:47,675
+tôi muốn đăng ký khóa học tiếng Séc trình độ trung cấp sơ.
+
+14
+00:01:47,933 --> 00:01:51,745
+Tôi muốn học tiếng Séc vì tôi sẽ thi lấy cư trú dài hạn.
+
+15
+00:01:52,000 --> 00:01:55,289
+Tôi rảnh tối thứ ba và thứ năm, ban ngày tôi đi làm.
+
+16
+00:01:55,533 --> 00:01:57,203
+Tôi muốn thanh toán bằng chuyển khoản.
+
+17
+00:01:57,467 --> 00:02:04,805
+Bạn có thể gọi cho tôi số 777 456 123 hoặc viết e-mail.
+
+18
+00:02:05,067 --> 00:02:05,822
+Cảm ơn.
+
+19
+00:02:06,067 --> 00:02:16,644
+Bao nhiêu điểm? E-mail tối đa mười hai điểm. Chú ý: dưới ba mươi lăm từ là không điểm. Mỗi hình viết một câu hoàn chỉnh.
+
+20
+00:02:18,400 --> 00:02:26,104
+Nói, bài một. Giám khảo sẽ hỏi bạn tám câu về hai chủ đề. Hãy trả lời bằng câu hoàn chỉnh.
+
+21
+00:02:27,267 --> 00:02:30,086
+Chủ đề một: Thời tiết và các mùa.
+
+22
+00:02:30,833 --> 00:02:33,339
+Bạn thích mùa nào nhất?
+
+23
+00:02:38,900 --> 00:02:42,424
+Tôi thích mùa xuân nhất vì trời ấm và mọi thứ nở hoa.
+
+24
+00:02:43,167 --> 00:02:45,803
+Mùa đông ở nước bạn thời tiết thế nào?
+
+25
+00:02:51,367 --> 00:02:54,003
+Mùa đông ở nước tôi lạnh và tuyết rơi nhiều.
+
+26
+00:02:54,767 --> 00:02:56,567
+Mùa đông năm ngoái bạn đã làm gì?
+
+27
+00:03:02,133 --> 00:03:04,691
+Mùa đông năm ngoái tôi đi trượt tuyết trên núi.
+
+28
+00:03:05,433 --> 00:03:06,998
+Mùa hè bạn sẽ làm gì?
+
+29
+00:03:12,533 --> 00:03:15,274
+Mùa hè tôi sẽ đạp xe và tắm sông.
+
+30
+00:03:16,033 --> 00:03:17,990
+Chủ đề hai: Bạn bè.
+
+31
+00:03:18,733 --> 00:03:20,351
+Bạn có bạn bè ở Séc không?
+
+32
+00:03:25,900 --> 00:03:28,902
+Có, ở Séc tôi có vài người bạn tốt.
+
+33
+00:03:29,667 --> 00:03:31,206
+Các bạn làm gì cùng nhau?
+
+34
+00:03:36,767 --> 00:03:39,873
+Với bạn bè, chúng tôi đi uống cà phê và nướng thịt trong vườn.
+
+35
+00:03:40,633 --> 00:03:42,251
+Các bạn quen nhau ở đâu?
+
+36
+00:03:47,800 --> 00:03:50,854
+Chúng tôi quen nhau ở chỗ làm và ở khóa học tiếng Séc.
+
+37
+00:03:51,600 --> 00:03:53,270
+Khi nào các bạn gặp lại nhau?
+
+38
+00:03:58,833 --> 00:04:01,469
+Chúng tôi sẽ gặp lại vào thứ bảy ở tiệc sinh nhật.
+
+39
+00:04:02,233 --> 00:04:11,557
+Bao nhiêu điểm? Mỗi câu một điểm, tổng tám. Một từ là không đủ – hãy trả lời bằng câu hoàn chỉnh, tốt nhất là hai câu.
+
+40
+00:04:13,300 --> 00:04:22,728
+Nói, bài hai. Bạn nhận hai thẻ. Mỗi thẻ bạn đặt bốn câu hỏi: ba theo gợi ý và một câu của bạn.
+
+41
+00:04:23,867 --> 00:04:28,749
+Thẻ một. Bạn ở trung tâm thể hình. Bạn muốn bắt đầu tập.
+
+42
+00:04:29,500 --> 00:04:32,084
+Xin chào. Tôi có thể giúp gì cho bạn?
+
+43
+00:04:37,633 --> 00:04:39,956
+Xin chào, khi nào ở đây mở cửa?
+
+44
+00:04:40,400 --> 00:04:43,402
+Chúng tôi mở cửa từ 6 đến 22 giờ.
+
+45
+00:04:48,967 --> 00:04:51,054
+Vé tháng giá bao nhiêu?
+
+46
+00:04:51,500 --> 00:04:54,293
+Một tháng giá 990 korun.
+
+47
+00:04:59,833 --> 00:05:01,137
+Ở đây có huấn luyện viên không?
+
+48
+00:05:01,600 --> 00:05:03,923
+Có, huấn luyện viên ở đây mỗi ngày.
+
+49
+00:05:09,467 --> 00:05:10,771
+Ở đây có vòi sen không?
+
+50
+00:05:11,233 --> 00:05:12,903
+Có, vòi sen ở phòng thay đồ.
+
+51
+00:05:13,467 --> 00:05:16,573
+Cảm ơn thông tin. Tạm biệt.
+
+52
+00:05:17,133 --> 00:05:18,751
+Hẹn gặp bạn.
+
+53
+00:05:19,300 --> 00:05:24,209
+Thẻ hai. Bạn ở văn phòng bất động sản. Bạn tìm căn hộ để thuê.
+
+54
+00:05:24,967 --> 00:05:27,551
+Xin chào. Tôi có thể giúp gì cho bạn?
+
+55
+00:05:33,100 --> 00:05:36,023
+Xin chào, có căn hộ 2+1 còn trống không?
+
+56
+00:05:36,467 --> 00:05:38,633
+Có, chúng tôi có căn hộ 2+1 còn trống.
+
+57
+00:05:44,167 --> 00:05:45,653
+Tiền thuê bao nhiêu?
+
+58
+00:05:46,100 --> 00:05:48,370
+Tiền thuê là 14 000 korun.
+
+59
+00:05:53,933 --> 00:05:55,681
+Khi nào tôi có thể đến xem nhà?
+
+60
+00:05:56,133 --> 00:05:57,803
+Có thể xem nhà vào ngày mai.
+
+61
+00:06:03,367 --> 00:06:04,618
+Tôi có được nuôi chó không?
+
+62
+00:06:05,067 --> 00:06:06,919
+Chủ nhà cho phép chó nhỏ.
+
+63
+00:06:07,467 --> 00:06:10,573
+Cảm ơn thông tin. Tạm biệt.
+
+64
+00:06:11,133 --> 00:06:12,385
+Tạm biệt.
+
+65
+00:06:12,933 --> 00:06:20,533
+Bao nhiêu điểm? Hai thẻ tối đa mười hai điểm. Đừng chỉ đọc từ trên thẻ – hãy biến nó thành câu hỏi lịch sự hoàn chỉnh.
+
+66
+00:06:22,267 --> 00:06:28,351
+Nói, bài ba. Kể chuyện theo bốn bức tranh. Luôn dùng thì quá khứ.
+
+67
+00:06:29,500 --> 00:06:30,987
+Hôm qua chuyện gì đã xảy ra với Olga?
+
+68
+00:06:36,633 --> 00:06:38,800
+Sáng hôm qua Olga thấy không khỏe.
+
+69
+00:06:39,000 --> 00:06:42,567
+Cô ấy nằm trên giường, bị đau đầu và sốt.
+
+70
+00:06:42,767 --> 00:06:44,333
+Cô ấy không thể đi làm.
+
+71
+00:06:44,533 --> 00:06:47,833
+Cô ấy gọi đến phòng khám và đặt lịch với bác sĩ.
+
+72
+00:06:48,033 --> 00:06:50,567
+Y tá bảo cô ấy đến lúc mười giờ.
+
+73
+00:06:50,767 --> 00:06:52,533
+Bác sĩ khám cho Olga.
+
+74
+00:06:52,733 --> 00:06:55,467
+Bác sĩ nói cô ấy bị cúm và kê đơn thuốc.
+
+75
+00:06:55,667 --> 00:06:57,667
+Sau đó Olga đi nhà thuốc.
+
+76
+00:06:57,867 --> 00:06:59,733
+Cô ấy mua thuốc và trà.
+
+77
+00:06:59,933 --> 00:07:02,433
+Về nhà cô ấy nằm nghỉ cả ngày.
+
+78
+00:07:02,633 --> 00:07:09,501
+Bao nhiêu điểm? Câu chuyện tối đa mười điểm. Quan trọng nhất là thì quá khứ và cả bốn bức tranh.
+
+79
+00:07:11,267 --> 00:07:19,336
+Nói, bài bốn. Thỏa thuận với giám khảo. Ở đây hai bên xưng hô thân mật. Chọn một phương án và nói lý do.
+
+80
+00:07:20,500 --> 00:07:27,551
+Chủ nhật chúng ta muốn cùng các con đi chơi. Đi đâu nhỉ? Bạn có ý tưởng gì không? Bạn có thể chọn trong những lựa chọn này.
+
+81
+00:07:33,200 --> 00:07:34,765
+Chúng ta có thể đi sở thú.
+
+82
+00:07:35,200 --> 00:07:37,470
+Tháng trước chúng ta đã đi sở thú rồi.
+
+83
+00:07:42,933 --> 00:07:44,420
+Vậy thì đi lâu đài.
+
+84
+00:07:44,867 --> 00:07:47,738
+Lâu đài xa lắm, các con sẽ mệt.
+
+85
+00:07:53,200 --> 00:07:54,922
+Vậy thì đi công viên nước.
+
+86
+00:07:55,367 --> 00:07:56,932
+Tại sao lại ở đó?
+
+87
+00:08:02,367 --> 00:08:05,839
+Vì các con thích bơi và ở công viên nước sẽ không chán.
+
+88
+00:08:06,300 --> 00:08:08,858
+Bạn nói đúng. Chúng ta đi công viên nước.
+
+89
+00:08:09,300 --> 00:08:16,403
+Bao nhiêu điểm? Phần thỏa thuận tối đa bảy điểm. Phát âm trong toàn bộ phần nói được thêm tối đa ba điểm.
+
+90
+00:08:18,167 --> 00:08:31,670
+Hãy cộng điểm. Phần nói tối đa bốn mươi điểm, cần ít nhất hai mươi bốn. Phần viết hai mươi điểm – cùng với đọc và nghe, phần viết cần ít nhất bốn mươi hai trên bảy mươi.
+
+91
+00:08:33,433 --> 00:08:46,440
+Bạn được bao nhiêu điểm? Hãy viết vào bình luận. Bạn có thể mua trọn khóa audio “Zkouška A2 do sluchátek”, link trong mô tả video. Và hãy đăng ký kênh – đề tiếp theo sắp ra mắt.
+
+92
+00:08:48,400 --> 00:08:54,798
+Bạn có thể làm toàn bộ bài thi, cả đọc và nghe, miễn phí trên trang Zkouška A2 nanečisto. Đường link có trong phần mô tả.
