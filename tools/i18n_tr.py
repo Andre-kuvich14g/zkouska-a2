@@ -1017,6 +1017,7 @@ T += [  # 22.12.2026 нова головна
 ("Усі випуски", "All episodes", "Все выпуски", "Tất cả các tập"),
 ]
 T += [  # 23.12
+("Увесь іспит у навушниках: питання → пауза на вашу відповідь → зразок. MP3 + PDF + 🔥 новий бонус «Reálná zkouška 2026» (96 хв).", "The whole exam in your headphones: question → pause for your answer → model answer. MP3 + PDF + 🔥 new bonus «Reálná zkouška 2026» (96 min).", "Весь экзамен в наушниках: вопрос → пауза на ваш ответ → образец. MP3 + PDF + 🔥 новый бонус «Reálná zkouška 2026» (96 мин).", "Cả kỳ thi trong tai nghe: câu hỏi → dừng để bạn trả lời → câu mẫu. MP3 + PDF + 🔥 quà mới «Reálná zkouška 2026» (96 phút)."),
 ("🎁 Новий бонус до курсу: «Reálná zkouška 2026 – celá řada».", "🎁 New course bonus: «Reálná zkouška 2026 – celá řada».", "🎁 Новый бонус к курсу: «Reálná zkouška 2026 – celá řada».", "🎁 Quà tặng mới cho khóa học: «Reálná zkouška 2026 – celá řada»."),
 ("Усі реальні завдання іспиту в одному місці: MP3 на 96 хвилин, відео MP4 і PDF на 78 сторінок. Покупцям курсу — безкоштовно.", "All real exam tasks in one place: a 96-minute MP3, an MP4 video and a 78-page PDF. Free for course buyers.", "Все реальные задания экзамена в одном месте: MP3 на 96 минут, видео MP4 и PDF на 78 страниц. Покупателям курса — бесплатно.", "Tất cả đề thi thật ở một nơi: MP3 96 phút, video MP4 và PDF 78 trang. Miễn phí cho người đã mua khóa học."),
 ("🎧 Детальніше", "🎧 Learn more", "🎧 Подробнее", "🎧 Xem thêm"),
