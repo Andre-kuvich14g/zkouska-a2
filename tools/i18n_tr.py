@@ -1017,6 +1017,9 @@ T += [  # 22.12.2026 нова головна
 ("Усі випуски", "All episodes", "Все выпуски", "Tất cả các tập"),
 ]
 T += [  # 23.12
+("🎁 Новий бонус до курсу: «Reálná zkouška 2026 – celá řada».", "🎁 New course bonus: «Reálná zkouška 2026 – celá řada».", "🎁 Новый бонус к курсу: «Reálná zkouška 2026 – celá řada».", "🎁 Quà tặng mới cho khóa học: «Reálná zkouška 2026 – celá řada»."),
+("Усі реальні завдання іспиту в одному місці: MP3 на 96 хвилин, відео MP4 і PDF на 78 сторінок. Покупцям курсу — безкоштовно.", "All real exam tasks in one place: a 96-minute MP3, an MP4 video and a 78-page PDF. Free for course buyers.", "Все реальные задания экзамена в одном месте: MP3 на 96 минут, видео MP4 и PDF на 78 страниц. Покупателям курса — бесплатно.", "Tất cả đề thi thật ở một nơi: MP3 96 phút, video MP4 và PDF 78 trang. Miễn phí cho người đã mua khóa học."),
+("🎧 Детальніше", "🎧 Learn more", "🎧 Подробнее", "🎧 Xem thêm"),
 ("🔥 Reálná zkouška 2026: нові випуски 3 і 4.", "🔥 Reálná zkouška 2026: new episodes 3 and 4.", "🔥 Reálná zkouška 2026: новые выпуски 3 и 4.", "🔥 Reálná zkouška 2026: tập mới 3 và 4."),
 ("Mluvení 4 — що сказати, коли екзаменатор не погоджується (4 реальні ситуації), і Mluvení 1 — 15 реальних питань про здоров’я та їжу.", "Mluvení 4 – what to say when the examiner disagrees (4 real situations), and Mluvení 1 – 15 real questions about health and food.", "Mluvení 4 — что сказать, когда экзаменатор не соглашается (4 реальные ситуации), и Mluvení 1 — 15 реальных вопросов о здоровье и еде.", "Mluvení 4 – nói gì khi giám khảo không đồng ý (4 tình huống thật), và Mluvení 1 – 15 câu hỏi thật về sức khỏe và ăn uống."),
 ("▶ Випуск 3", "▶ Episode 3", "▶ Выпуск 3", "▶ Tập 3"),
