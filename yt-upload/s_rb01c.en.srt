@@ -1,0 +1,35 @@
+1
+00:00:00,200 --> 00:00:06,467
+Situation 1: Train, bus or car? It came up five times at the exam.
+
+2
+00:00:07,233 --> 00:00:11,881
+I'm going to Bratislava on Saturday. Should I go by train, bus or car? Give me some advice.
+
+3
+00:00:17,433 --> 00:00:21,663
+Go by train. It's fast and comfortable and you can read on the train.
+
+4
+00:00:22,167 --> 00:00:23,601
+But the train is expensive.
+
+5
+00:00:24,100 --> 00:00:31,569
+That's true, but you can buy the ticket online, it's cheaper. And by car it's expensive too: petrol and parking.
+
+6
+00:00:32,067 --> 00:00:33,371
+And what about the bus?
+
+7
+00:00:33,867 --> 00:00:39,350
+The bus is cheap, but it's slow and there isn't much room. I think the train is best.
+
+8
+00:00:39,867 --> 00:00:41,589
+OK, I'll go by train.
+
+9
+00:00:42,100 --> 00:00:50,405
+When the examiner disagrees, don't give up straight away. Say «To je pravda, ale…» and add a new argument.

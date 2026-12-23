@@ -1,0 +1,35 @@
+1
+00:00:00,200 --> 00:00:06,467
+Tình huống 1: Tàu, xe buýt hay ô tô? Đã ra thi năm lần.
+
+2
+00:00:07,233 --> 00:00:11,881
+Thứ bảy tôi đi Bratislava. Tôi nên đi tàu, xe buýt hay ô tô? Khuyên tôi đi.
+
+3
+00:00:17,433 --> 00:00:21,663
+Đi tàu đi. Nhanh và thoải mái, trên tàu còn đọc sách được.
+
+4
+00:00:22,167 --> 00:00:23,601
+Nhưng tàu đắt.
+
+5
+00:00:24,100 --> 00:00:31,569
+Đúng vậy, nhưng có thể mua vé qua mạng, rẻ hơn. Đi ô tô cũng đắt: xăng và gửi xe.
+
+6
+00:00:32,067 --> 00:00:33,371
+Còn xe buýt thì sao?
+
+7
+00:00:33,867 --> 00:00:39,350
+Xe buýt rẻ nhưng chậm và chật. Tôi nghĩ tàu là tốt nhất.
+
+8
+00:00:39,867 --> 00:00:41,589
+Được, tôi sẽ đi tàu.
+
+9
+00:00:42,100 --> 00:00:50,405
+Khi giám khảo không đồng ý, đừng bỏ cuộc ngay. Hãy nói «To je pravda, ale…» và thêm một lý lẽ mới.

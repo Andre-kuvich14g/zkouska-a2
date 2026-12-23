@@ -1,0 +1,35 @@
+1
+00:00:00,200 --> 00:00:06,467
+Situace 1: Vlak, autobus, nebo auto?. U zkoušky padla pětkrát.
+
+2
+00:00:07,233 --> 00:00:11,881
+Jedu v sobotu do Bratislavy. Mám jet vlakem, autobusem, nebo autem? Poraď mi.
+
+3
+00:00:17,433 --> 00:00:21,663
+Jeď vlakem. Je to rychlé a pohodlné a ve vlaku si můžeš číst.
+
+4
+00:00:22,167 --> 00:00:23,601
+Ale vlak je drahý.
+
+5
+00:00:24,100 --> 00:00:31,569
+To je pravda, ale jízdenku si můžeš koupit přes internet, je to levnější. A autem je to taky drahé: benzín a parkování.
+
+6
+00:00:32,067 --> 00:00:33,371
+A co autobus?
+
+7
+00:00:33,867 --> 00:00:39,350
+Autobus je levný, ale je pomalý a není tam moc místa. Myslím, že vlak je nejlepší.
+
+8
+00:00:39,867 --> 00:00:41,589
+Dobře, pojedu vlakem.
+
+9
+00:00:42,100 --> 00:00:50,405
+Když zkoušející nesouhlasí, nevzdávejte se hned. Řekněte: To je pravda, ale… a přidejte nový argument.

@@ -1,0 +1,35 @@
+1
+00:00:00,233 --> 00:00:02,086
+Chủ đề: Sức khỏe.
+
+2
+00:00:02,733 --> 00:00:04,638
+Bạn đi khám bác sĩ bao lâu một lần?
+
+3
+00:00:10,200 --> 00:00:15,945
+Tôi đi khám mỗi năm một lần để kiểm tra định kỳ. Khi bị ốm thì tất nhiên tôi đi sớm hơn.
+
+4
+00:00:16,900 --> 00:00:19,066
+Lần cuối bạn đi nha sĩ là khi nào?
+
+5
+00:00:24,600 --> 00:00:28,725
+Lần cuối tôi đi nha sĩ là tháng mười để kiểm tra. Mọi thứ đều ổn.
+
+6
+00:00:29,667 --> 00:00:32,251
+Bạn sẽ làm gì khi bị đau lưng?
+
+7
+00:00:37,800 --> 00:00:43,127
+Khi đau lưng, tôi sẽ nghỉ ngơi và uống thuốc. Nếu không đỡ, tôi sẽ đi bác sĩ.
+
+8
+00:00:44,067 --> 00:00:45,606
+Bạn mua thuốc ở đâu?
+
+9
+00:00:51,167 --> 00:00:56,075
+Tôi mua thuốc ở nhà thuốc gần nhà. Vitamin đôi khi tôi mua ở siêu thị.

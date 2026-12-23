@@ -1,0 +1,35 @@
+1
+00:00:00,233 --> 00:00:02,086
+Téma: Zdraví.
+
+2
+00:00:02,733 --> 00:00:04,638
+Jak často chodíte k lékaři?
+
+3
+00:00:10,200 --> 00:00:15,945
+K lékaři chodím jen jednou za rok na preventivní prohlídku. Když jsem nemocný, jdu samozřejmě dřív.
+
+4
+00:00:16,900 --> 00:00:19,066
+Kdy jste byl naposledy u zubaře?
+
+5
+00:00:24,600 --> 00:00:28,725
+U zubaře jsem byl naposledy v říjnu na kontrole. Všechno bylo v pořádku.
+
+6
+00:00:29,667 --> 00:00:32,251
+Co budete dělat, když vás bolí záda?
+
+7
+00:00:37,800 --> 00:00:43,127
+Když mě bolí záda, budu odpočívat a vezmu si prášek. Když to nepřejde, půjdu k lékaři.
+
+8
+00:00:44,067 --> 00:00:45,606
+Kde kupujete léky?
+
+9
+00:00:51,167 --> 00:00:56,075
+Léky kupuju v lékárně blízko domu. Vitamíny si někdy koupím i v supermarketu.
