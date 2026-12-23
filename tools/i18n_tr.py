@@ -1016,3 +1016,9 @@ T += [  # 22.12.2026 нова головна
 ("Скласти пробний іспит", "Take a mock exam", "Сдать пробный экзамен", "Làm bài thi thử"),
 ("Усі випуски", "All episodes", "Все выпуски", "Tất cả các tập"),
 ]
+T += [  # 23.12
+("🔥 Reálná zkouška 2026: нові випуски 3 і 4.", "🔥 Reálná zkouška 2026: new episodes 3 and 4.", "🔥 Reálná zkouška 2026: новые выпуски 3 и 4.", "🔥 Reálná zkouška 2026: tập mới 3 và 4."),
+("Mluvení 4 — що сказати, коли екзаменатор не погоджується (4 реальні ситуації), і Mluvení 1 — 15 реальних питань про здоров’я та їжу.", "Mluvení 4 – what to say when the examiner disagrees (4 real situations), and Mluvení 1 – 15 real questions about health and food.", "Mluvení 4 — что сказать, когда экзаменатор не соглашается (4 реальные ситуации), и Mluvení 1 — 15 реальных вопросов о здоровье и еде.", "Mluvení 4 – nói gì khi giám khảo không đồng ý (4 tình huống thật), và Mluvení 1 – 15 câu hỏi thật về sức khỏe và ăn uống."),
+("▶ Випуск 3", "▶ Episode 3", "▶ Выпуск 3", "▶ Tập 3"),
+("▶ Випуск 4", "▶ Episode 4", "▶ Выпуск 4", "▶ Tập 4"),
+]
