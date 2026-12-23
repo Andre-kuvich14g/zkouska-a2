@@ -810,6 +810,7 @@ a.tile{text-decoration:none;color:inherit}
 .kinfo a{color:var(--ua-b,#0057b7);font-weight:700;white-space:nowrap;text-decoration:none}.kinfo a:hover{text-decoration:underline}
 .kinfo-s{display:none}
 @media (max-width:640px){.kinfo-l{display:none}.kinfo-s{display:inline}.kinfo-in{justify-content:flex-start;padding:7px 12px;font-size:.84rem}}
+#myprogD .mp-h h2{display:none}#myprogD .mp{margin-top:8px}
 .kurzcard{display:flex;gap:14px;align-items:center;margin:14px 0 6px;padding:14px 16px;border-radius:18px;background:var(--sheet,#fff);border:1px solid var(--rule,#dfe5f1);border-left:5px solid var(--ua-b,#0057b7);text-decoration:none;color:inherit;box-shadow:0 12px 28px -20px rgba(16,40,90,.5)}
 .kurzcard:hover{box-shadow:0 14px 30px -18px rgba(16,40,90,.6)}
 .kc-ic{flex:none;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--ua-b,#0057b7);color:#fff;font-size:1.6rem}
@@ -936,7 +937,6 @@ a.tile{text-decoration:none;color:inherit}
       </header>
       <a class="nw" href="/realna/"><span class="nw-dot" aria-hidden="true"></span><b>New</b><span>Reálná zkouška 2026</span><span class="nw-t">Real exam tasks: 25 videos with models and mistakes</span></a>
       <div class="realbar" id="realBar">🔥 Reálná zkouška 2026 — real exam topics. <a href="./">← main versions</a></div>
-      <div id="myprog"></div>
       <section class="path" aria-labelledby="pathTitle">
         <h2 id="pathTitle" class="hz-sec">How to prepare for the exam</h2>
         <ol class="steps">
@@ -994,6 +994,7 @@ a.tile{text-decoration:none;color:inherit}
       <div id="history"></div>
 
       <div class="more">
+        <details class="news" id="myprogD" hidden><summary>📈 My progress</summary><div id="myprog"></div></details>
         <details class="news struct-d"><summary>📋 What the exam looks like: 4 parts · 110 points · pass with 42/70 and 24/40</summary><div class="struct">
         <table>
           <thead><tr><th>Part</th><th>What you do</th><th>Time</th><th>Points</th></tr></thead>
@@ -1681,6 +1682,7 @@ function renderProgress(){
   const el = document.getElementById('myprog'); if(!el) return; const h = loadHist();
   let ld = {}; try{ ld = JSON.parse(localStorage.getItem('a2-learn-done') || '{}'); }catch(e){}
   const learned = Object.keys(ld).length;
+  const D = document.getElementById('myprogD'); if(D) D.hidden = !h.length && !learned;
   if(!h.length && !learned){ el.innerHTML = ''; return; }
   const P = [['read', 25, 'Čtení', 'practice'], ['write', 20, 'Psaní', 'trainW'], ['listen', 25, 'Poslech', 'practice'], ['speak', 40, 'Mluvení', 'trainS']];
   const last = P.map(([k, max, name, go]) => { const a = h.find(x => x[k] != null); return {k, max, name, go, v: a ? a[k] : null, pct: a ? Math.round(a[k] / max * 100) : null}; });
