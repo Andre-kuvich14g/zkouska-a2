@@ -1,0 +1,296 @@
+{
+"Můžu platit kartou?": {
+"uk": "Можу заплатити карткою?",
+"ru": "Могу заплатить картой?",
+"en": "Can I pay by card?",
+"vi": "Tôi có thể trả bằng thẻ không?"
+},
+"Kolik stojí nájem?": {
+"uk": "Скільки коштує оренда?",
+"ru": "Сколько стоит аренда?",
+"en": "How much is the rent?",
+"vi": "Tiền thuê bao nhiêu?"
+},
+"Mluvení, úloha dvě. Vy se ptáte a zkoušející odpovídá. Dnes máte čtyři karty, které lidé u zkoušky opravdu dostali. První z nich padla dokonce pětkrát. Ke každé otázce máte pár sekund. Ptejte se nahlas a potom si poslechněte vzor.": {
+"uk": "Мовлення, завдання друге. Ви питаєте, а екзаменатор відповідає. Сьогодні — чотири картки, які люди справді отримали на іспиті. Перша з них була аж п’ять разів. На кожне питання у вас кілька секунд. Питайте вголос, а потім послухайте зразок.",
+"ru": "Говорение, задание второе. Вы спрашиваете, а экзаменатор отвечает. Сегодня — четыре карточки, которые люди действительно получили на экзамене. Первая была целых пять раз. На каждый вопрос у вас несколько секунд. Спрашивайте вслух, а потом послушайте образец.",
+"en": "Speaking, task two. You ask and the examiner answers. Today: four cards that people really got at the exam. The first one came up five times. You have a few seconds for each question. Ask out loud, then listen to the model.",
+"vi": "Phần nói, bài hai. Bạn hỏi, giám khảo trả lời. Hôm nay có bốn thẻ mà thí sinh thật sự nhận được. Thẻ đầu tiên ra tới năm lần. Mỗi câu hỏi bạn có vài giây. Hãy hỏi thành tiếng rồi nghe câu mẫu."
+},
+"Jak vypadá Mluvení dva? Dostanete kartu se situací a třemi hesly. Ke každému heslu položíte jednu otázku a čtvrtou otázku vymyslíte sami. Mluvíte s neznámým člověkem, takže vykáte.": {
+"uk": "Як виглядає Мовлення 2? Ви отримуєте картку із ситуацією і трьома підказками. До кожної підказки ставите одне питання, а четверте придумуєте самі. Ви говорите з незнайомою людиною, тому звертаєтеся на «ви».",
+"ru": "Как выглядит Говорение 2? Вы получаете карточку с ситуацией и тремя подсказками. К каждой подсказке задаёте один вопрос, а четвёртый придумываете сами. Вы говорите с незнакомым человеком, поэтому обращаетесь на «вы».",
+"en": "What does Speaking 2 look like? You get a card with a situation and three cues. You ask one question for each cue and make up the fourth one yourself. You are talking to a stranger, so you use the formal 'you'.",
+"vi": "Phần nói 2 trông thế nào? Bạn nhận thẻ có tình huống và ba gợi ý. Mỗi gợi ý bạn đặt một câu hỏi, câu thứ tư bạn tự nghĩ. Bạn nói với người lạ nên dùng cách xưng hô lịch sự."
+},
+"Karta 1: Kurz češtiny. U zkoušky padla pětkrát.": {
+"uk": "Картка 1: курс чеської. На іспиті була п’ять разів.",
+"ru": "Карточка 1: курс чешского. На экзамене была пять раз.",
+"en": "Card 1: Czech course. It came up five times.",
+"vi": "Thẻ 1: khóa học tiếng Séc. Đã ra năm lần."
+},
+"Jste v jazykové škole. Chcete se přihlásit na kurz češtiny. Zeptejte se.": {
+"uk": "Ви в мовній школі. Хочете записатися на курс чеської. Запитайте.",
+"ru": "Вы в языковой школе. Хотите записаться на курс чешского. Спросите.",
+"en": "You are at a language school. You want to sign up for a Czech course. Ask.",
+"vi": "Bạn ở trường ngoại ngữ. Bạn muốn đăng ký khóa tiếng Séc. Hãy hỏi."
+},
+"Kdy začíná kurz?": {
+"uk": "Коли починається курс?",
+"ru": "Когда начинается курс?",
+"en": "When does the course start?",
+"vi": "Khi nào khóa học bắt đầu?"
+},
+"Kurz začíná prvního února.": {
+"uk": "Курс починається першого лютого.",
+"ru": "Курс начинается первого февраля.",
+"en": "The course starts on the first of February.",
+"vi": "Khóa học bắt đầu ngày một tháng Hai."
+},
+"Kolik stojí kurz?": {
+"uk": "Скільки коштує курс?",
+"ru": "Сколько стоит курс?",
+"en": "How much is the course?",
+"vi": "Khóa học giá bao nhiêu?"
+},
+"Kurz stojí čtyři tisíce korun.": {
+"uk": "Курс коштує чотири тисячі крон.",
+"ru": "Курс стоит четыре тысячи крон.",
+"en": "The course costs four thousand crowns.",
+"vi": "Khóa học giá bốn nghìn korun."
+},
+"Dostanu na konci certifikát?": {
+"uk": "Я отримаю наприкінці сертифікат?",
+"ru": "Я получу в конце сертификат?",
+"en": "Will I get a certificate at the end?",
+"vi": "Cuối khóa tôi có nhận chứng chỉ không?"
+},
+"Ano, po závěrečném testu dostanete certifikát.": {
+"uk": "Так, після підсумкового тесту ви отримаєте сертифікат.",
+"ru": "Да, после итогового теста вы получите сертификат.",
+"en": "Yes, after the final test you will get a certificate.",
+"vi": "Có, sau bài kiểm tra cuối bạn sẽ nhận chứng chỉ."
+},
+"Co si mám přinést na první hodinu?": {
+"uk": "Що мені принести на перше заняття?",
+"ru": "Что мне принести на первое занятие?",
+"en": "What should I bring to the first lesson?",
+"vi": "Buổi học đầu tiên tôi cần mang gì?"
+},
+"Stačí sešit a pero, učebnici dostanete u nás.": {
+"uk": "Досить зошита й ручки, підручник отримаєте в нас.",
+"ru": "Достаточно тетради и ручки, учебник получите у нас.",
+"en": "A notebook and a pen are enough, you will get the textbook from us.",
+"vi": "Chỉ cần vở và bút, sách giáo khoa bạn nhận ở chỗ chúng tôi."
+},
+"Otázka musí začínat otázkovým slovem. Ne jen: cena? Ale celá otázka: Kolik stojí kurz? Zkoušející hodnotí, jestli je to opravdu otázka.": {
+"uk": "Питання має починатися з питального слова. Не просто: «ціна?», а повне питання: «Скільки коштує курс?» Екзаменатор оцінює, чи це справді питання.",
+"ru": "Вопрос должен начинаться с вопросительного слова. Не просто: «цена?», а полный вопрос: «Сколько стоит курс?» Экзаменатор оценивает, действительно ли это вопрос.",
+"en": "A question must start with a question word. Not just 'price?', but a full question: 'How much is the course?' The examiner checks whether it is really a question.",
+"vi": "Câu hỏi phải bắt đầu bằng từ để hỏi. Không chỉ «giá?» mà cả câu: «Khóa học giá bao nhiêu?» Giám khảo đánh giá xem đó có thật là câu hỏi không."
+},
+"Karta 2: Oběd v restauraci. U zkoušky padla čtyřikrát.": {
+"uk": "Картка 2: обід у ресторані. На іспиті була чотири рази.",
+"ru": "Карточка 2: обед в ресторане. На экзамене была четыре раза.",
+"en": "Card 2: lunch at a restaurant. It came up four times.",
+"vi": "Thẻ 2: bữa trưa ở nhà hàng. Đã ra bốn lần."
+},
+"Jste v restauraci. Je poledne. Chcete si objednat oběd. Zeptejte se.": {
+"uk": "Ви в ресторані. Полудень. Хочете замовити обід. Запитайте.",
+"ru": "Вы в ресторане. Полдень. Хотите заказать обед. Спросите.",
+"en": "You are in a restaurant. It is noon. You want to order lunch. Ask.",
+"vi": "Bạn ở nhà hàng. Trưa rồi. Bạn muốn gọi bữa trưa. Hãy hỏi."
+},
+"Jakou máte dnes polévku?": {
+"uk": "Який у вас сьогодні суп?",
+"ru": "Какой у вас сегодня суп?",
+"en": "What soup do you have today?",
+"vi": "Hôm nay có súp gì?"
+},
+"Dnes máme gulášovou a zeleninovou polévku.": {
+"uk": "Сьогодні в нас гуляшевий та овочевий суп.",
+"ru": "Сегодня у нас гуляшный и овощной суп.",
+"en": "Today we have goulash soup and vegetable soup.",
+"vi": "Hôm nay có súp gulas và súp rau."
+},
+"Máte nealkoholické nápoje?": {
+"uk": "У вас є безалкогольні напої?",
+"ru": "У вас есть безалкогольные напитки?",
+"en": "Do you have non-alcoholic drinks?",
+"vi": "Có đồ uống không cồn không?"
+},
+"Ano, máme limonádu, džus a minerálku.": {
+"uk": "Так, у нас є лимонад, сік і мінеральна вода.",
+"ru": "Да, у нас есть лимонад, сок и минералка.",
+"en": "Yes, we have lemonade, juice and mineral water.",
+"vi": "Có, chúng tôi có nước chanh, nước ép và nước khoáng."
+},
+"Kolik stojí káva?": {
+"uk": "Скільки коштує кава?",
+"ru": "Сколько стоит кофе?",
+"en": "How much is a coffee?",
+"vi": "Cà phê giá bao nhiêu?"
+},
+"Káva stojí padesát pět korun.": {
+"uk": "Кава коштує п’ятдесят п’ять крон.",
+"ru": "Кофе стоит пятьдесят пять крон.",
+"en": "A coffee costs fifty-five crowns.",
+"vi": "Cà phê giá năm mươi lăm korun."
+},
+"Ano, samozřejmě, kartou i mobilem.": {
+"uk": "Так, звісно, карткою і телефоном.",
+"ru": "Да, конечно, картой и телефоном.",
+"en": "Yes, of course, by card and by phone.",
+"vi": "Có, tất nhiên, bằng thẻ và điện thoại."
+},
+"Nejjednodušší otázka v češtině je: Máte? Máte nealkoholické nápoje? Máte volný stůl? Hodí se v restauraci, v obchodě i v hotelu.": {
+"uk": "Найпростіше питання в чеській: «Máte?» — «У вас є?» У вас є безалкогольні напої? У вас є вільний столик? Підходить у ресторані, в магазині й у готелі.",
+"ru": "Самый простой вопрос в чешском: «Máte?» — «У вас есть?» У вас есть безалкогольные напитки? Есть свободный столик? Подходит в ресторане, в магазине и в отеле.",
+"en": "The simplest question in Czech is 'Máte?' — 'Do you have?' Do you have non-alcoholic drinks? Do you have a free table? It works in a restaurant, a shop and a hotel.",
+"vi": "Câu hỏi đơn giản nhất trong tiếng Séc là «Máte?» — «Có… không?» Có đồ uống không cồn không? Có bàn trống không? Dùng được ở nhà hàng, cửa hàng và khách sạn."
+},
+"Než budeme pokračovat: jakou kartu jste dostali u zkoušky vy? Napište to do komentáře, pomůžete tím ostatním. A jestli vám tahle řada pomáhá, odebírejte kanál.": {
+"uk": "Перш ніж продовжимо: яку картку отримали на іспиті ви? Напишіть у коментарі — ви допоможете іншим. І якщо ця серія вам допомагає, підпишіться на канал.",
+"ru": "Прежде чем продолжить: какую карточку получили на экзамене вы? Напишите в комментарии — вы поможете другим. И если эта серия вам помогает, подпишитесь на канал.",
+"en": "Before we continue: which card did you get at the exam? Write it in the comments, you will help others. And if this series helps you, subscribe to the channel.",
+"vi": "Trước khi tiếp tục: bạn đã nhận thẻ nào khi thi? Hãy viết vào bình luận, bạn sẽ giúp người khác. Nếu loạt video này giúp ích, hãy đăng ký kênh."
+},
+"Karta 3: Pronájem bytu. U zkoušky padla třikrát.": {
+"uk": "Картка 3: оренда квартири. На іспиті була три рази.",
+"ru": "Карточка 3: аренда квартиры. На экзамене была три раза.",
+"en": "Card 3: renting a flat. It came up three times.",
+"vi": "Thẻ 3: thuê căn hộ. Đã ra ba lần."
+},
+"Voláte majiteli bytu. Chcete si pronajmout byt. Zeptejte se.": {
+"uk": "Ви телефонуєте власнику квартири. Хочете її орендувати. Запитайте.",
+"ru": "Вы звоните владельцу квартиры. Хотите её снять. Спросите.",
+"en": "You are calling the owner of a flat. You want to rent it. Ask.",
+"vi": "Bạn gọi cho chủ căn hộ. Bạn muốn thuê nhà. Hãy hỏi."
+},
+"Nájem je dvanáct tisíc korun měsíčně.": {
+"uk": "Оренда — дванадцять тисяч крон на місяць.",
+"ru": "Аренда — двенадцать тысяч крон в месяц.",
+"en": "The rent is twelve thousand crowns a month.",
+"vi": "Tiền thuê là mười hai nghìn korun một tháng."
+},
+"Co je v bytě?": {
+"uk": "Що є в квартирі?",
+"ru": "Что есть в квартире?",
+"en": "What is in the flat?",
+"vi": "Trong căn hộ có gì?"
+},
+"V bytě je kuchyň s lednicí, pračka a postel.": {
+"uk": "У квартирі є кухня з холодильником, пральна машина й ліжко.",
+"ru": "В квартире есть кухня с холодильником, стиральная машина и кровать.",
+"en": "There is a kitchen with a fridge, a washing machine and a bed.",
+"vi": "Căn hộ có bếp với tủ lạnh, máy giặt và giường."
+},
+"Jsou v ceně energie?": {
+"uk": "Комунальні послуги включені в ціну?",
+"ru": "Коммунальные услуги включены в цену?",
+"en": "Are utilities included in the price?",
+"vi": "Giá đã gồm điện nước chưa?"
+},
+"Ne, energie platíte zvlášť, asi tři tisíce měsíčně.": {
+"uk": "Ні, комунальні оплачуєте окремо, приблизно три тисячі на місяць.",
+"ru": "Нет, коммунальные оплачиваете отдельно, примерно три тысячи в месяц.",
+"en": "No, you pay utilities separately, about three thousand a month.",
+"vi": "Chưa, điện nước trả riêng, khoảng ba nghìn một tháng."
+},
+"Je tam parkovací místo?": {
+"uk": "Там є паркомісце?",
+"ru": "Там есть парковочное место?",
+"en": "Is there a parking space?",
+"vi": "Có chỗ đỗ xe không?"
+},
+"Ano, před domem je parkoviště.": {
+"uk": "Так, перед будинком є парковка.",
+"ru": "Да, перед домом есть парковка.",
+"en": "Yes, there is a car park in front of the house.",
+"vi": "Có, trước nhà có bãi đỗ xe."
+},
+"Slovo poplatky lidi u zkoušky zaskočilo. Zeptejte se jednoduše: Jsou v ceně energie? Nebo: Kolik platím za vodu a elektřinu?": {
+"uk": "Слово «poplatky» (платежі) на іспиті збивало людей з пантелику. Запитайте просто: «Jsou v ceně energie?» Або: «Скільки я плачу за воду й електрику?»",
+"ru": "Слово «poplatky» (платежи) на экзамене сбивало людей с толку. Спросите просто: «Jsou v ceně energie?» Или: «Сколько я плачу за воду и электричество?»",
+"en": "The word 'poplatky' (fees) confused people at the exam. Simply ask: 'Are utilities included?' Or: 'How much do I pay for water and electricity?'",
+"vi": "Từ «poplatky» (phí) làm nhiều người bối rối. Hãy hỏi đơn giản: «Giá đã gồm điện nước chưa?» Hoặc: «Tôi trả bao nhiêu tiền nước và điện?»"
+},
+"Karta 4: Jízdenka na vlak. U zkoušky padla třikrát.": {
+"uk": "Картка 4: квиток на потяг. На іспиті була три рази.",
+"ru": "Карточка 4: билет на поезд. На экзамене была три раза.",
+"en": "Card 4: train ticket. It came up three times.",
+"vi": "Thẻ 4: vé tàu. Đã ra ba lần."
+},
+"Jste na nádraží u pokladny. Chcete koupit jízdenku do Brna. Zeptejte se.": {
+"uk": "Ви на вокзалі біля каси. Хочете купити квиток до Брно. Запитайте.",
+"ru": "Вы на вокзале у кассы. Хотите купить билет в Брно. Спросите.",
+"en": "You are at the station ticket office. You want to buy a ticket to Brno. Ask.",
+"vi": "Bạn ở quầy vé nhà ga. Bạn muốn mua vé đi Brno. Hãy hỏi."
+},
+"Kolik stojí jízdenka do Brna?": {
+"uk": "Скільки коштує квиток до Брно?",
+"ru": "Сколько стоит билет в Брно?",
+"en": "How much is a ticket to Brno?",
+"vi": "Vé đi Brno giá bao nhiêu?"
+},
+"Jízdenka stojí dvě stě dvacet korun.": {
+"uk": "Квиток коштує двісті двадцять крон.",
+"ru": "Билет стоит двести двадцать крон.",
+"en": "The ticket costs two hundred and twenty crowns.",
+"vi": "Vé giá hai trăm hai mươi korun."
+},
+"Jak dlouho jede vlak?": {
+"uk": "Скільки їде потяг?",
+"ru": "Сколько едет поезд?",
+"en": "How long does the train take?",
+"vi": "Tàu chạy mất bao lâu?"
+},
+"Vlak jede dvě a půl hodiny.": {
+"uk": "Потяг їде дві з половиною години.",
+"ru": "Поезд едет два с половиной часа.",
+"en": "The train takes two and a half hours.",
+"vi": "Tàu chạy hai tiếng rưỡi."
+},
+"Z kterého nástupiště jede?": {
+"uk": "З якої платформи він відправляється?",
+"ru": "С какой платформы он отправляется?",
+"en": "Which platform does it leave from?",
+"vi": "Tàu chạy từ sân ga nào?"
+},
+"Jede z druhého nástupiště.": {
+"uk": "Відправляється з другої платформи.",
+"ru": "Отправляется со второй платформы.",
+"en": "It leaves from platform two.",
+"vi": "Tàu chạy từ sân ga số hai."
+},
+"Je to přímý vlak?": {
+"uk": "Це прямий потяг?",
+"ru": "Это прямой поезд?",
+"en": "Is it a direct train?",
+"vi": "Đây có phải tàu đi thẳng không?"
+},
+"Ano, je přímý, nemusíte přestupovat.": {
+"uk": "Так, прямий, пересідати не треба.",
+"ru": "Да, прямой, пересаживаться не нужно.",
+"en": "Yes, it is direct, you do not have to change.",
+"vi": "Đúng, đi thẳng, không phải đổi tàu."
+},
+"Vlastní otázka nemusí být složitá. Je to přímý vlak? Musím přestupovat? Krátká správná otázka stačí na plný počet bodů.": {
+"uk": "Власне питання не мусить бути складним. Це прямий потяг? Треба пересідати? Коротке правильне питання дає повний бал.",
+"ru": "Собственный вопрос не обязан быть сложным. Это прямой поезд? Нужно пересаживаться? Короткий правильный вопрос даёт полный балл.",
+"en": "Your own question does not have to be difficult. Is it a direct train? Do I have to change? A short correct question is enough for full points.",
+"vi": "Câu hỏi riêng không cần phức tạp. Có phải tàu đi thẳng không? Tôi có phải đổi tàu không? Một câu ngắn đúng là đủ điểm tối đa."
+},
+"Shrnutí. Dnes jste položili šestnáct otázek. Tyhle se hodí skoro na každou kartu: Kdy začíná kurz? Kolik stojí jízdenka? Máte polévku? Jsou v ceně energie? Je to přímý vlak?": {
+"uk": "Підсумок. Сьогодні ви поставили шістнадцять питань. Ці підходять майже до будь-якої картки: Коли починається курс? Скільки коштує квиток? У вас є суп? Комунальні включені? Це прямий потяг?",
+"ru": "Итог. Сегодня вы задали шестнадцать вопросов. Эти подходят почти к любой карточке: Когда начинается курс? Сколько стоит билет? У вас есть суп? Коммунальные включены? Это прямой поезд?",
+"en": "Summary. Today you asked sixteen questions. These fit almost any card: When does the course start? How much is the ticket? Do you have soup? Are utilities included? Is it a direct train?",
+"vi": "Tóm tắt. Hôm nay bạn đã hỏi mười sáu câu. Những câu này hợp với hầu hết thẻ: Khi nào khóa học bắt đầu? Vé giá bao nhiêu? Có súp không? Giá gồm điện nước chưa? Có phải tàu đi thẳng không?"
+},
+"V příštím díle: Příběhy 5 až 8. Negarantujeme, že dostanete přesně tyto úlohy, ale pravidelný trénink vám pomůže u každého zadání. Na webu Zkouška A2 nanečisto vás web poslouchá a odpovídá jako zkoušející. Odkaz je v popisu. Hodně štěstí!": {
+"uk": "У наступному випуску: історії 5–8. Ми не гарантуємо, що ви отримаєте саме ці завдання, але регулярне тренування допоможе з будь-яким. На сайті Zkouška A2 nanečisto сайт слухає вас і відповідає як екзаменатор. Посилання в описі. Успіхів!",
+"ru": "В следующем выпуске: истории 5–8. Мы не гарантируем, что вы получите именно эти задания, но регулярная тренировка поможет с любым. На сайте Zkouška A2 nanečisto сайт слушает вас и отвечает как экзаменатор. Ссылка в описании. Удачи!",
+"en": "Next episode: stories 5 to 8. We do not guarantee you will get exactly these tasks, but regular practice will help with any task. On the Zkouška A2 nanečisto website, the site listens to you and answers like an examiner. Link in the description. Good luck!",
+"vi": "Tập sau: câu chuyện 5–8. Chúng tôi không đảm bảo bạn sẽ nhận đúng các đề này, nhưng luyện tập đều đặn sẽ giúp với mọi đề. Trên web Zkouška A2 nanečisto, trang web nghe bạn và trả lời như giám khảo. Đường link ở phần mô tả. Chúc may mắn!"
+}
+}

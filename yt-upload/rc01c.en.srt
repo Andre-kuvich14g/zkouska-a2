@@ -1,0 +1,43 @@
+1
+00:00:00,203 --> 00:00:04,746
+Card 1: Czech course. It came up five times.
+
+2
+00:00:05,503 --> 00:00:10,699
+You are at a language school. You want to sign up for a Czech course. Ask.
+
+3
+00:00:15,437 --> 00:00:16,923
+When does the course start?
+
+4
+00:00:17,370 --> 00:00:19,170
+The course starts on the first of February.
+
+5
+00:00:23,837 --> 00:00:25,271
+How much is the course?
+
+6
+00:00:25,737 --> 00:00:28,242
+The course costs four thousand crowns.
+
+7
+00:00:32,903 --> 00:00:34,886
+Will I get a certificate at the end?
+
+8
+00:00:35,337 --> 00:00:38,678
+Yes, after the final test you will get a certificate.
+
+9
+00:00:43,337 --> 00:00:45,294
+What should I bring to the first lesson?
+
+10
+00:00:45,737 --> 00:00:48,530
+A notebook and a pen are enough, you will get the textbook from us.
+
+11
+00:00:49,170 --> 00:00:58,000
+A question must start with a question word. Not just 'price?', but a full question: 'How much is the course?' The examiner checks whether it is really a question.

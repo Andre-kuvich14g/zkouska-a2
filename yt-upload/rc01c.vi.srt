@@ -1,0 +1,43 @@
+1
+00:00:00,203 --> 00:00:04,746
+Thẻ 1: khóa học tiếng Séc. Đã ra năm lần.
+
+2
+00:00:05,503 --> 00:00:10,699
+Bạn ở trường ngoại ngữ. Bạn muốn đăng ký khóa tiếng Séc. Hãy hỏi.
+
+3
+00:00:15,437 --> 00:00:16,923
+Khi nào khóa học bắt đầu?
+
+4
+00:00:17,370 --> 00:00:19,170
+Khóa học bắt đầu ngày một tháng Hai.
+
+5
+00:00:23,837 --> 00:00:25,271
+Khóa học giá bao nhiêu?
+
+6
+00:00:25,737 --> 00:00:28,242
+Khóa học giá bốn nghìn korun.
+
+7
+00:00:32,903 --> 00:00:34,886
+Cuối khóa tôi có nhận chứng chỉ không?
+
+8
+00:00:35,337 --> 00:00:38,678
+Có, sau bài kiểm tra cuối bạn sẽ nhận chứng chỉ.
+
+9
+00:00:43,337 --> 00:00:45,294
+Buổi học đầu tiên tôi cần mang gì?
+
+10
+00:00:45,737 --> 00:00:48,530
+Chỉ cần vở và bút, sách giáo khoa bạn nhận ở chỗ chúng tôi.
+
+11
+00:00:49,170 --> 00:00:58,000
+Câu hỏi phải bắt đầu bằng từ để hỏi. Không chỉ «giá?» mà cả câu: «Khóa học giá bao nhiêu?» Giám khảo đánh giá xem đó có thật là câu hỏi không.
