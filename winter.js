@@ -9,7 +9,7 @@
     var lang = (document.documentElement.lang || 'uk').slice(0, 2);
     var T = {
       uk: ['🎄 Веселих свят і щасливого Нового року!', 'Аудіокурс «Zkouška A2 do sluchátek» + 🔥 додатковий бонус «Reálná zkouška 2026» — 449 Kč до 6.01', 'Детальніше', 'Сніг: увімк./вимк.', 'Закрити'],
-      ru: ['🎄 С праздниками и счастливого Нового года!', 'Аудиокурс «Zkouška A2 do sluchátek» + 🔥 додатковий дополнительный бонус «Reálná zkouška 2026» — 449 Kč до 6.01', 'Подробнее', 'Снег: вкл./выкл.', 'Закрыть'],
+      ru: ['🎄 С праздниками и счастливого Нового года!', 'Аудиокурс «Zkouška A2 do sluchátek» + 🔥 дополнительный бонус «Reálná zkouška 2026» — 449 Kč до 6.01', 'Подробнее', 'Снег: вкл./выкл.', 'Закрыть'],
       en: ['🎄 Merry Christmas and a Happy New Year!', 'Audio course “Zkouška A2 do sluchátek” + 🔥 bonus “Reálná zkouška 2026” – 449 CZK until 6 Jan', 'Learn more', 'Snow on/off', 'Close'],
       vi: ['🎄 Giáng sinh vui vẻ và chúc mừng năm mới!', 'Khóa học audio “Zkouška A2 do sluchátek” + 🔥 quà “Reálná zkouška 2026” – 449 Kč đến 6/1', 'Xem thêm', 'Bật/tắt tuyết', 'Đóng'],
       cs: ['🎄 Veselé Vánoce a šťastný nový rok!', 'Audiokurz „Zkouška A2 do sluchátek“ + 🔥 bonus „Reálná zkouška 2026“ – 449 Kč do 6. 1.', 'Více', 'Sníh zap./vyp.', 'Zavřít']
