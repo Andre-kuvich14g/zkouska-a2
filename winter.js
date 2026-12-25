@@ -8,17 +8,22 @@
     if (window.__winter) return; window.__winter = 1;
     var lang = (document.documentElement.lang || 'uk').slice(0, 2);
     var T = {
-      uk: ['🎄 Веселих свят і щасливого Нового року!', 'Аудіокурс «Zkouška A2 do sluchátek» + 🔥 бонус «Reálná zkouška 2026» — 449 Kč до 6.01', 'Детальніше', 'Сніг: увімк./вимк.', 'Закрити'],
-      ru: ['🎄 С праздниками и счастливого Нового года!', 'Аудиокурс «Zkouška A2 do sluchátek» + 🔥 бонус «Reálná zkouška 2026» — 449 Kč до 6.01', 'Подробнее', 'Снег: вкл./выкл.', 'Закрыть'],
+      uk: ['🎄 Веселих свят і щасливого Нового року!', 'Аудіокурс «Zkouška A2 do sluchátek» + 🔥 додатковий бонус «Reálná zkouška 2026» — 449 Kč до 6.01', 'Детальніше', 'Сніг: увімк./вимк.', 'Закрити'],
+      ru: ['🎄 С праздниками и счастливого Нового года!', 'Аудиокурс «Zkouška A2 do sluchátek» + 🔥 додатковий дополнительный бонус «Reálná zkouška 2026» — 449 Kč до 6.01', 'Подробнее', 'Снег: вкл./выкл.', 'Закрыть'],
       en: ['🎄 Merry Christmas and a Happy New Year!', 'Audio course “Zkouška A2 do sluchátek” + 🔥 bonus “Reálná zkouška 2026” – 449 CZK until 6 Jan', 'Learn more', 'Snow on/off', 'Close'],
       vi: ['🎄 Giáng sinh vui vẻ và chúc mừng năm mới!', 'Khóa học audio “Zkouška A2 do sluchátek” + 🔥 quà “Reálná zkouška 2026” – 449 Kč đến 6/1', 'Xem thêm', 'Bật/tắt tuyết', 'Đóng'],
       cs: ['🎄 Veselé Vánoce a šťastný nový rok!', 'Audiokurz „Zkouška A2 do sluchátek“ + 🔥 bonus „Reálná zkouška 2026“ – 449 Kč do 6. 1.', 'Více', 'Sníh zap./vyp.', 'Zavřít']
     }[lang] || null;
-    T = T || ['🎄 Веселих свят і щасливого Нового року!', 'Аудіокурс «Zkouška A2 do sluchátek» + 🔥 бонус «Reálná zkouška 2026» — 449 Kč до 6.01', 'Детальніше', 'Сніг: увімк./вимк.', 'Закрити'];
+    T = T || ['🎄 Веселих свят і щасливого Нового року!', 'Аудіокурс «Zkouška A2 do sluchátek» + 🔥 додатковий бонус «Reálná zkouška 2026» — 449 Kč до 6.01', 'Детальніше', 'Сніг: увімк./вимк.', 'Закрити'];
     var kurz = '/kurz/';
     if (now > new Date('2027-01-06T23:59:59')) {  // після різдвяної акції — стандартна ціна 499 Kč (до 14.01)
       var P = { uk: 'Аудіокурс «Zkouška A2 do sluchátek» — 499 Kč', ru: 'Аудиокурс «Zkouška A2 do sluchátek» — 499 Kč', en: 'Audio course “Zkouška A2 do sluchátek” – 499 CZK', vi: 'Khóa học audio “Zkouška A2 do sluchátek” – 499 Kč', cs: 'Audiokurz „Zkouška A2 do sluchátek“ – 499 Kč' };
       T[1] = P[lang] || P.uk; T[0] = T[0].replace(/^🎄/, '❄');
+    }
+    else {  // зворотний відлік до кінця різдвяної ціни (25.12)
+      var dl = Math.ceil((new Date('2027-01-06T23:59:59') - now) / 864e5);
+      var W = { uk: dl === 1 ? ' · останній день!' : ' · ще ' + dl + ' дн.', ru: dl === 1 ? ' · последний день!' : ' · ещё ' + dl + ' дн.', en: dl === 1 ? ' · last day!' : ' · ' + dl + ' days left', vi: dl === 1 ? ' · ngày cuối!' : ' · còn ' + dl + ' ngày', cs: dl === 1 ? ' · poslední den!' : ' · ještě ' + dl + ' dní' };
+      if (dl >= 1) T[1] += (W[lang] || W.uk);
     }
     var LS = function (k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } };
 
