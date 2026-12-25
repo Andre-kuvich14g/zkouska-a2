@@ -1,0 +1,619 @@
+1
+00:00:00,200 --> 00:00:19,058
+Tiếng Séc A2 trong tai nghe. Phần nói, bài ba: mười câu chuyện theo tranh. Bạn sẽ nghe câu hỏi và mô tả ngắn các bức tranh. Hãy kể to ở thì quá khứ, rồi bạn sẽ nghe câu chuyện mẫu. Bạn có thể nghe khi làm việc, trên xe hoặc khi đi dạo.
+
+2
+00:00:20,200 --> 00:00:25,501
+Câu chuyện số 1: Chuyển nhà. Hôm qua gia đình Novák đã làm gì?
+
+3
+00:00:26,267 --> 00:00:28,485
+Gia đình xếp đồ vào thùng trong căn hộ.
+
+4
+00:00:28,933 --> 00:00:31,256
+Những người đàn ông khiêng thùng lên xe lớn.
+
+5
+00:00:31,700 --> 00:00:34,676
+Ở căn hộ mới họ đặt ghế sofa và bàn vào chỗ.
+
+6
+00:00:35,133 --> 00:00:37,926
+Buổi tối gia đình ăn pizza trên sàn giữa các thùng.
+
+7
+00:00:43,367 --> 00:00:46,233
+Hôm qua gia đình Novák chuyển đến căn hộ mới.
+
+8
+00:00:46,433 --> 00:00:48,667
+Buổi sáng họ đóng tất cả đồ đạc vào thùng.
+
+9
+00:00:48,867 --> 00:00:51,700
+Mẹ đóng gói bát đĩa còn các con đóng gói đồ chơi.
+
+10
+00:00:51,900 --> 00:00:53,767
+Sau đó một chiếc xe lớn đến.
+
+11
+00:00:53,967 --> 00:00:57,067
+Hai người đàn ông khỏe mạnh khuân thùng và đồ đạc lên xe.
+
+12
+00:00:57,267 --> 00:00:59,767
+Rất nặng nhưng làm nhanh.
+
+13
+00:00:59,967 --> 00:01:02,800
+Ở căn hộ mới họ đặt ghế sofa và bàn vào chỗ.
+
+14
+00:01:03,000 --> 00:01:06,167
+Bố lắp giường còn mẹ dọn bếp.
+
+15
+00:01:06,367 --> 00:01:08,400
+Buổi tối mọi người đều rất mệt.
+
+16
+00:01:08,600 --> 00:01:11,433
+Họ không có thời gian nấu ăn nên đã gọi pizza.
+
+17
+00:01:11,633 --> 00:01:14,322
+Họ ăn pizza trên sàn giữa các thùng đồ và cười đùa.
+
+18
+00:01:15,267 --> 00:01:20,411
+Câu chuyện số 2: Chuyến đi núi. Thứ bảy Petr và Jana đã làm gì?
+
+19
+00:01:21,167 --> 00:01:23,803
+Buổi sáng họ ngồi trên tàu và nhìn ra cửa sổ.
+
+20
+00:01:24,267 --> 00:01:26,406
+Họ đi theo con đường lên đồi.
+
+21
+00:01:26,867 --> 00:01:29,085
+Trời bắt đầu mưa, họ không có ô.
+
+22
+00:01:29,533 --> 00:01:31,934
+Họ ngồi trong nhà gỗ và uống trà nóng.
+
+23
+00:01:37,400 --> 00:01:39,867
+Thứ Bảy Petr và Jana đi chơi núi.
+
+24
+00:01:40,067 --> 00:01:42,767
+Buổi sáng họ ngồi trên tàu và nhìn ra cửa sổ.
+
+25
+00:01:42,967 --> 00:01:45,433
+Bên ngoài trời đẹp và nắng chiếu.
+
+26
+00:01:45,633 --> 00:01:48,167
+Sau đó họ đi bộ theo đường mòn lên đồi.
+
+27
+00:01:48,367 --> 00:01:51,467
+Đường dài nhưng thiên nhiên rất đẹp.
+
+28
+00:01:51,667 --> 00:01:53,233
+Đột nhiên trời đổ mưa.
+
+29
+00:01:53,433 --> 00:01:57,133
+Petr và Jana không có ô nên bị ướt hết.
+
+30
+00:01:57,333 --> 00:01:59,033
+Cuối cùng họ tìm thấy một căn nhà gỗ nhỏ.
+
+31
+00:01:59,233 --> 00:02:01,733
+Họ ngồi vào bàn và uống trà nóng.
+
+32
+00:02:01,933 --> 00:02:04,569
+Họ nghỉ ngơi và chờ tạnh mưa.
+
+33
+00:02:05,533 --> 00:02:10,729
+Câu chuyện số 3: Tai nạn xe đạp. Hôm qua chuyện gì đã xảy ra với ông Tichý?
+
+34
+00:02:11,467 --> 00:02:13,606
+Buổi sáng người đàn ông đạp xe đi làm.
+
+35
+00:02:14,067 --> 00:02:16,651
+Một con chó chạy ra đường và người đàn ông ngã khỏi xe.
+
+36
+00:02:17,100 --> 00:02:19,266
+Xe cứu thương chở người đàn ông đến bệnh viện.
+
+37
+00:02:19,700 --> 00:02:22,075
+Bác sĩ bó bột tay cho người đàn ông.
+
+38
+00:02:27,533 --> 00:02:30,000
+Sáng hôm qua ông Tichý đạp xe đi làm.
+
+39
+00:02:30,200 --> 00:02:32,900
+Trời đẹp và ông ấy đi khá nhanh.
+
+40
+00:02:33,100 --> 00:02:35,367
+Đột nhiên một con chó lớn chạy ra đường.
+
+41
+00:02:35,567 --> 00:02:38,333
+Ông Tichý muốn dừng lại nhưng bị ngã khỏi xe.
+
+42
+00:02:38,533 --> 00:02:40,800
+Tay ông ấy bị đau và ông không thể đứng dậy.
+
+43
+00:02:41,000 --> 00:02:43,100
+Mọi người trên phố đã gọi xe cứu thương.
+
+44
+00:02:43,300 --> 00:02:46,767
+Xe cứu thương đến sau mười phút và đưa ông ấy vào bệnh viện.
+
+45
+00:02:46,967 --> 00:02:48,967
+Ở bệnh viện, bác sĩ đã khám cho ông ấy.
+
+46
+00:02:49,167 --> 00:02:52,233
+Bác sĩ nói ông bị gãy tay và bó bột cho ông.
+
+47
+00:02:52,433 --> 00:02:55,017
+Ông Tichý phải ở nhà sáu tuần.
+
+48
+00:02:55,967 --> 00:03:01,529
+Câu chuyện số 4: Chiếc ví bị mất. Hôm qua chuyện gì đã xảy ra với ông Dvořák?
+
+49
+00:03:02,267 --> 00:03:04,851
+Buổi sáng ông Dvořák đi xe buýt đến chỗ làm.
+
+50
+00:03:05,300 --> 00:03:07,440
+Ở chỗ làm ông phát hiện mình không có ví.
+
+51
+00:03:07,900 --> 00:03:10,406
+Ông gọi ngân hàng và khóa thẻ thanh toán.
+
+52
+00:03:10,867 --> 00:03:14,286
+Buổi chiều ông đến cảnh sát và báo mất giấy tờ.
+
+53
+00:03:19,733 --> 00:03:22,567
+Sáng hôm qua ông Dvořák đi xe buýt đến chỗ làm.
+
+54
+00:03:22,767 --> 00:03:24,633
+Trên xe buýt rất đông người.
+
+55
+00:03:24,833 --> 00:03:29,100
+Khi đến chỗ làm, ông muốn mua cà phê nhưng phát hiện không có ví.
+
+56
+00:03:29,300 --> 00:03:34,733
+Ông lo lắng vì trong ví có thẻ ngân hàng, bằng lái xe và giấy phép cư trú.
+
+57
+00:03:34,933 --> 00:03:37,633
+Đầu tiên ông gọi ngân hàng và khóa thẻ.
+
+58
+00:03:37,833 --> 00:03:41,167
+Buổi chiều ông đến cảnh sát trình báo mất giấy tờ.
+
+59
+00:03:41,367 --> 00:03:43,167
+Cảnh sát lập biên bản.
+
+60
+00:03:43,367 --> 00:03:47,857
+Buổi tối công ty xe buýt gọi điện báo có người đã tìm thấy chiếc ví trên xe.
+
+61
+00:03:48,800 --> 00:03:53,160
+Câu chuyện số 5: Sinh nhật. Hôm qua Marie đã làm gì?
+
+62
+00:03:53,900 --> 00:03:56,406
+Buổi sáng Marie nướng bánh trong bếp.
+
+63
+00:03:56,867 --> 00:03:58,850
+Buổi chiều cô trang trí căn hộ bằng bóng bay.
+
+64
+00:03:59,300 --> 00:04:01,440
+Buổi tối bạn bè đến mang theo quà.
+
+65
+00:04:01,900 --> 00:04:03,857
+Mọi người hát và nhảy.
+
+66
+00:04:09,300 --> 00:04:11,200
+Hôm qua là sinh nhật của Marie.
+
+67
+00:04:11,400 --> 00:04:14,733
+Buổi sáng cô dậy sớm và nướng bánh sô-cô-la trong bếp.
+
+68
+00:04:14,933 --> 00:04:17,033
+Chiếc bánh to và rất thơm.
+
+69
+00:04:17,233 --> 00:04:19,233
+Cô cho dâu tây và kem tươi lên bánh.
+
+70
+00:04:19,433 --> 00:04:21,100
+Buổi chiều cô trang trí căn hộ.
+
+71
+00:04:21,300 --> 00:04:23,467
+Cô treo bóng bay nhiều màu trong phòng khách.
+
+72
+00:04:23,667 --> 00:04:25,833
+Sau đó cô chuẩn bị đồ ăn và đồ uống.
+
+73
+00:04:26,033 --> 00:04:27,733
+Buổi tối bạn bè đến.
+
+74
+00:04:27,933 --> 00:04:30,400
+Họ mang quà và hoa cho Marie.
+
+75
+00:04:30,600 --> 00:04:32,100
+Marie rất vui.
+
+76
+00:04:32,300 --> 00:04:35,533
+Sau đó mọi người ăn bánh, hát và nhảy.
+
+77
+00:04:35,733 --> 00:04:39,075
+Bữa tiệc kết thúc lúc nửa đêm và mọi người đều vui.
+
+78
+00:04:40,033 --> 00:04:56,802
+Nghỉ một chút. Ở đây bạn nghe những câu chuyện đầu tiên. Cả bốn mươi câu chuyện của mỗi phần thi đều có thể nghe bằng tai nghe, kể cả không có internet. Trong khóa học còn có hai trăm động từ ở thì quá khứ. Đường link ở phần mô tả video. Giờ chúng ta tiếp tục.
+
+79
+00:04:58,167 --> 00:05:03,075
+Câu chuyện số 6: Chiếc chìa khóa bị mất. Hôm qua chuyện gì đã xảy ra với ông Vlk?
+
+80
+00:05:03,833 --> 00:05:05,816
+Buổi tối người đàn ông đi làm về nhà.
+
+81
+00:05:06,267 --> 00:05:09,060
+Trước cửa ông tìm chìa khóa trong túi nhưng không có.
+
+82
+00:05:09,500 --> 00:05:11,117
+Ông gọi thợ khóa.
+
+83
+00:05:11,567 --> 00:05:14,151
+Thợ khóa mở cửa và người đàn ông trả tiền.
+
+84
+00:05:19,600 --> 00:05:22,000
+Tối qua ông Vlk đi làm về nhà.
+
+85
+00:05:22,200 --> 00:05:24,533
+Ông mệt và mong được ăn tối.
+
+86
+00:05:24,733 --> 00:05:27,333
+Khi đến cửa, ông tìm chìa khóa.
+
+87
+00:05:27,533 --> 00:05:30,300
+Ông tìm trong túi áo và trong cặp nhưng không có.
+
+88
+00:05:30,500 --> 00:05:32,267
+Có lẽ ông để quên ở chỗ làm.
+
+89
+00:05:32,467 --> 00:05:34,400
+Ông Vlk không biết phải làm gì.
+
+90
+00:05:34,600 --> 00:05:36,633
+Cuối cùng ông gọi thợ khóa.
+
+91
+00:05:36,833 --> 00:05:38,833
+Nửa tiếng sau thợ khóa đến.
+
+92
+00:05:39,033 --> 00:05:40,733
+Anh ấy mở cửa trong năm phút.
+
+93
+00:05:40,933 --> 00:05:44,223
+Ông Vlk phải trả tám trăm curon và rất buồn.
+
+94
+00:05:45,167 --> 00:05:49,631
+Câu chuyện số 7: Ở chỗ bác sĩ. Hôm qua chuyện gì đã xảy ra với Olga?
+
+95
+00:05:50,367 --> 00:05:53,238
+Buổi sáng Olga nằm trên giường, cô thấy không khỏe.
+
+96
+00:05:53,700 --> 00:05:55,317
+Cô gọi đến phòng khám.
+
+97
+00:05:55,767 --> 00:05:57,436
+Bác sĩ khám cho cô.
+
+98
+00:05:57,900 --> 00:05:59,648
+Cô mua thuốc ở hiệu thuốc.
+
+99
+00:06:05,100 --> 00:06:07,267
+Sáng hôm qua Olga thấy không khỏe.
+
+100
+00:06:07,467 --> 00:06:11,033
+Cô ấy nằm trên giường, bị đau đầu và sốt.
+
+101
+00:06:11,233 --> 00:06:12,800
+Cô ấy không thể đi làm.
+
+102
+00:06:13,000 --> 00:06:16,300
+Cô ấy gọi đến phòng khám và đặt lịch với bác sĩ.
+
+103
+00:06:16,500 --> 00:06:19,033
+Y tá bảo cô ấy đến lúc mười giờ.
+
+104
+00:06:19,233 --> 00:06:21,000
+Bác sĩ khám cho Olga.
+
+105
+00:06:21,200 --> 00:06:23,933
+Bác sĩ nói cô ấy bị cúm và kê đơn thuốc.
+
+106
+00:06:24,133 --> 00:06:26,133
+Sau đó Olga đi nhà thuốc.
+
+107
+00:06:26,333 --> 00:06:28,200
+Cô ấy mua thuốc và trà.
+
+108
+00:06:28,400 --> 00:06:30,958
+Về nhà cô ấy nằm nghỉ cả ngày.
+
+109
+00:06:31,900 --> 00:06:36,391
+Câu chuyện số 8: Một ngày làm việc. Hôm qua Ivan đã làm gì?
+
+110
+00:06:37,133 --> 00:06:39,169
+Ivan dậy lúc bốn giờ sáng.
+
+111
+00:06:39,633 --> 00:06:41,434
+Anh bốc xếp thùng trong kho.
+
+112
+00:06:41,900 --> 00:06:43,752
+Buổi trưa anh ăn trưa với đồng nghiệp.
+
+113
+00:06:44,200 --> 00:06:47,019
+Buổi tối anh nghỉ ngơi ở nhà và xem tivi.
+
+114
+00:06:52,467 --> 00:06:54,933
+Hôm qua Ivan dậy từ bốn giờ sáng.
+
+115
+00:06:55,133 --> 00:06:58,500
+Anh mặc đồ nhanh, uống cà phê rồi đi làm.
+
+116
+00:06:58,700 --> 00:07:00,367
+Anh làm việc ở một kho hàng lớn.
+
+117
+00:07:00,567 --> 00:07:03,533
+Cả buổi sáng anh bốc những thùng nặng lên xe tải.
+
+118
+00:07:03,733 --> 00:07:06,333
+Công việc vất vả nhưng suôn sẻ.
+
+119
+00:07:06,533 --> 00:07:08,900
+Buổi trưa anh ăn cùng đồng nghiệp ở căng tin.
+
+120
+00:07:09,100 --> 00:07:10,967
+Anh gọi súp và món goulash.
+
+121
+00:07:11,167 --> 00:07:12,733
+Họ nói chuyện về bóng đá.
+
+122
+00:07:12,933 --> 00:07:14,933
+Buổi tối Ivan rất mệt.
+
+123
+00:07:15,133 --> 00:07:18,135
+Anh nghỉ ở nhà trên ghế sofa và xem tivi.
+
+124
+00:07:19,100 --> 00:07:23,826
+Câu chuyện số 9: Ở cơ quan. Hôm qua ông Kovač đã làm gì?
+
+125
+00:07:24,567 --> 00:07:26,837
+Ông Kovač xếp hàng ở cơ quan.
+
+126
+00:07:27,300 --> 00:07:28,917
+Ông điền vào mẫu đơn.
+
+127
+00:07:29,367 --> 00:07:30,984
+Ông chụp ảnh cho giấy tờ mới.
+
+128
+00:07:31,433 --> 00:07:33,573
+Nhân viên đưa cho ông giấy xác nhận.
+
+129
+00:07:39,033 --> 00:07:42,600
+Hôm qua ông Kovač đến cơ quan vì ông cần giấy tờ mới.
+
+130
+00:07:42,800 --> 00:07:44,500
+Ở cơ quan có rất nhiều người.
+
+131
+00:07:44,700 --> 00:07:47,633
+Ông phải xếp hàng chờ rất lâu, gần một tiếng.
+
+132
+00:07:47,833 --> 00:07:49,700
+Sau đó ông điền vào mẫu đơn.
+
+133
+00:07:49,900 --> 00:07:53,333
+Ông ghi tên, địa chỉ và ngày sinh của mình.
+
+134
+00:07:53,533 --> 00:07:56,533
+Có vài chỗ ông không biết nên đã hỏi nhân viên.
+
+135
+00:07:56,733 --> 00:07:59,100
+Sau đó ông phải chụp ảnh cho giấy tờ mới.
+
+136
+00:07:59,300 --> 00:08:01,167
+Ảnh có ngay lập tức.
+
+137
+00:08:01,367 --> 00:08:03,700
+Cuối cùng nhân viên đưa cho ông giấy xác nhận.
+
+138
+00:08:03,900 --> 00:08:06,641
+Cô ấy nói ông có thể nhận giấy tờ sau một tháng.
+
+139
+00:08:07,600 --> 00:08:12,692
+Câu chuyện số 10: Giáng sinh. Gia đình Petrenko đã làm gì vào đêm Giáng sinh?
+
+140
+00:08:13,433 --> 00:08:15,181
+Buổi sáng họ trang trí cây thông.
+
+141
+00:08:15,633 --> 00:08:17,956
+Buổi chiều họ nướng bánh quy.
+
+142
+00:08:18,400 --> 00:08:20,984
+Buổi tối họ ăn cá chép với salad khoai tây.
+
+143
+00:08:21,433 --> 00:08:23,469
+Họ mở quà dưới gốc cây thông.
+
+144
+00:08:28,933 --> 00:08:31,800
+Vào đêm Giáng sinh, gia đình Petrenko ở nhà cả ngày.
+
+145
+00:08:32,000 --> 00:08:34,100
+Buổi sáng họ trang trí cây thông Noel.
+
+146
+00:08:34,300 --> 00:08:37,067
+Bọn trẻ treo quả châu và đèn lên cây.
+
+147
+00:08:37,267 --> 00:08:39,133
+Buổi chiều họ nướng bánh quy.
+
+148
+00:08:39,333 --> 00:08:42,400
+Mẹ làm bột, còn bọn trẻ cắt hình ngôi sao.
+
+149
+00:08:42,600 --> 00:08:44,400
+Cả căn hộ thơm phức.
+
+150
+00:08:44,600 --> 00:08:47,133
+Buổi tối họ ăn cá chép với salad khoai tây.
+
+151
+00:08:47,333 --> 00:08:49,500
+Đó là bữa tối truyền thống của người Séc.
+
+152
+00:08:49,700 --> 00:08:52,433
+Sau đó họ đến bên cây thông và mở quà.
+
+153
+00:08:52,633 --> 00:08:55,133
+Bọn trẻ nhận được đồ chơi và sách mới.
+
+154
+00:08:55,333 --> 00:08:58,309
+Mọi người đều rất vui và buổi tối cùng hát bài mừng Giáng sinh.
+
+155
+00:08:59,267 --> 00:09:11,882
+Đây là phần kết của radio hôm nay. Bạn có thể thử toàn bộ kỳ thi miễn phí trên trang Zkouška A2 nanečisto, còn cả bốn mươi câu chuyện để nghe bằng tai nghe có ở phần mô tả video. Hãy đăng ký kênh, radio tiếp theo sắp ra.

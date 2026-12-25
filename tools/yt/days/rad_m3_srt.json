@@ -1,0 +1,932 @@
+{
+"Včera se rodina Novákových stěhovala do nového bytu.": {
+"uk": "Вчора родина Новаків переїжджала в нову квартиру.",
+"ru": "Вчера семья Новаков переезжала в новую квартиру.",
+"en": "Yesterday the Novák family moved to a new flat.",
+"vi": "Hôm qua gia đình Novák chuyển đến căn hộ mới."
+},
+"Ráno balili všechny věci do krabic.": {
+"uk": "Зранку вони пакували всі речі в коробки.",
+"ru": "Утром они упаковывали все вещи в коробки.",
+"en": "In the morning they packed everything into boxes.",
+"vi": "Buổi sáng họ đóng tất cả đồ đạc vào thùng."
+},
+"Maminka balila nádobí a děti balily hračky.": {
+"uk": "Мама пакувала посуд, а діти пакували іграшки.",
+"ru": "Мама упаковывала посуду, а дети упаковывали игрушки.",
+"en": "Mum packed the dishes and the children packed the toys.",
+"vi": "Mẹ đóng gói bát đĩa còn các con đóng gói đồ chơi."
+},
+"Potom přijelo velké auto.": {
+"uk": "Потім приїхала велика машина.",
+"ru": "Потом приехала большая машина.",
+"en": "Then a big van arrived.",
+"vi": "Sau đó một chiếc xe lớn đến."
+},
+"Dva silní muži nosili krabice a nábytek do auta.": {
+"uk": "Двоє сильних чоловіків носили коробки й меблі в машину.",
+"ru": "Двое сильных мужчин носили коробки и мебель в машину.",
+"en": "Two strong men carried the boxes and furniture to the van.",
+"vi": "Hai người đàn ông khỏe mạnh khuân thùng và đồ đạc lên xe."
+},
+"Bylo to těžké, ale šlo to rychle.": {
+"uk": "Було важко, але йшло швидко.",
+"ru": "Было тяжело, но шло быстро.",
+"en": "It was hard, but it went quickly.",
+"vi": "Rất nặng nhưng làm nhanh."
+},
+"V novém bytě dávali gauč a stůl na místo.": {
+"uk": "У новій квартирі вони ставили диван і стіл на місце.",
+"ru": "В новой квартире они ставили диван и стол на место.",
+"en": "In the new flat they put the sofa and the table in place.",
+"vi": "Ở căn hộ mới họ đặt ghế sofa và bàn vào chỗ."
+},
+"Tatínek skládal postele a maminka uklízela kuchyň.": {
+"uk": "Тато складав ліжка, а мама прибирала кухню.",
+"ru": "Папа собирал кровати, а мама убирала кухню.",
+"en": "Dad put the beds together and Mum cleaned the kitchen.",
+"vi": "Bố lắp giường còn mẹ dọn bếp."
+},
+"Večer byli všichni moc unavení.": {
+"uk": "Увечері всі були дуже втомлені.",
+"ru": "Вечером все были очень уставшие.",
+"en": "In the evening everyone was very tired.",
+"vi": "Buổi tối mọi người đều rất mệt."
+},
+"Neměli čas vařit, tak si objednali pizzu.": {
+"uk": "Вони не мали часу готувати, тож замовили піцу.",
+"ru": "У них не было времени готовить, поэтому они заказали пиццу.",
+"en": "They had no time to cook, so they ordered pizza.",
+"vi": "Họ không có thời gian nấu ăn nên đã gọi pizza."
+},
+"Jedli ji na zemi mezi krabicemi a smáli se.": {
+"uk": "Вони їли її на підлозі між коробками і сміялися.",
+"ru": "Они ели её на полу между коробками и смеялись.",
+"en": "They ate it on the floor between the boxes and laughed.",
+"vi": "Họ ăn pizza trên sàn giữa các thùng đồ và cười đùa."
+},
+"V sobotu jeli Petr a Jana na výlet na hory.": {
+"uk": "У суботу Петр і Яна поїхали на прогулянку в гори.",
+"ru": "В субботу Петр и Яна поехали на прогулку в горы.",
+"en": "On Saturday Petr and Jana went on a trip to the mountains.",
+"vi": "Thứ Bảy Petr và Jana đi chơi núi."
+},
+"Ráno seděli ve vlaku a dívali se z okna.": {
+"uk": "Зранку вони сиділи в поїзді й дивилися у вікно.",
+"ru": "Утром они сидели в поезде и смотрели в окно.",
+"en": "In the morning they sat on the train and looked out of the window.",
+"vi": "Buổi sáng họ ngồi trên tàu và nhìn ra cửa sổ."
+},
+"Venku bylo hezky a svítilo slunce.": {
+"uk": "Надворі було гарно і світило сонце.",
+"ru": "На улице было хорошо и светило солнце.",
+"en": "It was nice outside and the sun was shining.",
+"vi": "Bên ngoài trời đẹp và nắng chiếu."
+},
+"Potom šli pěšky po cestě nahoru na kopec.": {
+"uk": "Потім вони пішки йшли стежкою вгору на пагорб.",
+"ru": "Потом они пешком шли по тропе вверх на холм.",
+"en": "Then they walked up the path to the top of the hill.",
+"vi": "Sau đó họ đi bộ theo đường mòn lên đồi."
+},
+"Cesta byla dlouhá, ale příroda byla krásná.": {
+"uk": "Дорога була довга, але природа була гарна.",
+"ru": "Дорога была длинной, но природа была красивой.",
+"en": "The way was long, but the nature was beautiful.",
+"vi": "Đường dài nhưng thiên nhiên rất đẹp."
+},
+"Najednou začalo pršet.": {
+"uk": "Раптом почався дощ.",
+"ru": "Вдруг пошёл дождь.",
+"en": "Suddenly it started to rain.",
+"vi": "Đột nhiên trời đổ mưa."
+},
+"Petr a Jana neměli deštník, a proto byli úplně mokří.": {
+"uk": "Петр і Яна не мали парасольки, тому зовсім промокли.",
+"ru": "У Петра и Яны не было зонта, поэтому они совсем промокли.",
+"en": "Petr and Jana had no umbrella, so they got completely wet.",
+"vi": "Petr và Jana không có ô nên bị ướt hết."
+},
+"Nakonec našli malou chatu.": {
+"uk": "Нарешті вони знайшли маленьку хатинку.",
+"ru": "Наконец они нашли маленький домик.",
+"en": "Finally they found a small hut.",
+"vi": "Cuối cùng họ tìm thấy một căn nhà gỗ nhỏ."
+},
+"Sedli si ke stolu a pili horký čaj.": {
+"uk": "Вони сіли за стіл і пили гарячий чай.",
+"ru": "Они сели за стол и пили горячий чай.",
+"en": "They sat down at the table and drank hot tea.",
+"vi": "Họ ngồi vào bàn và uống trà nóng."
+},
+"Odpočívali a čekali, až přestane pršet.": {
+"uk": "Вони відпочивали й чекали, поки перестане дощ.",
+"ru": "Они отдыхали и ждали, пока закончится дождь.",
+"en": "They rested and waited for the rain to stop.",
+"vi": "Họ nghỉ ngơi và chờ tạnh mưa."
+},
+"Včera ráno jel pan Tichý na kole do práce.": {
+"uk": "Учора вранці пан Тіхий їхав на велосипеді на роботу.",
+"ru": "Вчера утром пан Тихий ехал на велосипеде на работу.",
+"en": "Yesterday morning Mr Tichý was cycling to work.",
+"vi": "Sáng hôm qua ông Tichý đạp xe đi làm."
+},
+"Bylo hezké počasí a on jel docela rychle.": {
+"uk": "Була гарна погода, і він їхав досить швидко.",
+"ru": "Была хорошая погода, и он ехал довольно быстро.",
+"en": "The weather was nice and he was riding quite fast.",
+"vi": "Trời đẹp và ông ấy đi khá nhanh."
+},
+"Najednou na cestu vyběhl velký pes.": {
+"uk": "Раптом на дорогу вибіг великий пес.",
+"ru": "Вдруг на дорогу выбежала большая собака.",
+"en": "Suddenly a big dog ran onto the road.",
+"vi": "Đột nhiên một con chó lớn chạy ra đường."
+},
+"Pan Tichý chtěl zastavit, ale spadl z kola.": {
+"uk": "Пан Тіхий хотів зупинитися, але впав із велосипеда.",
+"ru": "Пан Тихий хотел остановиться, но упал с велосипеда.",
+"en": "Mr Tichý wanted to stop but fell off his bike.",
+"vi": "Ông Tichý muốn dừng lại nhưng bị ngã khỏi xe."
+},
+"Bolela ho ruka a nemohl vstát.": {
+"uk": "У нього боліла рука, і він не міг підвестися.",
+"ru": "У него болела рука, и он не мог встать.",
+"en": "His arm hurt and he couldn't get up.",
+"vi": "Tay ông ấy bị đau và ông không thể đứng dậy."
+},
+"Lidé na ulici zavolali sanitku.": {
+"uk": "Люди на вулиці викликали швидку.",
+"ru": "Люди на улице вызвали скорую.",
+"en": "People in the street called an ambulance.",
+"vi": "Mọi người trên phố đã gọi xe cứu thương."
+},
+"Sanitka přijela za deset minut a odvezla ho do nemocnice.": {
+"uk": "Швидка приїхала за десять хвилин і відвезла його до лікарні.",
+"ru": "Скорая приехала через десять минут и отвезла его в больницу.",
+"en": "The ambulance came in ten minutes and took him to hospital.",
+"vi": "Xe cứu thương đến sau mười phút và đưa ông ấy vào bệnh viện."
+},
+"V nemocnici ho vyšetřil lékař.": {
+"uk": "У лікарні його оглянув лікар.",
+"ru": "В больнице его осмотрел врач.",
+"en": "At the hospital a doctor examined him.",
+"vi": "Ở bệnh viện, bác sĩ đã khám cho ông ấy."
+},
+"Řekl mu, že má zlomenou ruku, a dal mu sádru.": {
+"uk": "Він сказав, що в нього зламана рука, і наклав гіпс.",
+"ru": "Он сказал, что у него сломана рука, и наложил гипс.",
+"en": "He told him his arm was broken and put it in a cast.",
+"vi": "Bác sĩ nói ông bị gãy tay và bó bột cho ông."
+},
+"Pan Tichý musel zůstat šest týdnů doma.": {
+"uk": "Пан Тіхий мусив залишитися вдома шість тижнів.",
+"ru": "Пан Тихий должен был остаться дома шесть недель.",
+"en": "Mr Tichý had to stay at home for six weeks.",
+"vi": "Ông Tichý phải ở nhà sáu tuần."
+},
+"Včera ráno jel pan Dvořák autobusem do práce.": {
+"uk": "Учора вранці пан Дворжак їхав автобусом на роботу.",
+"ru": "Вчера утром пан Дворжак ехал на автобусе на работу.",
+"en": "Yesterday morning Mr Dvořák took the bus to work.",
+"vi": "Sáng hôm qua ông Dvořák đi xe buýt đến chỗ làm."
+},
+"V autobuse bylo hodně lidí.": {
+"uk": "В автобусі було багато людей.",
+"ru": "В автобусе было много людей.",
+"en": "The bus was very crowded.",
+"vi": "Trên xe buýt rất đông người."
+},
+"Když přišel do práce, chtěl si koupit kávu, ale zjistil, že nemá peněženku.": {
+"uk": "Коли він прийшов на роботу, хотів купити каву, але виявив, що не має гаманця.",
+"ru": "Когда он пришёл на работу, хотел купить кофе, но обнаружил, что у него нет кошелька.",
+"en": "When he got to work he wanted to buy a coffee, but found that his wallet was gone.",
+"vi": "Khi đến chỗ làm, ông muốn mua cà phê nhưng phát hiện không có ví."
+},
+"Byl nervózní, protože v peněžence měl platební kartu, řidičský průkaz a povolení k pobytu.": {
+"uk": "Він нервував, бо в гаманці мав платіжну картку, водійське посвідчення і дозвіл на проживання.",
+"ru": "Он нервничал, потому что в кошельке были банковская карта, водительское удостоверение и вид на жительство.",
+"en": "He was nervous because his bank card, driving licence and residence permit were in the wallet.",
+"vi": "Ông lo lắng vì trong ví có thẻ ngân hàng, bằng lái xe và giấy phép cư trú."
+},
+"Nejdřív zavolal do banky a kartu zablokoval.": {
+"uk": "Спершу він зателефонував у банк і заблокував картку.",
+"ru": "Сначала он позвонил в банк и заблокировал карту.",
+"en": "First he called the bank and blocked the card.",
+"vi": "Đầu tiên ông gọi ngân hàng và khóa thẻ."
+},
+"Odpoledne šel na policii a nahlásil ztrátu dokladů.": {
+"uk": "Після обіду він пішов у поліцію і заявив про втрату документів.",
+"ru": "После обеда он пошёл в полицию и заявил о потере документов.",
+"en": "In the afternoon he went to the police and reported the lost documents.",
+"vi": "Buổi chiều ông đến cảnh sát trình báo mất giấy tờ."
+},
+"Policista napsal protokol.": {
+"uk": "Поліцейський склав протокол.",
+"ru": "Полицейский составил протокол.",
+"en": "The police officer wrote a report.",
+"vi": "Cảnh sát lập biên bản."
+},
+"Večer mu zavolali z dopravního podniku, že peněženku někdo našel v autobuse.": {
+"uk": "Увечері йому зателефонували з транспортної компанії, що гаманець хтось знайшов в автобусі.",
+"ru": "Вечером ему позвонили из транспортной компании: кошелёк кто-то нашёл в автобусе.",
+"en": "In the evening the transport company called him: someone had found the wallet on the bus.",
+"vi": "Buổi tối công ty xe buýt gọi điện báo có người đã tìm thấy chiếc ví trên xe."
+},
+"Včera měla Marie narozeniny.": {
+"uk": "Учора в Марії був день народження.",
+"ru": "Вчера у Марии был день рождения.",
+"en": "Yesterday it was Marie's birthday.",
+"vi": "Hôm qua là sinh nhật của Marie."
+},
+"Ráno vstala brzy a v kuchyni pekla čokoládový dort.": {
+"uk": "Уранці вона рано встала й на кухні спекла шоколадний торт.",
+"ru": "Утром она рано встала и на кухне испекла шоколадный торт.",
+"en": "In the morning she got up early and baked a chocolate cake in the kitchen.",
+"vi": "Buổi sáng cô dậy sớm và nướng bánh sô-cô-la trong bếp."
+},
+"Dort byl velký a moc voněl.": {
+"uk": "Торт був великий і дуже гарно пахнув.",
+"ru": "Торт был большой и очень вкусно пах.",
+"en": "The cake was big and smelled wonderful.",
+"vi": "Chiếc bánh to và rất thơm."
+},
+"Na dort dala jahody a šlehačku.": {
+"uk": "На торт вона поклала полуницю й збиті вершки.",
+"ru": "На торт она положила клубнику и взбитые сливки.",
+"en": "She put strawberries and whipped cream on the cake.",
+"vi": "Cô cho dâu tây và kem tươi lên bánh."
+},
+"Odpoledne zdobila byt.": {
+"uk": "Після обіду вона прикрашала квартиру.",
+"ru": "После обеда она украшала квартиру.",
+"en": "In the afternoon she decorated the flat.",
+"vi": "Buổi chiều cô trang trí căn hộ."
+},
+"Dala do obýváku barevné balonky.": {
+"uk": "У вітальні вона повісила кольорові кульки.",
+"ru": "В гостиной она повесила разноцветные шарики.",
+"en": "She put colourful balloons in the living room.",
+"vi": "Cô treo bóng bay nhiều màu trong phòng khách."
+},
+"Potom připravila jídlo a pití.": {
+"uk": "Потім вона приготувала їжу й напої.",
+"ru": "Потом она приготовила еду и напитки.",
+"en": "Then she prepared food and drinks.",
+"vi": "Sau đó cô chuẩn bị đồ ăn và đồ uống."
+},
+"Večer přišli kamarádi.": {
+"uk": "Увечері прийшли друзі.",
+"ru": "Вечером пришли друзья.",
+"en": "In the evening friends came.",
+"vi": "Buổi tối bạn bè đến."
+},
+"Přinesli Marii dárky a květiny.": {
+"uk": "Вони принесли Марії подарунки й квіти.",
+"ru": "Они принесли Марии подарки и цветы.",
+"en": "They brought Marie presents and flowers.",
+"vi": "Họ mang quà và hoa cho Marie."
+},
+"Marie byla moc ráda.": {
+"uk": "Марія дуже зраділа.",
+"ru": "Мария очень обрадовалась.",
+"en": "Marie was very happy.",
+"vi": "Marie rất vui."
+},
+"Potom všichni jedli dort, zpívali a tancovali.": {
+"uk": "Потім усі їли торт, співали й танцювали.",
+"ru": "Потом все ели торт, пели и танцевали.",
+"en": "Then everyone ate cake, sang and danced.",
+"vi": "Sau đó mọi người ăn bánh, hát và nhảy."
+},
+"Oslava skončila až o půlnoci a všichni se měli dobře.": {
+"uk": "Свято закінчилося аж опівночі, і всім було добре.",
+"ru": "Праздник закончился только в полночь, и всем было хорошо.",
+"en": "The party didn't end until midnight and everyone had a great time.",
+"vi": "Bữa tiệc kết thúc lúc nửa đêm và mọi người đều vui."
+},
+"Včera večer šel pan Vlk z práce domů.": {
+"uk": "Учора ввечері пан Вльк ішов з роботи додому.",
+"ru": "Вчера вечером пан Влк шёл с работы домой.",
+"en": "Yesterday evening Mr Vlk was walking home from work.",
+"vi": "Tối qua ông Vlk đi làm về nhà."
+},
+"Byl unavený a těšil se na večeři.": {
+"uk": "Він був утомлений і чекав на вечерю.",
+"ru": "Он устал и ждал ужина.",
+"en": "He was tired and looking forward to dinner.",
+"vi": "Ông mệt và mong được ăn tối."
+},
+"Když přišel ke dveřím, hledal klíč.": {
+"uk": "Коли він підійшов до дверей, почав шукати ключ.",
+"ru": "Когда он подошёл к двери, стал искать ключ.",
+"en": "When he got to the door, he looked for his key.",
+"vi": "Khi đến cửa, ông tìm chìa khóa."
+},
+"Hledal ho v kapse i v tašce, ale neměl ho.": {
+"uk": "Шукав його в кишені й у сумці, але ключа не було.",
+"ru": "Искал его в кармане и в сумке, но ключа не было.",
+"en": "He looked in his pocket and his bag, but he didn't have it.",
+"vi": "Ông tìm trong túi áo và trong cặp nhưng không có."
+},
+"Asi ho zapomněl v práci.": {
+"uk": "Мабуть, він забув його на роботі.",
+"ru": "Наверное, он забыл его на работе.",
+"en": "He probably left it at work.",
+"vi": "Có lẽ ông để quên ở chỗ làm."
+},
+"Pan Vlk nevěděl, co má dělat.": {
+"uk": "Пан Вльк не знав, що робити.",
+"ru": "Пан Влк не знал, что делать.",
+"en": "Mr Vlk didn't know what to do.",
+"vi": "Ông Vlk không biết phải làm gì."
+},
+"Nakonec zavolal zámečníkovi.": {
+"uk": "Зрештою він подзвонив слюсареві.",
+"ru": "В конце концов он позвонил слесарю.",
+"en": "In the end he called a locksmith.",
+"vi": "Cuối cùng ông gọi thợ khóa."
+},
+"Zámečník přijel za půl hodiny.": {
+"uk": "Слюсар приїхав за пів години.",
+"ru": "Слесарь приехал через полчаса.",
+"en": "The locksmith arrived half an hour later.",
+"vi": "Nửa tiếng sau thợ khóa đến."
+},
+"Otevřel dveře za pět minut.": {
+"uk": "Він відчинив двері за п'ять хвилин.",
+"ru": "Он открыл дверь за пять минут.",
+"en": "He opened the door in five minutes.",
+"vi": "Anh ấy mở cửa trong năm phút."
+},
+"Pan Vlk mu musel zaplatit osm set korun a byl smutný.": {
+"uk": "Пан Вльк мусив заплатити йому вісімсот крон і засмутився.",
+"ru": "Пану Влку пришлось заплатить ему восемьсот крон, и он расстроился.",
+"en": "Mr Vlk had to pay him eight hundred crowns and he was sad.",
+"vi": "Ông Vlk phải trả tám trăm curon và rất buồn."
+},
+"Včera ráno se Olga necítila dobře.": {
+"uk": "Учора вранці Ольга погано почувалася.",
+"ru": "Вчера утром Ольга плохо себя чувствовала.",
+"en": "Yesterday morning Olga didn't feel well.",
+"vi": "Sáng hôm qua Olga thấy không khỏe."
+},
+"Ležela v posteli, bolela ji hlava a měla horečku.": {
+"uk": "Вона лежала в ліжку, у неї боліла голова й була температура.",
+"ru": "Она лежала в постели, у неё болела голова и была температура.",
+"en": "She was lying in bed, she had a headache and a fever.",
+"vi": "Cô ấy nằm trên giường, bị đau đầu và sốt."
+},
+"Do práce nemohla jít.": {
+"uk": "На роботу вона піти не могла.",
+"ru": "На работу она пойти не могла.",
+"en": "She couldn't go to work.",
+"vi": "Cô ấy không thể đi làm."
+},
+"Zavolala do ordinace a objednala se k lékařce.": {
+"uk": "Вона зателефонувала в кабінет і записалася до лікарки.",
+"ru": "Она позвонила в кабинет и записалась к врачу.",
+"en": "She called the surgery and made an appointment with the doctor.",
+"vi": "Cô ấy gọi đến phòng khám và đặt lịch với bác sĩ."
+},
+"Sestra jí řekla, ať přijde v deset hodin.": {
+"uk": "Медсестра сказала їй прийти о десятій.",
+"ru": "Медсестра сказала ей прийти в десять.",
+"en": "The nurse told her to come at ten.",
+"vi": "Y tá bảo cô ấy đến lúc mười giờ."
+},
+"Lékařka Olgu vyšetřila.": {
+"uk": "Лікарка оглянула Ольгу.",
+"ru": "Врач осмотрела Ольгу.",
+"en": "The doctor examined Olga.",
+"vi": "Bác sĩ khám cho Olga."
+},
+"Řekla jí, že má chřipku, a napsala jí recept.": {
+"uk": "Сказала їй, що в неї грип, і виписала рецепт.",
+"ru": "Сказала ей, что у неё грипп, и выписала рецепт.",
+"en": "She told her she had the flu and wrote her a prescription.",
+"vi": "Bác sĩ nói cô ấy bị cúm và kê đơn thuốc."
+},
+"Potom šla Olga do lékárny.": {
+"uk": "Потім Ольга пішла в аптеку.",
+"ru": "Потом Ольга пошла в аптеку.",
+"en": "Then Olga went to the pharmacy.",
+"vi": "Sau đó Olga đi nhà thuốc."
+},
+"Koupila si léky a čaj.": {
+"uk": "Вона купила ліки й чай.",
+"ru": "Она купила лекарства и чай.",
+"en": "She bought medicine and tea.",
+"vi": "Cô ấy mua thuốc và trà."
+},
+"Doma si lehla a celý den odpočívala.": {
+"uk": "Удома вона лягла й цілий день відпочивала.",
+"ru": "Дома она легла и весь день отдыхала.",
+"en": "At home she lay down and rested all day.",
+"vi": "Về nhà cô ấy nằm nghỉ cả ngày."
+},
+"Včera vstal Ivan už ve čtyři hodiny ráno.": {
+"uk": "Учора Іван встав уже о четвертій ранку.",
+"ru": "Вчера Иван встал уже в четыре утра.",
+"en": "Yesterday Ivan got up at four in the morning.",
+"vi": "Hôm qua Ivan dậy từ bốn giờ sáng."
+},
+"Rychle se oblékl, vypil kávu a jel do práce.": {
+"uk": "Він швидко одягнувся, випив каву й поїхав на роботу.",
+"ru": "Он быстро оделся, выпил кофе и поехал на работу.",
+"en": "He got dressed quickly, drank a coffee and went to work.",
+"vi": "Anh mặc đồ nhanh, uống cà phê rồi đi làm."
+},
+"Pracuje ve velkém skladu.": {
+"uk": "Він працює на великому складі.",
+"ru": "Он работает на большом складе.",
+"en": "He works in a big warehouse.",
+"vi": "Anh làm việc ở một kho hàng lớn."
+},
+"Celé dopoledne nakládal těžké krabice do kamionu.": {
+"uk": "Увесь ранок він вантажив важкі коробки у фуру.",
+"ru": "Всё утро он грузил тяжёлые коробки в фуру.",
+"en": "All morning he loaded heavy boxes into a lorry.",
+"vi": "Cả buổi sáng anh bốc những thùng nặng lên xe tải."
+},
+"Práce byla náročná, ale šla dobře.": {
+"uk": "Робота була важка, але йшла добре.",
+"ru": "Работа была тяжёлой, но шла хорошо.",
+"en": "The work was hard but it went well.",
+"vi": "Công việc vất vả nhưng suôn sẻ."
+},
+"V poledne obědval s kolegy v jídelně.": {
+"uk": "Опівдні він обідав із колегами в їдальні.",
+"ru": "В полдень он обедал с коллегами в столовой.",
+"en": "At noon he had lunch with colleagues in the canteen.",
+"vi": "Buổi trưa anh ăn cùng đồng nghiệp ở căng tin."
+},
+"Dal si polévku a guláš.": {
+"uk": "Він узяв суп і гуляш.",
+"ru": "Он взял суп и гуляш.",
+"en": "He had soup and goulash.",
+"vi": "Anh gọi súp và món goulash."
+},
+"Povídali si o fotbale.": {
+"uk": "Вони говорили про футбол.",
+"ru": "Они говорили о футболе.",
+"en": "They talked about football.",
+"vi": "Họ nói chuyện về bóng đá."
+},
+"Večer byl Ivan moc unavený.": {
+"uk": "Увечері Іван був дуже втомлений.",
+"ru": "Вечером Иван был очень уставшим.",
+"en": "In the evening Ivan was very tired.",
+"vi": "Buổi tối Ivan rất mệt."
+},
+"Odpočíval doma na gauči a díval se na televizi.": {
+"uk": "Він відпочивав удома на дивані й дивився телевізор.",
+"ru": "Он отдыхал дома на диване и смотрел телевизор.",
+"en": "He rested at home on the sofa and watched TV.",
+"vi": "Anh nghỉ ở nhà trên ghế sofa và xem tivi."
+},
+"Včera šel pan Kovač na úřad, protože potřeboval nový doklad.": {
+"uk": "Учора пан Ковач пішов до установи, бо йому потрібен був новий документ.",
+"ru": "Вчера пан Ковач пошёл в учреждение, потому что ему был нужен новый документ.",
+"en": "Yesterday Mr Kovač went to the office because he needed a new document.",
+"vi": "Hôm qua ông Kovač đến cơ quan vì ông cần giấy tờ mới."
+},
+"Na úřadě bylo hodně lidí.": {
+"uk": "В установі було багато людей.",
+"ru": "В учреждении было много людей.",
+"en": "There were a lot of people at the office.",
+"vi": "Ở cơ quan có rất nhiều người."
+},
+"Musel dlouho čekat ve frontě, skoro hodinu.": {
+"uk": "Йому довелося довго чекати в черзі, майже годину.",
+"ru": "Ему пришлось долго ждать в очереди, почти час.",
+"en": "He had to wait in the queue for a long time, almost an hour.",
+"vi": "Ông phải xếp hàng chờ rất lâu, gần một tiếng."
+},
+"Potom vyplnil formulář.": {
+"uk": "Потім він заповнив формуляр.",
+"ru": "Потом он заполнил формуляр.",
+"en": "Then he filled in a form.",
+"vi": "Sau đó ông điền vào mẫu đơn."
+},
+"Napsal tam svoje jméno, adresu a datum narození.": {
+"uk": "Він написав там своє ім'я, адресу й дату народження.",
+"ru": "Он написал там своё имя, адрес и дату рождения.",
+"en": "He wrote his name, address and date of birth there.",
+"vi": "Ông ghi tên, địa chỉ và ngày sinh của mình."
+},
+"Některé věci nevěděl, tak se zeptal úřednice.": {
+"uk": "Деяких речей він не знав, тож запитав службовицю.",
+"ru": "Некоторых вещей он не знал, поэтому спросил служащую.",
+"en": "He didn't know some things, so he asked the clerk.",
+"vi": "Có vài chỗ ông không biết nên đã hỏi nhân viên."
+},
+"Potom se musel vyfotit na nový doklad.": {
+"uk": "Потім йому треба було сфотографуватися на новий документ.",
+"ru": "Потом ему нужно было сфотографироваться на новый документ.",
+"en": "Then he had to have a photo taken for the new document.",
+"vi": "Sau đó ông phải chụp ảnh cho giấy tờ mới."
+},
+"Fotka byla hotová hned.": {
+"uk": "Фото було готове одразу.",
+"ru": "Фото было готово сразу.",
+"en": "The photo was ready right away.",
+"vi": "Ảnh có ngay lập tức."
+},
+"Nakonec mu úřednice dala potvrzení.": {
+"uk": "Нарешті службовиця дала йому підтвердження.",
+"ru": "Наконец служащая дала ему подтверждение.",
+"en": "Finally the clerk gave him a confirmation.",
+"vi": "Cuối cùng nhân viên đưa cho ông giấy xác nhận."
+},
+"Řekla mu, že si doklad může vyzvednout za měsíc.": {
+"uk": "Вона сказала йому, що документ можна забрати за місяць.",
+"ru": "Она сказала ему, что документ можно забрать через месяц.",
+"en": "She told him he could collect the document in a month.",
+"vi": "Cô ấy nói ông có thể nhận giấy tờ sau một tháng."
+},
+"Na Štědrý den byla rodina Petrenkových celý den doma.": {
+"uk": "На Святвечір родина Петренків цілий день була вдома.",
+"ru": "В Сочельник семья Петренко весь день была дома.",
+"en": "On Christmas Eve the Petrenko family was at home all day.",
+"vi": "Vào đêm Giáng sinh, gia đình Petrenko ở nhà cả ngày."
+},
+"Ráno zdobili vánoční stromeček.": {
+"uk": "Зранку вони прикрашали ялинку.",
+"ru": "Утром они украшали ёлку.",
+"en": "In the morning they decorated the Christmas tree.",
+"vi": "Buổi sáng họ trang trí cây thông Noel."
+},
+"Děti dávaly na stromeček koule a světýlka.": {
+"uk": "Діти вішали на ялинку кульки й гірлянди.",
+"ru": "Дети вешали на ёлку шары и гирлянды.",
+"en": "The children put baubles and lights on the tree.",
+"vi": "Bọn trẻ treo quả châu và đèn lên cây."
+},
+"Odpoledne pekli cukroví.": {
+"uk": "По обіді вони пекли печиво.",
+"ru": "После обеда они пекли печенье.",
+"en": "In the afternoon they baked Christmas cookies.",
+"vi": "Buổi chiều họ nướng bánh quy."
+},
+"Maminka dělala těsto a děti vykrajovaly hvězdičky.": {
+"uk": "Мама робила тісто, а діти вирізали зірочки.",
+"ru": "Мама делала тесто, а дети вырезали звёздочки.",
+"en": "Mum made the dough and the children cut out little stars.",
+"vi": "Mẹ làm bột, còn bọn trẻ cắt hình ngôi sao."
+},
+"Celý byt krásně voněl.": {
+"uk": "Уся квартира чудово пахла.",
+"ru": "Вся квартира чудесно пахла.",
+"en": "The whole flat smelled wonderful.",
+"vi": "Cả căn hộ thơm phức."
+},
+"Večer jedli kapra s bramborovým salátem.": {
+"uk": "Увечері вони їли коропа з картопляним салатом.",
+"ru": "Вечером они ели карпа с картофельным салатом.",
+"en": "In the evening they ate carp with potato salad.",
+"vi": "Buổi tối họ ăn cá chép với salad khoai tây."
+},
+"Byla to tradiční česká večeře.": {
+"uk": "Це була традиційна чеська вечеря.",
+"ru": "Это был традиционный чешский ужин.",
+"en": "It was a traditional Czech dinner.",
+"vi": "Đó là bữa tối truyền thống của người Séc."
+},
+"Potom šli ke stromečku a rozbalovali dárky.": {
+"uk": "Потім вони підійшли до ялинки й розпаковували подарунки.",
+"ru": "Потом они подошли к ёлке и распаковывали подарки.",
+"en": "Then they went to the tree and unwrapped the presents.",
+"vi": "Sau đó họ đến bên cây thông và mở quà."
+},
+"Děti dostaly nové hračky a knihy.": {
+"uk": "Діти отримали нові іграшки й книжки.",
+"ru": "Дети получили новые игрушки и книги.",
+"en": "The children got new toys and books.",
+"vi": "Bọn trẻ nhận được đồ chơi và sách mới."
+},
+"Všichni byli moc šťastní a večer zpívali koledy.": {
+"uk": "Усі були дуже щасливі, а ввечері співали колядки.",
+"ru": "Все были очень счастливы, а вечером пели колядки.",
+"en": "Everyone was very happy and in the evening they sang carols.",
+"vi": "Mọi người đều rất vui và buổi tối cùng hát bài mừng Giáng sinh."
+},
+"Čeština A2 do sluchátek. Mluvení, úloha tři: deset příběhů podle obrázků. Uslyšíte otázku a krátký popis obrázků. Vyprávějte nahlas v minulém čase a potom uslyšíte vzorový příběh. Můžete poslouchat v práci, v autě nebo na procházce.": {
+"uk": "Чеська A2 у навушниках. Мовлення, завдання три: десять історій за малюнками. Ви почуєте питання й короткий опис малюнків. Розповідайте вголос у минулому часі, а потім почуєте зразкову історію. Можна слухати на роботі, в авто чи на прогулянці.",
+"ru": "Чешский A2 в наушниках. Говорение, задание три: десять историй по картинкам. Вы услышите вопрос и короткое описание картинок. Рассказывайте вслух в прошедшем времени, а потом услышите образцовую историю. Можно слушать на работе, в машине или на прогулке.",
+"en": "Czech A2 in your headphones. Speaking, task three: ten stories based on pictures. You will hear a question and a short description of the pictures. Tell the story out loud in the past tense, then you will hear a model story. You can listen at work, in the car or on a walk.",
+"vi": "Tiếng Séc A2 trong tai nghe. Phần nói, bài ba: mười câu chuyện theo tranh. Bạn sẽ nghe câu hỏi và mô tả ngắn các bức tranh. Hãy kể to ở thì quá khứ, rồi bạn sẽ nghe câu chuyện mẫu. Bạn có thể nghe khi làm việc, trên xe hoặc khi đi dạo."
+},
+"Příběh číslo 1: Stěhování. Co včera dělala rodina Novákových?": {
+"uk": "Історія номер 1: Переїзд. Що вчора робила родина Новаків?",
+"ru": "История номер 1: Переезд. Что вчера делала семья Новаков?",
+"en": "Story number 1: Moving house. What did the Novák family do yesterday?",
+"vi": "Câu chuyện số 1: Chuyển nhà. Hôm qua gia đình Novák đã làm gì?"
+},
+"Rodina balí věci do krabic v bytě.": {
+"uk": "Родина пакує речі в коробки у квартирі.",
+"ru": "Семья упаковывает вещи в коробки в квартире.",
+"en": "The family packs things into boxes in the flat.",
+"vi": "Gia đình xếp đồ vào thùng trong căn hộ."
+},
+"Muži nosí krabice do velkého auta.": {
+"uk": "Чоловіки носять коробки у велику машину.",
+"ru": "Мужчины носят коробки в большую машину.",
+"en": "Men carry boxes to a big van.",
+"vi": "Những người đàn ông khiêng thùng lên xe lớn."
+},
+"V novém bytě dávají gauč a stůl na místo.": {
+"uk": "У новій квартирі ставлять диван і стіл на місце.",
+"ru": "В новой квартире ставят диван и стол на место.",
+"en": "In the new flat they put the sofa and the table in place.",
+"vi": "Ở căn hộ mới họ đặt ghế sofa và bàn vào chỗ."
+},
+"Rodina večer jí pizzu na zemi mezi krabicemi.": {
+"uk": "Увечері родина їсть піцу на підлозі між коробками.",
+"ru": "Вечером семья ест пиццу на полу между коробками.",
+"en": "In the evening the family eats pizza on the floor among the boxes.",
+"vi": "Buổi tối gia đình ăn pizza trên sàn giữa các thùng."
+},
+"Příběh číslo 2: Výlet na hory. Co dělali v sobotu Petr a Jana?": {
+"uk": "Історія номер 2: Похід у гори. Що робили в суботу Петр і Яна?",
+"ru": "История номер 2: Поход в горы. Что делали в субботу Петр и Яна?",
+"en": "Story number 2: A trip to the mountains. What did Petr and Jana do on Saturday?",
+"vi": "Câu chuyện số 2: Chuyến đi núi. Thứ bảy Petr và Jana đã làm gì?"
+},
+"Ráno sedí ve vlaku a dívají se z okna.": {
+"uk": "Уранці вони сидять у поїзді й дивляться у вікно.",
+"ru": "Утром они сидят в поезде и смотрят в окно.",
+"en": "In the morning they sit on the train and look out of the window.",
+"vi": "Buổi sáng họ ngồi trên tàu và nhìn ra cửa sổ."
+},
+"Jdou po cestě nahoru na kopec.": {
+"uk": "Ідуть стежкою вгору на пагорб.",
+"ru": "Идут по тропинке вверх на холм.",
+"en": "They walk up the path to the hill.",
+"vi": "Họ đi theo con đường lên đồi."
+},
+"Začne pršet, nemají deštník.": {
+"uk": "Починається дощ, у них немає парасольки.",
+"ru": "Начинается дождь, у них нет зонта.",
+"en": "It starts to rain, they have no umbrella.",
+"vi": "Trời bắt đầu mưa, họ không có ô."
+},
+"Sedí v chatě a pijí horký čaj.": {
+"uk": "Сидять у хатинці й п'ють гарячий чай.",
+"ru": "Сидят в домике и пьют горячий чай.",
+"en": "They sit in a mountain hut and drink hot tea.",
+"vi": "Họ ngồi trong nhà gỗ và uống trà nóng."
+},
+"Příběh číslo 3: Nehoda na kole. Co se stalo včera panu Tichému?": {
+"uk": "Історія номер 3: Аварія на велосипеді. Що сталося вчора з паном Тіхим?",
+"ru": "История номер 3: Авария на велосипеде. Что случилось вчера с паном Тихим?",
+"en": "Story number 3: A bike accident. What happened to Mr Tichý yesterday?",
+"vi": "Câu chuyện số 3: Tai nạn xe đạp. Hôm qua chuyện gì đã xảy ra với ông Tichý?"
+},
+"Muž jede ráno na kole do práce.": {
+"uk": "Чоловік зранку їде на велосипеді на роботу.",
+"ru": "Мужчина утром едет на велосипеде на работу.",
+"en": "In the morning the man rides his bike to work.",
+"vi": "Buổi sáng người đàn ông đạp xe đi làm."
+},
+"Na cestu vyběhne pes a muž spadne z kola.": {
+"uk": "На дорогу вибігає собака, і чоловік падає з велосипеда.",
+"ru": "На дорогу выбегает собака, и мужчина падает с велосипеда.",
+"en": "A dog runs onto the path and the man falls off the bike.",
+"vi": "Một con chó chạy ra đường và người đàn ông ngã khỏi xe."
+},
+"Sanitka veze muže do nemocnice.": {
+"uk": "Швидка везе чоловіка до лікарні.",
+"ru": "Скорая везёт мужчину в больницу.",
+"en": "An ambulance takes the man to hospital.",
+"vi": "Xe cứu thương chở người đàn ông đến bệnh viện."
+},
+"Lékař dává muži sádru na ruku.": {
+"uk": "Лікар накладає чоловікові гіпс на руку.",
+"ru": "Врач накладывает мужчине гипс на руку.",
+"en": "The doctor puts a cast on the man's arm.",
+"vi": "Bác sĩ bó bột tay cho người đàn ông."
+},
+"Příběh číslo 4: Ztracená peněženka. Co se stalo včera panu Dvořákovi?": {
+"uk": "Історія номер 4: Загублений гаманець. Що сталося вчора з паном Дворжаком?",
+"ru": "История номер 4: Потерянный кошелёк. Что случилось вчера с паном Дворжаком?",
+"en": "Story number 4: A lost wallet. What happened to Mr Dvořák yesterday?",
+"vi": "Câu chuyện số 4: Chiếc ví bị mất. Hôm qua chuyện gì đã xảy ra với ông Dvořák?"
+},
+"Pan Dvořák jede ráno autobusem do práce.": {
+"uk": "Пан Дворжак зранку їде автобусом на роботу.",
+"ru": "Пан Дворжак утром едет автобусом на работу.",
+"en": "Mr Dvořák takes the bus to work in the morning.",
+"vi": "Buổi sáng ông Dvořák đi xe buýt đến chỗ làm."
+},
+"V práci zjistí, že nemá peněženku.": {
+"uk": "На роботі виявляє, що в нього немає гаманця.",
+"ru": "На работе обнаруживает, что у него нет кошелька.",
+"en": "At work he finds out he has no wallet.",
+"vi": "Ở chỗ làm ông phát hiện mình không có ví."
+},
+"Volá do banky a blokuje platební kartu.": {
+"uk": "Дзвонить у банк і блокує платіжну картку.",
+"ru": "Звонит в банк и блокирует платёжную карту.",
+"en": "He calls the bank and blocks his payment card.",
+"vi": "Ông gọi ngân hàng và khóa thẻ thanh toán."
+},
+"Odpoledne je na policii a hlásí ztrátu dokladů.": {
+"uk": "Після обіду він у поліції й повідомляє про втрату документів.",
+"ru": "Днём он в полиции и сообщает о потере документов.",
+"en": "In the afternoon he is at the police and reports the lost documents.",
+"vi": "Buổi chiều ông đến cảnh sát và báo mất giấy tờ."
+},
+"Příběh číslo 5: Narozeniny. Co dělala včera Marie?": {
+"uk": "Історія номер 5: День народження. Що робила вчора Марія?",
+"ru": "История номер 5: День рождения. Что делала вчера Мария?",
+"en": "Story number 5: A birthday. What did Marie do yesterday?",
+"vi": "Câu chuyện số 5: Sinh nhật. Hôm qua Marie đã làm gì?"
+},
+"Marie ráno peče dort v kuchyni.": {
+"uk": "Марія зранку пече торт на кухні.",
+"ru": "Мария утром печёт торт на кухне.",
+"en": "In the morning Marie bakes a cake in the kitchen.",
+"vi": "Buổi sáng Marie nướng bánh trong bếp."
+},
+"Odpoledne zdobí byt balonky.": {
+"uk": "Після обіду прикрашає квартиру повітряними кульками.",
+"ru": "Днём украшает квартиру воздушными шарами.",
+"en": "In the afternoon she decorates the flat with balloons.",
+"vi": "Buổi chiều cô trang trí căn hộ bằng bóng bay."
+},
+"Večer přijdou kamarádi s dárky.": {
+"uk": "Увечері приходять друзі з подарунками.",
+"ru": "Вечером приходят друзья с подарками.",
+"en": "In the evening friends come with presents.",
+"vi": "Buổi tối bạn bè đến mang theo quà."
+},
+"Všichni zpívají a tancují.": {
+"uk": "Усі співають і танцюють.",
+"ru": "Все поют и танцуют.",
+"en": "Everyone sings and dances.",
+"vi": "Mọi người hát và nhảy."
+},
+"Malá pauza. Tady slyšíte první příběhy. Všech čtyřicet příběhů každé části zkoušky si můžete pustit do sluchátek i bez internetu. A v kurzu najdete i dvě stě sloves v minulém čase. Odkaz najdete v popisu videa. A teď pokračujeme.": {
+"uk": "Маленька пауза. Тут ви чуєте перші історії. Усі сорок історій кожної частини іспиту можна слухати в навушниках навіть без інтернету. А в курсі є ще й двісті дієслів у минулому часі. Посилання в описі відео. А тепер продовжуємо.",
+"ru": "Небольшая пауза. Здесь вы слышите первые истории. Все сорок историй каждой части экзамена можно слушать в наушниках даже без интернета. А в курсе есть ещё двести глаголов в прошедшем времени. Ссылка в описании видео. А теперь продолжаем.",
+"en": "A short break. Here you hear the first stories. All forty stories of every part of the exam can be played in your headphones even offline. And the course also has two hundred verbs in the past tense. The link is in the video description. Now let's continue.",
+"vi": "Nghỉ một chút. Ở đây bạn nghe những câu chuyện đầu tiên. Cả bốn mươi câu chuyện của mỗi phần thi đều có thể nghe bằng tai nghe, kể cả không có internet. Trong khóa học còn có hai trăm động từ ở thì quá khứ. Đường link ở phần mô tả video. Giờ chúng ta tiếp tục."
+},
+"Příběh číslo 6: Ztracený klíč. Co se stalo včera panu Vlkovi?": {
+"uk": "Історія номер 6: Загублений ключ. Що сталося вчора з паном Вльком?",
+"ru": "История номер 6: Потерянный ключ. Что случилось вчера с паном Влком?",
+"en": "Story number 6: A lost key. What happened to Mr Vlk yesterday?",
+"vi": "Câu chuyện số 6: Chiếc chìa khóa bị mất. Hôm qua chuyện gì đã xảy ra với ông Vlk?"
+},
+"Muž jde večer z práce domů.": {
+"uk": "Чоловік увечері йде з роботи додому.",
+"ru": "Мужчина вечером идёт с работы домой.",
+"en": "In the evening the man walks home from work.",
+"vi": "Buổi tối người đàn ông đi làm về nhà."
+},
+"Před dveřmi hledá klíč v kapse a nemá ho.": {
+"uk": "Перед дверима шукає ключ у кишені, а його немає.",
+"ru": "Перед дверью ищет ключ в кармане, а его нет.",
+"en": "At the door he looks for the key in his pocket and it isn't there.",
+"vi": "Trước cửa ông tìm chìa khóa trong túi nhưng không có."
+},
+"Volá zámečníkovi.": {
+"uk": "Дзвонить слюсареві.",
+"ru": "Звонит слесарю.",
+"en": "He calls a locksmith.",
+"vi": "Ông gọi thợ khóa."
+},
+"Zámečník otvírá dveře a muž platí.": {
+"uk": "Слюсар відчиняє двері, і чоловік платить.",
+"ru": "Слесарь открывает дверь, и мужчина платит.",
+"en": "The locksmith opens the door and the man pays.",
+"vi": "Thợ khóa mở cửa và người đàn ông trả tiền."
+},
+"Příběh číslo 7: U lékaře. Co se stalo včera Olze?": {
+"uk": "Історія номер 7: У лікаря. Що сталося вчора з Ольгою?",
+"ru": "История номер 7: У врача. Что случилось вчера с Ольгой?",
+"en": "Story number 7: At the doctor's. What happened to Olga yesterday?",
+"vi": "Câu chuyện số 7: Ở chỗ bác sĩ. Hôm qua chuyện gì đã xảy ra với Olga?"
+},
+"Olga ráno leží v posteli, je jí špatně.": {
+"uk": "Ольга зранку лежить у ліжку, їй погано.",
+"ru": "Ольга утром лежит в постели, ей плохо.",
+"en": "In the morning Olga is lying in bed, she feels unwell.",
+"vi": "Buổi sáng Olga nằm trên giường, cô thấy không khỏe."
+},
+"Volá do ordinace.": {
+"uk": "Дзвонить у поліклініку.",
+"ru": "Звонит в поликлинику.",
+"en": "She calls the surgery.",
+"vi": "Cô gọi đến phòng khám."
+},
+"Lékařka ji vyšetřuje.": {
+"uk": "Лікарка її оглядає.",
+"ru": "Врач её осматривает.",
+"en": "The doctor examines her.",
+"vi": "Bác sĩ khám cho cô."
+},
+"V lékárně kupuje léky.": {
+"uk": "В аптеці купує ліки.",
+"ru": "В аптеке покупает лекарства.",
+"en": "She buys medicine at the pharmacy.",
+"vi": "Cô mua thuốc ở hiệu thuốc."
+},
+"Příběh číslo 8: Pracovní den. Co dělal včera Ivan?": {
+"uk": "Історія номер 8: Робочий день. Що робив учора Іван?",
+"ru": "История номер 8: Рабочий день. Что делал вчера Иван?",
+"en": "Story number 8: A working day. What did Ivan do yesterday?",
+"vi": "Câu chuyện số 8: Một ngày làm việc. Hôm qua Ivan đã làm gì?"
+},
+"Ivan vstává ve čtyři ráno.": {
+"uk": "Іван встає о четвертій ранку.",
+"ru": "Иван встаёт в четыре утра.",
+"en": "Ivan gets up at four in the morning.",
+"vi": "Ivan dậy lúc bốn giờ sáng."
+},
+"Ve skladu nakládá krabice.": {
+"uk": "На складі вантажить коробки.",
+"ru": "На складе грузит коробки.",
+"en": "He loads boxes in the warehouse.",
+"vi": "Anh bốc xếp thùng trong kho."
+},
+"V poledne obědvá s kolegy.": {
+"uk": "Опівдні обідає з колегами.",
+"ru": "В полдень обедает с коллегами.",
+"en": "At noon he has lunch with colleagues.",
+"vi": "Buổi trưa anh ăn trưa với đồng nghiệp."
+},
+"Večer odpočívá doma a dívá se na televizi.": {
+"uk": "Увечері відпочиває вдома й дивиться телевізор.",
+"ru": "Вечером отдыхает дома и смотрит телевизор.",
+"en": "In the evening he rests at home and watches TV.",
+"vi": "Buổi tối anh nghỉ ngơi ở nhà và xem tivi."
+},
+"Příběh číslo 9: Na úřadě. Co dělal včera pan Kovač?": {
+"uk": "Історія номер 9: В установі. Що робив учора пан Ковач?",
+"ru": "История номер 9: В учреждении. Что делал вчера пан Ковач?",
+"en": "Story number 9: At the office. What did Mr Kovač do yesterday?",
+"vi": "Câu chuyện số 9: Ở cơ quan. Hôm qua ông Kovač đã làm gì?"
+},
+"Pan Kovač čeká ve frontě na úřadě.": {
+"uk": "Пан Ковач стоїть у черзі в установі.",
+"ru": "Пан Ковач стоит в очереди в учреждении.",
+"en": "Mr Kovač waits in a queue at the office.",
+"vi": "Ông Kovač xếp hàng ở cơ quan."
+},
+"Vyplňuje formulář.": {
+"uk": "Заповнює формуляр.",
+"ru": "Заполняет анкету.",
+"en": "He fills in a form.",
+"vi": "Ông điền vào mẫu đơn."
+},
+"Fotí se na nový doklad.": {
+"uk": "Фотографується на новий документ.",
+"ru": "Фотографируется на новый документ.",
+"en": "He has his photo taken for a new document.",
+"vi": "Ông chụp ảnh cho giấy tờ mới."
+},
+"Úřednice mu dává potvrzení.": {
+"uk": "Службовиця дає йому підтвердження.",
+"ru": "Служащая даёт ему подтверждение.",
+"en": "The clerk gives him a confirmation.",
+"vi": "Nhân viên đưa cho ông giấy xác nhận."
+},
+"Příběh číslo 10: Vánoce. Co dělala rodina Petrenkových na Štědrý den?": {
+"uk": "Історія номер 10: Різдво. Що робила родина Петренків на Святвечір?",
+"ru": "История номер 10: Рождество. Что делала семья Петренко в Сочельник?",
+"en": "Story number 10: Christmas. What did the Petrenko family do on Christmas Eve?",
+"vi": "Câu chuyện số 10: Giáng sinh. Gia đình Petrenko đã làm gì vào đêm Giáng sinh?"
+},
+"Ráno zdobí stromeček.": {
+"uk": "Уранці прикрашають ялинку.",
+"ru": "Утром украшают ёлку.",
+"en": "In the morning they decorate the Christmas tree.",
+"vi": "Buổi sáng họ trang trí cây thông."
+},
+"Odpoledne pečou cukroví.": {
+"uk": "Після обіду печуть печиво.",
+"ru": "Днём пекут печенье.",
+"en": "In the afternoon they bake Christmas biscuits.",
+"vi": "Buổi chiều họ nướng bánh quy."
+},
+"Večer jedí kapra s bramborovým salátem.": {
+"uk": "Увечері їдять коропа з картопляним салатом.",
+"ru": "Вечером едят карпа с картофельным салатом.",
+"en": "In the evening they eat carp with potato salad.",
+"vi": "Buổi tối họ ăn cá chép với salad khoai tây."
+},
+"Pod stromečkem rozbalují dárky.": {
+"uk": "Під ялинкою розпаковують подарунки.",
+"ru": "Под ёлкой распаковывают подарки.",
+"en": "They unwrap presents under the tree.",
+"vi": "Họ mở quà dưới gốc cây thông."
+},
+"To je konec dnešního rádia. Celou zkoušku si zdarma vyzkoušíte na webu Zkouška A2 nanečisto a všech čtyřicet příběhů do sluchátek najdete v popisu videa. Odebírejte kanál, další rádio už brzy.": {
+"uk": "Це кінець сьогоднішнього радіо. Увесь іспит безкоштовно можна спробувати на сайті Zkouška A2 nanečisto, а всі сорок історій у навушниках знайдете в описі відео. Підписуйтеся на канал, наступне радіо вже скоро.",
+"ru": "Это конец сегодняшнего радио. Весь экзамен бесплатно можно попробовать на сайте Zkouška A2 nanečisto, а все сорок историй в наушниках найдёте в описании видео. Подписывайтесь на канал, следующее радио уже скоро.",
+"en": "That's the end of today's radio. You can try the whole exam for free on the Zkouška A2 nanečisto website, and all forty stories for your headphones are in the video description. Subscribe to the channel, the next radio is coming soon.",
+"vi": "Đây là phần kết của radio hôm nay. Bạn có thể thử toàn bộ kỳ thi miễn phí trên trang Zkouška A2 nanečisto, còn cả bốn mươi câu chuyện để nghe bằng tai nghe có ở phần mô tả video. Hãy đăng ký kênh, radio tiếp theo sắp ra."
+}
+}

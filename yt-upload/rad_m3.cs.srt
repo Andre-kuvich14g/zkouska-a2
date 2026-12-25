@@ -1,0 +1,619 @@
+1
+00:00:00,200 --> 00:00:19,058
+Čeština A2 do sluchátek. Mluvení, úloha tři: deset příběhů podle obrázků. Uslyšíte otázku a krátký popis obrázků. Vyprávějte nahlas v minulém čase a potom uslyšíte vzorový příběh. Můžete poslouchat v práci, v autě nebo na procházce.
+
+2
+00:00:20,200 --> 00:00:25,501
+Příběh číslo 1: Stěhování. Co včera dělala rodina Novákových?
+
+3
+00:00:26,267 --> 00:00:28,485
+Rodina balí věci do krabic v bytě.
+
+4
+00:00:28,933 --> 00:00:31,256
+Muži nosí krabice do velkého auta.
+
+5
+00:00:31,700 --> 00:00:34,676
+V novém bytě dávají gauč a stůl na místo.
+
+6
+00:00:35,133 --> 00:00:37,926
+Rodina večer jí pizzu na zemi mezi krabicemi.
+
+7
+00:00:43,367 --> 00:00:46,233
+Včera se rodina Novákových stěhovala do nového bytu.
+
+8
+00:00:46,433 --> 00:00:48,667
+Ráno balili všechny věci do krabic.
+
+9
+00:00:48,867 --> 00:00:51,700
+Maminka balila nádobí a děti balily hračky.
+
+10
+00:00:51,900 --> 00:00:53,767
+Potom přijelo velké auto.
+
+11
+00:00:53,967 --> 00:00:57,067
+Dva silní muži nosili krabice a nábytek do auta.
+
+12
+00:00:57,267 --> 00:00:59,767
+Bylo to těžké, ale šlo to rychle.
+
+13
+00:00:59,967 --> 00:01:02,800
+V novém bytě dávali gauč a stůl na místo.
+
+14
+00:01:03,000 --> 00:01:06,167
+Tatínek skládal postele a maminka uklízela kuchyň.
+
+15
+00:01:06,367 --> 00:01:08,400
+Večer byli všichni moc unavení.
+
+16
+00:01:08,600 --> 00:01:11,433
+Neměli čas vařit, tak si objednali pizzu.
+
+17
+00:01:11,633 --> 00:01:14,322
+Jedli ji na zemi mezi krabicemi a smáli se.
+
+18
+00:01:15,267 --> 00:01:20,411
+Příběh číslo 2: Výlet na hory. Co dělali v sobotu Petr a Jana?
+
+19
+00:01:21,167 --> 00:01:23,803
+Ráno sedí ve vlaku a dívají se z okna.
+
+20
+00:01:24,267 --> 00:01:26,406
+Jdou po cestě nahoru na kopec.
+
+21
+00:01:26,867 --> 00:01:29,085
+Začne pršet, nemají deštník.
+
+22
+00:01:29,533 --> 00:01:31,934
+Sedí v chatě a pijí horký čaj.
+
+23
+00:01:37,400 --> 00:01:39,867
+V sobotu jeli Petr a Jana na výlet na hory.
+
+24
+00:01:40,067 --> 00:01:42,767
+Ráno seděli ve vlaku a dívali se z okna.
+
+25
+00:01:42,967 --> 00:01:45,433
+Venku bylo hezky a svítilo slunce.
+
+26
+00:01:45,633 --> 00:01:48,167
+Potom šli pěšky po cestě nahoru na kopec.
+
+27
+00:01:48,367 --> 00:01:51,467
+Cesta byla dlouhá, ale příroda byla krásná.
+
+28
+00:01:51,667 --> 00:01:53,233
+Najednou začalo pršet.
+
+29
+00:01:53,433 --> 00:01:57,133
+Petr a Jana neměli deštník, a proto byli úplně mokří.
+
+30
+00:01:57,333 --> 00:01:59,033
+Nakonec našli malou chatu.
+
+31
+00:01:59,233 --> 00:02:01,733
+Sedli si ke stolu a pili horký čaj.
+
+32
+00:02:01,933 --> 00:02:04,569
+Odpočívali a čekali, až přestane pršet.
+
+33
+00:02:05,533 --> 00:02:10,729
+Příběh číslo 3: Nehoda na kole. Co se stalo včera panu Tichému?
+
+34
+00:02:11,467 --> 00:02:13,606
+Muž jede ráno na kole do práce.
+
+35
+00:02:14,067 --> 00:02:16,651
+Na cestu vyběhne pes a muž spadne z kola.
+
+36
+00:02:17,100 --> 00:02:19,266
+Sanitka veze muže do nemocnice.
+
+37
+00:02:19,700 --> 00:02:22,075
+Lékař dává muži sádru na ruku.
+
+38
+00:02:27,533 --> 00:02:30,000
+Včera ráno jel pan Tichý na kole do práce.
+
+39
+00:02:30,200 --> 00:02:32,900
+Bylo hezké počasí a on jel docela rychle.
+
+40
+00:02:33,100 --> 00:02:35,367
+Najednou na cestu vyběhl velký pes.
+
+41
+00:02:35,567 --> 00:02:38,333
+Pan Tichý chtěl zastavit, ale spadl z kola.
+
+42
+00:02:38,533 --> 00:02:40,800
+Bolela ho ruka a nemohl vstát.
+
+43
+00:02:41,000 --> 00:02:43,100
+Lidé na ulici zavolali sanitku.
+
+44
+00:02:43,300 --> 00:02:46,767
+Sanitka přijela za deset minut a odvezla ho do nemocnice.
+
+45
+00:02:46,967 --> 00:02:48,967
+V nemocnici ho vyšetřil lékař.
+
+46
+00:02:49,167 --> 00:02:52,233
+Řekl mu, že má zlomenou ruku, a dal mu sádru.
+
+47
+00:02:52,433 --> 00:02:55,017
+Pan Tichý musel zůstat šest týdnů doma.
+
+48
+00:02:55,967 --> 00:03:01,529
+Příběh číslo 4: Ztracená peněženka. Co se stalo včera panu Dvořákovi?
+
+49
+00:03:02,267 --> 00:03:04,851
+Pan Dvořák jede ráno autobusem do práce.
+
+50
+00:03:05,300 --> 00:03:07,440
+V práci zjistí, že nemá peněženku.
+
+51
+00:03:07,900 --> 00:03:10,406
+Volá do banky a blokuje platební kartu.
+
+52
+00:03:10,867 --> 00:03:14,286
+Odpoledne je na policii a hlásí ztrátu dokladů.
+
+53
+00:03:19,733 --> 00:03:22,567
+Včera ráno jel pan Dvořák autobusem do práce.
+
+54
+00:03:22,767 --> 00:03:24,633
+V autobuse bylo hodně lidí.
+
+55
+00:03:24,833 --> 00:03:29,100
+Když přišel do práce, chtěl si koupit kávu, ale zjistil, že nemá peněženku.
+
+56
+00:03:29,300 --> 00:03:34,733
+Byl nervózní, protože v peněžence měl platební kartu, řidičský průkaz a povolení k pobytu.
+
+57
+00:03:34,933 --> 00:03:37,633
+Nejdřív zavolal do banky a kartu zablokoval.
+
+58
+00:03:37,833 --> 00:03:41,167
+Odpoledne šel na policii a nahlásil ztrátu dokladů.
+
+59
+00:03:41,367 --> 00:03:43,167
+Policista napsal protokol.
+
+60
+00:03:43,367 --> 00:03:47,857
+Večer mu zavolali z dopravního podniku, že peněženku někdo našel v autobuse.
+
+61
+00:03:48,800 --> 00:03:53,160
+Příběh číslo 5: Narozeniny. Co dělala včera Marie?
+
+62
+00:03:53,900 --> 00:03:56,406
+Marie ráno peče dort v kuchyni.
+
+63
+00:03:56,867 --> 00:03:58,850
+Odpoledne zdobí byt balonky.
+
+64
+00:03:59,300 --> 00:04:01,440
+Večer přijdou kamarádi s dárky.
+
+65
+00:04:01,900 --> 00:04:03,857
+Všichni zpívají a tancují.
+
+66
+00:04:09,300 --> 00:04:11,200
+Včera měla Marie narozeniny.
+
+67
+00:04:11,400 --> 00:04:14,733
+Ráno vstala brzy a v kuchyni pekla čokoládový dort.
+
+68
+00:04:14,933 --> 00:04:17,033
+Dort byl velký a moc voněl.
+
+69
+00:04:17,233 --> 00:04:19,233
+Na dort dala jahody a šlehačku.
+
+70
+00:04:19,433 --> 00:04:21,100
+Odpoledne zdobila byt.
+
+71
+00:04:21,300 --> 00:04:23,467
+Dala do obýváku barevné balonky.
+
+72
+00:04:23,667 --> 00:04:25,833
+Potom připravila jídlo a pití.
+
+73
+00:04:26,033 --> 00:04:27,733
+Večer přišli kamarádi.
+
+74
+00:04:27,933 --> 00:04:30,400
+Přinesli Marii dárky a květiny.
+
+75
+00:04:30,600 --> 00:04:32,100
+Marie byla moc ráda.
+
+76
+00:04:32,300 --> 00:04:35,533
+Potom všichni jedli dort, zpívali a tancovali.
+
+77
+00:04:35,733 --> 00:04:39,075
+Oslava skončila až o půlnoci a všichni se měli dobře.
+
+78
+00:04:40,033 --> 00:04:56,802
+Malá pauza. Tady slyšíte první příběhy. Všech čtyřicet příběhů každé části zkoušky si můžete pustit do sluchátek i bez internetu. A v kurzu najdete i dvě stě sloves v minulém čase. Odkaz najdete v popisu videa. A teď pokračujeme.
+
+79
+00:04:58,167 --> 00:05:03,075
+Příběh číslo 6: Ztracený klíč. Co se stalo včera panu Vlkovi?
+
+80
+00:05:03,833 --> 00:05:05,816
+Muž jde večer z práce domů.
+
+81
+00:05:06,267 --> 00:05:09,060
+Před dveřmi hledá klíč v kapse a nemá ho.
+
+82
+00:05:09,500 --> 00:05:11,117
+Volá zámečníkovi.
+
+83
+00:05:11,567 --> 00:05:14,151
+Zámečník otvírá dveře a muž platí.
+
+84
+00:05:19,600 --> 00:05:22,000
+Včera večer šel pan Vlk z práce domů.
+
+85
+00:05:22,200 --> 00:05:24,533
+Byl unavený a těšil se na večeři.
+
+86
+00:05:24,733 --> 00:05:27,333
+Když přišel ke dveřím, hledal klíč.
+
+87
+00:05:27,533 --> 00:05:30,300
+Hledal ho v kapse i v tašce, ale neměl ho.
+
+88
+00:05:30,500 --> 00:05:32,267
+Asi ho zapomněl v práci.
+
+89
+00:05:32,467 --> 00:05:34,400
+Pan Vlk nevěděl, co má dělat.
+
+90
+00:05:34,600 --> 00:05:36,633
+Nakonec zavolal zámečníkovi.
+
+91
+00:05:36,833 --> 00:05:38,833
+Zámečník přijel za půl hodiny.
+
+92
+00:05:39,033 --> 00:05:40,733
+Otevřel dveře za pět minut.
+
+93
+00:05:40,933 --> 00:05:44,223
+Pan Vlk mu musel zaplatit osm set korun a byl smutný.
+
+94
+00:05:45,167 --> 00:05:49,631
+Příběh číslo 7: U lékaře. Co se stalo včera Olze?
+
+95
+00:05:50,367 --> 00:05:53,238
+Olga ráno leží v posteli, je jí špatně.
+
+96
+00:05:53,700 --> 00:05:55,317
+Volá do ordinace.
+
+97
+00:05:55,767 --> 00:05:57,436
+Lékařka ji vyšetřuje.
+
+98
+00:05:57,900 --> 00:05:59,648
+V lékárně kupuje léky.
+
+99
+00:06:05,100 --> 00:06:07,267
+Včera ráno se Olga necítila dobře.
+
+100
+00:06:07,467 --> 00:06:11,033
+Ležela v posteli, bolela ji hlava a měla horečku.
+
+101
+00:06:11,233 --> 00:06:12,800
+Do práce nemohla jít.
+
+102
+00:06:13,000 --> 00:06:16,300
+Zavolala do ordinace a objednala se k lékařce.
+
+103
+00:06:16,500 --> 00:06:19,033
+Sestra jí řekla, ať přijde v deset hodin.
+
+104
+00:06:19,233 --> 00:06:21,000
+Lékařka Olgu vyšetřila.
+
+105
+00:06:21,200 --> 00:06:23,933
+Řekla jí, že má chřipku, a napsala jí recept.
+
+106
+00:06:24,133 --> 00:06:26,133
+Potom šla Olga do lékárny.
+
+107
+00:06:26,333 --> 00:06:28,200
+Koupila si léky a čaj.
+
+108
+00:06:28,400 --> 00:06:30,958
+Doma si lehla a celý den odpočívala.
+
+109
+00:06:31,900 --> 00:06:36,391
+Příběh číslo 8: Pracovní den. Co dělal včera Ivan?
+
+110
+00:06:37,133 --> 00:06:39,169
+Ivan vstává ve čtyři ráno.
+
+111
+00:06:39,633 --> 00:06:41,434
+Ve skladu nakládá krabice.
+
+112
+00:06:41,900 --> 00:06:43,752
+V poledne obědvá s kolegy.
+
+113
+00:06:44,200 --> 00:06:47,019
+Večer odpočívá doma a dívá se na televizi.
+
+114
+00:06:52,467 --> 00:06:54,933
+Včera vstal Ivan už ve čtyři hodiny ráno.
+
+115
+00:06:55,133 --> 00:06:58,500
+Rychle se oblékl, vypil kávu a jel do práce.
+
+116
+00:06:58,700 --> 00:07:00,367
+Pracuje ve velkém skladu.
+
+117
+00:07:00,567 --> 00:07:03,533
+Celé dopoledne nakládal těžké krabice do kamionu.
+
+118
+00:07:03,733 --> 00:07:06,333
+Práce byla náročná, ale šla dobře.
+
+119
+00:07:06,533 --> 00:07:08,900
+V poledne obědval s kolegy v jídelně.
+
+120
+00:07:09,100 --> 00:07:10,967
+Dal si polévku a guláš.
+
+121
+00:07:11,167 --> 00:07:12,733
+Povídali si o fotbale.
+
+122
+00:07:12,933 --> 00:07:14,933
+Večer byl Ivan moc unavený.
+
+123
+00:07:15,133 --> 00:07:18,135
+Odpočíval doma na gauči a díval se na televizi.
+
+124
+00:07:19,100 --> 00:07:23,826
+Příběh číslo 9: Na úřadě. Co dělal včera pan Kovač?
+
+125
+00:07:24,567 --> 00:07:26,837
+Pan Kovač čeká ve frontě na úřadě.
+
+126
+00:07:27,300 --> 00:07:28,917
+Vyplňuje formulář.
+
+127
+00:07:29,367 --> 00:07:30,984
+Fotí se na nový doklad.
+
+128
+00:07:31,433 --> 00:07:33,573
+Úřednice mu dává potvrzení.
+
+129
+00:07:39,033 --> 00:07:42,600
+Včera šel pan Kovač na úřad, protože potřeboval nový doklad.
+
+130
+00:07:42,800 --> 00:07:44,500
+Na úřadě bylo hodně lidí.
+
+131
+00:07:44,700 --> 00:07:47,633
+Musel dlouho čekat ve frontě, skoro hodinu.
+
+132
+00:07:47,833 --> 00:07:49,700
+Potom vyplnil formulář.
+
+133
+00:07:49,900 --> 00:07:53,333
+Napsal tam svoje jméno, adresu a datum narození.
+
+134
+00:07:53,533 --> 00:07:56,533
+Některé věci nevěděl, tak se zeptal úřednice.
+
+135
+00:07:56,733 --> 00:07:59,100
+Potom se musel vyfotit na nový doklad.
+
+136
+00:07:59,300 --> 00:08:01,167
+Fotka byla hotová hned.
+
+137
+00:08:01,367 --> 00:08:03,700
+Nakonec mu úřednice dala potvrzení.
+
+138
+00:08:03,900 --> 00:08:06,641
+Řekla mu, že si doklad může vyzvednout za měsíc.
+
+139
+00:08:07,600 --> 00:08:12,692
+Příběh číslo 10: Vánoce. Co dělala rodina Petrenkových na Štědrý den?
+
+140
+00:08:13,433 --> 00:08:15,181
+Ráno zdobí stromeček.
+
+141
+00:08:15,633 --> 00:08:17,956
+Odpoledne pečou cukroví.
+
+142
+00:08:18,400 --> 00:08:20,984
+Večer jedí kapra s bramborovým salátem.
+
+143
+00:08:21,433 --> 00:08:23,469
+Pod stromečkem rozbalují dárky.
+
+144
+00:08:28,933 --> 00:08:31,800
+Na Štědrý den byla rodina Petrenkových celý den doma.
+
+145
+00:08:32,000 --> 00:08:34,100
+Ráno zdobili vánoční stromeček.
+
+146
+00:08:34,300 --> 00:08:37,067
+Děti dávaly na stromeček koule a světýlka.
+
+147
+00:08:37,267 --> 00:08:39,133
+Odpoledne pekli cukroví.
+
+148
+00:08:39,333 --> 00:08:42,400
+Maminka dělala těsto a děti vykrajovaly hvězdičky.
+
+149
+00:08:42,600 --> 00:08:44,400
+Celý byt krásně voněl.
+
+150
+00:08:44,600 --> 00:08:47,133
+Večer jedli kapra s bramborovým salátem.
+
+151
+00:08:47,333 --> 00:08:49,500
+Byla to tradiční česká večeře.
+
+152
+00:08:49,700 --> 00:08:52,433
+Potom šli ke stromečku a rozbalovali dárky.
+
+153
+00:08:52,633 --> 00:08:55,133
+Děti dostaly nové hračky a knihy.
+
+154
+00:08:55,333 --> 00:08:58,309
+Všichni byli moc šťastní a večer zpívali koledy.
+
+155
+00:08:59,267 --> 00:09:11,882
+To je konec dnešního rádia. Celou zkoušku si zdarma vyzkoušíte na webu Zkouška A2 nanečisto a všech čtyřicet příběhů do sluchátek najdete v popisu videa. Odebírejte kanál, další rádio už brzy.
