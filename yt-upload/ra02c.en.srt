@@ -1,0 +1,39 @@
+1
+00:00:00,203 --> 00:00:04,668
+Story 5: picnic and storm. It came up twice.
+
+2
+00:00:05,403 --> 00:00:14,309
+First four words: picnic, blanket; to swim; storm, it started to rain; to run away, to hide.
+
+3
+00:00:15,270 --> 00:00:18,272
+Tell what happened to the man and the woman on the beach.
+
+4
+00:00:23,837 --> 00:00:26,003
+On Saturday the man and the woman were on the beach.
+
+5
+00:00:26,403 --> 00:00:28,804
+They had a picnic on a blanket and ate pizza.
+
+6
+00:00:29,203 --> 00:00:31,004
+Then they went swimming in the sea.
+
+7
+00:00:31,403 --> 00:00:33,909
+Suddenly it started to rain and a storm came.
+
+8
+00:00:34,303 --> 00:00:36,104
+They quickly ran to a café.
+
+9
+00:00:36,503 --> 00:00:39,244
+There they had a beer and waited for the storm to pass.
+
+10
+00:00:39,637 --> 00:00:54,994
+Watch out for three mistakes. 'Do moře', not 'do moři': after 'do' comes the genitive. 'Začalo pršet', not 'začalo prší': after 'začalo' comes the infinitive. And a man and a woman are two people, so 'byli', not 'bylo'.
