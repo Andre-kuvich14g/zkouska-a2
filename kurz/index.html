@@ -25,7 +25,7 @@ gtag('config', 'G-YMHXGCMMH4');
 :root{--bg:#eef1f6;--sheet:#fff;--ink:#15213a;--muted:#59647a;--rule:#d5dbe6;--accent:#1f4e9c;--y:#ffd400;--hero:#1e2a78;color-scheme:light}
 @media (prefers-color-scheme: dark){:root{--bg:#0d121c;--sheet:#151c2a;--ink:#e5e9f1;--muted:#9aa4b8;--rule:#29334a;--accent:#7ea4ff;--hero:#1b2560;color-scheme:dark}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "IBM Plex Sans","Segoe UI",Roboto,Arial,sans-serif;padding:20px 16px 48px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "IBM Plex Sans","Segoe UI",Roboto,Arial,sans-serif;padding:20px 16px 96px}
 main{max-width:780px;margin:0 auto;background:var(--sheet);border:1px solid var(--rule);border-radius:16px;overflow:hidden}
 .in{padding:clamp(16px,4vw,32px)}
 .hero{background:radial-gradient(circle at 85% 40%,#3b5bdb 0,var(--hero) 55%,#10173f 100%);color:#fff;padding:clamp(20px,5vw,40px)}
@@ -55,6 +55,8 @@ ul{padding-left:1.2em}
 [data-l]{display:none}
 html[data-lang=uk] [data-l=uk],html[data-lang=ru] [data-l=ru],html[data-lang=en] [data-l=en],html[data-lang=vi] [data-l=vi]{display:revert}
 .faq{margin:8px 0;padding:10px 14px;border:1px solid rgba(0,0,0,.12);border-radius:12px}.faq summary{cursor:pointer;font-weight:700}.faq p{margin:8px 0 0}
+.smp{border:2px solid var(--y);border-radius:14px;padding:14px 16px;margin:16px 0;display:grid;gap:8px}.smp audio{width:100%}.smp small{color:var(--muted)}
+.stick{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;display:none;justify-content:center;align-items:center;gap:18px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#16203a;color:#fff;text-decoration:none;font-weight:700;line-height:1.25}.stick.on{display:flex}.stick small{display:block;font-weight:500;opacity:.85}.stick b{background:var(--y);color:#1b1b1b;border-radius:10px;padding:10px 16px;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -76,6 +78,9 @@ html[data-lang=uk] [data-l=uk],html[data-lang=ru] [data-l=ru],html[data-lang=en]
 <a class="btn y" href="/kurz/koupit/?src=kurz_top" onclick="try{gtag('event','kurz_buy_click',{place:'kurz_top'})}catch(e){}"><span data-l="uk">🛒 Купити курс · 449 Kč</span><span data-l="ru">🛒 Купить курс · 449 Kč</span><span data-l="en">🛒 Buy the course · 449 Kč</span><span data-l="vi">🛒 Mua khóa học · 449 Kč</span></a>
 <a class="btn r" href="https://www.youtube.com/playlist?list=PLATw1CYew0is" target="_blank" rel="noopener" id="radio" onclick="try{gtag('event','kurz_radio',{place:'kurz'})}catch(e){}"><span data-l="uk">▶ Послухати безкоштовно (радіо)</span><span data-l="ru">▶ Послушать бесплатно (радио)</span><span data-l="en">▶ Listen for free (radio)</span><span data-l="vi">▶ Nghe miễn phí (radio)</span></a>
 </div>
+<div class="smp"><b><span data-l="uk">🔊 Послухайте просто зараз — 56 секунд</span><span data-l="ru">🔊 Послушайте прямо сейчас — 56 секунд</span><span data-l="en">🔊 Listen right now – 56 seconds</span><span data-l="vi">🔊 Nghe thử ngay – 56 giây</span></b>
+<audio controls preload="none" src="/img/kurz/ukazka.mp3" onplay="try{gtag('event','kurz_ukazka')}catch(e){}"></audio>
+<small><span data-l="uk">Екзаменаторка питає — ви відповідаєте вголос у паузі — і чуєте зразок. Так побудований увесь курс.</span><span data-l="ru">Экзаменатор спрашивает — вы отвечаете вслух в паузе — и слышите образец. Так построен весь курс.</span><span data-l="en">The examiner asks – you answer out loud in the pause – then you hear a model answer. The whole course works like this.</span><span data-l="vi">Giám khảo hỏi – bạn trả lời thành tiếng trong khoảng dừng – rồi nghe câu mẫu. Cả khóa học đều như vậy.</span></small></div>
 <p class="note" data-l="uk">✅ <b>Курс уже в продажу.</b> 🎄 Різдвяна ціна до 6 січня — 449 Kč (з ПДВ, знижка застосовується автоматично). Гарний подарунок тому, хто складає іспит. Файли одразу на ваш e-mail.</p>
 <p class="note" data-l="ru">✅ <b>Курс уже в продаже.</b> 🎄 Рождественская цена до 6 января — 449 Kč (с НДС, скидка применяется автоматически). Хороший подарок тому, кто сдаёт экзамен. Файлы сразу на ваш e-mail.</p>
 <p class="note" data-l="en">✅ <b>The course is on sale now.</b> 🎄 Christmas price until 6 January: 449 Kč (VAT included, the discount is applied automatically). A nice gift for someone taking the exam. Files go straight to your e-mail.</p>
@@ -187,11 +192,18 @@ html[data-lang=uk] [data-l=uk],html[data-lang=ru] [data-l=ru],html[data-lang=en]
 </div>
 </div>
 </main>
+<a class="stick" id="stick" href="/kurz/koupit/?src=kurz_stick" onclick="try{gtag('event','kurz_buy_click',{place:'kurz_stick'})}catch(e){}"><span>🎧 Zkouška A2 do sluchátek<small id="stickd"></small></span><b><span data-l="uk">Купити · 449 Kč</span><span data-l="ru">Купить · 449 Kč</span><span data-l="en">Buy · 449 Kč</span><span data-l="vi">Mua · 449 Kč</span></b></a>
 <script>
 (function(){var q=new URLSearchParams(location.search).get('lang'),s=null;try{s=localStorage.getItem('kurz-lang')}catch(e){}
 var nl=(navigator.language||'uk').slice(0,2),L=q||s||({ru:'ru',en:'en',vi:'vi'}[nl])||'uk';
 function set(l){document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l;document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l)});try{localStorage.setItem('kurz-lang',l)}catch(e){}}
 document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){set(b.dataset.set)}});set(L);})();
+</script>
+<script>
+(function(){var b=document.getElementById('stick'),d=document.getElementById('stickd'),c=document.querySelector('.cta');
+function t(){var n=Math.ceil((new Date(2027,0,7)-new Date())/864e5),l=document.documentElement.getAttribute('data-lang');if(n<1){d.textContent='';return}d.textContent={uk:'🎄 різдвяна ціна — ще '+n+' дн.',ru:'🎄 рождественская цена — ещё '+n+' дн.',en:'🎄 Christmas price – days left: '+n,vi:'🎄 Giá Giáng sinh – còn '+n+' ngày'}[l]||''}
+t();document.querySelectorAll('.lang button').forEach(function(x){x.addEventListener('click',t)});
+if('IntersectionObserver' in window){new IntersectionObserver(function(e){b.classList.toggle('on',!e[0].isIntersecting&&e[0].boundingClientRect.top<0)}).observe(c)}})();
 </script>
 <script src="/winter.js" defer></script>
 </body>
