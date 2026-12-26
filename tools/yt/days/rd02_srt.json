@@ -1,0 +1,242 @@
+{
+"Mluvení, úloha jedna. Krátké otázky o vašem životě. Dnes máte šestnáct otázek z témat počasí, oblečení a sport. Všechny lidé u zkoušky opravdu dostali. Poslouchejte otázku, odpovězte nahlas a pak si poslechněte vzor.": {
+"uk": "Говоріння, завдання перше. Короткі запитання про ваше життя. Сьогодні у вас шістнадцять запитань на теми погода, одяг і спорт. Усі їх люди справді отримали на іспиті. Слухайте запитання, відповідайте вголос, а потім послухайте зразок.",
+"ru": "Говорение, задание первое. Короткие вопросы о вашей жизни. Сегодня у вас шестнадцать вопросов на темы погода, одежда и спорт. Все их люди действительно получили на экзамене. Слушайте вопрос, отвечайте вслух, а потом послушайте образец.",
+"en": "Speaking, task one. Short questions about your life. Today you have sixteen questions on weather, clothes and sport. People really got all of them at the exam. Listen to the question, answer out loud and then listen to the model.",
+"vi": "Phần nói, bài một. Những câu hỏi ngắn về cuộc sống của bạn. Hôm nay có mười sáu câu về thời tiết, quần áo và thể thao. Tất cả đều thật sự đã ra khi thi. Hãy nghe câu hỏi, trả lời to rồi nghe câu mẫu."
+},
+"Nejlepší odpověď má dvě věty. První věta odpovídá na otázku. Druhá přidá detail: kdy, kde, s kým nebo proč. A u počasí si zapamatujte tři výrazy: je zima, prší, svítí slunce.": {
+"uk": "Найкраща відповідь має два речення. Перше відповідає на запитання. Друге додає деталь: коли, де, з ким або чому. А про погоду запам'ятайте три вислови: je zima, prší, svítí slunce.",
+"ru": "Лучший ответ состоит из двух предложений. Первое отвечает на вопрос. Второе добавляет деталь: когда, где, с кем или почему. А о погоде запомните три выражения: je zima, prší, svítí slunce.",
+"en": "The best answer has two sentences. The first answers the question. The second adds a detail: when, where, with whom or why. For the weather remember three phrases: je zima, prší, svítí slunce.",
+"vi": "Câu trả lời tốt nhất có hai câu. Câu đầu trả lời câu hỏi. Câu thứ hai thêm chi tiết: khi nào, ở đâu, với ai hoặc vì sao. Về thời tiết hãy nhớ ba cách nói: je zima, prší, svítí slunce."
+},
+"Téma: Počasí.": {
+"uk": "Тема: Погода.",
+"ru": "Тема: Погода.",
+"en": "Topic: Weather.",
+"vi": "Chủ đề: Thời tiết."
+},
+"Jaké je dnes počasí?": {
+"uk": "Яка сьогодні погода?",
+"ru": "Какая сегодня погода?",
+"en": "What is the weather like today?",
+"vi": "Hôm nay thời tiết thế nào?"
+},
+"Dnes je zima a trochu prší. Ráno byla mlha, tak jsem si vzal deštník.": {
+"uk": "Сьогодні холодно й трохи дощить. Вранці був туман, тож я взяв парасольку.",
+"ru": "Сегодня холодно и идёт небольшой дождь. Утром был туман, поэтому я взял зонт.",
+"en": "Today it is cold and raining a little. It was foggy in the morning, so I took an umbrella.",
+"vi": "Hôm nay lạnh và mưa nhẹ. Buổi sáng có sương mù nên tôi mang ô."
+},
+"Kdy se díváte na předpověď počasí?": {
+"uk": "Коли ви дивитеся прогноз погоди?",
+"ru": "Когда вы смотрите прогноз погоды?",
+"en": "When do you check the weather forecast?",
+"vi": "Khi nào bạn xem dự báo thời tiết?"
+},
+"Na předpověď počasí se dívám večer v telefonu. Ráno pak vím, co si obléknu.": {
+"uk": "Прогноз погоди я дивлюся ввечері в телефоні. Тоді вранці знаю, що вдягнути.",
+"ru": "Прогноз погоды я смотрю вечером в телефоне. Тогда утром знаю, что надеть.",
+"en": "I check the forecast on my phone in the evening. Then in the morning I know what to wear.",
+"vi": "Tôi xem dự báo buổi tối trên điện thoại. Nhờ vậy sáng ra biết mặc gì."
+},
+"Co budete dělat o víkendu, když bude pršet?": {
+"uk": "Що ви робитимете на вихідних, якщо буде дощ?",
+"ru": "Что вы будете делать на выходных, если будет дождь?",
+"en": "What will you do at the weekend if it rains?",
+"vi": "Cuối tuần nếu mưa bạn sẽ làm gì?"
+},
+"Když bude pršet, budu doma číst a dívat se na filmy. Možná upečeme s rodinou koláč.": {
+"uk": "Якщо буде дощ, я читатиму вдома й дивитимуся фільми. Може, спечемо з родиною пиріг.",
+"ru": "Если будет дождь, я буду дома читать и смотреть фильмы. Может, испечём с семьёй пирог.",
+"en": "If it rains, I will read at home and watch films. Maybe we will bake a cake with my family.",
+"vi": "Nếu mưa, tôi ở nhà đọc sách và xem phim. Có thể cả nhà sẽ nướng bánh."
+},
+"Co budete dělat, když bude hezky?": {
+"uk": "Що ви робитимете, якщо буде гарна погода?",
+"ru": "Что вы будете делать, если будет хорошая погода?",
+"en": "What will you do if the weather is nice?",
+"vi": "Nếu trời đẹp bạn sẽ làm gì?"
+},
+"Když bude hezky, půjdu se synem do parku. Vezmeme si kolo a míč.": {
+"uk": "Якщо буде гарно, піду із сином у парк. Візьмемо велосипед і м'яч.",
+"ru": "Если будет хорошая погода, пойду с сыном в парк. Возьмём велосипед и мяч.",
+"en": "If it is nice, I will go to the park with my son. We will take a bike and a ball.",
+"vi": "Nếu trời đẹp, tôi đi công viên với con trai. Chúng tôi mang xe đạp và bóng."
+},
+"Jaké roční období máte nejraději?": {
+"uk": "Яку пору року ви любите найбільше?",
+"ru": "Какое время года вы любите больше всего?",
+"en": "Which season do you like best?",
+"vi": "Bạn thích mùa nào nhất?"
+},
+"Nejraději mám léto, protože je teplo a dlouho svítí slunce. V létě jezdíme k vodě.": {
+"uk": "Найбільше люблю літо, бо тепло й довго світить сонце. Влітку ми їздимо до води.",
+"ru": "Больше всего люблю лето, потому что тепло и долго светит солнце. Летом мы ездим к воде.",
+"en": "I like summer best because it is warm and the sun shines for a long time. In summer we go to the water.",
+"vi": "Tôi thích mùa hè nhất vì ấm và nắng lâu. Mùa hè cả nhà đi bơi."
+},
+"Líbí se vám počasí v Česku?": {
+"uk": "Чи подобається вам погода в Чехії?",
+"ru": "Нравится ли вам погода в Чехии?",
+"en": "Do you like the weather in Czechia?",
+"vi": "Bạn có thích thời tiết ở Séc không?"
+},
+"Ano, líbí, ale zima je tady dlouhá. V zimě je často zataženo a brzy je tma.": {
+"uk": "Так, подобається, але зима тут довга. Взимку часто хмарно й рано темніє.",
+"ru": "Да, нравится, но зима здесь длинная. Зимой часто пасмурно и рано темнеет.",
+"en": "Yes, I do, but the winter is long here. In winter it is often cloudy and gets dark early.",
+"vi": "Có, nhưng mùa đông ở đây dài. Mùa đông thường nhiều mây và tối sớm."
+},
+"Jaké počasí máte rád?": {
+"uk": "Яку погоду ви любите?",
+"ru": "Какую погоду вы любите?",
+"en": "What kind of weather do you like?",
+"vi": "Bạn thích thời tiết như thế nào?"
+},
+"Mám rád slunečné a teplé počasí, asi dvacet pět stupňů. Když je moc horko, je mi špatně.": {
+"uk": "Люблю сонячну й теплу погоду, приблизно двадцять п'ять градусів. Коли дуже спекотно, мені погано.",
+"ru": "Люблю солнечную и тёплую погоду, примерно двадцать пять градусов. Когда очень жарко, мне плохо.",
+"en": "I like sunny and warm weather, about twenty-five degrees. When it is too hot, I feel unwell.",
+"vi": "Tôi thích trời nắng ấm, khoảng hai mươi lăm độ. Khi nóng quá tôi thấy khó chịu."
+},
+"Jaké bylo včera počasí?": {
+"uk": "Яка вчора була погода?",
+"ru": "Какая вчера была погода?",
+"en": "What was the weather like yesterday?",
+"vi": "Hôm qua thời tiết thế nào?"
+},
+"Včera bylo zataženo a foukal silný vítr. Odpoledne trochu pršelo.": {
+"uk": "Вчора було хмарно і дув сильний вітер. По обіді трохи дощило.",
+"ru": "Вчера было пасмурно и дул сильный ветер. После обеда шёл небольшой дождь.",
+"en": "Yesterday it was cloudy and a strong wind was blowing. In the afternoon it rained a little.",
+"vi": "Hôm qua nhiều mây và gió mạnh. Buổi chiều mưa một chút."
+},
+"Než budeme pokračovat: jakou otázku jste dostali u zkoušky vy? Napište to do komentáře, pomůžete tím ostatním. A jestli vám tahle řada pomáhá, odebírejte kanál.": {
+"uk": "Перш ніж продовжити: яке запитання отримали на іспиті ви? Напишіть у коментарі, цим ви допоможете іншим. А якщо ця серія вам допомагає, підпишіться на канал.",
+"ru": "Прежде чем продолжить: какой вопрос получили на экзамене вы? Напишите в комментарии, этим вы поможете другим. А если эта серия вам помогает, подпишитесь на канал.",
+"en": "Before we go on: which question did you get at the exam? Tell us in the comments, it helps others. And if this series helps you, subscribe to the channel.",
+"vi": "Trước khi tiếp tục: bạn gặp câu hỏi nào khi thi? Hãy viết vào bình luận để giúp người khác. Nếu loạt video này có ích, hãy đăng ký kênh."
+},
+"Téma: Oblečení.": {
+"uk": "Тема: Одяг.",
+"ru": "Тема: Одежда.",
+"en": "Topic: Clothes.",
+"vi": "Chủ đề: Quần áo."
+},
+"Co máte dnes na sobě?": {
+"uk": "Що на вас сьогодні вдягнено?",
+"ru": "Что на вас сегодня надето?",
+"en": "What are you wearing today?",
+"vi": "Hôm nay bạn mặc gì?"
+},
+"Dnes mám na sobě modré džíny, bílou košili a černé boty. Venku nosím ještě teplou bundu.": {
+"uk": "Сьогодні на мені сині джинси, біла сорочка й чорні черевики. Надворі ношу ще теплу куртку.",
+"ru": "Сегодня на мне синие джинсы, белая рубашка и чёрные ботинки. На улице ношу ещё тёплую куртку.",
+"en": "Today I am wearing blue jeans, a white shirt and black shoes. Outside I also wear a warm jacket.",
+"vi": "Hôm nay tôi mặc quần jean xanh, áo sơ mi trắng và giày đen. Ra ngoài tôi mặc thêm áo khoác ấm."
+},
+"Co si vezmete na dovolenou?": {
+"uk": "Що ви візьмете у відпустку?",
+"ru": "Что вы возьмёте в отпуск?",
+"en": "What will you take on holiday?",
+"vi": "Đi nghỉ bạn mang theo gì?"
+},
+"Na dovolenou si vezmu kraťasy, trička a plavky. Nezapomenu ani na sluneční brýle.": {
+"uk": "У відпустку візьму шорти, футболки й плавки. Не забуду й сонцезахисні окуляри.",
+"ru": "В отпуск возьму шорты, футболки и плавки. Не забуду и солнечные очки.",
+"en": "I will take shorts, T-shirts and swimming trunks on holiday. I will not forget my sunglasses either.",
+"vi": "Tôi mang quần đùi, áo phông và đồ bơi. Tôi cũng không quên kính râm."
+},
+"Co si oblečete na sport?": {
+"uk": "Що ви вдягаєте на спорт?",
+"ru": "Что вы надеваете на спорт?",
+"en": "What do you wear for sport?",
+"vi": "Khi tập thể thao bạn mặc gì?"
+},
+"Na sport si obléknu tepláky, tričko a tenisky. Když je zima, vezmu si mikinu.": {
+"uk": "На спорт вдягаю спортивні штани, футболку й кросівки. Коли холодно, беру толстовку.",
+"ru": "На спорт надеваю спортивные штаны, футболку и кроссовки. Когда холодно, беру толстовку.",
+"en": "For sport I wear tracksuit bottoms, a T-shirt and trainers. When it is cold, I take a sweatshirt.",
+"vi": "Khi tập tôi mặc quần thể thao, áo phông và giày thể thao. Trời lạnh thì mặc thêm áo nỉ."
+},
+"Téma: Sport.": {
+"uk": "Тема: Спорт.",
+"ru": "Тема: Спорт.",
+"en": "Topic: Sport.",
+"vi": "Chủ đề: Thể thao."
+},
+"Jaký sport jste dělal v dětství?": {
+"uk": "Яким спортом ви займалися в дитинстві?",
+"ru": "Каким спортом вы занимались в детстве?",
+"en": "What sport did you do as a child?",
+"vi": "Hồi nhỏ bạn chơi môn thể thao nào?"
+},
+"V dětství jsem hrál fotbal za školní tým. Trénovali jsme dvakrát týdně.": {
+"uk": "У дитинстві я грав у футбол за шкільну команду. Ми тренувалися двічі на тиждень.",
+"ru": "В детстве я играл в футбол за школьную команду. Мы тренировались дважды в неделю.",
+"en": "As a child I played football for the school team. We trained twice a week.",
+"vi": "Hồi nhỏ tôi đá bóng cho đội của trường. Chúng tôi tập hai lần một tuần."
+},
+"Sportujete teď? Jaký sport?": {
+"uk": "Ви зараз займаєтеся спортом? Яким?",
+"ru": "Вы сейчас занимаетесь спортом? Каким?",
+"en": "Do you do any sport now? Which one?",
+"vi": "Bây giờ bạn có tập thể thao không? Môn nào?"
+},
+"Ano, teď chodím běhat do parku. Běhám asi třikrát týdně ráno.": {
+"uk": "Так, зараз я бігаю в парку. Бігаю приблизно тричі на тиждень вранці.",
+"ru": "Да, сейчас я бегаю в парке. Бегаю примерно три раза в неделю утром.",
+"en": "Yes, now I go running in the park. I run about three times a week in the morning.",
+"vi": "Có, bây giờ tôi chạy bộ ở công viên. Tôi chạy khoảng ba buổi sáng một tuần."
+},
+"Jaký sport je populární ve vaší zemi?": {
+"uk": "Який спорт популярний у вашій країні?",
+"ru": "Какой спорт популярен в вашей стране?",
+"en": "What sport is popular in your country?",
+"vi": "Môn thể thao nào phổ biến ở nước bạn?"
+},
+"V mé zemi je populární fotbal a box. Hodně lidí se dívá i na tenis.": {
+"uk": "У моїй країні популярні футбол і бокс. Багато людей дивиться й теніс.",
+"ru": "В моей стране популярны футбол и бокс. Многие смотрят и теннис.",
+"en": "Football and boxing are popular in my country. Many people watch tennis too.",
+"vi": "Ở nước tôi bóng đá và quyền anh phổ biến. Nhiều người cũng xem quần vợt."
+},
+"Jaký sport máte rád?": {
+"uk": "Який спорт ви любите?",
+"ru": "Какой спорт вы любите?",
+"en": "What sport do you like?",
+"vi": "Bạn thích môn thể thao nào?"
+},
+"Mám rád fotbal a plavání. Fotbal sleduju v televizi a plavat chodím do bazénu.": {
+"uk": "Люблю футбол і плавання. Футбол дивлюся по телевізору, а плавати ходжу в басейн.",
+"ru": "Люблю футбол и плавание. Футбол смотрю по телевизору, а плавать хожу в бассейн.",
+"en": "I like football and swimming. I watch football on TV and go swimming at the pool.",
+"vi": "Tôi thích bóng đá và bơi lội. Tôi xem bóng đá trên ti vi và đi bơi ở bể."
+},
+"Jaký sport byste se chtěl naučit?": {
+"uk": "Якого спорту ви хотіли б навчитися?",
+"ru": "Какому спорту вы хотели бы научиться?",
+"en": "What sport would you like to learn?",
+"vi": "Bạn muốn học môn thể thao nào?"
+},
+"Chtěl bych se naučit lyžovat. V Česku jsou krásné hory a lyžování je tu populární.": {
+"uk": "Я хотів би навчитися кататися на лижах. У Чехії гарні гори, і лижі тут популярні.",
+"ru": "Я хотел бы научиться кататься на лыжах. В Чехии красивые горы, и лыжи здесь популярны.",
+"en": "I would like to learn to ski. There are beautiful mountains in Czechia and skiing is popular here.",
+"vi": "Tôi muốn học trượt tuyết. Ở Séc có núi đẹp và trượt tuyết rất phổ biến."
+},
+"Shrnutí. Počasí: prší, sněží, fouká vítr, je zataženo. Oblečení: džíny, košile, bunda, tenisky. Sport: běhat, plavat, lyžovat, hrát fotbal.": {
+"uk": "Підсумок. Погода: prší, sněží, fouká vítr, je zataženo. Одяг: džíny, košile, bunda, tenisky. Спорт: běhat, plavat, lyžovat, hrát fotbal.",
+"ru": "Итог. Погода: prší, sněží, fouká vítr, je zataženo. Одежда: džíny, košile, bunda, tenisky. Спорт: běhat, plavat, lyžovat, hrát fotbal.",
+"en": "Summary. Weather: prší, sněží, fouká vítr, je zataženo. Clothes: džíny, košile, bunda, tenisky. Sport: běhat, plavat, lyžovat, hrát fotbal.",
+"vi": "Tóm tắt. Thời tiết: prší, sněží, fouká vítr, je zataženo. Quần áo: džíny, košile, bunda, tenisky. Thể thao: běhat, plavat, lyžovat, hrát fotbal."
+},
+"V příštím díle: Otázky – Práce, čeština, o sobě. Negarantujeme, že dostanete přesně tyto úlohy, ale pravidelný trénink vám pomůže u každého zadání. Na webu Zkouška A2 nanečisto vás web poslouchá a kontroluje odpověď. Odkaz je v popisu. Hodně štěstí!": {
+"uk": "У наступному випуску: Питання — робота, чеська, про себе. Не гарантуємо, що ви отримаєте саме ці завдання, але регулярне тренування допоможе вам у будь-якому завданні. На сайті Zkouška A2 nanečisto програма слухає вас і перевіряє відповідь. Посилання в описі. Успіху!",
+"ru": "В следующем выпуске: Вопросы — работа, чешский, о себе. Не гарантируем, что вы получите именно эти задания, но регулярная тренировка поможет вам в любом задании. На сайте Zkouška A2 nanečisto программа слушает вас и проверяет ответ. Ссылка в описании. Удачи!",
+"en": "In the next episode: Questions – work, Czech, about you. We do not guarantee you will get exactly these tasks, but regular practice will help you with any task. On the Zkouška A2 nanečisto website, the site listens and checks your answer. The link is in the description. Good luck!",
+"vi": "Tập tiếp theo: Câu hỏi – công việc, tiếng Séc, bản thân. Chúng tôi không đảm bảo bạn gặp đúng các đề này, nhưng luyện tập đều đặn sẽ giúp bạn với mọi đề. Trên trang Zkouška A2 nanečisto, web nghe và kiểm tra câu trả lời. Đường dẫn ở phần mô tả. Chúc may mắn!"
+}
+}
