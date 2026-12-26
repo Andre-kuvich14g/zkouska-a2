@@ -56,6 +56,10 @@ def sec_slide(i, sub, time, crit, uk, text):
 
 
 def score(i, items, bad, good, uk, text):
+    o = (V.get('score') or {}).get(str(i))  # 26.12: приклади під тему святкової zkoušky
+    if o:
+        bad = o[0]; good = o[1] or good
+        if o[2]: text = re.sub(r'Jedno slovo, například.*', o[2], text)
     k, nm, what, pts = PARTS[i]
     add(dict(kind='zk-score', nm=nm, pts=pts, items=items, bad=bad, good=good, uk=uk), text, sec=k, part=f'{nm} · body', pad=1.6)
 
@@ -160,14 +164,15 @@ pics = [dict(t=re.sub(r'^[^A-Za-zÀ-ž]+', '', x).strip(), om=t3['om'][i][0]) fo
 sec_slide(4, t3['title'], 'Na zkoušce: celé Mluvení asi 15 minut', ['4 obrázky', 'minulý čas', 'potom, nakonec'],
           'Розповідь за 4 картинками — обов\'язково в минулому часі',
           'Mluvení, úloha tři. Vyprávějte příběh podle čtyř obrázků. Vždycky v minulém čase.')
-base = dict(kind='v-pics', q=t3['q'], pics=pics, scn=None, name=t3['title'])
+SCN = [gen.scene(x) for x in t3['scn']] if t3.get('scn') else None
+base = dict(kind='v-pics', q=t3['q'], pics=pics, scn=SCN, name=t3['title'])
 add(base, t3['q'], v=EL_F, pad=0.5, sec='v', part='Mluvení 3 · Vyprávění')
 wait(base, 5, 'Teď vy! Vyprávějte v minulém čase.', 'v', 'Mluvení 3 · vyprávějte')
 sents = [x.strip() for x in re.split(r'(?<=[.!?])(?<![0-9]\.)\s+(?=[A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ])', clean(masc(t3['model']))) if x.strip()]
-mp = [min(3, i * 4 // len(sents)) for i in range(len(sents))]
+mp = t3.get('map') or [min(3, i * 4 // len(sents)) for i in range(len(sents))]
 for k, x in enumerate(sents):
-    add(dict(kind='v-model', q=t3['q'], pics=pics, scn=None, sents=sents, hi=k, map=mp, name=t3['title']), x, pad=0.0, sec='v', part='Mluvení 3 · vzor')
-score(4, ['Minulý čas: balili, přijelo, jedli', 'Všechny 4 obrázky', 'Spojky: ráno, potom, večer', 'Aspoň 2 věty k obrázku'],
+    add(dict(kind='v-model', q=t3['q'], pics=pics, scn=SCN, sents=sents, hi=k, map=mp, name=t3['title']), x, pad=0.0, sec='v', part='Mluvení 3 · vzor')
+score(4, ['Minulý čas: ' + ('zdobili, skočila, spadl' if t3.get('scn') else 'balili, přijelo, jedli'), 'Všechny 4 obrázky', 'Spojky: ráno, potom, večer', 'Aspoň 2 věty k obrázku'],
       'Rodina balí věci.', sents[1] if len(sents) > 1 else '', 'Обов\'язково минулий час і всі 4 картинки — до 10 балів',
       'Kolik bodů? Za příběh je až deset bodů. Nejdůležitější je minulý čas a všechny čtyři obrázky.')
 

@@ -109,7 +109,8 @@ for u in (1, 2, 3, 4):
             play(dict(base, rep=rep), it['script'], 'l-play')
             if rep == 1: still(dict(base, kind='l-gap'), GAP)
         count(base, 'l-wait', WAIT)
-        still(dict(base, kind='l-ans'), ANS + min(6, len(it['script']) / 45))
+        if it.get('cz'): say(dict(base, kind='l-ans'), it['cz'], v=EL_M, pad=2.0)  # 26.12: пояснення відповіді вголос
+        else: still(dict(base, kind='l-ans'), ANS + min(6, len(it['script']) / 45))
 
 # úloha 5
 lab, txt, ins = TASKS[5]; T = V['t5']
@@ -124,7 +125,8 @@ play(dict(b5, rep=1), T['script'], 'l5-play')
 say(dict(b5, kind='l5-gap'), 'Ještě jednou.', pad=0.6)
 play(dict(b5, rep=2), T['script'], 'l5-play')
 count(b5, 'l5-wait', 8)
-still(dict(b5, kind='l5-ans'), 10.0)
+if T.get('cz'): say(dict(b5, kind='l5-ans'), T['cz'], v=EL_M, pad=2.0)
+else: still(dict(b5, kind='l5-ans'), 10.0)
 
 chap('Kolik máte bodů?')
 say(dict(kind='l-outro'), 'To je konec testu. Spočítejte si body. Za každou správnou odpověď máte jeden bod. Celou zkoušku si můžete zdarma vyzkoušet na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. Každý den nový kvíz najdete na našem Telegramu. A odebírejte kanál, každý den je tu nové video.', pad=2.5)
