@@ -1,0 +1,290 @@
+{
+"Co když nerozumíte heslu na kartě? Zeptejte se jinak, svými slovy. Krátká otázka je bezpečnější než dlouhá. A když nerozumíte odpovědi, řekněte klidně: můžete to zopakovat? Za to body neztrácíte.": {
+"uk": "Що робити, коли не розумієте слово на картці? Запитайте інакше, своїми словами. Коротке запитання безпечніше за довге. А якщо не розумієте відповіді, спокійно скажіть: můžete to zopakovat? За це балів не втрачають.",
+"ru": "Что делать, если не понимаете слово на карточке? Спросите иначе, своими словами. Короткий вопрос безопаснее длинного. А если не понимаете ответ, спокойно скажите: můžete to zopakovat? За это баллы не теряют.",
+"en": "What if you do not understand a word on the card? Ask differently, in your own words. A short question is safer than a long one. And if you do not understand the answer, calmly say: můžete to zopakovat? You lose no points for that.",
+"vi": "Nếu không hiểu từ trên thẻ thì sao? Hãy hỏi cách khác, bằng lời của mình. Câu ngắn an toàn hơn câu dài. Nếu không hiểu câu trả lời, cứ nói: můžete to zopakovat? Không bị mất điểm."
+},
+"Karta 9: Autobus do Bratislavy. U zkoušky padla jednou.": {
+"uk": "Картка 9: Автобус до Братислави. На іспиті траплялося один раз.",
+"ru": "Карточка 9: Автобус в Братиславу. На экзамене встречалось один раз.",
+"en": "Card 9: Bus to Bratislava. Came up at the exam once.",
+"vi": "Thẻ 9: Xe buýt đi Bratislava. Đã ra khi thi 1 lần."
+},
+"Jste na autobusovém nádraží. Jedete do Bratislavy. Zeptejte se.": {
+"uk": "Ви на автовокзалі. Їдете до Братислави. Поставте запитання.",
+"ru": "Вы на автовокзале. Едете в Братиславу. Задайте вопросы.",
+"en": "You are at the bus station, going to Bratislava. Ask questions.",
+"vi": "Bạn ở bến xe buýt, đi Bratislava. Hãy đặt câu hỏi."
+},
+"V kolik hodin odjíždí autobus do Bratislavy?": {
+"uk": "О котрій годині відправляється автобус до Братислави?",
+"ru": "Во сколько отправляется автобус в Братиславу?",
+"en": "What time does the bus to Bratislava leave?",
+"vi": "Xe buýt đi Bratislava khởi hành lúc mấy giờ?"
+},
+"Odjíždí v osm deset z nástupiště pět.": {
+"uk": "Відправляється о восьмій десять з п'ятої платформи.",
+"ru": "Отправляется в восемь десять с пятой платформы.",
+"en": "It leaves at ten past eight from platform five.",
+"vi": "Xe chạy lúc tám giờ mười từ bến số năm."
+},
+"Kolik stojí jízdenka?": {
+"uk": "Скільки коштує квиток?",
+"ru": "Сколько стоит билет?",
+"en": "How much is the ticket?",
+"vi": "Vé giá bao nhiêu?"
+},
+"Jízdenka stojí tři sta korun.": {
+"uk": "Квиток коштує триста крон.",
+"ru": "Билет стоит триста крон.",
+"en": "The ticket costs three hundred crowns.",
+"vi": "Vé giá ba trăm korun."
+},
+"Můžu jet se psem?": {
+"uk": "Можна їхати з собакою?",
+"ru": "Можно ехать с собакой?",
+"en": "Can I travel with a dog?",
+"vi": "Tôi mang chó theo được không?"
+},
+"Ano, ale pes musí mít náhubek.": {
+"uk": "Так, але собака має бути в наморднику.",
+"ru": "Да, но собака должна быть в наморднике.",
+"en": "Yes, but the dog must wear a muzzle.",
+"vi": "Được, nhưng chó phải đeo rọ mõm."
+},
+"Má autobus wifi?": {
+"uk": "Чи є в автобусі вайфай?",
+"ru": "Есть ли в автобусе вайфай?",
+"en": "Does the bus have Wi-Fi?",
+"vi": "Trên xe có wifi không?"
+},
+"Ano, wifi je zdarma.": {
+"uk": "Так, вайфай безкоштовний.",
+"ru": "Да, вайфай бесплатный.",
+"en": "Yes, Wi-Fi is free.",
+"vi": "Có, wifi miễn phí."
+},
+"Odjíždí je odjezd, přijíždí je příjezd. Nepleťte si je. Na nádraží se ptáte: V kolik hodin odjíždí autobus?": {
+"uk": "Odjíždí — це відправлення, přijíždí — прибуття. Не плутайте їх. На вокзалі питаєте: V kolik hodin odjíždí autobus?",
+"ru": "Odjíždí — это отправление, přijíždí — прибытие. Не путайте их. На вокзале спрашиваете: V kolik hodin odjíždí autobus?",
+"en": "Odjíždí means departure, přijíždí means arrival. Do not mix them up. At the station you ask: V kolik hodin odjíždí autobus?",
+"vi": "Odjíždí là khởi hành, přijíždí là đến nơi. Đừng nhầm. Ở bến xe bạn hỏi: V kolik hodin odjíždí autobus?"
+},
+"Karta 10: Výstava v muzeu. U zkoušky padla jednou.": {
+"uk": "Картка 10: Виставка в музеї. На іспиті траплялося один раз.",
+"ru": "Карточка 10: Выставка в музее. На экзамене встречалось один раз.",
+"en": "Card 10: Museum exhibition. Came up at the exam once.",
+"vi": "Thẻ 10: Triển lãm ở bảo tàng. Đã ra khi thi 1 lần."
+},
+"Jste v muzeu u pokladny. Chcete jít na výstavu. Zeptejte se.": {
+"uk": "Ви в музеї біля каси. Хочете піти на виставку. Поставте запитання.",
+"ru": "Вы в музее у кассы. Хотите пойти на выставку. Задайте вопросы.",
+"en": "You are at the museum ticket desk. You want to see an exhibition. Ask questions.",
+"vi": "Bạn ở quầy vé bảo tàng. Bạn muốn xem triển lãm. Hãy đặt câu hỏi."
+},
+"Kolik stojí vstupenka na výstavu?": {
+"uk": "Скільки коштує квиток на виставку?",
+"ru": "Сколько стоит билет на выставку?",
+"en": "How much is a ticket to the exhibition?",
+"vi": "Vé vào triển lãm giá bao nhiêu?"
+},
+"Vstupenka stojí sto padesát korun, děti mají slevu.": {
+"uk": "Квиток коштує сто п'ятдесят крон, діти мають знижку.",
+"ru": "Билет стоит сто пятьдесят крон, детям скидка.",
+"en": "A ticket costs one hundred and fifty crowns, children get a discount.",
+"vi": "Vé giá một trăm năm mươi korun, trẻ em được giảm giá."
+},
+"Kdy je výstava otevřená?": {
+"uk": "Коли відкрита виставка?",
+"ru": "Когда открыта выставка?",
+"en": "When is the exhibition open?",
+"vi": "Triển lãm mở cửa khi nào?"
+},
+"Od úterý do neděle, od devíti do pěti.": {
+"uk": "З вівторка до неділі, з дев'ятої до п'ятої.",
+"ru": "Со вторника по воскресенье, с девяти до пяти.",
+"en": "From Tuesday to Sunday, from nine to five.",
+"vi": "Từ thứ Ba đến Chủ nhật, từ chín đến năm giờ."
+},
+"Je tady šatna?": {
+"uk": "Тут є гардероб?",
+"ru": "Здесь есть гардероб?",
+"en": "Is there a cloakroom here?",
+"vi": "Ở đây có chỗ gửi áo không?"
+},
+"Ano, šatna je hned vedle vchodu.": {
+"uk": "Так, гардероб одразу біля входу.",
+"ru": "Да, гардероб сразу возле входа.",
+"en": "Yes, the cloakroom is right next to the entrance.",
+"vi": "Có, chỗ gửi áo ngay cạnh lối vào."
+},
+"Můžu tady fotit?": {
+"uk": "Можна тут фотографувати?",
+"ru": "Можно здесь фотографировать?",
+"en": "Can I take photos here?",
+"vi": "Tôi chụp ảnh ở đây được không?"
+},
+"Ano, ale bez blesku.": {
+"uk": "Так, але без спалаху.",
+"ru": "Да, но без вспышки.",
+"en": "Yes, but without flash.",
+"vi": "Được, nhưng không dùng đèn flash."
+},
+"Šatna je místo, kde si necháte bundu. Kdo slovo nezná, zeptá se: Kde si můžu nechat bundu? I to je správná otázka.": {
+"uk": "Šatna — місце, де ви залишаєте куртку. Хто не знає слова, запитає: Kde si můžu nechat bundu? Це теж правильне запитання.",
+"ru": "Šatna — место, где вы оставляете куртку. Кто не знает слова, спросит: Kde si můžu nechat bundu? Это тоже правильный вопрос.",
+"en": "Šatna is the place where you leave your jacket. If you do not know the word, ask: Kde si můžu nechat bundu? That is a correct question too.",
+"vi": "Šatna là nơi để áo khoác. Ai không biết từ này thì hỏi: Kde si můžu nechat bundu? Câu đó cũng đúng."
+},
+"Než budeme pokračovat: jakou kartu jste dostali u zkoušky vy? Napište to do komentáře, pomůžete tím ostatním. A jestli vám tahle řada pomáhá, odebírejte kanál.": {
+"uk": "Перш ніж продовжимо: яку картку отримали на іспиті ви? Напишіть у коментарі — ви допоможете іншим. І якщо ця серія вам допомагає, підпишіться на канал.",
+"ru": "Прежде чем продолжить: какую карточку получили на экзамене вы? Напишите в комментарии — вы поможете другим. И если эта серия вам помогает, подпишитесь на канал.",
+"en": "Before we continue: which card did you get at the exam? Write it in the comments, you will help others. And if this series helps you, subscribe to the channel.",
+"vi": "Trước khi tiếp tục: bạn đã nhận thẻ nào khi thi? Hãy viết vào bình luận, bạn sẽ giúp người khác. Nếu loạt video này giúp ích, hãy đăng ký kênh."
+},
+"Karta 11: Permanentka do fitka. U zkoušky padla jednou.": {
+"uk": "Картка 11: Абонемент у фітнес. На іспиті траплялося один раз.",
+"ru": "Карточка 11: Абонемент в фитнес. На экзамене встречалось один раз.",
+"en": "Card 11: Gym pass. Came up at the exam once.",
+"vi": "Thẻ 11: Thẻ tập gym. Đã ra khi thi 1 lần."
+},
+"Jste ve fitness centru. Chcete si koupit permanentku. Zeptejte se.": {
+"uk": "Ви у фітнес-центрі. Хочете купити абонемент. Поставте запитання.",
+"ru": "Вы в фитнес-центре. Хотите купить абонемент. Задайте вопросы.",
+"en": "You are at a fitness centre. You want to buy a pass. Ask questions.",
+"vi": "Bạn ở phòng gym. Bạn muốn mua thẻ tập. Hãy đặt câu hỏi."
+},
+"Kolik stojí měsíční permanentka?": {
+"uk": "Скільки коштує місячний абонемент?",
+"ru": "Сколько стоит месячный абонемент?",
+"en": "How much is a monthly pass?",
+"vi": "Vé tháng giá bao nhiêu?"
+},
+"Měsíční permanentka stojí devět set korun.": {
+"uk": "Місячний абонемент коштує дев'ятсот крон.",
+"ru": "Месячный абонемент стоит девятьсот крон.",
+"en": "A monthly pass costs nine hundred crowns.",
+"vi": "Thẻ tháng giá chín trăm korun."
+},
+"Jakou máte otevírací dobu?": {
+"uk": "Які у вас години роботи?",
+"ru": "Какие у вас часы работы?",
+"en": "What are your opening hours?",
+"vi": "Giờ mở cửa thế nào?"
+},
+"Máme otevřeno každý den od šesti do dvaceti dvou hodin.": {
+"uk": "Ми відчинені щодня з шостої до двадцять другої.",
+"ru": "Мы открыты каждый день с шести до двадцати двух.",
+"en": "We are open every day from six to twenty-two.",
+"vi": "Chúng tôi mở cửa hằng ngày từ sáu đến hai mươi hai giờ."
+},
+"Můžu cvičit i o víkendu?": {
+"uk": "Можна займатися й на вихідних?",
+"ru": "Можно заниматься и на выходных?",
+"en": "Can I work out at the weekend too?",
+"vi": "Cuối tuần tôi tập được không?"
+},
+"Ano, o víkendu otevíráme v osm.": {
+"uk": "Так, на вихідних відчиняємо о восьмій.",
+"ru": "Да, на выходных открываемся в восемь.",
+"en": "Yes, at the weekend we open at eight.",
+"vi": "Được, cuối tuần chúng tôi mở lúc tám giờ."
+},
+"Je tady sauna?": {
+"uk": "Тут є сауна?",
+"ru": "Здесь есть сауна?",
+"en": "Is there a sauna here?",
+"vi": "Ở đây có phòng xông hơi không?"
+},
+"Ano, sauna je v ceně permanentky.": {
+"uk": "Так, сауна входить у ціну абонемента.",
+"ru": "Да, сауна входит в стоимость абонемента.",
+"en": "Yes, the sauna is included in the pass.",
+"vi": "Có, xông hơi đã gồm trong giá thẻ."
+},
+"Permanentka je karta na měsíc nebo na rok. Když slovo zapomenete, řekněte: karta na měsíc. Hlavně nemlčte.": {
+"uk": "Permanentka — це картка на місяць або на рік. Якщо забудете слово, скажіть: karta na měsíc. Головне — не мовчіть.",
+"ru": "Permanentka — это карта на месяц или на год. Если забудете слово, скажите: karta na měsíc. Главное — не молчите.",
+"en": "Permanentka is a pass for a month or a year. If you forget the word, say: karta na měsíc. Above all, do not stay silent.",
+"vi": "Permanentka là thẻ tháng hoặc thẻ năm. Nếu quên từ, hãy nói: karta na měsíc. Quan trọng là đừng im lặng."
+},
+"Karta 12: Školní exkurze. U zkoušky padla jednou.": {
+"uk": "Картка 12: Шкільна екскурсія. На іспиті траплялося один раз.",
+"ru": "Карточка 12: Школьная экскурсия. На экзамене встречалось один раз.",
+"en": "Card 12: School trip. Came up at the exam once.",
+"vi": "Thẻ 12: Chuyến tham quan của trường. Đã ra khi thi 1 lần."
+},
+"Mluvíte s učitelkou svého syna. Třída jede na exkurzi. Zeptejte se.": {
+"uk": "Ви розмовляєте з учителькою свого сина. Клас їде на екскурсію. Поставте запитання.",
+"ru": "Вы разговариваете с учительницей своего сына. Класс едет на экскурсию. Задайте вопросы.",
+"en": "You are talking to your son's teacher. The class is going on a trip. Ask questions.",
+"vi": "Bạn nói chuyện với cô giáo của con trai. Lớp sắp đi tham quan. Hãy đặt câu hỏi."
+},
+"Kdy jede třída na exkurzi?": {
+"uk": "Коли клас їде на екскурсію?",
+"ru": "Когда класс едет на экскурсию?",
+"en": "When is the class going on the trip?",
+"vi": "Khi nào lớp đi tham quan?"
+},
+"Pojedeme příští středu ráno.": {
+"uk": "Поїдемо наступної середи вранці.",
+"ru": "Поедем в следующую среду утром.",
+"en": "We are going next Wednesday morning.",
+"vi": "Sáng thứ Tư tuần sau."
+},
+"Čím pojedou?": {
+"uk": "Чим вони поїдуть?",
+"ru": "На чём они поедут?",
+"en": "How will they travel?",
+"vi": "Các em đi bằng gì?"
+},
+"Pojedeme autobusem od školy.": {
+"uk": "Поїдемо автобусом від школи.",
+"ru": "Поедем на автобусе от школы.",
+"en": "We will go by bus from the school.",
+"vi": "Đi xe buýt từ trường."
+},
+"Co tam budou dělat?": {
+"uk": "Що вони там робитимуть?",
+"ru": "Что они там будут делать?",
+"en": "What will they do there?",
+"vi": "Các em sẽ làm gì ở đó?"
+},
+"Prohlédneme si zámek a potom půjdeme na oběd.": {
+"uk": "Оглянемо замок, а потім підемо на обід.",
+"ru": "Осмотрим замок, а потом пойдём на обед.",
+"en": "We will look around the castle and then go for lunch.",
+"vi": "Cả lớp xem lâu đài rồi đi ăn trưa."
+},
+"Může mít syn s sebou mobil?": {
+"uk": "Чи може син мати із собою мобільний?",
+"ru": "Можно ли сыну взять с собой мобильный?",
+"en": "Can my son have his mobile with him?",
+"vi": "Con tôi mang điện thoại theo được không?"
+},
+"Ano, ale jen v batohu.": {
+"uk": "Так, але тільки в рюкзаку.",
+"ru": "Да, но только в рюкзаке.",
+"en": "Yes, but only in his backpack.",
+"vi": "Được, nhưng chỉ để trong ba lô."
+},
+"Čím pojedou je otázka na dopravu: autobusem, vlakem. A pozor, ptáte se na děti, takže pojedou a budou dělat, ne pojedete.": {
+"uk": "Čím pojedou — запитання про транспорт: autobusem, vlakem. І увага, ви питаєте про дітей, тому pojedou і budou dělat, а не pojedete.",
+"ru": "Čím pojedou — вопрос о транспорте: autobusem, vlakem. И внимание, вы спрашиваете о детях, поэтому pojedou и budou dělat, а не pojedete.",
+"en": "Čím pojedou asks about transport: autobusem, vlakem. And careful, you are asking about the children, so pojedou and budou dělat, not pojedete.",
+"vi": "Čím pojedou là câu hỏi về phương tiện: autobusem, vlakem. Chú ý, bạn hỏi về các em, nên dùng pojedou và budou dělat, không phải pojedete."
+},
+"Shrnutí. Dnes jste položili šestnáct otázek. Tyhle se hodí skoro na každou kartu: V kolik hodin odjíždí autobus? Je tady šatna? Jakou máte otevírací dobu? Čím pojedou? Můžu tady fotit?": {
+"uk": "Підсумок. Сьогодні ви поставили шістнадцять запитань. Ці підходять майже до кожної картки: V kolik hodin odjíždí autobus? Je tady šatna? Jakou máte otevírací dobu? Čím pojedou? Můžu tady fotit?",
+"ru": "Итог. Сегодня вы задали шестнадцать вопросов. Эти подходят почти к каждой карточке: V kolik hodin odjíždí autobus? Je tady šatna? Jakou máte otevírací dobu? Čím pojedou? Můžu tady fotit?",
+"en": "Summary. Today you asked sixteen questions. These fit almost every card: V kolik hodin odjíždí autobus? Je tady šatna? Jakou máte otevírací dobu? Čím pojedou? Můžu tady fotit?",
+"vi": "Tóm tắt. Hôm nay bạn đã đặt mười sáu câu hỏi. Những câu này hợp với hầu hết các thẻ: V kolik hodin odjíždí autobus? Je tady šatna? Jakou máte otevírací dobu? Čím pojedou? Můžu tady fotit?"
+},
+"V příštím díle: Karty 13 až 16. Negarantujeme, že dostanete přesně tyto úlohy, ale pravidelný trénink vám pomůže u každého zadání. Celé testy s vyhodnocením najdete na webu Zkouška A2 nanečisto. Odkaz je v popisu. Hodně štěstí!": {
+"uk": "У наступному випуску: Картки 13–16. Не гарантуємо, що ви отримаєте саме ці завдання, але регулярне тренування допоможе вам у будь-якому завданні. Цілі тести з оцінкою є на сайті Zkouška A2 nanečisto. Посилання в описі. Успіху!",
+"ru": "В следующем выпуске: Карточки 13–16. Не гарантируем, что вы получите именно эти задания, но регулярная тренировка поможет вам в любом задании. Целые тесты с оценкой есть на сайте Zkouška A2 nanečisto. Ссылка в описании. Удачи!",
+"en": "In the next episode: Cards 13–16. We do not guarantee you will get exactly these tasks, but regular practice will help you with any task. Complete tests with scoring are on the Zkouška A2 nanečisto website. The link is in the description. Good luck!",
+"vi": "Tập tiếp theo: Thẻ 13–16. Chúng tôi không đảm bảo bạn gặp đúng các đề này, nhưng luyện tập đều đặn sẽ giúp bạn với mọi đề. Bài thi đầy đủ có chấm điểm ở trang Zkouška A2 nanečisto. Đường dẫn ở phần mô tả. Chúc may mắn!"
+}
+}

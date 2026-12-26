@@ -1,0 +1,191 @@
+1
+00:00:00,203 --> 00:00:15,157
+Mỗi thẻ bạn có khoảng một phút. Câu hỏi tự đặt hãy chuẩn bị theo mẫu: Můžu? hoặc Je tam? Cuối cuộc nói chuyện chào lịch sự: děkuju, na shledanou. Giám khảo sẽ đánh giá cao.
+
+2
+00:00:16,303 --> 00:00:20,994
+Thẻ 13: Thuốc cho con trai. Đã ra khi thi 1 lần.
+
+3
+00:00:21,837 --> 00:00:26,017
+Bạn ở hiệu thuốc. Bạn muốn mua thuốc cho con trai. Hãy đặt câu hỏi.
+
+4
+00:00:30,837 --> 00:00:32,230
+Thuốc đó giá bao nhiêu?
+
+5
+00:00:32,770 --> 00:00:34,256
+Giá một trăm hai mươi korun.
+
+6
+00:00:38,970 --> 00:00:40,874
+Con trai tôi uống mấy lần một ngày?
+
+7
+00:00:41,403 --> 00:00:42,843
+Ba lần một ngày sau khi ăn.
+
+8
+00:00:47,603 --> 00:00:49,043
+Có dạng nhỏ giọt không?
+
+9
+00:00:49,603 --> 00:00:52,250
+Có, có cả dạng nhỏ giọt cho trẻ em.
+
+10
+00:00:56,370 --> 00:00:58,170
+Có cần đơn thuốc không?
+
+11
+00:00:59,003 --> 00:01:01,046
+Không, thuốc này không cần đơn.
+
+12
+00:01:01,803 --> 00:01:08,072
+Kolikrát denně hỏi về tần suất. Hãy học như một từ: kolikrát denně, kolikrát týdně.
+
+13
+00:01:09,303 --> 00:01:14,412
+Thẻ 14: Thẻ bảo hiểm. Đã ra khi thi 1 lần.
+
+14
+00:01:15,237 --> 00:01:20,717
+Bạn ở công ty bảo hiểm y tế. Bạn bị mất thẻ bảo hiểm. Hãy đặt câu hỏi.
+
+15
+00:01:25,537 --> 00:01:27,209
+Thẻ mới giá bao nhiêu?
+
+16
+00:01:27,737 --> 00:01:29,873
+Thẻ mới giá một trăm korun.
+
+17
+00:01:34,603 --> 00:01:36,228
+Tôi cần mang giấy tờ gì?
+
+18
+00:01:36,770 --> 00:01:38,860
+Mang hộ chiếu và giấy tờ cư trú.
+
+19
+00:01:43,570 --> 00:01:45,010
+Mất bao lâu?
+
+20
+00:01:45,570 --> 00:01:46,778
+Khoảng ba tuần.
+
+21
+00:01:51,537 --> 00:01:52,884
+Quý vị gửi thẻ về nhà cho tôi chứ?
+
+22
+00:01:53,437 --> 00:01:55,666
+Có, chúng tôi sẽ gửi qua bưu điện đến địa chỉ của bạn.
+
+23
+00:01:56,403 --> 00:02:05,645
+Doklady là giấy tờ như hộ chiếu hoặc căn cước. Câu Jaké doklady mám přinést? dùng được ở cơ quan, bưu điện và ngân hàng.
+
+24
+00:02:06,870 --> 00:02:16,298
+Trước khi tiếp tục: bạn đã nhận thẻ nào khi thi? Hãy viết vào bình luận, bạn sẽ giúp người khác. Nếu loạt video này giúp ích, hãy đăng ký kênh.
+
+25
+00:02:17,498 --> 00:02:21,631
+Thẻ 15: Khóa nhảy. Đã ra khi thi 1 lần.
+
+26
+00:02:22,465 --> 00:02:27,295
+Bạn ở phòng tập nhảy. Bạn muốn đăng ký khóa nhảy. Hãy đặt câu hỏi.
+
+27
+00:02:32,131 --> 00:02:33,710
+Khóa nhảy giá bao nhiêu?
+
+28
+00:02:34,265 --> 00:02:37,330
+Khóa học giá hai nghìn korun cho mười buổi.
+
+29
+00:02:41,448 --> 00:02:42,998
+Các buổi học khi nào?
+
+30
+00:02:43,831 --> 00:02:46,385
+Buổi học vào bảy giờ tối thứ Năm hằng tuần.
+
+31
+00:02:51,131 --> 00:02:52,571
+Đi học tôi cần gì?
+
+32
+00:02:53,131 --> 00:02:54,896
+Giày thoải mái và đồ uống.
+
+33
+00:02:58,998 --> 00:03:00,898
+Tôi đi cùng vợ được không?
+
+34
+00:03:01,765 --> 00:03:03,530
+Được, chúng tôi rất hoan nghênh các cặp đôi.
+
+35
+00:03:04,265 --> 00:03:12,206
+Câu hỏi tự đặt có thể về chính bạn: Můžu přijít s manželkou? Můžu přijít s dítětem? Tự nhiên và ngữ pháp đơn giản.
+
+36
+00:03:13,431 --> 00:03:18,354
+Thẻ 16: Bàn cho mười người. Đã ra khi thi 1 lần.
+
+37
+00:03:19,198 --> 00:03:24,539
+Bạn gọi điện đến nhà hàng. Bạn muốn đặt bàn cho bữa tiệc. Hãy đặt câu hỏi.
+
+38
+00:03:29,365 --> 00:03:31,223
+Tối thứ Bảy có mở cửa không?
+
+39
+00:03:31,765 --> 00:03:34,273
+Có, thứ Bảy chúng tôi mở đến nửa đêm.
+
+40
+00:03:38,998 --> 00:03:40,716
+Có nhạc và khiêu vũ không?
+
+41
+00:03:41,265 --> 00:03:43,169
+Có, từ tám giờ có nhạc sống.
+
+42
+00:03:47,898 --> 00:03:49,616
+Có món chay không?
+
+43
+00:03:50,165 --> 00:03:52,348
+Có, chúng tôi có ba món chay.
+
+44
+00:03:57,098 --> 00:03:59,281
+Tôi đặt bàn cho mười người được không?
+
+45
+00:03:59,831 --> 00:04:01,410
+Được, tên người đặt là gì?
+
+46
+00:04:02,165 --> 00:04:10,339
+Hãy luyện số thật to: pro deset lidí, pro dvanáct osob, v osm večer. Khi đặt bàn hầu như luôn có con số hoặc giờ.
+
+47
+00:04:11,565 --> 00:04:26,983
+Tóm tắt. Hôm nay bạn đã đặt mười sáu câu hỏi. Những câu này hợp với hầu hết các thẻ: Kolikrát denně? Potřebuju recept? Jaké doklady mám přinést? Můžu přijít s manželkou? Můžu rezervovat stůl?
+
+48
+00:04:28,428 --> 00:04:45,425
+Tập tiếp theo: Câu chuyện 9–11. Chúng tôi không đảm bảo bạn gặp đúng các đề này, nhưng luyện tập đều đặn sẽ giúp bạn với mọi đề. Trên trang Zkouška A2 nanečisto bạn viết e-mail và web đếm số từ. Đường dẫn ở phần mô tả. Chúc may mắn!

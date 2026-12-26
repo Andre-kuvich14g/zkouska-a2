@@ -1,0 +1,296 @@
+{
+"Mluvení, úloha dvě. Vy se ptáte a zkoušející odpovídá. Dnes máte čtyři karty, které lidé u zkoušky opravdu dostali. Ke každé otázce máte pár sekund. Ptejte se nahlas a potom si poslechněte vzor.": {
+"uk": "Говоріння, завдання друге. Питаєте ви, а екзаменатор відповідає. Сьогодні у вас чотири картки, які люди справді отримали на іспиті. На кожне запитання маєте кілька секунд. Питайте вголос, а потім послухайте зразок.",
+"ru": "Говорение, задание второе. Спрашиваете вы, а экзаменатор отвечает. Сегодня у вас четыре карточки, которые люди действительно получили на экзамене. На каждый вопрос есть несколько секунд. Спрашивайте вслух, а потом послушайте образец.",
+"en": "Speaking, task two. You ask and the examiner answers. Today you have four cards that people really got at the exam. You have a few seconds for each question. Ask out loud and then listen to the model.",
+"vi": "Phần nói, bài hai. Bạn hỏi và giám khảo trả lời. Hôm nay có bốn thẻ mà mọi người thật sự nhận được khi thi. Mỗi câu hỏi bạn có vài giây. Hãy hỏi to rồi nghe câu mẫu."
+},
+"Malý trik, který dělá dojem. Zkoušející vám na otázku odpoví. Poslouchejte a krátce reagujte: děkuju, dobře, to je skvělé. Teprve potom položte další otázku. Je to přirozený rozhovor, ne výslech.": {
+"uk": "Маленький трюк, який справляє враження. Екзаменатор відповість на ваше запитання. Слухайте й коротко реагуйте: děkuju, dobře, to je skvělé. І лише потім ставте наступне запитання. Це природна розмова, а не допит.",
+"ru": "Маленький трюк, который производит впечатление. Экзаменатор ответит на ваш вопрос. Слушайте и коротко реагируйте: děkuju, dobře, to je skvělé. И только потом задавайте следующий вопрос. Это естественный разговор, а не допрос.",
+"en": "A small trick that impresses. The examiner answers your question. Listen and react briefly: děkuju, dobře, to je skvělé. Only then ask the next question. It is a natural conversation, not an interrogation.",
+"vi": "Một mẹo nhỏ gây ấn tượng. Giám khảo sẽ trả lời câu hỏi của bạn. Hãy nghe và phản ứng ngắn: děkuju, dobře, to je skvělé. Sau đó mới hỏi câu tiếp. Đây là cuộc trò chuyện tự nhiên, không phải thẩm vấn."
+},
+"Karta 5: Recepce hotelu. U zkoušky padla dvakrát.": {
+"uk": "Картка 5: Рецепція готелю. На іспиті траплялося двічі.",
+"ru": "Карточка 5: Ресепшен отеля. На экзамене встречалось два раза.",
+"en": "Card 5: Hotel reception. Came up at the exam twice.",
+"vi": "Thẻ 5: Lễ tân khách sạn. Đã ra khi thi 2 lần."
+},
+"Jste na recepci hotelu. Ubytováváte se. Zeptejte se.": {
+"uk": "Ви на рецепції готелю. Заселяєтеся. Поставте запитання.",
+"ru": "Вы на ресепшене отеля. Заселяетесь. Задайте вопросы.",
+"en": "You are at a hotel reception, checking in. Ask questions.",
+"vi": "Bạn đang ở lễ tân khách sạn để nhận phòng. Hãy đặt câu hỏi."
+},
+"V kolik hodin je snídaně?": {
+"uk": "О котрій годині сніданок?",
+"ru": "Во сколько завтрак?",
+"en": "What time is breakfast?",
+"vi": "Bữa sáng lúc mấy giờ?"
+},
+"Snídaně je od sedmi do deseti.": {
+"uk": "Сніданок із сьомої до десятої.",
+"ru": "Завтрак с семи до десяти.",
+"en": "Breakfast is from seven to ten.",
+"vi": "Bữa sáng từ bảy đến mười giờ."
+},
+"Můžu v pokoji kouřit?": {
+"uk": "Можна курити в номері?",
+"ru": "Можно курить в номере?",
+"en": "Can I smoke in the room?",
+"vi": "Tôi hút thuốc trong phòng được không?"
+},
+"Ne, v pokoji se nekouří. Kouřit můžete venku.": {
+"uk": "Ні, у номері не курять. Курити можна надворі.",
+"ru": "Нет, в номере не курят. Курить можно на улице.",
+"en": "No, there is no smoking in the room. You can smoke outside.",
+"vi": "Không, trong phòng không được hút thuốc. Bạn có thể hút bên ngoài."
+},
+"Je tady parkoviště?": {
+"uk": "Тут є парковка?",
+"ru": "Здесь есть парковка?",
+"en": "Is there a car park here?",
+"vi": "Ở đây có bãi đỗ xe không?"
+},
+"Ano, parkoviště je za hotelem a je zdarma.": {
+"uk": "Так, парковка за готелем, вона безкоштовна.",
+"ru": "Да, парковка за отелем, она бесплатная.",
+"en": "Yes, the car park is behind the hotel and it is free.",
+"vi": "Có, bãi đỗ xe ở sau khách sạn và miễn phí."
+},
+"Jaké je heslo na wifi?": {
+"uk": "Який пароль від Wi-Fi?",
+"ru": "Какой пароль от Wi-Fi?",
+"en": "What is the Wi-Fi password?",
+"vi": "Mật khẩu wifi là gì?"
+},
+"Heslo je napsané na klíči od pokoje.": {
+"uk": "Пароль написаний на ключі від номера.",
+"ru": "Пароль написан на ключе от номера.",
+"en": "The password is written on the room key.",
+"vi": "Mật khẩu ghi trên chìa khóa phòng."
+},
+"Když chcete znát čas, ptejte se: V kolik hodin? Otázka Kdy? je taky správně, ale v kolik hodin zní přesněji a odpověď je jasná.": {
+"uk": "Коли хочете дізнатися час, питайте: V kolik hodin? Запитання Kdy? теж правильне, але v kolik hodin звучить точніше, і відповідь зрозуміла.",
+"ru": "Когда хотите узнать время, спрашивайте: V kolik hodin? Вопрос Kdy? тоже правильный, но v kolik hodin звучит точнее, и ответ понятен.",
+"en": "When you want to know the time, ask: V kolik hodin? The question Kdy? is also correct, but v kolik hodin is more precise and the answer is clear.",
+"vi": "Khi muốn biết giờ, hãy hỏi: V kolik hodin? Câu Kdy? cũng đúng, nhưng v kolik hodin chính xác hơn và câu trả lời rõ ràng."
+},
+"Karta 6: Černá bunda. U zkoušky padla dvakrát.": {
+"uk": "Картка 6: Чорна куртка. На іспиті траплялося двічі.",
+"ru": "Карточка 6: Чёрная куртка. На экзамене встречалось два раза.",
+"en": "Card 6: Black jacket. Came up at the exam twice.",
+"vi": "Thẻ 6: Áo khoác đen. Đã ra khi thi 2 lần."
+},
+"Jste v obchodě s oblečením. Líbí se vám černá bunda. Zeptejte se prodavačky.": {
+"uk": "Ви в магазині одягу. Вам подобається чорна куртка. Запитайте продавчиню.",
+"ru": "Вы в магазине одежды. Вам нравится чёрная куртка. Спросите продавщицу.",
+"en": "You are in a clothes shop. You like a black jacket. Ask the shop assistant.",
+"vi": "Bạn ở cửa hàng quần áo. Bạn thích chiếc áo khoác đen. Hãy hỏi cô bán hàng."
+},
+"Z jakého materiálu je ta bunda?": {
+"uk": "З якого матеріалу ця куртка?",
+"ru": "Из какого материала эта куртка?",
+"en": "What material is the jacket made of?",
+"vi": "Áo khoác này làm bằng chất liệu gì?"
+},
+"Je z kůže a uvnitř má teplou podšívku.": {
+"uk": "Вона зі шкіри, а всередині має теплу підкладку.",
+"ru": "Она из кожи, а внутри тёплая подкладка.",
+"en": "It is leather and has a warm lining inside.",
+"vi": "Áo bằng da và có lớp lót ấm bên trong."
+},
+"Kolik stojí?": {
+"uk": "Скільки коштує?",
+"ru": "Сколько стоит?",
+"en": "How much is it?",
+"vi": "Giá bao nhiêu?"
+},
+"Stojí dva tisíce devět set korun.": {
+"uk": "Коштує дві тисячі дев'ятсот крон.",
+"ru": "Стоит две тысячи девятьсот крон.",
+"en": "It costs two thousand nine hundred crowns.",
+"vi": "Giá hai nghìn chín trăm korun."
+},
+"Máte ji ve velikosti L?": {
+"uk": "Є вона в розмірі L?",
+"ru": "Есть она в размере L?",
+"en": "Do you have it in size L?",
+"vi": "Có cỡ L không?"
+},
+"Ano, velikost L tady máme.": {
+"uk": "Так, розмір L у нас є.",
+"ru": "Да, размер L у нас есть.",
+"en": "Yes, we have size L here.",
+"vi": "Có, chúng tôi có cỡ L."
+},
+"Můžu si ji vyzkoušet?": {
+"uk": "Можна її приміряти?",
+"ru": "Можно её примерить?",
+"en": "Can I try it on?",
+"vi": "Tôi thử được không?"
+},
+"Samozřejmě, kabinky jsou vzadu.": {
+"uk": "Звичайно, примірочні ззаду.",
+"ru": "Конечно, примерочные сзади.",
+"en": "Of course, the fitting rooms are at the back.",
+"vi": "Dĩ nhiên, phòng thử ở phía sau."
+},
+"Bunda je ona, takže: máte ji, můžu si ji vyzkoušet. Zájmeno ji je malé slovo, ale zkoušející ho slyší.": {
+"uk": "Bunda — «вона», тому: máte ji, můžu si ji vyzkoušet. Займенник ji — маленьке слово, але екзаменатор його чує.",
+"ru": "Bunda — «она», поэтому: máte ji, můžu si ji vyzkoušet. Местоимение ji — маленькое слово, но экзаменатор его слышит.",
+"en": "Bunda is feminine, so: máte ji, můžu si ji vyzkoušet. The pronoun ji is a small word, but the examiner hears it.",
+"vi": "Bunda là giống cái, nên: máte ji, můžu si ji vyzkoušet. Đại từ ji là từ nhỏ nhưng giám khảo nghe thấy."
+},
+"Než budeme pokračovat: jakou kartu jste dostali u zkoušky vy? Napište to do komentáře, pomůžete tím ostatním. A jestli vám tahle řada pomáhá, odebírejte kanál.": {
+"uk": "Перш ніж продовжимо: яку картку отримали на іспиті ви? Напишіть у коментарі — ви допоможете іншим. І якщо ця серія вам допомагає, підпишіться на канал.",
+"ru": "Прежде чем продолжить: какую карточку получили на экзамене вы? Напишите в комментарии — вы поможете другим. И если эта серия вам помогает, подпишитесь на канал.",
+"en": "Before we continue: which card did you get at the exam? Write it in the comments, you will help others. And if this series helps you, subscribe to the channel.",
+"vi": "Trước khi tiếp tục: bạn đã nhận thẻ nào khi thi? Hãy viết vào bình luận, bạn sẽ giúp người khác. Nếu loạt video này giúp ích, hãy đăng ký kênh."
+},
+"Karta 7: Balík na poště. U zkoušky padla dvakrát.": {
+"uk": "Картка 7: Посилка на пошті. На іспиті траплялося двічі.",
+"ru": "Карточка 7: Посылка на почте. На экзамене встречалось два раза.",
+"en": "Card 7: Parcel at the post office. Came up at the exam twice.",
+"vi": "Thẻ 7: Bưu kiện ở bưu điện. Đã ra khi thi 2 lần."
+},
+"Jste na poště. Chcete poslat balík na Ukrajinu. Zeptejte se.": {
+"uk": "Ви на пошті. Хочете відправити посилку в Україну. Поставте запитання.",
+"ru": "Вы на почте. Хотите отправить посылку в Украину. Задайте вопросы.",
+"en": "You are at the post office. You want to send a parcel to Ukraine. Ask questions.",
+"vi": "Bạn ở bưu điện. Bạn muốn gửi bưu kiện sang Ukraina. Hãy đặt câu hỏi."
+},
+"Kolik stojí poslat balík na Ukrajinu?": {
+"uk": "Скільки коштує відправити посилку в Україну?",
+"ru": "Сколько стоит отправить посылку в Украину?",
+"en": "How much does it cost to send a parcel to Ukraine?",
+"vi": "Gửi bưu kiện sang Ukraina giá bao nhiêu?"
+},
+"Balík do pěti kil stojí asi osm set korun.": {
+"uk": "Посилка до п'яти кілограмів коштує приблизно вісімсот крон.",
+"ru": "Посылка до пяти килограммов стоит примерно восемьсот крон.",
+"en": "A parcel up to five kilos costs about eight hundred crowns.",
+"vi": "Bưu kiện dưới năm ký giá khoảng tám trăm korun."
+},
+"Co je zakázáno posílat?": {
+"uk": "Що заборонено надсилати?",
+"ru": "Что запрещено отправлять?",
+"en": "What is it forbidden to send?",
+"vi": "Những gì bị cấm gửi?"
+},
+"Nesmíte posílat léky, alkohol a peníze.": {
+"uk": "Не можна надсилати ліки, алкоголь і гроші.",
+"ru": "Нельзя отправлять лекарства, алкоголь и деньги.",
+"en": "You must not send medicine, alcohol or money.",
+"vi": "Không được gửi thuốc, rượu và tiền."
+},
+"Jak dlouho to jde?": {
+"uk": "Скільки часу це йде?",
+"ru": "Сколько это идёт?",
+"en": "How long does it take?",
+"vi": "Gửi mất bao lâu?"
+},
+"Balík tam bude asi za deset dní.": {
+"uk": "Посилка буде там приблизно за десять днів.",
+"ru": "Посылка будет там примерно через десять дней.",
+"en": "The parcel will be there in about ten days.",
+"vi": "Bưu kiện sẽ đến sau khoảng mười ngày."
+},
+"Můžu balík pojistit?": {
+"uk": "Можна застрахувати посилку?",
+"ru": "Можно застраховать посылку?",
+"en": "Can I insure the parcel?",
+"vi": "Tôi mua bảo hiểm cho bưu kiện được không?"
+},
+"Ano, pojištění stojí padesát korun.": {
+"uk": "Так, страхування коштує п'ятдесят крон.",
+"ru": "Да, страховка стоит пятьдесят крон.",
+"en": "Yes, insurance costs fifty crowns.",
+"vi": "Được, bảo hiểm giá năm mươi korun."
+},
+"Neznáte slovo zakázáno? Zeptejte se: Co nesmím posílat? Znamená to totéž a zkoušející to přijme.": {
+"uk": "Не знаєте слова zakázáno? Запитайте: Co nesmím posílat? Це означає те саме, і екзаменатор це прийме.",
+"ru": "Не знаете слова zakázáno? Спросите: Co nesmím posílat? Это значит то же самое, и экзаменатор это примет.",
+"en": "You do not know the word zakázáno? Ask: Co nesmím posílat? It means the same and the examiner will accept it.",
+"vi": "Không biết từ zakázáno? Hãy hỏi: Co nesmím posílat? Nghĩa như nhau và giám khảo chấp nhận."
+},
+"Karta 8: Auto z autobazaru. U zkoušky padla třikrát.": {
+"uk": "Картка 8: Авто з автосалону вживаних машин. На іспиті траплялося тричі.",
+"ru": "Карточка 8: Машина из салона подержанных авто. На экзамене встречалось три раза.",
+"en": "Card 8: A used car. Came up at the exam three times.",
+"vi": "Thẻ 8: Ô tô cũ. Đã ra khi thi 3 lần."
+},
+"Jste v autobazaru. Chcete koupit auto. Zeptejte se.": {
+"uk": "Ви в автосалоні вживаних авто. Хочете купити машину. Поставте запитання.",
+"ru": "Вы в салоне подержанных авто. Хотите купить машину. Задайте вопросы.",
+"en": "You are at a used-car dealer. You want to buy a car. Ask questions.",
+"vi": "Bạn ở cửa hàng ô tô cũ. Bạn muốn mua xe. Hãy đặt câu hỏi."
+},
+"Kolik stojí to auto?": {
+"uk": "Скільки коштує це авто?",
+"ru": "Сколько стоит эта машина?",
+"en": "How much is the car?",
+"vi": "Chiếc xe này giá bao nhiêu?"
+},
+"Stojí sto osmdesát tisíc korun.": {
+"uk": "Коштує сто вісімдесят тисяч крон.",
+"ru": "Стоит сто восемьдесят тысяч крон.",
+"en": "It costs one hundred and eighty thousand crowns.",
+"vi": "Giá một trăm tám mươi nghìn korun."
+},
+"Mělo to auto nehodu?": {
+"uk": "Це авто було в аварії?",
+"ru": "Эта машина была в аварии?",
+"en": "Has the car had an accident?",
+"vi": "Xe này từng bị tai nạn chưa?"
+},
+"Ne, nehodu nemělo a technický stav je výborný.": {
+"uk": "Ні, в аварії не було, і технічний стан відмінний.",
+"ru": "Нет, в аварии не была, и техническое состояние отличное.",
+"en": "No, it has not had an accident and its technical condition is excellent.",
+"vi": "Chưa, xe chưa bị tai nạn và tình trạng kỹ thuật rất tốt."
+},
+"Kolik má najeto kilometrů?": {
+"uk": "Який у нього пробіг?",
+"ru": "Какой у неё пробег?",
+"en": "How many kilometres has it done?",
+"vi": "Xe đã chạy bao nhiêu cây số?"
+},
+"Má najeto devadesát tisíc kilometrů.": {
+"uk": "Пробіг дев'яносто тисяч кілометрів.",
+"ru": "Пробег девяносто тысяч километров.",
+"en": "It has done ninety thousand kilometres.",
+"vi": "Xe đã chạy chín mươi nghìn cây số."
+},
+"Můžu se projet?": {
+"uk": "Можна проїхатися?",
+"ru": "Можно прокатиться?",
+"en": "Can I take it for a test drive?",
+"vi": "Tôi lái thử được không?"
+},
+"Ano, můžeme jet hned teď.": {
+"uk": "Так, можемо їхати просто зараз.",
+"ru": "Да, можем поехать прямо сейчас.",
+"en": "Yes, we can go right now.",
+"vi": "Được, chúng ta đi ngay bây giờ."
+},
+"Auto je ono, takže: mělo nehodu, ne měl. A slovo technický stav lidi neznali. Zeptejte se prostě: Je to auto v pořádku?": {
+"uk": "Auto — середній рід, тому: mělo nehodu, а не měl. А слів technický stav люди не знали. Запитайте просто: Je to auto v pořádku?",
+"ru": "Auto — средний род, поэтому: mělo nehodu, а не měl. А слов technický stav люди не знали. Спросите просто: Je to auto v pořádku?",
+"en": "Auto is neuter, so: mělo nehodu, not měl. And people did not know the words technický stav. Simply ask: Je to auto v pořádku?",
+"vi": "Auto là giống trung, nên: mělo nehodu, không phải měl. Nhiều người không biết technický stav. Hãy hỏi đơn giản: Je to auto v pořádku?"
+},
+"Shrnutí. Dnes jste položili šestnáct otázek. Tyhle se hodí skoro na každou kartu: V kolik hodin je snídaně? Můžu si ji vyzkoušet? Co nesmím posílat? Kolik má najeto? Můžu se projet?": {
+"uk": "Підсумок. Сьогодні ви поставили шістнадцять запитань. Ці підходять майже до кожної картки: V kolik hodin je snídaně? Můžu si ji vyzkoušet? Co nesmím posílat? Kolik má najeto? Můžu se projet?",
+"ru": "Итог. Сегодня вы задали шестнадцать вопросов. Эти подходят почти к каждой карточке: V kolik hodin je snídaně? Můžu si ji vyzkoušet? Co nesmím posílat? Kolik má najeto? Můžu se projet?",
+"en": "Summary. Today you asked sixteen questions. These fit almost every card: V kolik hodin je snídaně? Můžu si ji vyzkoušet? Co nesmím posílat? Kolik má najeto? Můžu se projet?",
+"vi": "Tóm tắt. Hôm nay bạn đã đặt mười sáu câu hỏi. Những câu này hợp với hầu hết các thẻ: V kolik hodin je snídaně? Můžu si ji vyzkoušet? Co nesmím posílat? Kolik má najeto? Můžu se projet?"
+},
+"V příštím díle: Karty 9 až 12. Negarantujeme, že dostanete přesně tyto úlohy, ale pravidelný trénink vám pomůže u každého zadání. Na webu Zkouška A2 nanečisto vás web poslouchá a odpovídá jako zkoušející. Odkaz je v popisu. Hodně štěstí!": {
+"uk": "У наступному випуску: Картки 9–12. Не гарантуємо, що ви отримаєте саме ці завдання, але регулярне тренування допоможе вам у будь-якому завданні. На сайті Zkouška A2 nanečisto програма слухає вас і відповідає, як екзаменатор. Посилання в описі. Успіху!",
+"ru": "В следующем выпуске: Карточки 9–12. Не гарантируем, что вы получите именно эти задания, но регулярная тренировка поможет вам в любом задании. На сайте Zkouška A2 nanečisto программа слушает вас и отвечает, как экзаменатор. Ссылка в описании. Удачи!",
+"en": "In the next episode: Cards 9–12. We do not guarantee you will get exactly these tasks, but regular practice will help you with any task. On the Zkouška A2 nanečisto website, the site listens and answers like an examiner. The link is in the description. Good luck!",
+"vi": "Tập tiếp theo: Thẻ 9–12. Chúng tôi không đảm bảo bạn gặp đúng các đề này, nhưng luyện tập đều đặn sẽ giúp bạn với mọi đề. Trên trang Zkouška A2 nanečisto, web nghe bạn và trả lời như giám khảo. Đường dẫn ở phần mô tả. Chúc may mắn!"
+}
+}
