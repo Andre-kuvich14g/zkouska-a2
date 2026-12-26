@@ -51,11 +51,11 @@ chap('Rozcvička: 12 vánočních slov')
 add(dict(kind='cz-part', chip='ROZCVIČKA', t='Vánoční slova', facts=[('12 slov', 'poslouchejte'), ('2 sekundy', 'opakujte nahlas')], uk='Розминка: 12 різдвяних слів. Слухайте й повторюйте вголос.'),
     'Nejdřív malá rozcvička. Dvanáct vánočních slov, která budete potřebovat. Poslouchejte a opakujte nahlas.', pad=0.8, sec='z')
 for i, (w, uk, ru, en, vi, om, ex) in enumerate(V['words'], 1):
-    add(dict(kind='bx-word', i=i, tot=len(V['words']), w=w, uk=uk, ru=ru, en=en, vi=vi, om=om, ex=ex), f'{w[0].upper() + w[1:]}. {ex}', v=EL_F, pad=2.2, sec='z')
+    add(dict(kind='bx-word', i=i, tot=len(V['words']), w=w, uk=uk, ru=ru, en=en, vi=vi, om=om, exm=ex), f'{w[0].upper() + w[1:]}. {ex}', v=EL_F, pad=2.2, sec='z')
 chap('Vánoce v Česku')
-add(dict(kind='bx-word', i=0, tot=0, chip='VÁNOCE V ČESKU', w='Jak slaví Češi?', uk='Коротко про чеські різдвяні традиції', om='1F384', ex='Šest českých tradic'), 'Víte, jak slaví Vánoce Češi? Tady je šest českých tradic. Můžou se vám hodit i u zkoušky.', pad=0.8, sec='z')
+add(dict(kind='bx-word', i=0, tot=0, chip='VÁNOCE V ČESKU', w='Jak slaví Češi?', uk='Коротко про чеські різдвяні традиції', om='1F384', exm='Šest českých tradic'), 'Víte, jak slaví Vánoce Češi? Tady je šest českých tradic. Můžou se vám hodit i u zkoušky.', pad=0.8, sec='z')
 for om, w, cs, uk in V['trad']:
-    add(dict(kind='bx-word', i=0, tot=0, chip='VÁNOCE V ČESKU', w=w, uk=uk, om=om, ex=cs), cs, v=EL_F, pad=1.2, sec='z')
+    add(dict(kind='bx-word', i=0, tot=0, chip='VÁNOCE V ČESKU', w=w, uk=uk, om=om, exm=cs), cs, v=EL_F, pad=1.2, sec='z')
 chap('Jak se zkouška skládá')
 add(dict(kind='cz-part', chip='JAK SE ZKOUŠKA SKLÁDÁ', t='Dvě části', facts=[('Písemná', 'čtení, psaní, poslech'), ('70 bodů', 'minimum 42'), ('Ústní', 'mluvení'), ('40 bodů', 'minimum 24')], uk='Письмова частина — 70 балів (мінімум 42), усна — 40 балів (мінімум 24). Треба скласти обидві.'),
     'Zkouška má dvě části. Písemná část má sedmdesát bodů a potřebujete aspoň čtyřicet dva. Ústní část má čtyřicet bodů a potřebujete aspoň dvacet čtyři. Musíte udělat obě části.', pad=1.0, sec='z')
@@ -185,6 +185,20 @@ add(dict(pb, kind='p-task'), 'E-mail navíc. ' + px['situation'] + ' Napište mi
 mb = dict(kind='p-model', subj=px['subject'], to=px['to'], greet=px['greet'], sents=px['sents'], close=px['close'], pr=px['prompts'], zpart=BN)
 add(dict(mb, hi=-1), px['greet'], pad=0.1, sec='p')
 for i, x in enumerate(px['sents']): add(dict(mb, hi=i), x, pad=0.2, sec='p')
+chapx('Poslouchejte a opakujte: slova, odpovědi, příběhy')
+RP = 'Poslouchejte a opakujte'
+add(dict(kind='cz-part', chip='OPAKOVÁNÍ', t='Poslouchejte a opakujte', facts=[('12 slov', 'vánoční slovník'), ('20 odpovědí', 'Mluvení 1'), ('2 příběhy', 'minulý čas')], uk='Велике повторення: слухайте речення й повторюйте його вголос. Можна вже без екрана — у навушниках.'), 'Poslouchejte a opakujte nahlas.', pad=1.6, sec='z')
+for i, (w, uk, ru, en, vi, om, ex) in enumerate(V['words'], 1):
+    add(dict(kind='bx-word', i=i, tot=len(V['words']), w=w, uk=uk, ru=ru, en=en, vi=vi, om=om, exm=ex, zpart=RP), f'{w[0].upper() + w[1:]}. {ex}', v=EL_F, pad=3.0, sec='z')
+qa = [(q, a, tp['topic']) for tp in V['speaking']['t1'] for q, a in zip(tp['questions'], tp['answers'])] + [(q, a, 'Vánoce') for q, a in V['qx']]
+for i, (q, a, tp) in enumerate(qa, 1):
+    b = dict(k=i, tot=len(qa), q=q, cz=tp, zpart=RP)
+    add(dict(b, kind='m-q'), q, v=EL_F, pad=0.5, sec='m')
+    add(dict(b, kind='m-a', a=a), a, pad=5.0, sec='m')
+t3 = V['speaking']['t3']; ss = [x.strip() for x in _re.split(r'(?<=[.!?])\s+', t3['model']) if x.strip()]
+b3 = dict(q=t3['q'], pics=[dict(t=x, om=o[0]) for x, o in zip(t3['pictures'], t3['om'])], scn=[gen.scene(x) for x in t3['scn']], name=t3['title'], zpart=RP)
+for i, x in enumerate(ss): add(dict(b3, kind='v-model', sents=ss, hi=i, map=t3['map']), x, pad=4.0, sec='v')
+for i, x in enumerate(V['vx']['model']): add(dict(vb, kind='v-model', sents=V['vx']['model'], hi=i, map=V['vx']['map'], zpart=RP), x, pad=3.6, sec='v')
 chapx('10 vánočních vět – opakujte')
 add(dict(kind='cz-part', chip='NA ZÁVĚR', t='10 vánočních vět', facts=[('Poslouchejte', 'větu česky'), ('Opakujte', 'nahlas')], uk='Наостанок 10 корисних речень про Різдво. Слухайте й повторюйте вголос.'),
     'Na závěr deset vět, které se vám budou hodit u zkoušky i v životě. Poslouchejte a opakujte nahlas.', pad=0.8, sec='z')
