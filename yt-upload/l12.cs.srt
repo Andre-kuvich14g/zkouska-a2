@@ -1,0 +1,439 @@
+1
+00:00:00,200 --> 00:00:09,576
+Poslech. Cvičný test číslo dvanáct. Uslyšíte pět úloh. Každou nahrávku uslyšíte dvakrát. Připravte si papír a tužku.
+
+2
+00:00:10,533 --> 00:00:21,894
+Úloha jedna. Uslyšíte pět krátkých dialogů. Ke každému dialogu vyberte jednu správnou odpověď A, B, C nebo D.
+
+3
+00:00:22,833 --> 00:00:24,033
+Číslo 1.
+
+4
+00:00:29,467 --> 00:00:31,789
+Dva lístky na film v osm hodin, prosím.
+
+5
+00:00:32,400 --> 00:00:35,637
+Jeden stojí sto šedesát, takže tři sta dvacet korun.
+
+6
+00:00:36,233 --> 00:00:37,485
+A s popcornem?
+
+7
+00:00:38,100 --> 00:00:40,083
+To je dalších šedesát korun.
+
+8
+00:00:42,433 --> 00:00:44,756
+Dva lístky na film v osm hodin, prosím.
+
+9
+00:00:45,367 --> 00:00:48,604
+Jeden stojí sto šedesát, takže tři sta dvacet korun.
+
+10
+00:00:49,200 --> 00:00:50,452
+A s popcornem?
+
+11
+00:00:51,067 --> 00:00:53,050
+To je dalších šedesát korun.
+
+12
+00:01:07,489 --> 00:01:08,192
+Číslo 2.
+
+13
+00:01:13,656 --> 00:01:16,292
+Kdy začínáš v nové práci? Zítra?
+
+14
+00:01:16,889 --> 00:01:19,342
+Ne, zítra je pátek. Začínám v pondělí.
+
+15
+00:01:19,956 --> 00:01:20,841
+A kde?
+
+16
+00:01:21,456 --> 00:01:22,995
+V lékárně na náměstí.
+
+17
+00:01:25,356 --> 00:01:27,992
+Kdy začínáš v nové práci? Zítra?
+
+18
+00:01:28,589 --> 00:01:31,042
+Ne, zítra je pátek. Začínám v pondělí.
+
+19
+00:01:31,656 --> 00:01:32,541
+A kde?
+
+20
+00:01:33,156 --> 00:01:34,695
+V lékárně na náměstí.
+
+21
+00:01:48,344 --> 00:01:49,126
+Číslo 3.
+
+22
+00:01:54,578 --> 00:01:57,815
+Mám čas do večera, ale nechci nosit kufr po městě.
+
+23
+00:01:58,411 --> 00:02:00,864
+Na nádraží je úschovna zavazadel.
+
+24
+00:02:01,478 --> 00:02:02,625
+Kolik stojí?
+
+25
+00:02:03,211 --> 00:02:05,952
+Sto korun na den. Tam ho můžete nechat.
+
+26
+00:02:08,311 --> 00:02:11,548
+Mám čas do večera, ale nechci nosit kufr po městě.
+
+27
+00:02:12,144 --> 00:02:14,598
+Na nádraží je úschovna zavazadel.
+
+28
+00:02:15,211 --> 00:02:16,358
+Kolik stojí?
+
+29
+00:02:16,944 --> 00:02:19,685
+Sto korun na den. Tam ho můžete nechat.
+
+30
+00:02:34,156 --> 00:02:35,015
+Číslo 4.
+
+31
+00:02:40,456 --> 00:02:41,995
+Proč jsi tak smutný?
+
+32
+00:02:42,589 --> 00:02:45,930
+Ztratil jsem peněženku. Byly v ní doklady i karta.
+
+33
+00:02:46,522 --> 00:02:49,211
+Musíš zavolat do banky a zablokovat kartu.
+
+34
+00:02:49,822 --> 00:02:51,022
+Už jsem volal.
+
+35
+00:02:53,356 --> 00:02:54,895
+Proč jsi tak smutný?
+
+36
+00:02:55,489 --> 00:02:58,830
+Ztratil jsem peněženku. Byly v ní doklady i karta.
+
+37
+00:02:59,422 --> 00:03:02,111
+Musíš zavolat do banky a zablokovat kartu.
+
+38
+00:03:02,722 --> 00:03:03,922
+Už jsem volal.
+
+39
+00:03:18,189 --> 00:03:18,996
+Číslo 5.
+
+40
+00:03:24,456 --> 00:03:25,942
+Dáte si velké pivo?
+
+41
+00:03:26,556 --> 00:03:28,539
+Ne, dnes řídím auto.
+
+42
+00:03:29,122 --> 00:03:30,269
+Tak malé?
+
+43
+00:03:30,856 --> 00:03:34,014
+Ani malé. Dám si nealkoholické pivo.
+
+44
+00:03:36,356 --> 00:03:37,842
+Dáte si velké pivo?
+
+45
+00:03:38,456 --> 00:03:40,439
+Ne, dnes řídím auto.
+
+46
+00:03:41,022 --> 00:03:42,169
+Tak malé?
+
+47
+00:03:42,756 --> 00:03:45,914
+Ani malé. Dám si nealkoholické pivo.
+
+48
+00:03:59,256 --> 00:04:10,721
+Úloha dvě. Uslyšíte pět krátkých oznámení. Ke každému vyberte jednu správnou odpověď A, B, C nebo D.
+
+49
+00:04:11,656 --> 00:04:12,515
+Číslo 6.
+
+50
+00:04:17,956 --> 00:04:30,727
+Upozornění pro obyvatele ulice Palackého: v sobotu od osmi do čtrnácti hodin bude vypnutá elektřina kvůli opravě. Ve středu a v pátek bude elektřina normálně.
+
+51
+00:04:33,089 --> 00:04:45,861
+Upozornění pro obyvatele ulice Palackého: v sobotu od osmi do čtrnácti hodin bude vypnutá elektřina kvůli opravě. Ve středu a v pátek bude elektřina normálně.
+
+52
+00:05:00,311 --> 00:05:01,223
+Číslo 7.
+
+53
+00:05:06,678 --> 00:05:13,076
+Při nákupu nad tisíc korun dostanete slevu sto korun na další nákup. Kupón platí do konce měsíce.
+
+54
+00:05:15,411 --> 00:05:21,809
+Při nákupu nad tisíc korun dostanete slevu sto korun na další nákup. Kupón platí do konce měsíce.
+
+55
+00:05:34,856 --> 00:05:35,846
+Číslo 8.
+
+56
+00:05:41,289 --> 00:05:52,049
+Vážení návštěvníci, dnes je zámek pro veřejnost zavřený, protože se tady natáčí film. Zahrada je otevřená normálně. Zítra je otevřeno i v zámku.
+
+57
+00:05:54,389 --> 00:06:05,149
+Vážení návštěvníci, dnes je zámek pro veřejnost zavřený, protože se tady natáčí film. Zahrada je otevřená normálně. Zítra je otevřeno i v zámku.
+
+58
+00:06:19,267 --> 00:06:20,205
+Číslo 9.
+
+59
+00:06:25,667 --> 00:06:36,427
+Pozor, let do Kyjeva má zpoždění. Původní čas odletu byl deset hodin padesát minut, nový čas odletu je jedenáct hodin padesát minut.
+
+60
+00:06:38,767 --> 00:06:49,527
+Pozor, let do Kyjeva má zpoždění. Původní čas odletu byl deset hodin padesát minut, nový čas odletu je jedenáct hodin padesát minut.
+
+61
+00:07:03,356 --> 00:07:04,294
+Číslo 10.
+
+62
+00:07:09,756 --> 00:07:21,874
+Vánoční trhy jsou letos na Staroměstském náměstí. Na Václavském náměstí letos trhy nebudou, probíhá tam oprava. Otevřeno je každý den od deseti do dvaadvaceti hodin.
+
+63
+00:07:24,222 --> 00:07:36,341
+Vánoční trhy jsou letos na Staroměstském náměstí. Na Václavském náměstí letos trhy nebudou, probíhá tam oprava. Otevřeno je každý den od deseti do dvaadvaceti hodin.
+
+64
+00:07:50,933 --> 00:08:00,492
+Úloha tři. Uslyšíte pět krátkých textů. Ke každému textu vyberte správnou možnost A až G. Dvě možnosti jsou navíc.
+
+65
+00:08:01,433 --> 00:08:02,450
+Číslo 11.
+
+66
+00:08:07,900 --> 00:08:14,872
+Jsem Halyna. Na Ukrajině jsem dvacet let učila děti angličtinu ve škole. Tady teď pracuju v hotelu.
+
+67
+00:08:17,233 --> 00:08:24,206
+Jsem Halyna. Na Ukrajině jsem dvacet let učila děti angličtinu ve škole. Tady teď pracuju v hotelu.
+
+68
+00:08:37,344 --> 00:08:38,361
+Číslo 12.
+
+69
+00:08:43,811 --> 00:08:51,881
+Jsem Rashid. Doma jsem jezdil s autobusem. V Česku jsem si musel udělat nový řidičák, teď pracuju ve skladu.
+
+70
+00:08:54,244 --> 00:09:02,314
+Jsem Rashid. Doma jsem jezdil s autobusem. V Česku jsem si musel udělat nový řidičák, teď pracuju ve skladu.
+
+71
+00:09:15,633 --> 00:09:16,702
+Číslo 13.
+
+72
+00:09:22,167 --> 00:09:28,486
+Jsem Vera. Dříve jsem dělala účetní ve velké firmě. Teď mám malé děti a jsem doma.
+
+73
+00:09:30,833 --> 00:09:37,153
+Jsem Vera. Dříve jsem dělala účetní ve velké firmě. Teď mám malé děti a jsem doma.
+
+74
+00:09:49,900 --> 00:09:50,995
+Číslo 14.
+
+75
+00:09:56,433 --> 00:10:02,596
+Jsem Bao. Dřív jsem vařil v restauraci ve Vietnamu. Teď mám vlastní obchod s potravinami.
+
+76
+00:10:04,933 --> 00:10:11,096
+Jsem Bao. Dřív jsem vařil v restauraci ve Vietnamu. Teď mám vlastní obchod s potravinami.
+
+77
+00:10:23,967 --> 00:10:25,062
+Číslo 15.
+
+78
+00:10:30,500 --> 00:10:37,681
+Jsem Olha. Doma jsem byla dětská lékařka. Tady musím udělat zkoušky, zatím pracuju jako zdravotní sestra.
+
+79
+00:10:40,033 --> 00:10:47,215
+Jsem Olha. Doma jsem byla dětská lékařka. Tady musím udělat zkoušky, zatím pracuju jako zdravotní sestra.
+
+80
+00:11:00,478 --> 00:11:10,402
+Úloha čtyři. Uslyšíte pět krátkých dialogů. Ke každému dialogu vyberte správný obrázek A až F. Jeden obrázek je navíc.
+
+81
+00:11:11,344 --> 00:11:12,622
+Číslo 16.
+
+82
+00:11:18,078 --> 00:11:21,236
+Chci péct bábovku. Potřebuju ještě deset kusů.
+
+83
+00:11:21,844 --> 00:11:23,880
+Vajíčka jsou v regálu u mléka.
+
+84
+00:11:26,244 --> 00:11:29,403
+Chci péct bábovku. Potřebuju ještě deset kusů.
+
+85
+00:11:30,011 --> 00:11:32,046
+Vajíčka jsou v regálu u mléka.
+
+86
+00:11:44,856 --> 00:11:45,846
+Číslo 17.
+
+87
+00:11:51,289 --> 00:11:53,690
+Syn chce nějaké žluté ovoce ke svačině.
+
+88
+00:11:54,289 --> 00:11:55,776
+Banány jsou dnes ve slevě.
+
+89
+00:11:58,122 --> 00:12:00,523
+Syn chce nějaké žluté ovoce ke svačině.
+
+90
+00:12:01,122 --> 00:12:02,609
+Banány jsou dnes ve slevě.
+
+91
+00:12:15,156 --> 00:12:16,303
+Číslo 18.
+
+92
+00:12:21,756 --> 00:12:23,425
+Kde najdu eidam nebo gouda?
+
+93
+00:12:24,022 --> 00:12:26,005
+V chladicím boxu vedle šunky.
+
+94
+00:12:28,356 --> 00:12:30,025
+Kde najdu eidam nebo gouda?
+
+95
+00:12:30,622 --> 00:12:32,605
+V chladicím boxu vedle šunky.
+
+96
+00:12:44,956 --> 00:12:46,050
+Číslo 19.
+
+97
+00:12:51,489 --> 00:12:54,647
+Chci dárek pro babičku, něco sladkého.
+
+98
+00:12:55,256 --> 00:12:56,925
+Co třeba tuhle mléčnou?
+
+99
+00:12:59,289 --> 00:13:02,447
+Chci dárek pro babičku, něco sladkého.
+
+100
+00:13:03,056 --> 00:13:04,725
+Co třeba tuhle mléčnou?
+
+101
+00:13:17,200 --> 00:13:17,981
+Číslo 20.
+
+102
+00:13:23,433 --> 00:13:24,972
+Máte ještě čerstvý žitný?
+
+103
+00:13:25,567 --> 00:13:28,020
+Ano, pekař ho přinesl před chvílí.
+
+104
+00:13:30,367 --> 00:13:31,906
+Máte ještě čerstvý žitný?
+
+105
+00:13:32,500 --> 00:13:34,953
+Ano, pekař ho přinesl před chvílí.
+
+106
+00:13:47,367 --> 00:13:52,093
+Úloha pět. Uslyšíte hlasovou zprávu. Doplňte pět informací.
+
+107
+00:13:58,033 --> 00:14:30,763
+Ahoj Natašo, tady Pavlo. Dnes přijdu z práce pozdě, asi v devět večer, máme hodně práce. Prosím tě, vyzvedni Sašu ze školky, musí tam být do pěti hodin. Taky musíme zaplatit nájem, je to dvanáct tisíc pět set korun. Číslo účtu je na lednici. A zavolej prosím instalatérovi, jmenuje se Hrubeš. Píše se to velké há er u bé e eš. Jeho číslo je sedm dva šest, tři jedna jedna, osm nula devět. Díky, pa.
+
+108
+00:14:31,500 --> 00:14:32,934
+Ještě jednou.
+
+109
+00:14:33,700 --> 00:15:06,429
+Ahoj Natašo, tady Pavlo. Dnes přijdu z práce pozdě, asi v devět večer, máme hodně práce. Prosím tě, vyzvedni Sašu ze školky, musí tam být do pěti hodin. Taky musíme zaplatit nájem, je to dvanáct tisíc pět set korun. Číslo účtu je na lednici. A zavolej prosím instalatérovi, jmenuje se Hrubeš. Píše se to velké há er u bé e eš. Jeho číslo je sedm dva šest, tři jedna jedna, osm nula devět. Díky, pa.
+
+110
+00:15:22,167 --> 00:15:47,529
+To je konec testu. Spočítejte si body. Za každou správnou odpověď máte jeden bod. Celou zkoušku si můžete zdarma vyzkoušet na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. Každý den nový kvíz najdete na našem Telegramu. A odebírejte kanál, každý den je tu nové video.

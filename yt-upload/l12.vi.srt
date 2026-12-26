@@ -1,0 +1,439 @@
+1
+00:00:00,200 --> 00:00:09,576
+Phần nghe. Bài luyện số mười hai. Bạn sẽ nghe năm bài. Mỗi đoạn ghi âm được nghe hai lần. Hãy chuẩn bị giấy và bút chì.
+
+2
+00:00:10,533 --> 00:00:21,894
+Bài một. Bạn sẽ nghe năm đoạn hội thoại ngắn. Với mỗi đoạn, chọn một đáp án đúng A, B, C hoặc D.
+
+3
+00:00:22,833 --> 00:00:24,033
+Câu 1.
+
+4
+00:00:29,467 --> 00:00:31,789
+Cho tôi hai vé phim lúc tám giờ.
+
+5
+00:00:32,400 --> 00:00:35,637
+Một vé một trăm sáu mươi, vậy là ba trăm hai mươi korun.
+
+6
+00:00:36,233 --> 00:00:37,485
+Còn thêm bỏng ngô?
+
+7
+00:00:38,100 --> 00:00:40,083
+Thêm sáu mươi korun nữa.
+
+8
+00:00:42,433 --> 00:00:44,756
+Cho tôi hai vé phim lúc tám giờ.
+
+9
+00:00:45,367 --> 00:00:48,604
+Một vé một trăm sáu mươi, vậy là ba trăm hai mươi korun.
+
+10
+00:00:49,200 --> 00:00:50,452
+Còn thêm bỏng ngô?
+
+11
+00:00:51,067 --> 00:00:53,050
+Thêm sáu mươi korun nữa.
+
+12
+00:01:07,489 --> 00:01:08,192
+Câu 2.
+
+13
+00:01:13,656 --> 00:01:16,292
+Khi nào bạn bắt đầu việc mới? Ngày mai à?
+
+14
+00:01:16,889 --> 00:01:19,342
+Không, mai là thứ sáu. Tôi bắt đầu vào thứ hai.
+
+15
+00:01:19,956 --> 00:01:20,841
+Ở đâu?
+
+16
+00:01:21,456 --> 00:01:22,995
+Ở hiệu thuốc trên quảng trường.
+
+17
+00:01:25,356 --> 00:01:27,992
+Khi nào bạn bắt đầu việc mới? Ngày mai à?
+
+18
+00:01:28,589 --> 00:01:31,042
+Không, mai là thứ sáu. Tôi bắt đầu vào thứ hai.
+
+19
+00:01:31,656 --> 00:01:32,541
+Ở đâu?
+
+20
+00:01:33,156 --> 00:01:34,695
+Ở hiệu thuốc trên quảng trường.
+
+21
+00:01:48,344 --> 00:01:49,126
+Câu 3.
+
+22
+00:01:54,578 --> 00:01:57,815
+Tôi có thời gian đến tối nhưng không muốn xách vali đi khắp thành phố.
+
+23
+00:01:58,411 --> 00:02:00,864
+Ở nhà ga có chỗ gửi hành lý.
+
+24
+00:02:01,478 --> 00:02:02,625
+Giá bao nhiêu?
+
+25
+00:02:03,211 --> 00:02:05,952
+Một trăm korun một ngày. Bạn có thể để ở đó.
+
+26
+00:02:08,311 --> 00:02:11,548
+Tôi có thời gian đến tối nhưng không muốn xách vali đi khắp thành phố.
+
+27
+00:02:12,144 --> 00:02:14,598
+Ở nhà ga có chỗ gửi hành lý.
+
+28
+00:02:15,211 --> 00:02:16,358
+Giá bao nhiêu?
+
+29
+00:02:16,944 --> 00:02:19,685
+Một trăm korun một ngày. Bạn có thể để ở đó.
+
+30
+00:02:34,156 --> 00:02:35,015
+Câu 4.
+
+31
+00:02:40,456 --> 00:02:41,995
+Sao bạn buồn thế?
+
+32
+00:02:42,589 --> 00:02:45,930
+Tôi bị mất ví. Trong đó có giấy tờ và thẻ.
+
+33
+00:02:46,522 --> 00:02:49,211
+Bạn phải gọi ngân hàng và khóa thẻ.
+
+34
+00:02:49,822 --> 00:02:51,022
+Tôi gọi rồi.
+
+35
+00:02:53,356 --> 00:02:54,895
+Sao bạn buồn thế?
+
+36
+00:02:55,489 --> 00:02:58,830
+Tôi bị mất ví. Trong đó có giấy tờ và thẻ.
+
+37
+00:02:59,422 --> 00:03:02,111
+Bạn phải gọi ngân hàng và khóa thẻ.
+
+38
+00:03:02,722 --> 00:03:03,922
+Tôi gọi rồi.
+
+39
+00:03:18,189 --> 00:03:18,996
+Câu 5.
+
+40
+00:03:24,456 --> 00:03:25,942
+Anh dùng bia lớn nhé?
+
+41
+00:03:26,556 --> 00:03:28,539
+Không, hôm nay tôi lái xe.
+
+42
+00:03:29,122 --> 00:03:30,269
+Vậy bia nhỏ?
+
+43
+00:03:30,856 --> 00:03:34,014
+Bia nhỏ cũng không. Tôi dùng bia không cồn.
+
+44
+00:03:36,356 --> 00:03:37,842
+Anh dùng bia lớn nhé?
+
+45
+00:03:38,456 --> 00:03:40,439
+Không, hôm nay tôi lái xe.
+
+46
+00:03:41,022 --> 00:03:42,169
+Vậy bia nhỏ?
+
+47
+00:03:42,756 --> 00:03:45,914
+Bia nhỏ cũng không. Tôi dùng bia không cồn.
+
+48
+00:03:59,256 --> 00:04:10,721
+Bài hai. Bạn sẽ nghe năm thông báo ngắn. Với mỗi thông báo, chọn một đáp án đúng A, B, C hoặc D.
+
+49
+00:04:11,656 --> 00:04:12,515
+Câu 6.
+
+50
+00:04:17,956 --> 00:04:30,727
+Thông báo cho cư dân phố Palackého: thứ bảy từ tám đến mười bốn giờ sẽ cắt điện để sửa chữa. Thứ tư và thứ sáu điện bình thường.
+
+51
+00:04:33,089 --> 00:04:45,861
+Thông báo cho cư dân phố Palackého: thứ bảy từ tám đến mười bốn giờ sẽ cắt điện để sửa chữa. Thứ tư và thứ sáu điện bình thường.
+
+52
+00:05:00,311 --> 00:05:01,223
+Câu 7.
+
+53
+00:05:06,678 --> 00:05:13,076
+Mua trên một nghìn korun, bạn được giảm một trăm korun cho lần mua sau. Phiếu có giá trị đến cuối tháng.
+
+54
+00:05:15,411 --> 00:05:21,809
+Mua trên một nghìn korun, bạn được giảm một trăm korun cho lần mua sau. Phiếu có giá trị đến cuối tháng.
+
+55
+00:05:34,856 --> 00:05:35,846
+Câu 8.
+
+56
+00:05:41,289 --> 00:05:52,049
+Kính thưa quý khách, hôm nay lâu đài đóng cửa vì đang quay phim. Khu vườn mở cửa bình thường. Ngày mai lâu đài cũng mở cửa.
+
+57
+00:05:54,389 --> 00:06:05,149
+Kính thưa quý khách, hôm nay lâu đài đóng cửa vì đang quay phim. Khu vườn mở cửa bình thường. Ngày mai lâu đài cũng mở cửa.
+
+58
+00:06:19,267 --> 00:06:20,205
+Câu 9.
+
+59
+00:06:25,667 --> 00:06:36,427
+Chú ý, chuyến bay đi Kyiv bị hoãn. Giờ bay ban đầu là mười giờ năm mươi, giờ bay mới là mười một giờ năm mươi.
+
+60
+00:06:38,767 --> 00:06:49,527
+Chú ý, chuyến bay đi Kyiv bị hoãn. Giờ bay ban đầu là mười giờ năm mươi, giờ bay mới là mười một giờ năm mươi.
+
+61
+00:07:03,356 --> 00:07:04,294
+Câu 10.
+
+62
+00:07:09,756 --> 00:07:21,874
+Chợ Giáng sinh năm nay ở quảng trường Phố Cổ. Quảng trường Václav năm nay không có chợ vì đang sửa chữa. Mở cửa hằng ngày từ mười đến hai mươi hai giờ.
+
+63
+00:07:24,222 --> 00:07:36,341
+Chợ Giáng sinh năm nay ở quảng trường Phố Cổ. Quảng trường Václav năm nay không có chợ vì đang sửa chữa. Mở cửa hằng ngày từ mười đến hai mươi hai giờ.
+
+64
+00:07:50,933 --> 00:08:00,492
+Bài ba. Bạn sẽ nghe năm đoạn ngắn. Với mỗi đoạn, chọn phương án đúng từ A đến G. Có hai phương án thừa.
+
+65
+00:08:01,433 --> 00:08:02,450
+Câu 11.
+
+66
+00:08:07,900 --> 00:08:14,872
+Tôi là Halyna. Ở Ukraina tôi dạy tiếng Anh cho trẻ em ở trường hai mươi năm. Giờ tôi làm ở khách sạn.
+
+67
+00:08:17,233 --> 00:08:24,206
+Tôi là Halyna. Ở Ukraina tôi dạy tiếng Anh cho trẻ em ở trường hai mươi năm. Giờ tôi làm ở khách sạn.
+
+68
+00:08:37,344 --> 00:08:38,361
+Câu 12.
+
+69
+00:08:43,811 --> 00:08:51,881
+Tôi là Rashid. Ở quê tôi lái xe buýt. Ở Séc tôi phải thi bằng lái mới, giờ làm ở kho.
+
+70
+00:08:54,244 --> 00:09:02,314
+Tôi là Rashid. Ở quê tôi lái xe buýt. Ở Séc tôi phải thi bằng lái mới, giờ làm ở kho.
+
+71
+00:09:15,633 --> 00:09:16,702
+Câu 13.
+
+72
+00:09:22,167 --> 00:09:28,486
+Tôi là Vera. Trước đây tôi làm kế toán ở công ty lớn. Giờ tôi có con nhỏ và ở nhà.
+
+73
+00:09:30,833 --> 00:09:37,153
+Tôi là Vera. Trước đây tôi làm kế toán ở công ty lớn. Giờ tôi có con nhỏ và ở nhà.
+
+74
+00:09:49,900 --> 00:09:50,995
+Câu 14.
+
+75
+00:09:56,433 --> 00:10:02,596
+Tôi là Bao. Trước đây tôi nấu ăn ở nhà hàng tại Việt Nam. Giờ tôi có cửa hàng thực phẩm riêng.
+
+76
+00:10:04,933 --> 00:10:11,096
+Tôi là Bao. Trước đây tôi nấu ăn ở nhà hàng tại Việt Nam. Giờ tôi có cửa hàng thực phẩm riêng.
+
+77
+00:10:23,967 --> 00:10:25,062
+Câu 15.
+
+78
+00:10:30,500 --> 00:10:37,681
+Tôi là Olha. Ở quê tôi là bác sĩ nhi. Ở đây tôi phải thi, tạm thời làm y tá.
+
+79
+00:10:40,033 --> 00:10:47,215
+Tôi là Olha. Ở quê tôi là bác sĩ nhi. Ở đây tôi phải thi, tạm thời làm y tá.
+
+80
+00:11:00,478 --> 00:11:10,402
+Bài bốn. Bạn sẽ nghe năm đoạn hội thoại ngắn. Với mỗi đoạn, chọn hình đúng từ A đến F. Có một hình thừa.
+
+81
+00:11:11,344 --> 00:11:12,622
+Câu 16.
+
+82
+00:11:18,078 --> 00:11:21,236
+Tôi muốn nướng bánh bábovka. Tôi cần thêm mười quả.
+
+83
+00:11:21,844 --> 00:11:23,880
+Trứng ở kệ cạnh sữa.
+
+84
+00:11:26,244 --> 00:11:29,403
+Tôi muốn nướng bánh bábovka. Tôi cần thêm mười quả.
+
+85
+00:11:30,011 --> 00:11:32,046
+Trứng ở kệ cạnh sữa.
+
+86
+00:11:44,856 --> 00:11:45,846
+Câu 17.
+
+87
+00:11:51,289 --> 00:11:53,690
+Con trai tôi muốn trái cây màu vàng để ăn nhẹ.
+
+88
+00:11:54,289 --> 00:11:55,776
+Chuối hôm nay giảm giá.
+
+89
+00:11:58,122 --> 00:12:00,523
+Con trai tôi muốn trái cây màu vàng để ăn nhẹ.
+
+90
+00:12:01,122 --> 00:12:02,609
+Chuối hôm nay giảm giá.
+
+91
+00:12:15,156 --> 00:12:16,303
+Câu 18.
+
+92
+00:12:21,756 --> 00:12:23,425
+Tôi tìm phô mai eidam hoặc gouda ở đâu?
+
+93
+00:12:24,022 --> 00:12:26,005
+Trong tủ lạnh cạnh giăm bông.
+
+94
+00:12:28,356 --> 00:12:30,025
+Tôi tìm phô mai eidam hoặc gouda ở đâu?
+
+95
+00:12:30,622 --> 00:12:32,605
+Trong tủ lạnh cạnh giăm bông.
+
+96
+00:12:44,956 --> 00:12:46,050
+Câu 19.
+
+97
+00:12:51,489 --> 00:12:54,647
+Tôi muốn quà cho bà, thứ gì đó ngọt.
+
+98
+00:12:55,256 --> 00:12:56,925
+Loại sữa này thì sao?
+
+99
+00:12:59,289 --> 00:13:02,447
+Tôi muốn quà cho bà, thứ gì đó ngọt.
+
+100
+00:13:03,056 --> 00:13:04,725
+Loại sữa này thì sao?
+
+101
+00:13:17,200 --> 00:13:17,981
+Câu 20.
+
+102
+00:13:23,433 --> 00:13:24,972
+Còn bánh mì đen tươi không?
+
+103
+00:13:25,567 --> 00:13:28,020
+Có, thợ bánh vừa mang ra.
+
+104
+00:13:30,367 --> 00:13:31,906
+Còn bánh mì đen tươi không?
+
+105
+00:13:32,500 --> 00:13:34,953
+Có, thợ bánh vừa mang ra.
+
+106
+00:13:47,367 --> 00:13:52,093
+Bài năm. Bạn sẽ nghe một tin nhắn thoại. Điền năm thông tin.
+
+107
+00:13:58,033 --> 00:14:30,763
+Chào Natasha, Pavlo đây. Hôm nay anh đi làm về muộn, khoảng chín giờ tối, nhiều việc quá. Em đón Saša ở nhà trẻ nhé, phải trước năm giờ. Mình còn phải trả tiền nhà, mười hai nghìn năm trăm korun. Số tài khoản ở trên tủ lạnh. Và em gọi thợ nước nhé, ông ấy tên Hrubeš: H, r, u, b, e, š. Số của ông ấy là 726 311 809. Cảm ơn em, chào em.
+
+108
+00:14:31,500 --> 00:14:32,934
+Nghe lại lần nữa.
+
+109
+00:14:33,700 --> 00:15:06,429
+Chào Natasha, Pavlo đây. Hôm nay anh đi làm về muộn, khoảng chín giờ tối, nhiều việc quá. Em đón Saša ở nhà trẻ nhé, phải trước năm giờ. Mình còn phải trả tiền nhà, mười hai nghìn năm trăm korun. Số tài khoản ở trên tủ lạnh. Và em gọi thợ nước nhé, ông ấy tên Hrubeš: H, r, u, b, e, š. Số của ông ấy là 726 311 809. Cảm ơn em, chào em.
+
+110
+00:15:22,167 --> 00:15:47,529
+Bài thi kết thúc. Hãy tính điểm: mỗi câu đúng một điểm. Bạn có thể thi thử toàn bộ miễn phí trên trang Zkouška A2 nanečisto, link trong mô tả. Có thể mua khóa audio “Zkouška A2 do sluchátek”, link trong mô tả. Mỗi ngày một câu đố mới trên Telegram. Và hãy đăng ký kênh! Đường link có trong phần mô tả video. Bạn có thể mua khóa học audio “Zkouška A2 do sluchátek”, link trong phần mô tả. Mỗi ngày có câu đố mới trên Telegram của chúng tôi. Và hãy đăng ký kênh, mỗi ngày đều có video mới.
