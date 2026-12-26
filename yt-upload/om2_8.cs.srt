@@ -1,0 +1,359 @@
+1
+00:00:00,200 --> 00:00:13,337
+Všech pět karet z lekcí třicet šest až čtyřicet – celé dialogy se zkoušejícím. A navíc dvanáct užitečných otázek a pět chyb, kvůli kterým lidé ztrácejí body. Připravte se a ptejte se nahlas!
+
+2
+00:00:14,700 --> 00:00:29,274
+Jak úloha dvě funguje? Dostanete dvě karty se situací. Na každé kartě položíte čtyři otázky: tři podle nápovědy a jednu vlastní. Zkoušející vám odpovídá. Celkem můžete dostat dvanáct bodů.
+
+3
+00:00:30,633 --> 00:00:43,823
+Na kartě jsou jen krátké nápovědy. Vy z nich musíte udělat celou zdvořilou otázku. Teď si projdeme všech pět karet. Nejdřív se zeptejte sami, pak uslyšíte vzorovou otázku a odpověď zkoušejícího.
+
+4
+00:00:45,167 --> 00:00:48,377
+Karta třicet šest: Jste u zubaře na recepci.
+
+5
+00:00:49,133 --> 00:00:52,135
+Jste u zubaře na recepci. Bolí vás zub.
+
+6
+00:00:53,000 --> 00:00:55,584
+Dobrý den. Co pro vás můžu udělat?
+
+7
+00:01:01,233 --> 00:01:05,306
+Dobrý den, bolí mě zub. Máte dnes volno?
+
+8
+00:01:05,867 --> 00:01:08,424
+Dnes můžete přijít v 15 hodin.
+
+9
+00:01:14,067 --> 00:01:15,553
+Kolik to bude stát?
+
+10
+00:01:16,100 --> 00:01:17,770
+Vyšetření hradí pojišťovna.
+
+11
+00:01:23,433 --> 00:01:24,998
+Můžu platit kartou?
+
+12
+00:01:25,533 --> 00:01:27,334
+Ano, můžete platit kartou.
+
+13
+00:01:33,000 --> 00:01:34,617
+Jak dlouho to bude trvat?
+
+14
+00:01:35,167 --> 00:01:37,568
+Vyšetření trvá asi 30 minut.
+
+15
+00:01:38,233 --> 00:01:41,340
+Děkuju za informace. Na shledanou.
+
+16
+00:01:42,000 --> 00:01:43,252
+Na shledanou.
+
+17
+00:01:43,900 --> 00:01:46,823
+Karta třicet sedm: Jste na policii.
+
+18
+00:01:47,567 --> 00:01:50,960
+Jste na policii. Ztratil jste peněženku.
+
+19
+00:01:51,800 --> 00:01:54,384
+Dobrý den. Co pro vás můžu udělat?
+
+20
+00:02:00,033 --> 00:02:03,688
+Dobrý den, ztratil jsem peněženku. Co mám dělat?
+
+21
+00:02:04,233 --> 00:02:06,634
+Musíte sepsat oznámení o ztrátě.
+
+22
+00:02:12,300 --> 00:02:14,022
+Musím vyplnit formulář?
+
+23
+00:02:14,567 --> 00:02:16,419
+Ano, formulář vyplníme spolu.
+
+24
+00:02:22,067 --> 00:02:23,606
+Dostanu potvrzení?
+
+25
+00:02:24,167 --> 00:02:25,836
+Potvrzení dostanete hned.
+
+26
+00:02:31,500 --> 00:02:33,953
+Zavoláte mi, když ji někdo najde?
+
+27
+00:02:34,500 --> 00:02:36,640
+Ano, napište nám svoje telefonní číslo.
+
+28
+00:02:37,300 --> 00:02:40,406
+Děkuju za informace. Na shledanou.
+
+29
+00:02:41,067 --> 00:02:42,318
+Na shledanou.
+
+30
+00:02:42,967 --> 00:02:46,386
+Karta třicet osm: Jste v hotelu na recepci.
+
+31
+00:02:47,133 --> 00:02:50,370
+Jste v hotelu na recepci. V pokoji je problém.
+
+32
+00:02:51,233 --> 00:02:53,817
+Dobrý den. Co pro vás můžu udělat?
+
+33
+00:02:59,467 --> 00:03:03,722
+Dobrý den, v pokoji nefunguje sprcha. Máte jiný pokoj?
+
+34
+00:03:04,267 --> 00:03:06,485
+Ano, máme volný pokoj ve třetím patře.
+
+35
+00:03:12,133 --> 00:03:13,463
+Kdy to opravíte?
+
+36
+00:03:14,000 --> 00:03:15,748
+Opraváře pošleme za hodinu.
+
+37
+00:03:21,400 --> 00:03:22,730
+Dostanu slevu?
+
+38
+00:03:23,267 --> 00:03:25,433
+Ano, dáme vám slevu 10 %.
+
+39
+00:03:31,067 --> 00:03:32,867
+Můžete mi přinést ručníky?
+
+40
+00:03:33,433 --> 00:03:35,155
+Ano, hned vám je přineseme.
+
+41
+00:03:35,800 --> 00:03:38,906
+Děkuju za informace. Na shledanou.
+
+42
+00:03:39,567 --> 00:03:40,897
+Omlouváme se.
+
+43
+00:03:41,533 --> 00:03:46,207
+Karta třicet devět: Jste na úřadě – odbor pobytu cizinců.
+
+44
+00:03:46,967 --> 00:03:52,868
+Jste na úřadě – odbor pobytu cizinců. Chcete podat žádost o trvalý pobyt.
+
+45
+00:03:53,733 --> 00:03:56,317
+Dobrý den. Co pro vás můžu udělat?
+
+46
+00:04:01,967 --> 00:04:04,368
+Dobrý den, jaké doklady potřebuju?
+
+47
+00:04:04,933 --> 00:04:08,693
+Potřebujete pas, fotografii a osvědčení o zkoušce.
+
+48
+00:04:14,333 --> 00:04:15,716
+Kolik je poplatek?
+
+49
+00:04:16,267 --> 00:04:18,537
+Poplatek je 2 500 Kč.
+
+50
+00:04:24,200 --> 00:04:25,870
+Jak dlouho budu čekat?
+
+51
+00:04:26,433 --> 00:04:28,651
+Rozhodnutí bude do 60 dnů.
+
+52
+00:04:34,300 --> 00:04:35,839
+Musím přijít osobně?
+
+53
+00:04:36,400 --> 00:04:38,906
+Ano, žádost musíte podat osobně.
+
+54
+00:04:39,567 --> 00:04:42,673
+Děkuju za informace. Na shledanou.
+
+55
+00:04:43,333 --> 00:04:44,585
+Na shledanou.
+
+56
+00:04:45,233 --> 00:04:47,974
+Karta čtyřicet: Jste v jazykové škole.
+
+57
+00:04:48,733 --> 00:04:53,407
+Jste v jazykové škole. Chcete se přihlásit na přípravný kurz ke zkoušce.
+
+58
+00:04:54,267 --> 00:04:56,851
+Dobrý den. Co pro vás můžu udělat?
+
+59
+00:05:02,500 --> 00:05:05,241
+Dobrý den, kdy začíná přípravný kurz?
+
+60
+00:05:05,800 --> 00:05:07,417
+Kurz začíná 1. září.
+
+61
+00:05:13,067 --> 00:05:14,214
+Kolik stojí?
+
+62
+00:05:14,767 --> 00:05:16,436
+Stojí 5 000 Kč.
+
+63
+00:05:22,100 --> 00:05:23,848
+Kolikrát týdně jsou lekce?
+
+64
+00:05:24,400 --> 00:05:26,017
+Lekce jsou dvakrát týdně.
+
+65
+00:05:31,667 --> 00:05:33,101
+Je kurz i online?
+
+66
+00:05:33,667 --> 00:05:36,042
+Ano, kurz můžete navštěvovat i online.
+
+67
+00:05:36,700 --> 00:05:39,806
+Děkuju za informace. Na shledanou.
+
+68
+00:05:40,467 --> 00:05:41,718
+Hodně štěstí.
+
+69
+00:05:42,367 --> 00:05:46,857
+Teď dvanáct užitečných otázek. Poslouchejte a opakujte nahlas.
+
+70
+00:05:48,000 --> 00:05:50,741
+Bolí mě zub, máte dnes volný termín?
+
+71
+00:05:54,400 --> 00:05:56,017
+Zaplatí to pojišťovna?
+
+72
+00:05:59,667 --> 00:06:01,937
+Ztratil jsem peněženku v autobuse.
+
+73
+00:06:05,600 --> 00:06:07,034
+Co mám teď dělat?
+
+74
+00:06:10,700 --> 00:06:12,840
+Musím vyplnit nějaký formulář?
+
+75
+00:06:16,500 --> 00:06:18,117
+V kolik hodin je snídaně?
+
+76
+00:06:21,767 --> 00:06:23,724
+Můžu tady nechat kufr do večera?
+
+77
+00:06:27,367 --> 00:06:28,984
+Jaké je heslo na wifi?
+
+78
+00:06:32,633 --> 00:06:34,851
+Chtěl bych prodloužit povolení k pobytu.
+
+79
+00:06:38,500 --> 00:06:40,457
+Potřebuju k žádosti i fotku?
+
+80
+00:06:44,100 --> 00:06:45,952
+Kdy bude žádost vyřízená?
+
+81
+00:06:49,600 --> 00:06:51,975
+Je kurz i pro úplné začátečníky?
+
+82
+00:06:55,633 --> 00:06:58,478
+Pět typických chyb, kvůli kterým lidé ztrácejí body.
+
+83
+00:07:02,133 --> 00:07:08,479
+Správně: Kolik to stojí? Nečtěte jen slovo z karty. Udělejte celou otázku.
+
+84
+00:07:12,633 --> 00:07:20,207
+Správně: Můžu platit kartou? Musíte se ptát, ne oznamovat. Otázka končí otazníkem.
+
+85
+00:07:24,367 --> 00:07:31,339
+Správně: Máte volný termín? Se zkoušejícím mluvíte formálně – vykáte: máte, můžete.
+
+86
+00:07:35,500 --> 00:07:43,674
+Správně: Kdy jede vlak do Brna? Tázací slovo dejte na začátek: kdy, kde, kolik.
+
+87
+00:07:47,833 --> 00:07:57,078
+Správně: Je tam parkoviště? Čtvrtou otázku si připravte předem. Hodí se: Je tam parkoviště? Můžu přijít i v sobotu?
+
+88
+00:07:58,733 --> 00:08:16,886
+Shrnutí. Za prvé: z nápovědy udělejte celou otázku. Za druhé: vykejte – máte, můžete. Za třetí: tázací slovo dejte na začátek. A za čtvrté: vlastní otázku mějte připravenou předem.
+
+89
+00:08:18,533 --> 00:08:34,910
+Která karta je pro vás nejtěžší? Napište do komentáře svou vlastní otázku. Celý audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu videa. A jestli vám video pomáhá, odebírejte kanál – každý den je tu nové video.
+
+90
+00:08:36,567 --> 00:08:49,809
+Na webu Zkouška A2 nanečisto si můžete všechny karty procvičit zdarma – web vás poslouchá a kontroluje otázku. Odkaz je v popisu. Zítra: velké opakování Mluvení, úloha tři.

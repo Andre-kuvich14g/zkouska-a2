@@ -1,0 +1,482 @@
+{
+"Jak úloha dvě funguje? Dostanete dvě karty se situací. Na každé kartě položíte čtyři otázky: tři podle nápovědy a jednu vlastní. Zkoušející vám odpovídá. Celkem můžete dostat dvanáct bodů.": {
+"uk": "Як працює завдання 2? Ви отримуєте дві картки із ситуацією. На кожній ставите чотири питання: три за підказками й одне власне. Екзаменатор відповідає. Разом можна отримати дванадцять балів.",
+"ru": "Как устроено задание 2? Вы получаете две карточки с ситуацией. На каждой задаёте четыре вопроса: три по подсказкам и один свой. Экзаменатор отвечает. Всего можно получить двенадцать баллов.",
+"en": "How does task 2 work? You get two cards with a situation. On each card you ask four questions: three from the hints and one of your own. The examiner answers. You can get twelve points in total.",
+"vi": "Bài 2 diễn ra thế nào? Bạn nhận hai thẻ tình huống. Mỗi thẻ bạn hỏi bốn câu: ba câu theo gợi ý và một câu của riêng bạn. Giám khảo trả lời. Tổng cộng được mười hai điểm."
+},
+"Na kartě jsou jen krátké nápovědy. Vy z nich musíte udělat celou zdvořilou otázku. Teď si projdeme všech pět karet. Nejdřív se zeptejte sami, pak uslyšíte vzorovou otázku a odpověď zkoušejícího.": {
+"uk": "На картці лише короткі підказки. З них треба зробити повне ввічливе питання. Тепер пройдемо всі п’ять карток. Спершу запитайте самі, потім почуєте зразок питання й відповідь екзаменатора.",
+"ru": "На карточке только короткие подсказки. Из них нужно сделать полный вежливый вопрос. Теперь пройдём все пять карточек. Сначала спросите сами, потом услышите образец вопроса и ответ экзаменатора.",
+"en": "The card has only short hints. You must turn them into a full polite question. Now we go through all five cards. First ask yourself, then you hear a model question and the examiner’s answer.",
+"vi": "Trên thẻ chỉ có gợi ý ngắn. Bạn phải biến chúng thành câu hỏi lịch sự đầy đủ. Bây giờ chúng ta đi qua cả năm thẻ. Hãy tự hỏi trước, sau đó nghe câu hỏi mẫu và câu trả lời của giám khảo."
+},
+"Jste u zubaře na recepci. Bolí vás zub.": {
+"uk": "Ви на рецепції в зубного лікаря. У вас болить зуб.",
+"ru": "Вы на ресепшене у стоматолога. У вас болит зуб.",
+"en": "You are at the dentist's reception. You have a toothache.",
+"vi": "Bạn ở quầy lễ tân nha khoa. Bạn bị đau răng."
+},
+"Dobrý den. Co pro vás můžu udělat?": {
+"uk": "Добрий день. Чим можу допомогти?",
+"ru": "Добрый день. Чем могу помочь?",
+"en": "Good afternoon. What can I do for you?",
+"vi": "Xin chào. Tôi có thể giúp gì cho bạn?"
+},
+"Dobrý den, bolí mě zub. Máte dnes volno?": {
+"uk": "Добрий день, у мене болить зуб. У вас є сьогодні вільний час?",
+"ru": "Здравствуйте, у меня болит зуб. У вас сегодня есть свободное время?",
+"en": "Hello, I have a toothache. Do you have a free slot today?",
+"vi": "Xin chào, tôi bị đau răng. Hôm nay còn chỗ trống không?"
+},
+"Dnes můžete přijít v 15 hodin.": {
+"uk": "Сьогодні можете прийти о 15:00.",
+"ru": "Сегодня можете прийти в 15 часов.",
+"en": "You can come today at 3 pm.",
+"vi": "Hôm nay bạn có thể đến lúc 15 giờ."
+},
+"Kolik to bude stát?": {
+"uk": "Скільки це коштуватиме?",
+"ru": "Сколько это будет стоить?",
+"en": "How much will it cost?",
+"vi": "Chi phí bao nhiêu?"
+},
+"Vyšetření hradí pojišťovna.": {
+"uk": "Огляд оплачує страхова.",
+"ru": "Осмотр оплачивает страховая.",
+"en": "The examination is covered by insurance.",
+"vi": "Bảo hiểm chi trả việc khám."
+},
+"Můžu platit kartou?": {
+"uk": "Можу заплатити карткою?",
+"ru": "Могу заплатить картой?",
+"en": "Can I pay by card?",
+"vi": "Tôi có thể trả bằng thẻ không?"
+},
+"Ano, můžete platit kartou.": {
+"uk": "Так, можна платити карткою.",
+"ru": "Да, можно платить картой.",
+"en": "Yes, you can pay by card.",
+"vi": "Vâng, bạn có thể trả bằng thẻ."
+},
+"Jak dlouho to bude trvat?": {
+"uk": "Скільки часу це триватиме?",
+"ru": "Сколько времени это займёт?",
+"en": "How long will it take?",
+"vi": "Sẽ mất bao lâu?"
+},
+"Vyšetření trvá asi 30 minut.": {
+"uk": "Огляд триває близько 30 хвилин.",
+"ru": "Осмотр длится около 30 минут.",
+"en": "The examination takes about 30 minutes.",
+"vi": "Việc khám mất khoảng 30 phút."
+},
+"Děkuju za informace. Na shledanou.": {
+"uk": "Дякую за інформацію. До побачення.",
+"ru": "Спасибо за информацию. До свидания.",
+"en": "Thank you for the information. Goodbye.",
+"vi": "Cảm ơn thông tin. Tạm biệt."
+},
+"Na shledanou.": {
+"uk": "До побачення.",
+"ru": "До свидания.",
+"en": "Goodbye.",
+"vi": "Tạm biệt."
+},
+"Jste na policii. Ztratil jste peněženku.": {
+"uk": "Ви на поліції. Ви загубили гаманець.",
+"ru": "Вы в полиции. Вы потеряли кошелёк.",
+"en": "You are at the police station. You have lost your wallet.",
+"vi": "Bạn ở đồn cảnh sát. Bạn bị mất ví."
+},
+"Dobrý den, ztratil jsem peněženku. Co mám dělat?": {
+"uk": "Добрий день, я загубив гаманець. Що мені робити?",
+"ru": "Здравствуйте, я потерял кошелёк. Что мне делать?",
+"en": "Hello, I've lost my wallet. What should I do?",
+"vi": "Xin chào, tôi bị mất ví. Tôi phải làm gì?"
+},
+"Musíte sepsat oznámení o ztrátě.": {
+"uk": "Треба скласти заяву про втрату.",
+"ru": "Нужно составить заявление о потере.",
+"en": "You need to file a loss report.",
+"vi": "Anh phải làm đơn trình báo mất đồ."
+},
+"Musím vyplnit formulář?": {
+"uk": "Мені треба заповнити формуляр?",
+"ru": "Мне нужно заполнить формуляр?",
+"en": "Do I have to fill in a form?",
+"vi": "Tôi có phải điền mẫu đơn không?"
+},
+"Ano, formulář vyplníme spolu.": {
+"uk": "Так, заповнимо формуляр разом.",
+"ru": "Да, заполним формуляр вместе.",
+"en": "Yes, we'll fill in the form together.",
+"vi": "Có, chúng ta sẽ cùng điền."
+},
+"Dostanu potvrzení?": {
+"uk": "Я отримаю підтвердження?",
+"ru": "Я получу подтверждение?",
+"en": "Will I get a confirmation?",
+"vi": "Tôi có nhận được giấy xác nhận không?"
+},
+"Potvrzení dostanete hned.": {
+"uk": "Підтвердження отримаєте одразу.",
+"ru": "Подтверждение получите сразу.",
+"en": "You'll get the confirmation straight away.",
+"vi": "Anh sẽ nhận giấy xác nhận ngay."
+},
+"Zavoláte mi, když ji někdo najde?": {
+"uk": "Ви мені зателефонуєте, якщо хтось його знайде?",
+"ru": "Вы мне позвоните, если кто-то его найдёт?",
+"en": "Will you call me if someone finds it?",
+"vi": "Anh sẽ gọi cho tôi nếu có người tìm thấy chứ?"
+},
+"Ano, napište nám svoje telefonní číslo.": {
+"uk": "Так, напишіть нам свій номер телефону.",
+"ru": "Да, напишите нам свой номер телефона.",
+"en": "Yes, write down your phone number for us.",
+"vi": "Vâng, hãy ghi số điện thoại của anh."
+},
+"Jste v hotelu na recepci. V pokoji je problém.": {
+"uk": "Ви на рецепції готелю. У номері проблема.",
+"ru": "Вы на ресепшене отеля. В номере проблема.",
+"en": "You're at a hotel reception. There's a problem in your room.",
+"vi": "Bạn ở quầy lễ tân. Phòng có vấn đề."
+},
+"Dobrý den, v pokoji nefunguje sprcha. Máte jiný pokoj?": {
+"uk": "Добрий день, у номері не працює душ. У вас є інший номер?",
+"ru": "Здравствуйте, в номере не работает душ. У вас есть другой номер?",
+"en": "Hello, the shower in my room doesn't work. Do you have another room?",
+"vi": "Xin chào, vòi sen trong phòng bị hỏng. Có phòng khác không?"
+},
+"Ano, máme volný pokoj ve třetím patře.": {
+"uk": "Так, є вільний номер на третьому поверсі.",
+"ru": "Да, есть свободный номер на третьем этаже.",
+"en": "Yes, we have a free room on the third floor.",
+"vi": "Có, còn phòng trống ở tầng ba."
+},
+"Kdy to opravíte?": {
+"uk": "Коли ви це полагодите?",
+"ru": "Когда вы это почините?",
+"en": "When will you fix it?",
+"vi": "Khi nào sửa?"
+},
+"Opraváře pošleme za hodinu.": {
+"uk": "Майстра надішлемо за годину.",
+"ru": "Мастера пришлём через час.",
+"en": "We'll send a repairman in an hour.",
+"vi": "Một tiếng nữa thợ sẽ đến."
+},
+"Dostanu slevu?": {
+"uk": "Я отримаю знижку?",
+"ru": "Я получу скидку?",
+"en": "Will I get a discount?",
+"vi": "Tôi có được giảm giá không?"
+},
+"Ano, dáme vám slevu 10 %.": {
+"uk": "Так, дамо вам знижку 10 %.",
+"ru": "Да, дадим вам скидку 10 %.",
+"en": "Yes, we'll give you a 10% discount.",
+"vi": "Có, chúng tôi giảm 10 %."
+},
+"Můžete mi přinést ručníky?": {
+"uk": "Можете принести мені рушники?",
+"ru": "Можете принести мне полотенца?",
+"en": "Can you bring me some towels?",
+"vi": "Mang khăn tắm cho tôi được không?"
+},
+"Ano, hned vám je přineseme.": {
+"uk": "Так, зараз принесемо.",
+"ru": "Да, сейчас принесём.",
+"en": "Yes, we'll bring them right away.",
+"vi": "Vâng, chúng tôi mang đến ngay."
+},
+"Omlouváme se.": {
+"uk": "Перепрошуємо.",
+"ru": "Приносим извинения.",
+"en": "We apologise.",
+"vi": "Chúng tôi xin lỗi."
+},
+"Jste na úřadě – odbor pobytu cizinců. Chcete podat žádost o trvalý pobyt.": {
+"uk": "Ви в міграційному відділі. Хочете подати заяву на ПМЖ.",
+"ru": "Вы в миграционном отделе. Хотите подать заявление на ПМЖ.",
+"en": "You're at the foreign police office. You want to apply for permanent residence.",
+"vi": "Bạn ở phòng cư trú người nước ngoài. Bạn muốn nộp đơn thường trú."
+},
+"Dobrý den, jaké doklady potřebuju?": {
+"uk": "Добрий день, які документи мені потрібні?",
+"ru": "Здравствуйте, какие документы мне нужны?",
+"en": "Hello, what documents do I need?",
+"vi": "Xin chào, tôi cần giấy tờ gì?"
+},
+"Potřebujete pas, fotografii a osvědčení o zkoušce.": {
+"uk": "Вам потрібні паспорт, фотографія і сертифікат про іспит.",
+"ru": "Вам нужны паспорт, фотография и сертификат об экзамене.",
+"en": "You need a passport, a photo and the exam certificate.",
+"vi": "Bạn cần hộ chiếu, ảnh và chứng chỉ thi."
+},
+"Kolik je poplatek?": {
+"uk": "Яке мито?",
+"ru": "Какая пошлина?",
+"en": "What's the fee?",
+"vi": "Lệ phí bao nhiêu?"
+},
+"Poplatek je 2 500 Kč.": {
+"uk": "Мито 2 500 Kč.",
+"ru": "Пошлина 2 500 Kč.",
+"en": "The fee is 2,500 CZK.",
+"vi": "Lệ phí 2 500 Kč."
+},
+"Jak dlouho budu čekat?": {
+"uk": "Скільки я чекатиму?",
+"ru": "Сколько я буду ждать?",
+"en": "How long will I wait?",
+"vi": "Tôi phải chờ bao lâu?"
+},
+"Rozhodnutí bude do 60 dnů.": {
+"uk": "Рішення буде протягом 60 днів.",
+"ru": "Решение будет в течение 60 дней.",
+"en": "The decision will be within 60 days.",
+"vi": "Quyết định trong vòng 60 ngày."
+},
+"Musím přijít osobně?": {
+"uk": "Я мушу прийти особисто?",
+"ru": "Я должен прийти лично?",
+"en": "Do I have to come in person?",
+"vi": "Tôi có phải đến trực tiếp không?"
+},
+"Ano, žádost musíte podat osobně.": {
+"uk": "Так, заяву треба подати особисто.",
+"ru": "Да, заявление нужно подать лично.",
+"en": "Yes, you must submit the application in person.",
+"vi": "Có, bạn phải nộp đơn trực tiếp."
+},
+"Jste v jazykové škole. Chcete se přihlásit na přípravný kurz ke zkoušce.": {
+"uk": "Ви в мовній школі. Хочете записатися на підготовчий курс до іспиту.",
+"ru": "Вы в языковой школе. Хотите записаться на подготовительный курс к экзамену.",
+"en": "You're at a language school. You want to sign up for an exam preparation course.",
+"vi": "Bạn ở trường ngoại ngữ. Bạn muốn đăng ký khóa luyện thi."
+},
+"Dobrý den, kdy začíná přípravný kurz?": {
+"uk": "Добрий день, коли починається підготовчий курс?",
+"ru": "Здравствуйте, когда начинается подготовительный курс?",
+"en": "Hello, when does the preparation course start?",
+"vi": "Xin chào, khi nào khóa luyện thi bắt đầu?"
+},
+"Kurz začíná 1. září.": {
+"uk": "Курс починається 1 вересня.",
+"ru": "Курс начинается 1 сентября.",
+"en": "The course starts on 1 September.",
+"vi": "Khóa học bắt đầu ngày 1 tháng 9."
+},
+"Kolik stojí?": {
+"uk": "Скільки коштує?",
+"ru": "Сколько стоит?",
+"en": "How much is it?",
+"vi": "Giá bao nhiêu?"
+},
+"Stojí 5 000 Kč.": {
+"uk": "Коштує 5 000 Kč.",
+"ru": "Стоит 5 000 Kč.",
+"en": "It costs 5,000 CZK.",
+"vi": "Giá 5 000 Kč."
+},
+"Kolikrát týdně jsou lekce?": {
+"uk": "Скільки разів на тиждень уроки?",
+"ru": "Сколько раз в неделю уроки?",
+"en": "How many times a week are the lessons?",
+"vi": "Mỗi tuần học mấy buổi?"
+},
+"Lekce jsou dvakrát týdně.": {
+"uk": "Уроки двічі на тиждень.",
+"ru": "Уроки два раза в неделю.",
+"en": "Lessons are twice a week.",
+"vi": "Mỗi tuần hai buổi."
+},
+"Je kurz i online?": {
+"uk": "Курс є й онлайн?",
+"ru": "Курс есть и онлайн?",
+"en": "Is the course also online?",
+"vi": "Có học trực tuyến không?"
+},
+"Ano, kurz můžete navštěvovat i online.": {
+"uk": "Так, курс можна відвідувати й онлайн.",
+"ru": "Да, курс можно посещать и онлайн.",
+"en": "Yes, you can also attend online.",
+"vi": "Có, bạn có thể học trực tuyến."
+},
+"Hodně štěstí.": {
+"uk": "Успіхів.",
+"ru": "Удачи.",
+"en": "Good luck.",
+"vi": "Chúc may mắn."
+},
+"Teď dvanáct užitečných otázek. Poslouchejte a opakujte nahlas.": {
+"uk": "Тепер дванадцять корисних питань. Слухайте й повторюйте вголос.",
+"ru": "Теперь двенадцать полезных вопросов. Слушайте и повторяйте вслух.",
+"en": "Now twelve useful questions. Listen and repeat out loud.",
+"vi": "Bây giờ là mười hai câu hỏi hữu ích. Hãy nghe và nhắc lại thành tiếng."
+},
+"V kolik hodin je snídaně?": {
+"uk": "О котрій годині сніданок?",
+"ru": "Во сколько завтрак?",
+"en": "What time is breakfast?",
+"vi": "Bữa sáng lúc mấy giờ?"
+},
+"Jaké je heslo na wifi?": {
+"uk": "Який пароль від Wi-Fi?",
+"ru": "Какой пароль от Wi-Fi?",
+"en": "What is the Wi-Fi password?",
+"vi": "Mật khẩu wifi là gì?"
+},
+"Pět typických chyb, kvůli kterým lidé ztrácejí body.": {
+"uk": "П’ять типових помилок, через які люди втрачають бали.",
+"ru": "Пять типичных ошибок, из-за которых люди теряют баллы.",
+"en": "Five typical mistakes that cost people points.",
+"vi": "Năm lỗi thường gặp khiến mọi người mất điểm."
+},
+"Správně: Kolik to stojí? Nečtěte jen slovo z karty. Udělejte celou otázku.": {
+"uk": "Правильно: Kolik to stojí? Не читайте лише слово з картки. Поставте повне питання.",
+"ru": "Правильно: Kolik to stojí? Не читайте только слово с карточки. Задайте полный вопрос.",
+"en": "Correct: Kolik to stojí? Don’t just read the word from the card. Ask a full question.",
+"vi": "Đúng: Kolik to stojí? Đừng chỉ đọc từ trên thẻ. Hãy đặt câu hỏi đầy đủ."
+},
+"Správně: Můžu platit kartou? Musíte se ptát, ne oznamovat. Otázka končí otazníkem.": {
+"uk": "Правильно: Můžu platit kartou? Треба питати, а не повідомляти. Питання закінчується знаком питання.",
+"ru": "Правильно: Můžu platit kartou? Нужно спрашивать, а не сообщать. Вопрос заканчивается вопросительным знаком.",
+"en": "Correct: Můžu platit kartou? You must ask, not state. A question ends with a question mark.",
+"vi": "Đúng: Můžu platit kartou? Bạn phải hỏi, không phải thông báo. Câu hỏi kết thúc bằng dấu hỏi."
+},
+"Správně: Máte volný termín? Se zkoušejícím mluvíte formálně – vykáte: máte, můžete.": {
+"uk": "Правильно: Máte volný termín? З екзаменатором говорите офіційно, на «Ви»: máte, můžete.",
+"ru": "Правильно: Máte volný termín? С экзаменатором говорите официально, на «Вы»: máte, můžete.",
+"en": "Correct: Máte volný termín? With the examiner you speak formally: máte, můžete.",
+"vi": "Đúng: Máte volný termín? Với giám khảo bạn nói trang trọng: máte, můžete."
+},
+"Správně: Kdy jede vlak do Brna? Tázací slovo dejte na začátek: kdy, kde, kolik.": {
+"uk": "Правильно: Kdy jede vlak do Brna? Питальне слово ставте на початок: kdy, kde, kolik.",
+"ru": "Правильно: Kdy jede vlak do Brna? Вопросительное слово ставьте в начало: kdy, kde, kolik.",
+"en": "Correct: Kdy jede vlak do Brna? Put the question word first: kdy, kde, kolik.",
+"vi": "Đúng: Kdy jede vlak do Brna? Đặt từ để hỏi lên đầu: kdy, kde, kolik."
+},
+"Správně: Je tam parkoviště? Čtvrtou otázku si připravte předem. Hodí se: Je tam parkoviště? Můžu přijít i v sobotu?": {
+"uk": "Правильно: Je tam parkoviště? Четверте питання підготуйте заздалегідь. Підходять: Je tam parkoviště? Můžu přijít i v sobotu?",
+"ru": "Правильно: Je tam parkoviště? Четвёртый вопрос подготовьте заранее. Подходят: Je tam parkoviště? Můžu přijít i v sobotu?",
+"en": "Correct: Je tam parkoviště? Prepare the fourth question in advance. Good ones: Je tam parkoviště? Můžu přijít i v sobotu?",
+"vi": "Đúng: Je tam parkoviště? Hãy chuẩn bị trước câu hỏi thứ tư. Ví dụ: Je tam parkoviště? Můžu přijít i v sobotu?"
+},
+"Shrnutí. Za prvé: z nápovědy udělejte celou otázku. Za druhé: vykejte – máte, můžete. Za třetí: tázací slovo dejte na začátek. A za čtvrté: vlastní otázku mějte připravenou předem.": {
+"uk": "Підсумок. Перше: з підказки зробіть повне питання. Друге: говоріть на «Ви» — máte, můžete. Третє: питальне слово — на початок. І четверте: власне питання майте напоготові.",
+"ru": "Итог. Первое: из подсказки сделайте полный вопрос. Второе: говорите на «Вы» — máte, můžete. Третье: вопросительное слово — в начало. И четвёртое: свой вопрос держите наготове.",
+"en": "Summary. First: turn the hint into a full question. Second: speak formally — máte, můžete. Third: put the question word first. And fourth: have your own question ready.",
+"vi": "Tóm tắt. Thứ nhất: biến gợi ý thành câu hỏi đầy đủ. Thứ hai: nói trang trọng — máte, můžete. Thứ ba: từ để hỏi đặt đầu câu. Và thứ tư: chuẩn bị sẵn câu hỏi của riêng bạn."
+},
+"Která karta je pro vás nejtěžší? Napište do komentáře svou vlastní otázku. Celý audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu videa. A jestli vám video pomáhá, odebírejte kanál – každý den je tu nové video.": {
+"uk": "Яка картка для вас найважча? Напишіть у коментарі власне питання. Повний аудіокурс «Zkouška A2 do sluchátek» можна купити — посилання в описі. А якщо відео допомагає — підписуйтеся, щодня нове відео.",
+"ru": "Какая карточка для вас самая трудная? Напишите в комментарии свой вопрос. Полный аудиокурс «Zkouška A2 do sluchátek» можно купить — ссылка в описании. А если видео помогает — подписывайтесь, каждый день новое видео.",
+"en": "Which card is the hardest for you? Write your own question in the comments. You can buy the full audio course “Zkouška A2 do sluchátek” — link in the description. If the video helps, subscribe — a new video every day.",
+"vi": "Thẻ nào khó nhất với bạn? Hãy viết câu hỏi của bạn trong bình luận. Bạn có thể mua khóa học audio “Zkouška A2 do sluchátek” — link ở phần mô tả. Nếu video hữu ích, hãy đăng ký kênh — mỗi ngày một video mới."
+},
+"Na webu Zkouška A2 nanečisto si můžete všechny karty procvičit zdarma – web vás poslouchá a kontroluje otázku. Odkaz je v popisu. Zítra: velké opakování Mluvení, úloha tři.": {
+"uk": "На сайті Zkouška A2 nanečisto можна безкоштовно потренувати всі картки — сайт слухає вас і перевіряє питання. Посилання в описі. Завтра: велике повторення Мовлення, завдання три.",
+"ru": "На сайте Zkouška A2 nanečisto можно бесплатно потренировать все карточки — сайт слушает вас и проверяет вопрос. Ссылка в описании. Завтра: большое повторение Говорения, задание три.",
+"en": "On the Zkouška A2 nanečisto website you can practise all the cards for free – the site listens to you and checks your question. The link is in the description. Tomorrow: a big review of Speaking, task three.",
+"vi": "Trên trang Zkouška A2 nanečisto bạn có thể luyện tất cả các thẻ miễn phí – trang web nghe và kiểm tra câu hỏi của bạn. Đường link ở phần mô tả. Ngày mai: ôn tập lớn phần Nói, bài ba."
+},
+"Všech pět karet z lekcí třicet šest až čtyřicet – celé dialogy se zkoušejícím. A navíc dvanáct užitečných otázek a pět chyb, kvůli kterým lidé ztrácejí body. Připravte se a ptejte se nahlas!": {
+"uk": "Усі п'ять карток з уроків 36–40 — повні діалоги з екзаменаторкою. А ще дванадцять корисних питань і п'ять помилок, через які люди втрачають бали. Приготуйтеся й питайте вголос!",
+"ru": "Все пять карточек из уроков 36–40 — полные диалоги с экзаменатором. А ещё двенадцать полезных вопросов и пять ошибок, из-за которых люди теряют баллы. Приготовьтесь и спрашивайте вслух!",
+"en": "All five cards from lessons 36–40 – full dialogues with the examiner. Plus twelve useful questions and five mistakes that cost people points. Get ready and ask out loud!",
+"vi": "Cả năm thẻ từ bài 36–40 – đối thoại đầy đủ với giám khảo. Thêm mười hai câu hỏi hữu ích và năm lỗi khiến người ta mất điểm. Hãy chuẩn bị và hỏi to!"
+},
+"Karta třicet šest: Jste u zubaře na recepci.": {
+"uk": "Картка 36: Ви в стоматолога на рецепції.",
+"ru": "Карточка 36: Вы у стоматолога на ресепшене.",
+"en": "Card 36: You are at the dentist's reception.",
+"vi": "Thẻ 36: Bạn ở quầy lễ tân phòng khám nha khoa."
+},
+"Karta třicet sedm: Jste na policii.": {
+"uk": "Картка 37: Ви в поліції.",
+"ru": "Карточка 37: Вы в полиции.",
+"en": "Card 37: You are at the police station.",
+"vi": "Thẻ 37: Bạn ở đồn cảnh sát."
+},
+"Karta třicet osm: Jste v hotelu na recepci.": {
+"uk": "Картка 38: Ви в готелі на рецепції.",
+"ru": "Карточка 38: Вы в отеле на ресепшене.",
+"en": "Card 38: You are at a hotel reception.",
+"vi": "Thẻ 38: Bạn ở quầy lễ tân khách sạn."
+},
+"Karta třicet devět: Jste na úřadě – odbor pobytu cizinců.": {
+"uk": "Картка 39: Ви в установі — відділ перебування іноземців.",
+"ru": "Карточка 39: Вы в учреждении — отдел пребывания иностранцев.",
+"en": "Card 39: You are at the office – foreigners' residence department.",
+"vi": "Thẻ 39: Bạn ở cơ quan – phòng cư trú người nước ngoài."
+},
+"Karta čtyřicet: Jste v jazykové škole.": {
+"uk": "Картка 40: Ви в мовній школі.",
+"ru": "Карточка 40: Вы в языковой школе.",
+"en": "Card 40: You are at a language school.",
+"vi": "Thẻ 40: Bạn ở trường ngoại ngữ."
+},
+"Bolí mě zub, máte dnes volný termín?": {
+"uk": "У мене болить зуб, чи маєте сьогодні вільний час?",
+"ru": "У меня болит зуб, есть ли у вас сегодня свободное время?",
+"en": "I have a toothache, do you have a free appointment today?",
+"vi": "Tôi bị đau răng, hôm nay còn lịch trống không?"
+},
+"Zaplatí to pojišťovna?": {
+"uk": "Це оплатить страхова?",
+"ru": "Это оплатит страховая?",
+"en": "Will the insurance company pay for it?",
+"vi": "Bảo hiểm có trả khoản này không?"
+},
+"Ztratil jsem peněženku v autobuse.": {
+"uk": "Я загубив гаманець в автобусі.",
+"ru": "Я потерял кошелёк в автобусе.",
+"en": "I lost my wallet on the bus.",
+"vi": "Tôi bị mất ví trên xe buýt."
+},
+"Co mám teď dělat?": {
+"uk": "Що мені тепер робити?",
+"ru": "Что мне теперь делать?",
+"en": "What should I do now?",
+"vi": "Bây giờ tôi phải làm gì?"
+},
+"Musím vyplnit nějaký formulář?": {
+"uk": "Чи треба заповнити якийсь формуляр?",
+"ru": "Нужно ли заполнить какой-нибудь формуляр?",
+"en": "Do I have to fill in a form?",
+"vi": "Tôi có phải điền mẫu đơn nào không?"
+},
+"Můžu tady nechat kufr do večera?": {
+"uk": "Чи можу я залишити тут валізу до вечора?",
+"ru": "Можно оставить здесь чемодан до вечера?",
+"en": "Can I leave my suitcase here until the evening?",
+"vi": "Tôi có thể để vali ở đây đến tối không?"
+},
+"Chtěl bych prodloužit povolení k pobytu.": {
+"uk": "Я хотів би продовжити дозвіл на проживання.",
+"ru": "Я хотел бы продлить вид на жительство.",
+"en": "I would like to extend my residence permit.",
+"vi": "Tôi muốn gia hạn giấy phép cư trú."
+},
+"Potřebuju k žádosti i fotku?": {
+"uk": "Чи потрібне до заяви ще й фото?",
+"ru": "Нужно ли к заявлению ещё и фото?",
+"en": "Do I also need a photo for the application?",
+"vi": "Đơn có cần kèm ảnh không?"
+},
+"Kdy bude žádost vyřízená?": {
+"uk": "Коли заява буде розглянута?",
+"ru": "Когда заявление будет рассмотрено?",
+"en": "When will the application be processed?",
+"vi": "Khi nào đơn được giải quyết?"
+},
+"Je kurz i pro úplné začátečníky?": {
+"uk": "Чи є курс і для повних початківців?",
+"ru": "Есть ли курс и для полных новичков?",
+"en": "Is there a course for complete beginners too?",
+"vi": "Có khóa học cho người mới bắt đầu hoàn toàn không?"
+}
+}
