@@ -1,0 +1,218 @@
+{
+"Psaní, úloha jedna. Vyplníte formulář: tři otázky a ke každé odpověď, minimálně deset slov. Dnes máte čtyři formuláře, které lidé u zkoušky opravdu vyplňovali.": {
+"uk": "Письмо, завдання перше. Ви заповнюєте анкету: три запитання і відповідь на кожне, щонайменше десять слів. Сьогодні у вас чотири анкети, які люди справді заповнювали на іспиті.",
+"ru": "Письмо, задание первое. Вы заполняете анкету: три вопроса и ответ на каждый, минимум десять слов. Сегодня у вас четыре анкеты, которые люди действительно заполняли на экзамене.",
+"en": "Writing, task one. You fill in a form: three questions with an answer of at least ten words each. Today you have four forms that people really filled in at the exam.",
+"vi": "Phần viết, bài một. Bạn điền biểu mẫu: ba câu hỏi, mỗi câu trả lời ít nhất mười từ. Hôm nay có bốn biểu mẫu mà mọi người thật sự đã điền khi thi."
+},
+"Jak napsat deset slov bez stresu? Zopakujte slova z otázky. Proč jste si vybral náš hotel? Vybral jsem si váš hotel, protože… A pak spočítejte slova. Méně než deset stojí body.": {
+"uk": "Як написати десять слів без стресу? Повторіть слова із запитання. Proč jste si vybral náš hotel? Vybral jsem si váš hotel, protože… А потім порахуйте слова. Менше ніж десять коштує балів.",
+"ru": "Как написать десять слов без стресса? Повторите слова из вопроса. Proč jste si vybral náš hotel? Vybral jsem si váš hotel, protože… А потом посчитайте слова. Меньше десяти стоит баллов.",
+"en": "How to write ten words without stress? Repeat the words from the question. Proč jste si vybral náš hotel? Vybral jsem si váš hotel, protože… Then count the words. Fewer than ten costs points.",
+"vi": "Làm sao viết mười từ không áp lực? Lặp lại từ trong câu hỏi. Proč jste si vybral náš hotel? Vybral jsem si váš hotel, protože… Rồi đếm số từ. Dưới mười từ sẽ mất điểm."
+},
+"Formulář 1: Realitní kancelář. U zkoušky padl třikrát.": {
+"uk": "Анкета 1: Агентство нерухомості. На іспиті траплялося тричі.",
+"ru": "Анкета 1: Агентство недвижимости. На экзамене встречалось три раза.",
+"en": "Form 1: Estate agency. Came up at the exam three times.",
+"vi": "Biểu mẫu 1: Công ty bất động sản. Đã ra khi thi 3 lần."
+},
+"Hledáte byt. Vyplňte formulář realitní kanceláře. Jaký byt hledáte?": {
+"uk": "Ви шукаєте квартиру. Заповніть анкету агентства нерухомості. Яку квартиру ви шукаєте?",
+"ru": "Вы ищете квартиру. Заполните анкету агентства недвижимости. Какую квартиру вы ищете?",
+"en": "You are looking for a flat. Fill in the estate agency's form. What kind of flat are you looking for?",
+"vi": "Bạn đang tìm căn hộ. Hãy điền biểu mẫu của công ty bất động sản. Bạn tìm căn hộ như thế nào?"
+},
+"Hledám menší byt dvě plus kk v klidné části města blízko zastávky tramvaje.": {
+"uk": "Шукаю невелику квартиру 2+kk у тихій частині міста, близько до трамвайної зупинки.",
+"ru": "Ищу небольшую квартиру 2+kk в тихой части города, близко к трамвайной остановке.",
+"en": "I am looking for a smaller two-room flat in a quiet part of town near a tram stop.",
+"vi": "Tôi tìm căn hộ nhỏ 2+kk ở khu yên tĩnh, gần bến tàu điện."
+},
+"Proč potřebujete nový byt?": {
+"uk": "Чому вам потрібна нова квартира?",
+"ru": "Почему вам нужна новая квартира?",
+"en": "Why do you need a new flat?",
+"vi": "Vì sao bạn cần căn hộ mới?"
+},
+"Potřebuju nový byt, protože naše rodina je větší a starý byt je malý.": {
+"uk": "Мені потрібна нова квартира, бо наша сім'я стала більшою, а стара квартира мала.",
+"ru": "Мне нужна новая квартира, потому что наша семья стала больше, а старая квартира маленькая.",
+"en": "I need a new flat because our family is bigger and the old flat is small.",
+"vi": "Tôi cần căn hộ mới vì gia đình tôi đông hơn và căn hộ cũ nhỏ."
+},
+"Kolik můžete platit měsíčně?": {
+"uk": "Скільки ви можете платити на місяць?",
+"ru": "Сколько вы можете платить в месяц?",
+"en": "How much can you pay per month?",
+"vi": "Mỗi tháng bạn có thể trả bao nhiêu?"
+},
+"Můžu platit maximálně patnáct tisíc korun měsíčně včetně všech poplatků za energie.": {
+"uk": "Можу платити максимум п'ятнадцять тисяч крон на місяць разом з усіма комунальними платежами.",
+"ru": "Могу платить максимум пятнадцать тысяч крон в месяц вместе со всеми коммунальными платежами.",
+"en": "I can pay a maximum of fifteen thousand crowns a month including all utility charges.",
+"vi": "Tôi có thể trả tối đa mười lăm nghìn korun mỗi tháng, gồm mọi phí điện nước."
+},
+"Na otázku proč vždycky odpovězte slovem protože. Hned máte celou větu a deset slov napíšete skoro sami.": {
+"uk": "На запитання proč завжди відповідайте словом protože. Одразу маєте ціле речення, і десять слів напишуться майже самі.",
+"ru": "На вопрос proč всегда отвечайте словом protože. Сразу получается целое предложение, и десять слов напишутся почти сами.",
+"en": "Always answer the question proč with protože. You have a full sentence right away and the ten words almost write themselves.",
+"vi": "Với câu hỏi proč luôn trả lời bằng protože. Bạn có ngay một câu đầy đủ và mười từ gần như tự có."
+},
+"Formulář 2: Dotazník hotelu. U zkoušky padl třikrát.": {
+"uk": "Анкета 2: Анкета готелю. На іспиті траплялося тричі.",
+"ru": "Анкета 2: Анкета отеля. На экзамене встречалось три раза.",
+"en": "Form 2: Hotel questionnaire. Came up at the exam three times.",
+"vi": "Biểu mẫu 2: Phiếu khảo sát khách sạn. Đã ra khi thi 3 lần."
+},
+"Byl jste v hotelu. Vyplňte dotazník. Proč jste si vybral náš hotel?": {
+"uk": "Ви були в готелі. Заповніть анкету. Чому ви вибрали наш готель?",
+"ru": "Вы были в отеле. Заполните анкету. Почему вы выбрали наш отель?",
+"en": "You stayed at a hotel. Fill in the questionnaire. Why did you choose our hotel?",
+"vi": "Bạn đã ở khách sạn. Hãy điền phiếu khảo sát. Vì sao bạn chọn khách sạn của chúng tôi?"
+},
+"Vybral jsem si váš hotel, protože je blízko centra a má dobré recenze na internetu.": {
+"uk": "Я вибрав ваш готель, бо він близько до центру й має добрі відгуки в інтернеті.",
+"ru": "Я выбрал ваш отель, потому что он близко к центру и у него хорошие отзывы в интернете.",
+"en": "I chose your hotel because it is close to the centre and has good reviews on the internet.",
+"vi": "Tôi chọn khách sạn của quý vị vì gần trung tâm và có đánh giá tốt trên mạng."
+},
+"Co se vám líbilo?": {
+"uk": "Що вам сподобалося?",
+"ru": "Что вам понравилось?",
+"en": "What did you like?",
+"vi": "Bạn thích điều gì?"
+},
+"Nejvíc se mi líbila velká snídaně a příjemný personál na recepci.": {
+"uk": "Найбільше мені сподобалися ситний сніданок і приємний персонал на рецепції.",
+"ru": "Больше всего мне понравились большой завтрак и приятный персонал на ресепшене.",
+"en": "I liked the big breakfast and the pleasant reception staff the most.",
+"vi": "Tôi thích nhất bữa sáng phong phú và nhân viên lễ tân dễ mến."
+},
+"Co by mohlo být lepší?": {
+"uk": "Що могло б бути кращим?",
+"ru": "Что могло бы быть лучше?",
+"en": "What could be better?",
+"vi": "Điều gì có thể tốt hơn?"
+},
+"Bylo by lepší, kdyby v pokoji fungovala rychlejší wifi a bylo tam větší ticho.": {
+"uk": "Було б краще, якби в номері працював швидший вайфай і було тихіше.",
+"ru": "Было бы лучше, если бы в номере работал более быстрый вайфай и было тише.",
+"en": "It would be better if the Wi-Fi in the room were faster and it were quieter.",
+"vi": "Sẽ tốt hơn nếu wifi trong phòng nhanh hơn và yên tĩnh hơn."
+},
+"Na otázku co by mohlo být lepší je nejlepší začátek: bylo by lepší, kdyby. Kdo nechce kondicionál, napíše jednoduše: chtěl bych rychlejší wifi.": {
+"uk": "На запитання co by mohlo být lepší найкращий початок: bylo by lepší, kdyby. Хто не хоче умовного способу, напише просто: chtěl bych rychlejší wifi.",
+"ru": "На вопрос co by mohlo být lepší лучшее начало: bylo by lepší, kdyby. Кто не хочет условного наклонения, напишет просто: chtěl bych rychlejší wifi.",
+"en": "For the question co by mohlo být lepší the best start is: bylo by lepší, kdyby. If you do not want that structure, simply write: chtěl bych rychlejší wifi.",
+"vi": "Với câu hỏi co by mohlo být lepší, mở đầu tốt nhất là: bylo by lepší, kdyby. Ai không muốn dùng câu điều kiện thì viết đơn giản: chtěl bych rychlejší wifi."
+},
+"Než budeme pokračovat: jaký formulář jste vyplňovali u zkoušky vy? Napište to do komentáře, pomůžete tím ostatním. A jestli vám tahle řada pomáhá, odebírejte kanál.": {
+"uk": "Перш ніж продовжити: яку анкету заповнювали на іспиті ви? Напишіть у коментарі, цим ви допоможете іншим. А якщо ця серія вам допомагає, підпишіться на канал.",
+"ru": "Прежде чем продолжить: какую анкету заполняли на экзамене вы? Напишите в комментарии, этим вы поможете другим. А если эта серия вам помогает, подпишитесь на канал.",
+"en": "Before we go on: which form did you fill in at the exam? Tell us in the comments, it helps others. And if this series helps you, subscribe to the channel.",
+"vi": "Trước khi tiếp tục: bạn đã điền biểu mẫu nào khi thi? Hãy viết vào bình luận để giúp người khác. Nếu loạt video này có ích, hãy đăng ký kênh."
+},
+"Formulář 3: Formulář Neofilm. U zkoušky padl třikrát.": {
+"uk": "Анкета 3: Анкета Neofilm. На іспиті траплялося тричі.",
+"ru": "Анкета 3: Анкета Neofilm. На экзамене встречалось три раза.",
+"en": "Form 3: Neofilm form. Came up at the exam three times.",
+"vi": "Biểu mẫu 3: Biểu mẫu Neofilm. Đã ra khi thi 3 lần."
+},
+"Vyplňte formulář na webu Neofilm.cz. Kde jste naposledy viděl film?": {
+"uk": "Заповніть анкету на сайті Neofilm.cz. Де ви востаннє дивилися фільм?",
+"ru": "Заполните анкету на сайте Neofilm.cz. Где вы в последний раз смотрели фильм?",
+"en": "Fill in the form on the Neofilm.cz website. Where did you last see a film?",
+"vi": "Hãy điền biểu mẫu trên trang Neofilm.cz. Lần gần nhất bạn xem phim ở đâu?"
+},
+"Naposledy jsem viděl film minulou sobotu v kině v obchodním centru s rodinou.": {
+"uk": "Востаннє я дивився фільм минулої суботи в кінотеатрі в торговому центрі з родиною.",
+"ru": "В последний раз я смотрел фильм в прошлую субботу в кинотеатре в торговом центре с семьёй.",
+"en": "I last saw a film last Saturday at the cinema in the shopping centre with my family.",
+"vi": "Lần gần nhất tôi xem phim là thứ Bảy tuần trước ở rạp trong trung tâm thương mại cùng gia đình."
+},
+"O čem byl film?": {
+"uk": "Про що був фільм?",
+"ru": "О чём был фильм?",
+"en": "What was the film about?",
+"vi": "Bộ phim nói về gì?"
+},
+"Film byl o mladém muži, který cestoval po Evropě a hledal svého bratra.": {
+"uk": "Фільм був про молодого чоловіка, який подорожував Європою і шукав свого брата.",
+"ru": "Фильм был о молодом мужчине, который путешествовал по Европе и искал своего брата.",
+"en": "The film was about a young man who travelled around Europe and looked for his brother.",
+"vi": "Phim nói về một chàng trai trẻ đi khắp châu Âu tìm anh trai mình."
+},
+"Líbil se vám film, nebo nelíbil? Proč?": {
+"uk": "Фільм вам сподобався чи ні? Чому?",
+"ru": "Фильм вам понравился или нет? Почему?",
+"en": "Did you like the film or not? Why?",
+"vi": "Bạn có thích bộ phim không? Vì sao?"
+},
+"Film se mi líbil, protože byl zajímavý, veselý a měl krásnou hudbu.": {
+"uk": "Фільм мені сподобався, бо був цікавий, веселий і мав гарну музику.",
+"ru": "Фильм мне понравился, потому что был интересный, весёлый и с красивой музыкой.",
+"en": "I liked the film because it was interesting, funny and had beautiful music.",
+"vi": "Tôi thích bộ phim vì hay, vui và có nhạc đẹp."
+},
+"O čem byl film? Odpověď začíná: film byl o, a potom šestý pád: o mladém muži, o rodině, o psovi. Děj nemusí být pravdivý, stačí jednoduchý.": {
+"uk": "Про що був фільм? Відповідь починається: film byl o, а далі шостий відмінок: o mladém muži, o rodině, o psovi. Сюжет не мусить бути правдивим, досить простого.",
+"ru": "О чём был фильм? Ответ начинается: film byl o, а дальше шестой падеж: o mladém muži, o rodině, o psovi. Сюжет не обязан быть правдивым, достаточно простого.",
+"en": "What was the film about? The answer starts: film byl o, then the sixth case: o mladém muži, o rodině, o psovi. The plot does not have to be true, a simple one is enough.",
+"vi": "Phim nói về gì? Câu trả lời bắt đầu: film byl o, rồi cách sáu: o mladém muži, o rodině, o psovi. Nội dung không cần có thật, chỉ cần đơn giản."
+},
+"Formulář 4: Dotazník firmy. U zkoušky padl dvakrát.": {
+"uk": "Анкета 4: Анкета фірми. На іспиті траплялося двічі.",
+"ru": "Анкета 4: Анкета фирмы. На экзамене встречалось два раза.",
+"en": "Form 4: Company questionnaire. Came up at the exam twice.",
+"vi": "Biểu mẫu 4: Phiếu của công ty. Đã ra khi thi 2 lần."
+},
+"Hledáte práci. Vyplňte dotazník firmy. Na jakou pozici chcete u nás pracovat?": {
+"uk": "Ви шукаєте роботу. Заповніть анкету фірми. На якій посаді ви хочете в нас працювати?",
+"ru": "Вы ищете работу. Заполните анкету фирмы. На какой должности вы хотите у нас работать?",
+"en": "You are looking for a job. Fill in the company's questionnaire. What position would you like to work in?",
+"vi": "Bạn đang tìm việc. Hãy điền phiếu của công ty. Bạn muốn làm vị trí nào ở chỗ chúng tôi?"
+},
+"Chtěl bych u vás pracovat jako skladník na ranní směnu, protože mám zkušenosti.": {
+"uk": "Я хотів би працювати у вас комірником у ранкову зміну, бо маю досвід.",
+"ru": "Я хотел бы работать у вас кладовщиком в утреннюю смену, потому что у меня есть опыт.",
+"en": "I would like to work for you as a warehouse worker on the morning shift because I have experience.",
+"vi": "Tôi muốn làm nhân viên kho ca sáng ở công ty vì tôi có kinh nghiệm."
+},
+"Kde jste pracoval naposledy?": {
+"uk": "Де ви працювали востаннє?",
+"ru": "Где вы работали в последний раз?",
+"en": "Where did you last work?",
+"vi": "Nơi làm việc gần nhất của bạn là đâu?"
+},
+"Naposledy jsem pracoval tři roky ve skladu v Mělníku jako řidič vozíku.": {
+"uk": "Востаннє я три роки працював на складі в Мельнику водієм навантажувача.",
+"ru": "В последний раз я три года работал на складе в Мельнике водителем погрузчика.",
+"en": "I last worked for three years in a warehouse in Mělník as a forklift driver.",
+"vi": "Gần đây nhất tôi làm lái xe nâng ở một kho tại Mělník trong ba năm."
+},
+"Proč chcete pracovat v naší firmě?": {
+"uk": "Чому ви хочете працювати в нашій фірмі?",
+"ru": "Почему вы хотите работать в нашей фирме?",
+"en": "Why do you want to work in our company?",
+"vi": "Vì sao bạn muốn làm việc ở công ty chúng tôi?"
+},
+"Chci pracovat ve vaší firmě, protože je stabilní a nabízí dobré pracovní podmínky.": {
+"uk": "Я хочу працювати у вашій фірмі, бо вона стабільна й пропонує добрі умови праці.",
+"ru": "Я хочу работать в вашей фирме, потому что она стабильная и предлагает хорошие условия труда.",
+"en": "I want to work in your company because it is stable and offers good working conditions.",
+"vi": "Tôi muốn làm ở công ty vì công ty ổn định và có điều kiện làm việc tốt."
+},
+"Pracovat jako a potom první pád: jako skladník, jako řidič, jako prodavačka. Žena napíše: chtěla bych.": {
+"uk": "Pracovat jako, а далі перший відмінок: jako skladník, jako řidič, jako prodavačka. Жінка напише: chtěla bych.",
+"ru": "Pracovat jako, а дальше первый падеж: jako skladník, jako řidič, jako prodavačka. Женщина напишет: chtěla bych.",
+"en": "Pracovat jako is followed by the first case: jako skladník, jako řidič, jako prodavačka. A woman writes: chtěla bych.",
+"vi": "Pracovat jako rồi đến cách một: jako skladník, jako řidič, jako prodavačka. Nữ viết: chtěla bych."
+},
+"V příštím díle: Formuláře 5 až 8. Negarantujeme, že dostanete přesně tyto úlohy, ale pravidelný trénink vám pomůže u každého zadání. Na webu Zkouška A2 nanečisto vyplníte formulář a web spočítá slova. Odkaz je v popisu. Hodně štěstí!": {
+"uk": "У наступному випуску: Анкети 5–8. Не гарантуємо, що ви отримаєте саме ці завдання, але регулярне тренування допоможе вам у будь-якому завданні. На сайті Zkouška A2 nanečisto ви заповните анкету, а сайт порахує слова. Посилання в описі. Успіху!",
+"ru": "В следующем выпуске: Анкеты 5–8. Не гарантируем, что вы получите именно эти задания, но регулярная тренировка поможет вам в любом задании. На сайте Zkouška A2 nanečisto вы заполните анкету, а сайт посчитает слова. Ссылка в описании. Удачи!",
+"en": "In the next episode: Forms 5–8. We do not guarantee you will get exactly these tasks, but regular practice will help you with any task. On the Zkouška A2 nanečisto website you fill in a form and the site counts the words. The link is in the description. Good luck!",
+"vi": "Tập tiếp theo: Biểu mẫu 5–8. Chúng tôi không đảm bảo bạn gặp đúng các đề này, nhưng luyện tập đều đặn sẽ giúp bạn với mọi đề. Trên trang Zkouška A2 nanečisto bạn điền biểu mẫu và web đếm số từ. Đường dẫn ở phần mô tả. Chúc may mắn!"
+}
+}
