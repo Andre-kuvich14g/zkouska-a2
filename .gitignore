@@ -16,3 +16,7 @@ tools/yt/slovesa_pdf.py
 data/termin_meta.json
 tools/real/
 tools/yt/bonus/term*.json
+
+# відео живуть на YouTube і в гілці media, не на сайті (27.12)
+yt-upload/**/*.mp4
+yt-upload/*.mp4

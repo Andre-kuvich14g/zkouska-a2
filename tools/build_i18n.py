@@ -37,7 +37,7 @@ def build(src, lang):
            (f"url = '{BASE}'", f"url = '{url}'"),
            ('src="img/om/', 'src="../img/om/'), ('`img/om/', '`../img/om/'), ('"img/om/', '"../img/om/'),
            ('href="ochrana-osobnich-udaju.html"', 'href="../ochrana-osobnich-udaju.html"'),
-           ('href="zdroje-obrazku.html"', 'href="../zdroje-obrazku.html"')] + ([('href="/faq/"', f'href="/{lang}/faq/"')] if lang in ('ru', 'en', 'vi') else [])
+           ('href="zdroje-obrazku.html"', 'href="../zdroje-obrazku.html"')] + ([('href="/faq/"', f'href="/{lang}/faq/"'), ('href="/60dni/"', f'href="/{lang}/60dni/"')] if lang in ('ru', 'en', 'vi') else [])
     for a, b in rep: tpl = tpl.replace(a, b)
     d = json.load(open('data-variants.json', encoding='utf-8'))
     for v in d['variants']:
@@ -57,6 +57,7 @@ def sitemap():
     urls = ''.join(f'  <url><loc>{BASE}{p}</loc><lastmod>{today}</lastmod>{alts}</url>\n' for p in ['', 'en/', 'ru/', 'vi/'])
     urls += f'  <url><loc>{BASE}learn/</loc><lastmod>{today}</lastmod></url>\n'
     urls += f'  <url><loc>{BASE}realna/</loc><lastmod>{today}</lastmod></url>\n'  # 22.12: рубрика Reálná zkouška 2026
+    for q in ['', 'ru/', 'en/', 'vi/']: urls += f'  <url><loc>{BASE}{q}60dni/</loc><lastmod>{today}</lastmod></url>\n'  # 27.12: курс Čeština A2 za 60 dní
     urls += f'  <url><loc>{BASE}faq/</loc><lastmod>{today}</lastmod></url>\n  <url><loc>{BASE}ru/faq/</loc><lastmod>{today}</lastmod></url>\n  <url><loc>{BASE}en/faq/</loc><lastmod>{today}</lastmod></url>\n  <url><loc>{BASE}vi/faq/</loc><lastmod>{today}</lastmod></url>\n'
     try: urls += ''.join(f'  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n' for u in json.load(open('tools/topics/urls.json')))  # 23.11: окремі сторінки тем
     except Exception: pass

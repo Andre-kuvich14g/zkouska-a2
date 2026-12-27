@@ -1,0 +1,70 @@
+# день|чеська назва|uk|ru|en|vi — порядок з анонсу курсу (QjIk4ASQo74)
+W|1|Umíte se představit|Ви вмієте представитися|Вы умеете представиться|You can introduce yourself|Bạn biết tự giới thiệu
+1|Abeceda a přízvuk|Абетка й наголос|Алфавит и ударение|Alphabet and stress|Bảng chữ cái và trọng âm
+2|Já jsem, ty jsi|Я є, ти є|Я есть, ты есть|I am, you are|Tôi là, bạn là
+3|Ten, ta, to|Той, та, те|Тот, та, то|Ten, ta, to: three genders|Ten, ta, to: ba giống
+4|Dělám a mluvím|Роблю й говорю|Делаю и говорю|I do and I speak|Tôi làm và tôi nói
+5|Můj týden|Мій тиждень|Моя неделя|My week|Tuần của tôi
+6|Čísla a adresa|Числа й адреса|Числа и адрес|Numbers and address|Số và địa chỉ
+7|Otázky|Запитання|Вопросы|Questions|Câu hỏi
+W|2|Objednáte si jídlo a pití|Замовите їжу й напої|Закажете еду и напитки|You can order food and drinks|Bạn gọi được đồ ăn thức uống
+8|Nový, nová, nové|Новий, нова, нове|Новый, новая, новое|New: nový, nová, nové|Mới: nový, nová, nové
+9|Moje rodina|Моя родина|Моя семья|My family|Gia đình tôi
+10|Dám si kávu|Мені каву|Мне кофе|I'll have a coffee|Cho tôi cà phê
+11|V restauraci|У ресторані|В ресторане|At the restaurant|Ở nhà hàng
+12|Chci, můžu, umím|Хочу, можу, вмію|Хочу, могу, умею|I want, I can, I know how|Muốn, có thể, biết làm
+13|Kolik je hodin?|Котра година?|Который час?|What time is it?|Mấy giờ rồi?
+14|Sport a zdraví|Спорт і здоров'я|Спорт и здоровье|Sport and health|Thể thao và sức khỏe
+W|3|Řeknete, co jste dělali včera|Розкажете, що робили вчора|Расскажете, что делали вчера|You can say what you did yesterday|Bạn kể được hôm qua đã làm gì
+15|Včera jsem byl doma|Учора я був удома|Вчера я был дома|Yesterday I was at home|Hôm qua tôi ở nhà
+16|Šel jsem, přišla jsem|Я йшов, я прийшла|Я шёл, я пришла|I went, I came|Tôi đã đi, tôi đã đến
+17|V Praze, na poště|У Празі, на пошті|В Праге, на почте|In Prague, at the post office|Ở Praha, ở bưu điện
+18|Bydlím ve velkém bytě|Живу у великій квартирі|Живу в большой квартире|I live in a big flat|Tôi sống trong căn hộ lớn
+19|Z Prahy do Brna|З Праги до Брна|Из Праги в Брно|From Prague to Brno|Từ Praha đến Brno
+20|Jdu, nebo jedu?|Іду чи їду?|Иду или еду?|On foot or by transport?|Đi bộ hay đi xe?
+21|Můj život|Моє життя|Моя жизнь|My life|Cuộc sống của tôi
+W|4|Nakoupíte a najdete si byt|Зробите покупки й знайдете квартиру|Сделаете покупки и найдёте квартиру|You can shop and find a flat|Bạn mua sắm và tìm được căn hộ
+22|Budu, půjdu, pojedu|Буду, піду, поїду|Буду, пойду, поеду|I will be, I will go|Tôi sẽ ở, sẽ đi
+23|Kilo másla|Кілограм масла|Килограмм масла|A kilo of butter|Một ký bơ
+24|Kdy máte narozeniny?|Коли у вас день народження?|Когда у вас день рождения?|When is your birthday?|Sinh nhật bạn khi nào?
+25|Hrady a města|Замки й міста|Замки и города|Castles and towns|Lâu đài và thành phố
+26|Pět korun|П'ять крон|Пять крон|Five crowns|Năm korun
+27|Hledám byt|Шукаю квартиру|Ищу квартиру|I'm looking for a flat|Tôi tìm căn hộ
+28|U kadeřníka|У перукаря|У парикмахера|At the hairdresser's|Ở tiệm cắt tóc
+W|5|Cestujete po celém Česku|Подорожуєте всією Чехією|Путешествуете по всей Чехии|You can travel around Czechia|Bạn đi khắp nước Séc
+29|Psal, nebo napsal?|Писав чи написав?|Писал или написал?|Was writing or wrote?|Đang viết hay đã viết xong?
+30|Zavolám zítra|Зателефоную завтра|Позвоню завтра|I'll call tomorrow|Mai tôi sẽ gọi
+31|Jedu vlakem|Їду потягом|Еду на поезде|I'm going by train|Tôi đi tàu hỏa
+32|Pod, nad, před, za|Під, над, перед, за|Под, над, перед, за|Under, above, in front, behind|Dưới, trên, trước, sau
+33|Na nádraží|На вокзалі|На вокзале|At the station|Ở nhà ga
+34|Vidím ho, vidím ji|Бачу його, бачу її|Вижу его, вижу её|I see him, I see her|Tôi thấy anh ấy, thấy cô ấy
+35|Pojď se mnou|Ходи зі мною|Пойдём со мной|Come with me|Đi với tôi nhé
+W|6|Domluvíte se u lékaře|Порозумієтеся в лікаря|Договоритесь у врача|You can talk to a doctor|Bạn nói chuyện được với bác sĩ
+36|Dárek pro kamaráda|Подарунок для друга|Подарок для друга|A present for a friend|Quà cho bạn
+37|Líbí se mi|Мені подобається|Мне нравится|I like it|Tôi thích
+38|Bolí mě hlava|У мене болить голова|У меня болит голова|I have a headache|Tôi đau đầu
+39|Počkejte, prosím!|Зачекайте, будь ласка!|Подождите, пожалуйста!|Wait, please!|Xin hãy đợi!
+40|Pozor, zákaz!|Увага, заборонено!|Внимание, запрещено!|Careful, not allowed!|Chú ý, cấm!
+41|Píšu e-mail|Пишу електронного листа|Пишу электронное письмо|I'm writing an e-mail|Tôi viết e-mail
+42|Těším se na tebe|Чекаю на зустріч із тобою|Жду встречи с тобой|I look forward to seeing you|Mong gặp bạn
+W|7|Zvládnete pracovní pohovor|Впораєтеся зі співбесідою|Справитесь с собеседованием|You can handle a job interview|Bạn phỏng vấn xin việc được
+43|Lepší, horší, nejlepší|Кращий, гірший, найкращий|Лучше, хуже, самый лучший|Better, worse, best|Tốt hơn, tệ hơn, tốt nhất
+44|Jaké je počasí?|Яка погода?|Какая погода?|What's the weather like?|Thời tiết thế nào?
+45|Chtěl bych stůl|Я хотів би столик|Я хотел бы столик|I'd like a table|Tôi muốn đặt bàn
+46|Kdybych byl kocour|Якби я був котом|Если бы я был котом|If I were a cat|Nếu tôi là mèo
+47|Hledám práci|Шукаю роботу|Ищу работу|I'm looking for a job|Tôi tìm việc
+48|Muž, který učí|Чоловік, який навчає|Мужчина, который учит|The man who teaches|Người đàn ông dạy học
+49|Moje peníze|Мої гроші|Мои деньги|My money|Tiền của tôi
+W|8|Vyřídíte věci na úřadě|Владнаєте справи в установі|Решите дела в учреждении|You can deal with the authorities|Bạn giải quyết được việc ở cơ quan
+50|Na horách|У горах|В горах|In the mountains|Trên núi
+51|České svátky|Чеські свята|Чешские праздники|Czech holidays|Ngày lễ Séc
+52|Na úřadě|В установі|В учреждении|At the office|Ở cơ quan
+53|Řekl, že přijde|Він сказав, що прийде|Он сказал, что придёт|He said he would come|Anh ấy nói sẽ đến
+54|Nikdo nic neviděl|Ніхто нічого не бачив|Никто ничего не видел|Nobody saw anything|Không ai thấy gì cả
+55|Jak mluví Češi|Як говорять чехи|Как говорят чехи|How Czechs really speak|Người Séc nói thế nào
+56|Čtu bez slovníku|Читаю без словника|Читаю без словаря|I read without a dictionary|Tôi đọc không cần từ điển
+W|9|Trénujeme jenom zkoušku|Тренуємо лише іспит|Тренируем только экзамен|Exam practice only|Chỉ luyện thi
+57|Čtení|Читання|Чтение|Reading|Đọc
+58|Psaní a poslech|Письмо й аудіювання|Письмо и аудирование|Writing and listening|Viết và nghe
+59|Mluvení|Говоріння|Говорение|Speaking|Nói
+60|Zkouška nanečisto|Пробний іспит|Пробный экзамен|Mock exam|Thi thử
