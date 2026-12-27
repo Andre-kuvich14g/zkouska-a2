@@ -912,91 +912,73 @@ a.tile{text-decoration:none;color:inherit}
   <!-- START -->
   <section id="startView">
     <div class="sheet home">
-      <style>.c60{display:flex;align-items:center;gap:18px;margin:0;padding:16px 22px;border-radius:20px;background:#f6a12e;color:#2b1500;text-decoration:none}.c60-n{flex:none;background:#1c4fa0;color:#fff;border:3px solid #fff;outline:2px solid #1c4fa0;border-radius:4px;font:700 1.7rem/1 Bitter,Georgia,serif;padding:8px 11px}.c60-t{flex:1;min-width:0}.c60-t b{display:block;font:700 1.35rem/1.2 Bitter,Georgia,serif}.c60-t span{display:block;margin-top:3px}.c60-b{flex:none;background:#2b1500;color:#fff;font-weight:700;padding:12px 18px;border-radius:12px}.c60:hover .c60-b{background:#4a2600}.c60:focus-visible{outline:3px solid #1c4fa0;outline-offset:3px}@media(max-width:640px){.c60{flex-wrap:wrap;gap:12px 14px;padding:14px 16px}.c60-t b{font-size:1.15rem}.c60-b{width:100%;text-align:center}}</style>
-      <a class="c60" href="/ru/60dni/"><span class="c60-n" aria-hidden="true">60</span><span class="c60-t"><b>Чешский с нуля до A2 за 60 дней</b><span>Новый бесплатный курс. Старт 1 января, каждый день два видео.</span></span><span class="c60-b">Открыть курс</span></a>
-      <header class="hz" aria-labelledby="hxTitle">
-        <div class="hz-copy">
-          <span class="hx-chip"><span class="hx-flag" aria-hidden="true"></span>Trvalý pobyt · úroveň A2 · nový formát 2026</span>
-          <h1 id="hxTitle">Экзамен A2 по чешскому для ПМЖ</h1>
-          <p class="hz-lead">Пробный экзамен в новом формате 2026, тренировка и уроки. Бесплатно, без регистрации.</p>
-          <div class="hx-cta"><button type="button" class="gbtn hero-cta" data-go="exam">▶ Начать экзамен</button><button type="button" class="hz-ghost" data-go="practice">Весь экзамен без таймера</button></div>
-          <ul class="hx-trust"><li>✓ Бесплатно</li><li>✓ Без регистрации</li><li>✓ Работает на телефоне</li></ul>
-        </div>
-        <aside class="board" aria-labelledby="bdTitle">
-          <div class="bd-h"><h2 id="bdTitle">Как выглядит экзамен</h2><span class="bd-sum">4 части, 110 баллов</span></div>
-          <div class="bd-rows">
-            <button type="button" class="bd-r" data-go="practice" style="--c:var(--c-read);--w:40"><span class="bd-n"><b>Čtení</b><span>чтение</span></span><span class="bd-bar" aria-hidden="true"><i></i></span><span class="bd-m"><b>40 мин</b><span>25 баллов</span></span><span class="bd-go">Тренировать</span></button>
-            <button type="button" class="bd-r" data-go="trainW" style="--c:var(--c-write);--w:25"><span class="bd-n"><b>Psaní</b><span>письмо</span></span><span class="bd-bar" aria-hidden="true"><i></i></span><span class="bd-m"><b>25 мин</b><span>20 баллов</span></span><span class="bd-go">Тренировать</span></button>
-            <button type="button" class="bd-r" data-go="practice" style="--c:var(--c-listen);--w:40"><span class="bd-n"><b>Poslech</b><span>аудирование</span></span><span class="bd-bar" aria-hidden="true"><i></i></span><span class="bd-m"><b>≈ 40 мин</b><span>25 баллов</span></span><span class="bd-go">Тренировать</span></button>
-            <button type="button" class="bd-r" data-go="trainS" style="--c:var(--c-speak);--w:15"><span class="bd-n"><b>Mluvení</b><span>говорение</span></span><span class="bd-bar" aria-hidden="true"><i></i></span><span class="bd-m"><b>≈ 15 мин</b><span>40 баллов</span></span><span class="bd-go">Тренировать</span></button>
-          </div>
-          <div class="bd-pass">
-            <div class="bd-pt"><span class="bd-meter" style="--p:60" aria-hidden="true"><i></i></span><b>42 / 70</b><span>письменная часть</span></div>
-            <div class="bd-pt"><span class="bd-meter" style="--p:60" aria-hidden="true"><i></i></span><b>24 / 40</b><span>устная часть</span></div>
-          </div>
-          <p class="bd-f">Чтобы сдать экзамен, нужно минимум 60 % в обеих частях.</p>
-        </aside>
+      <style>
+.home{gap:22px}.home h1,.g h2{font-family:var(--f-display);line-height:1.1;margin:0;letter-spacing:-.015em}
+.hm{padding:14px 0 4px}.home .hm h1{font-size:clamp(2rem,5vw,3.2rem);max-width:20ch}.hm p{margin:12px 0 0;color:var(--muted);font-size:clamp(1.02rem,2vw,1.18rem)}
+.g1{--g:#f6a12e;--gi:#2b1500}.g2{--g:#0f766e;--gi:#fff}.g3{--g:#11457e;--gi:#fff}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.door3{display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:18px;background:var(--g);color:var(--gi);text-decoration:none}.door3:hover{filter:brightness(1.07)}.door3:focus-visible,.g .c60:focus-visible{outline:3px solid #ffd500;outline-offset:3px}
+.gn{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font:700 1.35rem var(--f-display);border:2px solid currentColor}.door3 b{display:block;font:700 1.28rem/1.15 var(--f-display)}.door3 span span{display:block;font-size:.93rem;margin-top:3px}
+.g{border-radius:24px;background:var(--sheet);border:1px solid var(--rule);overflow:hidden;scroll-margin-top:12px}.g-h{display:flex;align-items:center;gap:16px;padding:18px 24px;background:var(--g);color:var(--gi)}.g-h h2{font-size:clamp(1.45rem,3.4vw,2rem)}.g-h p{margin:4px 0 0}
+.g-b{display:grid;gap:18px;padding:22px 24px 24px}.g-b>*{min-width:0}.g .st-l{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;--lc:var(--g)}.g .sl{padding:14px 16px;align-content:start}.g .sl b{font-size:1.06rem}.g .sl span{font-size:.9rem}
+.c60{display:flex;align-items:center;gap:20px;padding:20px 22px;border-radius:16px;background:#fdf0d6;color:#2b1500;text-decoration:none;border:2px solid #f6a12e}.c60-n{flex:none;background:#1c4fa0;color:#fff;border:3px solid #fff;outline:2px solid #1c4fa0;border-radius:4px;font:700 1.9rem/1 var(--f-display);padding:9px 12px}.c60-t{flex:1;min-width:0}.c60-t b{display:block;font:700 1.4rem/1.2 var(--f-display)}.c60-t span{display:block;margin-top:4px}.c60-b{flex:none;background:#2b1500;color:#fff;font-weight:700;padding:13px 20px;border-radius:12px}.c60:hover .c60-b{background:#4a2600}
+.g .rz{padding:20px 0 0;border:0;border-top:1px solid var(--rule);border-radius:0;background:none}.g .rz h3{font:700 1.3rem/1.2 var(--f-display);margin:0}
+.ex{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,340px);gap:10px 32px;align-items:center}.ex p{margin:0}.ex .lvl-facts{margin:10px 0 0}.ex .gbtn{margin:0}.ex .codebox{margin:0}.g3 .news{background:var(--soft)}
+@media(max-width:760px){.doors{grid-template-columns:minmax(0,1fr);gap:10px}.door3{padding:13px 16px}.g .st-l,.ex{grid-template-columns:minmax(0,1fr)}.g-h{padding:16px}.g-b{padding:16px}.c60{flex-wrap:wrap;gap:12px 14px;padding:16px}.c60-t b{font-size:1.2rem}.c60-b{width:100%;text-align:center}}
+      </style>
+      <header class="hm">
+        <h1 id="hxTitle">Чешский A2: от первого слова до экзамена</h1>
+        <p>Для постоянного проживания в Чехии, по новому формату 2026. Бесплатно, без регистрации.</p>
       </header>
-      <a class="nw" href="/realna/"><span class="nw-dot" aria-hidden="true"></span><b>Новое</b><span>Reálná zkouška 2026</span><span class="nw-t">Реальные задания экзамена: 25 видео с образцами и ошибками</span></a>
+      <nav class="doors" aria-label="Разделы сайта">
+        <a class="door3 g1" href="#vchymosia"><span class="gn" aria-hidden="true">1</span><span><b>Учимся</b><span>Начинаю или хочу вспомнить основы</span></span></a>
+        <a class="door3 g2" href="#trenuiemosia"><span class="gn" aria-hidden="true">2</span><span><b>Тренируемся</b><span>Знаю основы, нужна практика</span></span></a>
+        <a class="door3 g3" href="#skladaiemo"><span class="gn" aria-hidden="true">3</span><span><b>Сдаём экзамен</b><span>Хочу проверить, готов ли я</span></span></a>
+      </nav>
       <div class="realbar" id="realBar">🔥 Reálná zkouška 2026 — реальные темы экзамена. <a href="./">← основные варианты</a></div>
-      <section class="path" aria-labelledby="pathTitle">
-        <h2 id="pathTitle" class="hz-sec">Как подготовиться к экзамену</h2>
-        <ol class="steps">
-          <li class="st" style="--lc:var(--c-learn,#0f766e)">
-            <div class="st-h"><span class="st-n" aria-hidden="true">1</span><div><h3>Учиться</h3><p>Уроки с нуля: шаблоны, примеры и озвучка</p></div></div>
-            <div class="st-l">
-              <button type="button" class="sl" data-go="learn"><b>Уроки Mluvení</b><span>400 вопросов с ответами, 40 историй, 40 ситуаций</span></button>
-              <button type="button" class="sl" data-go="learnw"><b>Уроки Psaní</b><span>Шаблоны, 80 заданий с образцами, счётчик слов</span></button>
-              <a class="sl" href="/temata/"><b>По 40 тем к каждой части</b><span>Mluvení 1–4 и Psaní 1–2: каждая тема на отдельной странице с образцом</span></a>
-              <button type="button" class="sl" data-go="tips"><b>Советы к экзамену</b><span>Что делать до, во время и после экзамена</span></button>
-            </div>
-          </li>
-          <li class="st" style="--lc:var(--accent)">
-            <div class="st-h"><span class="st-n" aria-hidden="true">2</span><div><h3>Тренироваться</h3><p>Без спешки: подсказки, объяснения и образцы ответов</p></div></div>
-            <div class="st-l">
-              <button type="button" class="sl" data-go="practice"><b>Весь экзамен без таймера</b><span>Аудио сколько угодно, тексты и объяснения</span></button>
-              <button type="button" class="sl" data-go="trainW"><b>Только Psaní</b><span>Формуляр и e-mail, оценка вашего текста</span></button>
-              <button type="button" class="sl" data-go="trainS"><b>Только Mluvení</b><span>Вопросы, диалоги, рассказ, запись голоса</span></button>
-              <a class="sl" href="https://www.youtube.com/playlist?list=PLOEQOoDD1Kvg" target="_blank" rel="noopener" onclick="try{track('yt_zk')}catch(e){}"><b>Пробный экзамен в видео</b><span>Psaní + Mluvení с таймером и образцами, 9 мин</span></a>
-            </div>
-          </li>
-          <li class="st st-exam" style="--lc:var(--ua-y)">
-            <div class="st-h"><span class="st-n" aria-hidden="true">3</span><div><h3>Сдать пробный экзамен</h3><p>Полный экзамен, как настоящий: чтение, письмо, аудирование и говорение. Таймер, а в конце честный результат: сдали или нет.</p></div></div>
-            <ul class="lvl-facts"><li>📝 4 части</li><li>🎯 110 баллов</li><li>⏱ таймер</li></ul>
-            <button type="button" class="gbtn" data-go="exam">▶ Начать экзамен</button>
-            <details class="codebox" id="codeBox"><summary>У меня есть код экзамена</summary>
-              <label for="codeIn" class="small">Введите код, чтобы пройти тот же вариант ещё раз:</label>
-              <input id="codeIn" inputmode="numeric" maxlength="6" placeholder="напр. 482913">
-            </details>
-          </li>
-        </ol>
+      <section class="g g1" id="vchymosia" aria-labelledby="g1t">
+        <div class="g-h"><span class="gn" aria-hidden="true">1</span><div><h2 id="g1t">Учимся</h2><p>Курс с нуля и готовые образцы к каждой теме</p></div></div>
+        <div class="g-b">
+          <a class="c60" href="/ru/60dni/"><span class="c60-n" aria-hidden="true">60</span><span class="c60-t"><b>Чешский с нуля до A2 за 60 дней</b><span>Новый бесплатный курс. Старт 1 января, каждый день два видео.</span></span><span class="c60-b">Открыть курс</span></a>
+          <div class="st-l">
+            <button type="button" class="sl" data-go="learn"><b>Уроки Mluvení</b><span>400 вопросов с ответами, 40 историй, 40 ситуаций</span></button>
+            <button type="button" class="sl" data-go="learnw"><b>Уроки Psaní</b><span>Шаблоны, 80 заданий с образцами, счётчик слов</span></button>
+            <a class="sl" href="/temata/"><b>По 40 тем к каждой части</b><span>Mluvení 1–4 и Psaní 1–2: каждая тема на отдельной странице с образцом</span></a>
+            <button type="button" class="sl" data-go="tips"><b>Советы к экзамену</b><span>Что делать до, во время и после экзамена</span></button>
+          </div>
+        </div>
       </section>
-      <section class="rz" aria-labelledby="rzTitle">
-        <div class="rz-h"><div><h2 id="rzTitle" class="hz-sec">Reálná zkouška 2026</h2><p>Реальные задания экзамена: 25 видео с образцами и ошибками</p></div><a class="btn" href="/realna/">Все выпуски</a></div>
+      <section class="g g2" id="trenuiemosia" aria-labelledby="g2t">
+        <div class="g-h"><span class="gn" aria-hidden="true">2</span><div><h2 id="g2t">Тренируемся</h2><p>Без спешки: подсказки, объяснения и образцы ответов</p></div></div>
+        <div class="g-b">
+          <div class="st-l">
+            <button type="button" class="sl" data-go="practice"><b>Весь экзамен без таймера</b><span>Аудио сколько угодно, тексты и объяснения</span></button>
+            <button type="button" class="sl" data-go="trainW"><b>Только Psaní</b><span>Формуляр и e-mail, оценка вашего текста</span></button>
+            <button type="button" class="sl" data-go="trainS"><b>Только Mluvení</b><span>Вопросы, диалоги, рассказ, запись голоса</span></button>
+            <a class="sl" href="https://www.youtube.com/playlist?list=PLOEQOoDD1Kvg" target="_blank" rel="noopener" onclick="try{track('yt_zk')}catch(e){}"><b>Пробный экзамен в видео</b><span>Psaní + Mluvení с таймером и образцами, 9 мин</span></a>
+          </div>
+          <div class="rz">
+        <div class="rz-h"><div><h3>Reálná zkouška 2026</h3><p>Реальные задания экзамена: 25 видео с образцами и ошибками</p></div><a class="btn" href="/realna/">Все выпуски</a></div>
         <div class="rz-v">
           <a class="vc" href="https://youtu.be/4dy6p5cQ9uU" target="_blank" rel="noopener" onclick="try{track('youtube_click',{place:'home_rz4'})}catch(e){}"><span class="vc-i"><img src="/img/realna/rd01.jpg" alt="" width="640" height="360" loading="lazy"><span class="vc-p" aria-hidden="true">▶</span></span><b>Díl 4 · Otázky: Zdraví a jídlo</b></a>
           <a class="vc" href="https://youtu.be/Lyzi0oPll7w" target="_blank" rel="noopener" onclick="try{track('youtube_click',{place:'home_rz3'})}catch(e){}"><span class="vc-i"><img src="/img/realna/rb01.jpg" alt="" width="640" height="360" loading="lazy"><span class="vc-p" aria-hidden="true">▶</span></span><b>Díl 3 · Zkoušející nesouhlasí</b></a>
           <a class="vc" id="startHere" href="https://www.youtube.com/watch?v=ANaKrm9Mqo4" target="_blank" rel="noopener"><span class="vc-i"><img src="/learn/yt/ANaKrm9Mqo4.jpg" alt="" width="640" height="360" loading="lazy"><span class="vc-p" aria-hidden="true">▶</span></span><b>Весь путь к экзамену A2 за 28 минут</b></a>
         </div>
         <div class="realcard" id="realCard"><p class="rc-p">10 вариантов Psaní и Mluvení по темам, которые кандидаты реально получали на экзаменах в 2026 году.</p><div class="rc-b"><a class="btn primary" href="?set=real&amp;go=trainW" onclick="try{track('real_click',{part:'w'})}catch(e){}">✍️ Psaní</a><a class="btn" href="?set=real&amp;go=trainS" onclick="try{track('real_click',{part:'s'})}catch(e){}">🗣 Mluvení</a></div><p class="rc-d">Мы не гарантируем, что на вашем экзамене будут именно эти задания. Но регулярная практика на реальных темах поможет уверенно справиться с любым заданием.</p></div>
+          </div>
+        </div>
       </section>
-      <section class="more2" aria-label="Zkouška A2 nanečisto">
-        <a class="kurzcard" id="kurzHero" href="/kurz/?src=home_card" onclick="try{track('kurz_info_click',{place:'home_card'})}catch(e){}"><span class="kc-ic" aria-hidden="true">🎧</span><span class="kc-tx"><span class="kc-k">От авторов Zkouška A2 nanečisto</span><b>Аудиокурс «Zkouška A2 do sluchátek»</b><span class="kc-d">Весь экзамен в наушниках: вопрос → пауза на ваш ответ → образец. MP3 + PDF + 🔥 новый бонус «Reálná zkouška 2026» (96 мин).</span></span><span class="kc-pr"><span class="kc-p"><s>499</s>449 Kč</span><span class="kc-note">рождественская цена до 6.01</span><span class="kc-go">Подробнее</span></span></a>
-        <nav class="quick" aria-label="Быстрые ссылки">
-          <a class="qb qb-tg" id="tgBar" href="https://t.me/+zNCpFZYhnf45MGNk" target="_blank" rel="noopener" onclick="try{track('tg_join',{place:'home_top'})}catch(e){}"><span class="qi" aria-hidden="true">✈</span><b>Telegram</b><span>задание дня</span></a>
-          <a class="qb qb-yt" id="ytBar" href="https://www.youtube.com/channel/UCpkz24CVlceUnyC8PIF9KMA?sub_confirmation=1" target="_blank" rel="noopener"><span class="qi" aria-hidden="true">▶</span><b>YouTube</b><span>каждый день новое видео</span></a>
-          <button type="button" class="qb qb-app" id="installBtn"><span class="qi" aria-hidden="true">📲</span><b>Приложение</b><span>на телефон, бесплатно</span></button>
-          <a class="qb qb-coffee" href="#donate" id="coffeeTop"><span class="qi" aria-hidden="true">☕</span><b>Угостить кофе</b><span>поддержать автора</span></a>
-        </nav>
-      </section>
-      <div hidden aria-hidden="true">
-        <input type="radio" name="mode" value="exam" id="modeExam"><input type="radio" name="mode" value="practice" id="modePractice" checked><input type="radio" name="mode" value="trainW" id="modeTrainW"><input type="radio" name="mode" value="trainS" id="modeTrainS"><input type="radio" name="mode" value="learn" id="modeLearn"><input type="radio" name="mode" value="learnw" id="modeLearnW"><input type="radio" name="mode" value="tips" id="modeTips">
-      </div>
-
-      <div id="history"></div>
-
-      <div class="more">
-        <details class="news" id="myprogD" hidden><summary>📈 Мой прогресс</summary><div id="myprog"></div></details>
+      <section class="g g3" id="skladaiemo" aria-labelledby="g3t">
+        <div class="g-h"><span class="gn" aria-hidden="true">3</span><div><h2 id="g3t">Сдаём экзамен</h2><p>20 полных вариантов в формате 2026</p></div></div>
+        <div class="g-b">
+          <div class="ex">
+            <div><p>Полный экзамен, как настоящий: чтение, письмо, аудирование и говорение. Таймер, а в конце честный результат: сдали или нет.</p>
+            <ul class="lvl-facts"><li>📝 4 части</li><li>🎯 110 баллов</li><li>⏱ таймер</li></ul></div>
+            <div><button type="button" class="gbtn" data-go="exam">▶ Начать экзамен</button></div>
+          </div>
+          <details class="codebox" id="codeBox"><summary>У меня есть код экзамена</summary>
+              <label for="codeIn" class="small">Введите код, чтобы пройти тот же вариант ещё раз:</label>
+              <input id="codeIn" inputmode="numeric" maxlength="6" placeholder="напр. 482913">
+          </details>
         <details class="news struct-d"><summary>📋 Как выглядит экзамен: 4 части · 110 баллов · сдать 42/70 и 24/40</summary><div class="struct">
         <table>
           <thead><tr><th>Часть</th><th>Что делаете</th><th>Время</th><th>Баллы</th></tr></thead>
@@ -1009,6 +991,22 @@ a.tile{text-decoration:none;color:inherit}
         </table>
         <p class="small muted" style="margin-top:8px">Чтобы сдать: письменная часть минимум 42 из 70, устная минимум 24 из 40.</p>
       </div></details>
+        </div>
+      </section>
+      <section class="more2" aria-label="Zkouška A2 nanečisto">
+        <a class="kurzcard" id="kurzHero" href="/kurz/?src=home_card" onclick="try{track('kurz_info_click',{place:'home_card'})}catch(e){}"><span class="kc-ic" aria-hidden="true">🎧</span><span class="kc-tx"><span class="kc-k">От авторов Zkouška A2 nanečisto</span><b>Аудиокурс «Zkouška A2 do sluchátek»</b><span class="kc-d">Весь экзамен в наушниках: вопрос → пауза на ваш ответ → образец. MP3 + PDF + 🔥 дополнительный бонус «Reálná zkouška 2026» (96 мин).</span></span><span class="kc-pr"><span class="kc-p"><s>499</s>449 Kč</span><span class="kc-note">рождественская цена до 6.01</span><span class="kc-go">Подробнее</span></span></a>
+        <nav class="quick" aria-label="Быстрые ссылки">
+          <a class="qb qb-tg" id="tgBar" href="https://t.me/+zNCpFZYhnf45MGNk" target="_blank" rel="noopener" onclick="try{track('tg_join',{place:'home_top'})}catch(e){}"><span class="qi" aria-hidden="true">✈</span><b>Telegram</b><span>задание дня</span></a>
+          <a class="qb qb-yt" id="ytBar" href="https://www.youtube.com/channel/UCpkz24CVlceUnyC8PIF9KMA?sub_confirmation=1" target="_blank" rel="noopener"><span class="qi" aria-hidden="true">▶</span><b>YouTube</b><span>каждый день новое видео</span></a>
+          <button type="button" class="qb qb-app" id="installBtn"><span class="qi" aria-hidden="true">📲</span><b>Приложение</b><span>на телефон, бесплатно</span></button>
+          <a class="qb qb-coffee" href="#donate" id="coffeeTop"><span class="qi" aria-hidden="true">☕</span><b>Угостить кофе</b><span>поддержать автора</span></a>
+        </nav>
+      </section>
+      <div hidden aria-hidden="true">
+        <input type="radio" name="mode" value="exam" id="modeExam"><input type="radio" name="mode" value="practice" id="modePractice" checked><input type="radio" name="mode" value="trainW" id="modeTrainW"><input type="radio" name="mode" value="trainS" id="modeTrainS"><input type="radio" name="mode" value="learn" id="modeLearn"><input type="radio" name="mode" value="learnw" id="modeLearnW"><input type="radio" name="mode" value="tips" id="modeTips">
+      </div>
+
+      <div class="more">
         <details class="news" id="news"><summary>🆕 Что нового · обновлено <time id="updDate" datetime="2026-12-27">27.12.2026</time></summary>
           <p class="nh nh-hot">🔥 Новое на этой неделе</p><ul id="newsHot" class="nclip">
           <li><b>🆕 Чешский A2 за 60 дней: бесплатный курс с нуля, старт 1 января.</b> 120 уроков на YouTube, каждый день два видео: утром теория, вечером практика. <a href="/ru/60dni/">📘 План на 60 дней</a></li>
@@ -1121,6 +1119,7 @@ a.tile{text-decoration:none;color:inherit}
       <details class="tips-sec s-speak"><summary>🆘 Фразы-спасатели для Mluvení</summary><div class="phr"><b lang="cs">Promiňte, můžete to zopakovat?</b><span>Извините, можете повторить?</span><b lang="cs">Mluvte pomaleji, prosím.</b><span>Говорите медленнее, пожалуйста.</span><b lang="cs">Nerozumím slovu… Co to znamená?</b><span>Я не понимаю слово… Что это значит?</span><b lang="cs">Moment, musím přemýšlet.</b><span>Минутку, мне нужно подумать.</span><b lang="cs">Nevím, jak se to řekne česky, ale…</b><span>Не знаю, как это сказать по-чешски, но…</span><b lang="cs">Myslíte…?</b><span>Вы имеете в виду…?</span></div></details>
       <details class="tips-sec"><summary>🗓 Как готовиться</summary><ul><li>🏛 Официальный сайт советует курс минимум на 50 часов или самостоятельную подготовку с онлайн-материалами. Бесплатные курсы есть в Центрах поддержки интеграции иностранцев в каждом крае.</li><li>Пройдите хотя бы раз официальный пробный тест в новом формате.</li><li>План на последние 2 недели: полный экзамен в режиме «Экзамен», чтобы найти слабую часть; дальше каждый день 20–30 минут тренажёра этой части; за 2–3 дня до экзамена ещё один полный экзамен.</li><li>Говорите вслух каждый день: записывайте себя на телефон и слушайте. Так паузы и ошибки видны сразу.</li><li>Накануне не зубрите новое. Повторите фразы-спасатели и шаблон e-mailа и выспитесь.</li></ul></details>
       <div class="tips-go"><button class="btn primary" type="button" data-gomode="practice">Начать тренировку</button><button class="btn" type="button" data-gomode="trainW">✍️ Тренировать Psaní (письмо)</button><button class="btn" type="button" data-gomode="trainS">🗣 Тренировать Mluvení (говорение)</button></div>
+      <details class="news" id="myprogD" hidden><summary>📈 Мой прогресс</summary><div id="myprog"></div><div id="history"></div></details>
       <details class="src-list"><summary>Источники</summary><ul><li><a href="https://cestina-pro-cizince.cz/trvaly-pobyt/" rel="noopener">cestina-pro-cizince.cz</a>: официальный сайт экзамена NPI ČR (запись, оплата, отмена, результаты, подготовка)</li><li><a href="https://cestina-pro-cizince.cz/trvaly-pobyt/wp-content/uploads/2025/10/Dulezite-upozorneni-na-zmenu-formatu-zkousky-A2-od-11.-dubna-2026.pdf" rel="noopener">Důležité upozornění na změnu formátu zkoušky A2</a>: что изменилось с 11.04.2026</li><li><a href="https://blog.foreigners.cz/changes-to-the-czech-a2-language-exam-in-2026/" rel="noopener">blog.foreigners.cz</a>: обзор изменений 2026</li><li>Опыт кандидатов: обсуждения в Facebook-группах и на Reddit</li></ul><p>Условия могут меняться. Перед записью проверьте актуальную информацию на официальном сайте.</p></details>
     </div>
   </section>
@@ -2143,7 +2142,7 @@ async function startExam(){
   $('#codeLabel').textContent = TRAIN ? (TRAIN === 'write' ? '✍️ Psaní' : '🗣 Mluvení') + ` · вариант ${TRAIN_IDX + 1}` : `${MODE === 'exam' ? 'Экзамен' : 'Тренировка'} · код ${code}`;
   document.querySelector('.tabs').hidden = !!TRAIN;
   if(TRAIN) trainSetup();
-  $('#startView').hidden = true; $('#examView').hidden = false; $('#topActions').hidden = false;
+  $('#tipsView').hidden = true; $('#startView').hidden = true; $('#examView').hidden = false; $('#topActions').hidden = false;
   track('exam_start', {mode: TRAIN ? 'train_' + TRAIN : MODE, exam_code: String(code)});
   showTab(TRAIN || 'read');
   if(!tickH) tickH = setInterval(tick, 1000);

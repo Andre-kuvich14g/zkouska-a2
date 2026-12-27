@@ -912,91 +912,73 @@ a.tile{text-decoration:none;color:inherit}
   <!-- START -->
   <section id="startView">
     <div class="sheet home">
-      <style>.c60{display:flex;align-items:center;gap:18px;margin:0;padding:16px 22px;border-radius:20px;background:#f6a12e;color:#2b1500;text-decoration:none}.c60-n{flex:none;background:#1c4fa0;color:#fff;border:3px solid #fff;outline:2px solid #1c4fa0;border-radius:4px;font:700 1.7rem/1 Bitter,Georgia,serif;padding:8px 11px}.c60-t{flex:1;min-width:0}.c60-t b{display:block;font:700 1.35rem/1.2 Bitter,Georgia,serif}.c60-t span{display:block;margin-top:3px}.c60-b{flex:none;background:#2b1500;color:#fff;font-weight:700;padding:12px 18px;border-radius:12px}.c60:hover .c60-b{background:#4a2600}.c60:focus-visible{outline:3px solid #1c4fa0;outline-offset:3px}@media(max-width:640px){.c60{flex-wrap:wrap;gap:12px 14px;padding:14px 16px}.c60-t b{font-size:1.15rem}.c60-b{width:100%;text-align:center}}</style>
-      <a class="c60" href="/vi/60dni/"><span class="c60-n" aria-hidden="true">60</span><span class="c60-t"><b>Tiếng Séc từ đầu đến A2 trong 60 ngày</b><span>Khóa học miễn phí mới. Bắt đầu 1 tháng 1, mỗi ngày hai video.</span></span><span class="c60-b">Mở khóa học</span></a>
-      <header class="hz" aria-labelledby="hxTitle">
-        <div class="hz-copy">
-          <span class="hx-chip"><span class="hx-flag" aria-hidden="true"></span>Trvalý pobyt · úroveň A2 · nový formát 2026</span>
-          <h1 id="hxTitle">Kỳ thi A2 tiếng Séc cho thường trú</h1>
-          <p class="hz-lead">Bài thi thử theo định dạng mới 2026, luyện tập và bài học. Miễn phí, không cần đăng ký.</p>
-          <div class="hx-cta"><button type="button" class="gbtn hero-cta" data-go="exam">▶ Bắt đầu thi</button><button type="button" class="hz-ghost" data-go="practice">Cả bài thi, không giới hạn thời gian</button></div>
-          <ul class="hx-trust"><li>✓ Miễn phí</li><li>✓ Không cần đăng ký</li><li>✓ Dùng được trên điện thoại</li></ul>
-        </div>
-        <aside class="board" aria-labelledby="bdTitle">
-          <div class="bd-h"><h2 id="bdTitle">Kỳ thi gồm những gì</h2><span class="bd-sum">4 phần, 110 điểm</span></div>
-          <div class="bd-rows">
-            <button type="button" class="bd-r" data-go="practice" style="--c:var(--c-read);--w:40"><span class="bd-n"><b>Čtení</b><span>đọc</span></span><span class="bd-bar" aria-hidden="true"><i></i></span><span class="bd-m"><b>40 phút</b><span>25 điểm</span></span><span class="bd-go">Luyện tập</span></button>
-            <button type="button" class="bd-r" data-go="trainW" style="--c:var(--c-write);--w:25"><span class="bd-n"><b>Psaní</b><span>viết</span></span><span class="bd-bar" aria-hidden="true"><i></i></span><span class="bd-m"><b>25 phút</b><span>20 điểm</span></span><span class="bd-go">Luyện tập</span></button>
-            <button type="button" class="bd-r" data-go="practice" style="--c:var(--c-listen);--w:40"><span class="bd-n"><b>Poslech</b><span>nghe</span></span><span class="bd-bar" aria-hidden="true"><i></i></span><span class="bd-m"><b>≈ 40 phút</b><span>25 điểm</span></span><span class="bd-go">Luyện tập</span></button>
-            <button type="button" class="bd-r" data-go="trainS" style="--c:var(--c-speak);--w:15"><span class="bd-n"><b>Mluvení</b><span>nói</span></span><span class="bd-bar" aria-hidden="true"><i></i></span><span class="bd-m"><b>≈ 15 phút</b><span>40 điểm</span></span><span class="bd-go">Luyện tập</span></button>
-          </div>
-          <div class="bd-pass">
-            <div class="bd-pt"><span class="bd-meter" style="--p:60" aria-hidden="true"><i></i></span><b>42 / 70</b><span>phần viết</span></div>
-            <div class="bd-pt"><span class="bd-meter" style="--p:60" aria-hidden="true"><i></i></span><b>24 / 40</b><span>phần nói</span></div>
-          </div>
-          <p class="bd-f">Để đậu, bạn cần ít nhất 60 % ở cả hai phần.</p>
-        </aside>
+      <style>
+.home{gap:22px}.home h1,.g h2{font-family:var(--f-display);line-height:1.1;margin:0;letter-spacing:-.015em}
+.hm{padding:14px 0 4px}.home .hm h1{font-size:clamp(2rem,5vw,3.2rem);max-width:20ch}.hm p{margin:12px 0 0;color:var(--muted);font-size:clamp(1.02rem,2vw,1.18rem)}
+.g1{--g:#f6a12e;--gi:#2b1500}.g2{--g:#0f766e;--gi:#fff}.g3{--g:#11457e;--gi:#fff}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.door3{display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:18px;background:var(--g);color:var(--gi);text-decoration:none}.door3:hover{filter:brightness(1.07)}.door3:focus-visible,.g .c60:focus-visible{outline:3px solid #ffd500;outline-offset:3px}
+.gn{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font:700 1.35rem var(--f-display);border:2px solid currentColor}.door3 b{display:block;font:700 1.28rem/1.15 var(--f-display)}.door3 span span{display:block;font-size:.93rem;margin-top:3px}
+.g{border-radius:24px;background:var(--sheet);border:1px solid var(--rule);overflow:hidden;scroll-margin-top:12px}.g-h{display:flex;align-items:center;gap:16px;padding:18px 24px;background:var(--g);color:var(--gi)}.g-h h2{font-size:clamp(1.45rem,3.4vw,2rem)}.g-h p{margin:4px 0 0}
+.g-b{display:grid;gap:18px;padding:22px 24px 24px}.g-b>*{min-width:0}.g .st-l{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;--lc:var(--g)}.g .sl{padding:14px 16px;align-content:start}.g .sl b{font-size:1.06rem}.g .sl span{font-size:.9rem}
+.c60{display:flex;align-items:center;gap:20px;padding:20px 22px;border-radius:16px;background:#fdf0d6;color:#2b1500;text-decoration:none;border:2px solid #f6a12e}.c60-n{flex:none;background:#1c4fa0;color:#fff;border:3px solid #fff;outline:2px solid #1c4fa0;border-radius:4px;font:700 1.9rem/1 var(--f-display);padding:9px 12px}.c60-t{flex:1;min-width:0}.c60-t b{display:block;font:700 1.4rem/1.2 var(--f-display)}.c60-t span{display:block;margin-top:4px}.c60-b{flex:none;background:#2b1500;color:#fff;font-weight:700;padding:13px 20px;border-radius:12px}.c60:hover .c60-b{background:#4a2600}
+.g .rz{padding:20px 0 0;border:0;border-top:1px solid var(--rule);border-radius:0;background:none}.g .rz h3{font:700 1.3rem/1.2 var(--f-display);margin:0}
+.ex{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,340px);gap:10px 32px;align-items:center}.ex p{margin:0}.ex .lvl-facts{margin:10px 0 0}.ex .gbtn{margin:0}.ex .codebox{margin:0}.g3 .news{background:var(--soft)}
+@media(max-width:760px){.doors{grid-template-columns:minmax(0,1fr);gap:10px}.door3{padding:13px 16px}.g .st-l,.ex{grid-template-columns:minmax(0,1fr)}.g-h{padding:16px}.g-b{padding:16px}.c60{flex-wrap:wrap;gap:12px 14px;padding:16px}.c60-t b{font-size:1.2rem}.c60-b{width:100%;text-align:center}}
+      </style>
+      <header class="hm">
+        <h1 id="hxTitle">Tiếng Séc A2: từ từ đầu tiên đến kỳ thi</h1>
+        <p>Dành cho thường trú tại Séc, theo định dạng mới 2026. Miễn phí, không cần đăng ký.</p>
       </header>
-      <a class="nw" href="/realna/"><span class="nw-dot" aria-hidden="true"></span><b>Mới</b><span>Reálná zkouška 2026</span><span class="nw-t">Đề thi thật: 25 video có bài mẫu và lỗi thường gặp</span></a>
+      <nav class="doors" aria-label="Các mục của trang">
+        <a class="door3 g1" href="#vchymosia"><span class="gn" aria-hidden="true">1</span><span><b>Học</b><span>Tôi mới bắt đầu hoặc ôn lại cơ bản</span></span></a>
+        <a class="door3 g2" href="#trenuiemosia"><span class="gn" aria-hidden="true">2</span><span><b>Luyện tập</b><span>Tôi biết cơ bản, cần luyện tập</span></span></a>
+        <a class="door3 g3" href="#skladaiemo"><span class="gn" aria-hidden="true">3</span><span><b>Thi thử</b><span>Tôi muốn kiểm tra xem đã sẵn sàng chưa</span></span></a>
+      </nav>
       <div class="realbar" id="realBar">🔥 Reálná zkouška 2026 — chủ đề thi thật. <a href="./">← các đề chính</a></div>
-      <section class="path" aria-labelledby="pathTitle">
-        <h2 id="pathTitle" class="hz-sec">Cách ôn thi</h2>
-        <ol class="steps">
-          <li class="st" style="--lc:var(--c-learn,#0f766e)">
-            <div class="st-h"><span class="st-n" aria-hidden="true">1</span><div><h3>Học</h3><p>Học từ đầu: mẫu câu, ví dụ và âm thanh</p></div></div>
-            <div class="st-l">
-              <button type="button" class="sl" data-go="learn"><b>Bài học Mluvení</b><span>400 câu hỏi có đáp án, 40 câu chuyện, 40 tình huống</span></button>
-              <button type="button" class="sl" data-go="learnw"><b>Bài học Psaní</b><span>Mẫu câu, 80 bài có bài mẫu, đếm số từ</span></button>
-              <a class="sl" href="/temata/"><b>40 chủ đề cho mỗi phần</b><span>Mluvení 1–4 và Psaní 1–2: mỗi chủ đề một trang riêng có bài mẫu</span></a>
-              <button type="button" class="sl" data-go="tips"><b>Mẹo đi thi</b><span>Nên làm gì trước, trong và sau kỳ thi</span></button>
-            </div>
-          </li>
-          <li class="st" style="--lc:var(--accent)">
-            <div class="st-h"><span class="st-n" aria-hidden="true">2</span><div><h3>Luyện tập</h3><p>Không vội: gợi ý, giải thích và câu trả lời mẫu</p></div></div>
-            <div class="st-l">
-              <button type="button" class="sl" data-go="practice"><b>Cả bài thi, không giới hạn thời gian</b><span>Nghe lại thoải mái, có văn bản và giải thích</span></button>
-              <button type="button" class="sl" data-go="trainW"><b>Chỉ Psaní</b><span>Biểu mẫu và e-mail, chấm bài viết của bạn</span></button>
-              <button type="button" class="sl" data-go="trainS"><b>Chỉ Mluvení</b><span>Câu hỏi, hội thoại, kể chuyện, ghi âm giọng nói</span></button>
-              <a class="sl" href="https://www.youtube.com/playlist?list=PLOEQOoDD1Kvg" target="_blank" rel="noopener" onclick="try{track('yt_zk')}catch(e){}"><b>Thi thử bằng video</b><span>Viết + Nói có đồng hồ và bài mẫu, 9 phút</span></a>
-            </div>
-          </li>
-          <li class="st st-exam" style="--lc:var(--ua-y)">
-            <div class="st-h"><span class="st-n" aria-hidden="true">3</span><div><h3>Làm bài thi thử</h3><p>Bài thi đầy đủ như thật: đọc, viết, nghe và nói. Có đồng hồ, cuối bài là kết quả trung thực: đỗ hay trượt.</p></div></div>
-            <ul class="lvl-facts"><li>📝 4 phần</li><li>🎯 110 điểm</li><li>⏱ đồng hồ</li></ul>
-            <button type="button" class="gbtn" data-go="exam">▶ Bắt đầu thi</button>
-            <details class="codebox" id="codeBox"><summary>Tôi có mã bài thi</summary>
-              <label for="codeIn" class="small">Nhập mã để làm lại cùng một đề:</label>
-              <input id="codeIn" inputmode="numeric" maxlength="6" placeholder="vd. 482913">
-            </details>
-          </li>
-        </ol>
+      <section class="g g1" id="vchymosia" aria-labelledby="g1t">
+        <div class="g-h"><span class="gn" aria-hidden="true">1</span><div><h2 id="g1t">Học</h2><p>Khóa học từ đầu và bài mẫu cho mọi chủ đề</p></div></div>
+        <div class="g-b">
+          <a class="c60" href="/vi/60dni/"><span class="c60-n" aria-hidden="true">60</span><span class="c60-t"><b>Tiếng Séc từ đầu đến A2 trong 60 ngày</b><span>Khóa học miễn phí mới. Bắt đầu 1 tháng 1, mỗi ngày hai video.</span></span><span class="c60-b">Mở khóa học</span></a>
+          <div class="st-l">
+            <button type="button" class="sl" data-go="learn"><b>Bài học Mluvení</b><span>400 câu hỏi có đáp án, 40 câu chuyện, 40 tình huống</span></button>
+            <button type="button" class="sl" data-go="learnw"><b>Bài học Psaní</b><span>Mẫu câu, 80 bài có bài mẫu, đếm số từ</span></button>
+            <a class="sl" href="/temata/"><b>40 chủ đề cho mỗi phần</b><span>Mluvení 1–4 và Psaní 1–2: mỗi chủ đề một trang riêng có bài mẫu</span></a>
+            <button type="button" class="sl" data-go="tips"><b>Mẹo đi thi</b><span>Nên làm gì trước, trong và sau kỳ thi</span></button>
+          </div>
+        </div>
       </section>
-      <section class="rz" aria-labelledby="rzTitle">
-        <div class="rz-h"><div><h2 id="rzTitle" class="hz-sec">Reálná zkouška 2026</h2><p>Đề thi thật: 25 video có bài mẫu và lỗi thường gặp</p></div><a class="btn" href="/realna/">Tất cả các tập</a></div>
+      <section class="g g2" id="trenuiemosia" aria-labelledby="g2t">
+        <div class="g-h"><span class="gn" aria-hidden="true">2</span><div><h2 id="g2t">Luyện tập</h2><p>Không vội: gợi ý, giải thích và câu trả lời mẫu</p></div></div>
+        <div class="g-b">
+          <div class="st-l">
+            <button type="button" class="sl" data-go="practice"><b>Cả bài thi, không giới hạn thời gian</b><span>Nghe lại thoải mái, có văn bản và giải thích</span></button>
+            <button type="button" class="sl" data-go="trainW"><b>Chỉ Psaní</b><span>Biểu mẫu và e-mail, chấm bài viết của bạn</span></button>
+            <button type="button" class="sl" data-go="trainS"><b>Chỉ Mluvení</b><span>Câu hỏi, hội thoại, kể chuyện, ghi âm giọng nói</span></button>
+            <a class="sl" href="https://www.youtube.com/playlist?list=PLOEQOoDD1Kvg" target="_blank" rel="noopener" onclick="try{track('yt_zk')}catch(e){}"><b>Thi thử bằng video</b><span>Viết + Nói có đồng hồ và bài mẫu, 9 phút</span></a>
+          </div>
+          <div class="rz">
+        <div class="rz-h"><div><h3>Reálná zkouška 2026</h3><p>Đề thi thật: 25 video có bài mẫu và lỗi thường gặp</p></div><a class="btn" href="/realna/">Tất cả các tập</a></div>
         <div class="rz-v">
           <a class="vc" href="https://youtu.be/4dy6p5cQ9uU" target="_blank" rel="noopener" onclick="try{track('youtube_click',{place:'home_rz4'})}catch(e){}"><span class="vc-i"><img src="/img/realna/rd01.jpg" alt="" width="640" height="360" loading="lazy"><span class="vc-p" aria-hidden="true">▶</span></span><b>Díl 4 · Otázky: Zdraví a jídlo</b></a>
           <a class="vc" href="https://youtu.be/Lyzi0oPll7w" target="_blank" rel="noopener" onclick="try{track('youtube_click',{place:'home_rz3'})}catch(e){}"><span class="vc-i"><img src="/img/realna/rb01.jpg" alt="" width="640" height="360" loading="lazy"><span class="vc-p" aria-hidden="true">▶</span></span><b>Díl 3 · Zkoušející nesouhlasí</b></a>
           <a class="vc" id="startHere" href="https://www.youtube.com/watch?v=ANaKrm9Mqo4" target="_blank" rel="noopener"><span class="vc-i"><img src="/learn/yt/ANaKrm9Mqo4.jpg" alt="" width="640" height="360" loading="lazy"><span class="vc-p" aria-hidden="true">▶</span></span><b>Toàn bộ hành trình đến kỳ thi A2 trong 28 phút</b></a>
         </div>
         <div class="realcard" id="realCard"><p class="rc-p">10 đề Viết và Nói theo các chủ đề thí sinh thực sự gặp trong kỳ thi năm 2026.</p><div class="rc-b"><a class="btn primary" href="?set=real&amp;go=trainW" onclick="try{track('real_click',{part:'w'})}catch(e){}">✍️ Psaní</a><a class="btn" href="?set=real&amp;go=trainS" onclick="try{track('real_click',{part:'s'})}catch(e){}">🗣 Mluvení</a></div><p class="rc-d">Chúng tôi không đảm bảo bạn sẽ gặp đúng những bài này trong kỳ thi. Nhưng luyện tập thường xuyên với các chủ đề thật sẽ giúp bạn tự tin làm tốt mọi bài.</p></div>
+          </div>
+        </div>
       </section>
-      <section class="more2" aria-label="Zkouška A2 nanečisto">
-        <a class="kurzcard" id="kurzHero" href="/kurz/?src=home_card" onclick="try{track('kurz_info_click',{place:'home_card'})}catch(e){}"><span class="kc-ic" aria-hidden="true">🎧</span><span class="kc-tx"><span class="kc-k">Từ tác giả Zkouška A2 nanečisto</span><b>Khóa học audio “Zkouška A2 do sluchátek”</b><span class="kc-d">Cả kỳ thi trong tai nghe: câu hỏi → dừng để bạn trả lời → câu mẫu. MP3 + PDF + 🔥 quà mới «Reálná zkouška 2026» (96 phút).</span></span><span class="kc-pr"><span class="kc-p"><s>499</s>449 Kč</span><span class="kc-note">giá Giáng sinh đến 6/1</span><span class="kc-go">Xem thêm</span></span></a>
-        <nav class="quick" aria-label="Liên kết nhanh">
-          <a class="qb qb-tg" id="tgBar" href="https://t.me/+zNCpFZYhnf45MGNk" target="_blank" rel="noopener" onclick="try{track('tg_join',{place:'home_top'})}catch(e){}"><span class="qi" aria-hidden="true">✈</span><b>Telegram</b><span>bài tập mỗi ngày</span></a>
-          <a class="qb qb-yt" id="ytBar" href="https://www.youtube.com/channel/UCpkz24CVlceUnyC8PIF9KMA?sub_confirmation=1" target="_blank" rel="noopener"><span class="qi" aria-hidden="true">▶</span><b>YouTube</b><span>video mới mỗi ngày</span></a>
-          <button type="button" class="qb qb-app" id="installBtn"><span class="qi" aria-hidden="true">📲</span><b>Ứng dụng</b><span>cho điện thoại, miễn phí</span></button>
-          <a class="qb qb-coffee" href="#donate" id="coffeeTop"><span class="qi" aria-hidden="true">☕</span><b>Mời cà phê</b><span>ủng hộ tác giả</span></a>
-        </nav>
-      </section>
-      <div hidden aria-hidden="true">
-        <input type="radio" name="mode" value="exam" id="modeExam"><input type="radio" name="mode" value="practice" id="modePractice" checked><input type="radio" name="mode" value="trainW" id="modeTrainW"><input type="radio" name="mode" value="trainS" id="modeTrainS"><input type="radio" name="mode" value="learn" id="modeLearn"><input type="radio" name="mode" value="learnw" id="modeLearnW"><input type="radio" name="mode" value="tips" id="modeTips">
-      </div>
-
-      <div id="history"></div>
-
-      <div class="more">
-        <details class="news" id="myprogD" hidden><summary>📈 Tiến độ của tôi</summary><div id="myprog"></div></details>
+      <section class="g g3" id="skladaiemo" aria-labelledby="g3t">
+        <div class="g-h"><span class="gn" aria-hidden="true">3</span><div><h2 id="g3t">Thi thử</h2><p>20 đề đầy đủ theo định dạng 2026</p></div></div>
+        <div class="g-b">
+          <div class="ex">
+            <div><p>Bài thi đầy đủ như thật: đọc, viết, nghe và nói. Có đồng hồ, cuối bài là kết quả trung thực: đỗ hay trượt.</p>
+            <ul class="lvl-facts"><li>📝 4 phần</li><li>🎯 110 điểm</li><li>⏱ đồng hồ</li></ul></div>
+            <div><button type="button" class="gbtn" data-go="exam">▶ Bắt đầu thi</button></div>
+          </div>
+          <details class="codebox" id="codeBox"><summary>Tôi có mã bài thi</summary>
+              <label for="codeIn" class="small">Nhập mã để làm lại cùng một đề:</label>
+              <input id="codeIn" inputmode="numeric" maxlength="6" placeholder="vd. 482913">
+          </details>
         <details class="news struct-d"><summary>📋 Cấu trúc kỳ thi: 4 phần · 110 điểm · đỗ khi đạt 42/70 và 24/40</summary><div class="struct">
         <table>
           <thead><tr><th>Phần</th><th>Nội dung</th><th>Thời gian</th><th>Điểm</th></tr></thead>
@@ -1009,6 +991,22 @@ a.tile{text-decoration:none;color:inherit}
         </table>
         <p class="small muted" style="margin-top:8px">Để đỗ: phần viết tối thiểu 42/70, phần nói tối thiểu 24/40.</p>
       </div></details>
+        </div>
+      </section>
+      <section class="more2" aria-label="Zkouška A2 nanečisto">
+        <a class="kurzcard" id="kurzHero" href="/kurz/?src=home_card" onclick="try{track('kurz_info_click',{place:'home_card'})}catch(e){}"><span class="kc-ic" aria-hidden="true">🎧</span><span class="kc-tx"><span class="kc-k">Từ tác giả Zkouška A2 nanečisto</span><b>Khóa học audio “Zkouška A2 do sluchátek”</b><span class="kc-d">Cả kỳ thi trong tai nghe: câu hỏi → dừng để bạn trả lời → câu mẫu. MP3 + PDF + 🔥 quà tặng thêm «Reálná zkouška 2026» (96 phút).</span></span><span class="kc-pr"><span class="kc-p"><s>499</s>449 Kč</span><span class="kc-note">giá Giáng sinh đến 6/1</span><span class="kc-go">Xem thêm</span></span></a>
+        <nav class="quick" aria-label="Liên kết nhanh">
+          <a class="qb qb-tg" id="tgBar" href="https://t.me/+zNCpFZYhnf45MGNk" target="_blank" rel="noopener" onclick="try{track('tg_join',{place:'home_top'})}catch(e){}"><span class="qi" aria-hidden="true">✈</span><b>Telegram</b><span>bài tập mỗi ngày</span></a>
+          <a class="qb qb-yt" id="ytBar" href="https://www.youtube.com/channel/UCpkz24CVlceUnyC8PIF9KMA?sub_confirmation=1" target="_blank" rel="noopener"><span class="qi" aria-hidden="true">▶</span><b>YouTube</b><span>video mới mỗi ngày</span></a>
+          <button type="button" class="qb qb-app" id="installBtn"><span class="qi" aria-hidden="true">📲</span><b>Ứng dụng</b><span>cho điện thoại, miễn phí</span></button>
+          <a class="qb qb-coffee" href="#donate" id="coffeeTop"><span class="qi" aria-hidden="true">☕</span><b>Mời cà phê</b><span>ủng hộ tác giả</span></a>
+        </nav>
+      </section>
+      <div hidden aria-hidden="true">
+        <input type="radio" name="mode" value="exam" id="modeExam"><input type="radio" name="mode" value="practice" id="modePractice" checked><input type="radio" name="mode" value="trainW" id="modeTrainW"><input type="radio" name="mode" value="trainS" id="modeTrainS"><input type="radio" name="mode" value="learn" id="modeLearn"><input type="radio" name="mode" value="learnw" id="modeLearnW"><input type="radio" name="mode" value="tips" id="modeTips">
+      </div>
+
+      <div class="more">
         <details class="news" id="news"><summary>🆕 Có gì mới · cập nhật <time id="updDate" datetime="2026-12-27">27.12.2026</time></summary>
           <p class="nh nh-hot">🔥 Mới trong tuần này</p><ul id="newsHot" class="nclip">
           <li><b>🆕 Tiếng Séc A2 trong 60 ngày: khóa học miễn phí từ đầu, bắt đầu 1 tháng 1.</b> 120 bài học trên YouTube, mỗi ngày hai video: sáng lý thuyết, tối thực hành. <a href="/vi/60dni/">📘 Kế hoạch 60 ngày</a></li>
@@ -1121,6 +1119,7 @@ a.tile{text-decoration:none;color:inherit}
       <details class="tips-sec s-speak"><summary>🆘 Câu cứu nguy cho Mluvení</summary><div class="phr"><b lang="cs">Promiňte, můžete to zopakovat?</b><span>Xin lỗi, bạn có thể nhắc lại không?</span><b lang="cs">Mluvte pomaleji, prosím.</b><span>Xin nói chậm hơn.</span><b lang="cs">Nerozumím slovu… Co to znamená?</b><span>Tôi không hiểu từ… Nó nghĩa là gì?</span><b lang="cs">Moment, musím přemýšlet.</b><span>Chờ một chút, tôi cần suy nghĩ.</span><b lang="cs">Nevím, jak se to řekne česky, ale…</b><span>Tôi không biết nói điều đó bằng tiếng Séc thế nào, nhưng…</span><b lang="cs">Myslíte…?</b><span>Ý bạn là…?</span></div></details>
       <details class="tips-sec"><summary>🗓 Cách ôn luyện</summary><ul><li>🏛 Trang chính thức khuyên học khoá ít nhất 50 giờ hoặc tự học với tài liệu online. Có khoá học miễn phí tại các Trung tâm hỗ trợ hội nhập người nước ngoài ở mọi vùng.</li><li>Làm bài thi thử chính thức theo định dạng mới ít nhất một lần.</li><li>Kế hoạch 2 tuần cuối: làm một bài thi đầy đủ ở chế độ «Thi» để tìm phần yếu; sau đó mỗi ngày luyện phần đó 20–30 phút; 2–3 ngày trước kỳ thi làm thêm một bài thi đầy đủ.</li><li>Nói thành tiếng mỗi ngày: ghi âm bằng điện thoại rồi nghe lại. Chỗ ngập ngừng và lỗi sẽ lộ ra ngay.</li><li>Hôm trước đừng học thêm điều mới. Ôn lại các câu cứu nguy và mẫu e-mail, rồi ngủ đủ giấc.</li></ul></details>
       <div class="tips-go"><button class="btn primary" type="button" data-gomode="practice">Bắt đầu luyện tập</button><button class="btn" type="button" data-gomode="trainW">✍️ Luyện Psaní (viết)</button><button class="btn" type="button" data-gomode="trainS">🗣 Luyện Mluvení (nói)</button></div>
+      <details class="news" id="myprogD" hidden><summary>📈 Tiến độ của tôi</summary><div id="myprog"></div><div id="history"></div></details>
       <details class="src-list"><summary>Nguồn</summary><ul><li><a href="https://cestina-pro-cizince.cz/trvaly-pobyt/" rel="noopener">cestina-pro-cizince.cz</a>: trang chính thức của kỳ thi NPI ČR (đăng ký, thanh toán, huỷ, kết quả, ôn luyện)</li><li><a href="https://cestina-pro-cizince.cz/trvaly-pobyt/wp-content/uploads/2025/10/Dulezite-upozorneni-na-zmenu-formatu-zkousky-A2-od-11.-dubna-2026.pdf" rel="noopener">Důležité upozornění na změnu formátu zkoušky A2</a>: những thay đổi từ 11.04.2026</li><li><a href="https://blog.foreigners.cz/changes-to-the-czech-a2-language-exam-in-2026/" rel="noopener">blog.foreigners.cz</a>: tổng quan thay đổi 2026</li><li>Kinh nghiệm thí sinh: thảo luận trong các nhóm Facebook và trên Reddit</li></ul><p>Điều kiện có thể thay đổi. Hãy kiểm tra thông tin mới nhất trên trang chính thức trước khi đăng ký.</p></details>
     </div>
   </section>
@@ -2143,7 +2142,7 @@ async function startExam(){
   $('#codeLabel').textContent = TRAIN ? (TRAIN === 'write' ? '✍️ Psaní' : '🗣 Mluvení') + ` · đề ${TRAIN_IDX + 1}` : `${MODE === 'exam' ? 'Thi' : 'Luyện tập'} · mã ${code}`;
   document.querySelector('.tabs').hidden = !!TRAIN;
   if(TRAIN) trainSetup();
-  $('#startView').hidden = true; $('#examView').hidden = false; $('#topActions').hidden = false;
+  $('#tipsView').hidden = true; $('#startView').hidden = true; $('#examView').hidden = false; $('#topActions').hidden = false;
   track('exam_start', {mode: TRAIN ? 'train_' + TRAIN : MODE, exam_code: String(code)});
   showTab(TRAIN || 'read');
   if(!tickH) tickH = setInterval(tick, 1000);
