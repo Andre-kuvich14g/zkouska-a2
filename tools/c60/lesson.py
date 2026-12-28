@@ -105,7 +105,7 @@ def page(l,n,part):
 <meta name="description" content="{E(m['desc'])}">
 <link rel="canonical" href="{BASE}{me}">{al}
 <link rel="icon" type="image/png" sizes="32x32" href="/img/app/favicon-32.png">
-<meta property="og:title" content="{E(m['title'])}"><meta property="og:description" content="{E(m['desc'])}"><meta property="og:url" content="{BASE}{me}"><meta property="og:type" content="article"><meta property="og:image" content="{BASE}/img/og/og-60dni.jpg">
+<meta property="og:title" content="{E(m['title'])}"><meta property="og:description" content="{E(m['desc'])}"><meta property="og:url" content="{BASE}{me}"><meta property="og:type" content="article"><meta property="og:image" content="{BASE}/img/og/og-dim60.jpg">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@700;800;900&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
 <style>{CSS}</style>
