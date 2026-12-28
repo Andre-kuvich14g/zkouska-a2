@@ -37,7 +37,7 @@ def build(src, lang):
            (f"url = '{BASE}'", f"url = '{url}'"),
            ('src="img/om/', 'src="../img/om/'), ('`img/om/', '`../img/om/'), ('"img/om/', '"../img/om/'),
            ('href="ochrana-osobnich-udaju.html"', 'href="../ochrana-osobnich-udaju.html"'),
-           ('href="zdroje-obrazku.html"', 'href="../zdroje-obrazku.html"')] + ([('href="/faq/"', f'href="/{lang}/faq/"'), ('href="/60dni/"', f'href="/{lang}/60dni/"')] if lang in ('ru', 'en', 'vi') else [])
+           ('href="zdroje-obrazku.html"', 'href="../zdroje-obrazku.html"')] + ([('href="/faq/"', f'href="/{lang}/faq/"'), ('href="/60dni/"', f'href="/{lang}/60dni/"'), ('href="/60dni/1/"', f'href="/{lang}/60dni/1/"')] if lang in ('ru', 'en', 'vi') else [])
     for a, b in rep: tpl = tpl.replace(a, b)
     d = json.load(open('data-variants.json', encoding='utf-8'))
     for v in d['variants']:

@@ -1,11 +1,14 @@
 # Самовчитель: lekce/NN.t|p.<мова>.txt → /60dni/N/ (теорія) і /60dni/N/praxe/ (практика)
 import re,os,json,html,datetime
-H=os.path.dirname(os.path.abspath(__file__)); R=os.path.dirname(os.path.dirname(H)); BASE='https://zkouska-a2.cz'
+H=os.path.dirname(os.path.abspath(__file__)); import subprocess,sys; subprocess.run([sys.executable,H+'/sklad.py'],check=True); R=os.path.dirname(os.path.dirname(H)); BASE='https://zkouska-a2.cz'
 PX=dict(uk='/',ru='/ru/',en='/en/',vi='/vi/'); V=json.load(open(H+'/videa.json',encoding='utf-8')); PO=json.load(open(H+'/lekce/postavy.json',encoding='utf-8'))
 E=lambda s:html.escape(s,quote=True)
-U=dict(uk=dict(home='Дім 60',les='Урок {n}',th='Теорія',pr='Практика',site='На головну',toc='Зміст',vid='Відео до уроку: теорія о 9:00, практика о 18:00, {d}. Читати й робити вправи можна вже зараз.',vt='Дивитися теорію',vp='Дивитися практику',np='Далі: практика',nt='Повернутися до теорії',plan='План на 60 днів',done='Урок пройдено',chk='Перевірити',ok='Правильно!',no='Правильна відповідь:',dia='Майже! Перевірте гачки й рисочки.',again='Ще ні. Спробуйте ще раз.',show='Показати відповідь',score='Ваш результат: {a} з {b} ({p} %)',sc0='Тут рахуються ваші відповіді: 0 з {b}',inp='Ваша відповідь',reset='Почати вправи спочатку',foot='Незалежний навчальний проєкт. Вправи й тексти авторські, це не офіційні матеріали іспиту.',priv='Приватність',mon=['січня','лютого','березня'],tab='Таблицю можна гортати вбік'))
+U=dict(uk=dict(home='Дім 60',les='Урок {n}',th='Теорія',pr='Практика',site='На головну',toc='Зміст',vid='Відео до уроку: теорія о 9:00, практика о 18:00, {d}. Читати й робити вправи можна вже зараз.',vt='Дивитися теорію',vp='Дивитися практику',np='Далі: практика',nt='Повернутися до теорії',plan='План на 60 днів',done='Урок пройдено',chk='Перевірити',ok='Правильно!',no='Правильна відповідь:',dia='Майже! Перевірте гачки й рисочки.',again='Ще ні. Спробуйте ще раз.',show='Показати відповідь',score='Ваш результат: {a} з {b} ({p} %)',sc0='Тут рахуються ваші відповіді: 0 з {b}',inp='Ваша відповідь',reset='Почати вправи спочатку',foot='Незалежний навчальний проєкт. Вправи й тексти авторські, це не офіційні матеріали іспиту.',priv='Приватність',mon=['січня','лютого','березня'],tab='',of='{n} з 60',sfx='Чеська за 60 днів'),
+ru=dict(home='Дом 60',les='Урок {n}',th='Теория',pr='Практика',site='На главную',toc='Содержание',vid='Видео к уроку: теория в 9:00, практика в 18:00, {d}. Читать и делать упражнения можно уже сейчас.',vt='Смотреть теорию',vp='Смотреть практику',np='Дальше: практика',nt='Вернуться к теории',plan='План на 60 дней',done='Урок пройден',chk='Проверить',ok='Правильно!',no='Правильный ответ:',dia='Почти! Проверьте крючки и чёрточки.',again='Пока нет. Попробуйте ещё раз.',show='Показать ответ',score='Ваш результат: {a} из {b} ({p} %)',sc0='Здесь считаются ваши ответы: 0 из {b}',inp='Ваш ответ',foot='Независимый учебный проект. Упражнения и тексты авторские, это не официальные материалы экзамена.',priv='Конфиденциальность',mon=['января','февраля','марта'],sfx='Чешский за 60 дней'),
+en=dict(home='House 60',les='Lesson {n}',th='Theory',pr='Practice',site='Home',toc='Contents',vid='Videos for this lesson: theory at 9:00, practice at 18:00, {d}. You can read and do the exercises right now.',vt='Watch the theory',vp='Watch the practice',np='Next: practice',nt='Back to theory',plan='60-day plan',done='Lesson done',chk='Check',ok='Correct!',no='Correct answer:',dia='Almost! Check the hooks and strokes.',again='Not yet. Try again.',show='Show the answer',score='Your score: {a} of {b} ({p}%)',sc0='Your answers are counted here: 0 of {b}',inp='Your answer',foot='An independent learning project. Exercises and texts are our own; these are not official exam materials.',priv='Privacy',mon=['January','February','March'],sfx='Czech in 60 days'),
+vi=dict(home='Ngôi nhà 60',les='Bài {n}',th='Lý thuyết',pr='Thực hành',site='Trang chủ',toc='Mục lục',vid='Video của bài: lý thuyết lúc 9:00, thực hành lúc 18:00, {d}. Bạn có thể đọc và làm bài tập ngay bây giờ.',vt='Xem lý thuyết',vp='Xem thực hành',np='Tiếp theo: thực hành',nt='Quay lại lý thuyết',plan='Kế hoạch 60 ngày',done='Đã học xong bài',chk='Kiểm tra',ok='Đúng rồi!',no='Đáp án đúng:',dia='Gần đúng! Hãy kiểm tra lại các dấu.',again='Chưa đúng. Hãy thử lại.',show='Xem đáp án',score='Kết quả của bạn: {a} trên {b} ({p} %)',sc0='Câu trả lời của bạn được tính ở đây: 0 trên {b}',inp='Câu trả lời của bạn',foot='Dự án học tập độc lập. Bài tập và bài đọc do chúng tôi biên soạn, không phải tài liệu thi chính thức.',priv='Quyền riêng tư',mon=['tháng 1','tháng 2','tháng 3'],sfx='Tiếng Séc trong 60 ngày'))
 AV={'Nina':'nina','Daniel':'daniel','Petr':'petr','Tomáš':'tomas','Paní Nováková':'pani','Eva':'eva','Háček':'kot','Kocour Háček':'kot'}; COL=dict(nina='#ffcf5c',tomas='#8fe0d2',daniel='#b9e4bd',pani='#f3b7d2',petr='#ffd0b0',kot='#c9d4ff',eva='#b7ead9')
-def L_(s): return 'uk' if re.search('[а-яіїєґ]',s,re.I) else 'cs'
+def L_(s,l='uk'): return l if s.startswith('§') or re.search('[а-яіїєґ]',s,re.I) else 'cs'
 def inl(s):
     s=html.escape(s.strip(),quote=False); b=lambda x:re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',x)
     s=re.sub(r'\{(.+?)\}',lambda m:'<span class="cz" lang="cs">'+re.sub(r'\*\*(.+?)\*\*',r'<u>\1</u>',m[1])+'</span>',s); return b(s)
@@ -21,7 +24,7 @@ def parse(src,l,part):
                 if p.get('scene'): out.append(f'<img class="scn" src="/img/c60/{p["scene"]}.webp" alt="" width="1000" height="547" loading="lazy">')
                 else: out.append(f'<figure class="ch {p.get("side","r")}" aria-hidden="true">'+(f'<figcaption lang="{L_(p["say"])}">{E(p["say"])}</figcaption>' if p.get('say') else '')+f'<img src="/img/c60/{p["img"]}.webp" alt="" loading="lazy"></figure>')
             continue
-        if s.startswith('### '): chk='галочку' in s; out.append(f'<h3>{inl(s[4:])}</h3>'); continue
+        if s.startswith('### '): chk='галочку' in s or '✓' in s; out.append(f'<h3>{inl(s[4:].lstrip("✓"))}</h3>'); continue
         if s[0]=='|':
             rows=[s]
             while i<len(lines) and lines[i].strip().startswith('|'): rows.append(lines[i].strip()); i+=1
@@ -29,7 +32,7 @@ def parse(src,l,part):
             assert all(len(r)==len(h) for r in rows),rows
             out.append(f'<div class="tb" tabindex="0"><table class="c{len(h)}"><thead><tr>'+''.join(f'<th scope="col">{inl(c.lstrip("*"))}</th>' for c in h)+'</tr></thead><tbody>'+''.join('<tr>'+''.join(f'<td{" lang=cs class=k" if z else ""}>{inl(c)}</td>' for c,z in zip(r,cs))+'</tr>' for r in rows[1:])+'</tbody></table></div>'); continue
         if s[0]=='~':
-            m=re.match(r'~(\w+) ([^:]+): (.+)',s); 
+            m=re.match(r'~(\w+) (.+?): (.+)',s); 
             who=dict(tip='tomas',warn='kot',rule='tomas',info='pani')[m[1]]
             out.append(f'<aside class="bx {m[1]}"><img src="/img/c60/av-{who}.webp" alt="" width="58" height="58" loading="lazy"><div><b class="bt">{inl(m[2])}</b><p>{inl(m[3])}</p></div></aside>'); continue
         if s[0]=='>':
@@ -47,14 +50,14 @@ def parse(src,l,part):
             while i<len(lines) and lines[i].strip(): q.append([x.strip() for x in lines[i].strip().split('||')]); i+=1
             o=''
             for x in q:
-                com=inl(x[2]) if len(x)>2 else ''; ql=f'<p class="q"{" lang=cs" if L_(x[0])=="cs" and "{" not in x[0] else ""}>{inl(x[0])}</p>'
+                com=inl(x[2]) if len(x)>2 else ''; Q=x[0].lstrip('§'); ol=x[1].startswith('§'); qc=L_(x[0])=="cs"; x[1]=x[1].lstrip('§'); ql=f'<p class="q"{" lang=cs" if qc and "{" not in Q else ""}>{inl(Q)}</p>'
                 if k=='c':
                     op=[z.strip() for z in x[1].split(' / ')]; assert sum(z.endswith('*') for z in op)==1,x; nq+=1
-                    o+=f'<li class="ex" data-k="c">{ql}<div class="op">'+''.join(f'<button type="button" lang="{L_(z)}"{" data-a" if z.endswith("*") else ""}>{inl(z[:-1] if z.endswith("*") else z)}</button>' for z in op)+f'</div><p class="fb" hidden data-c="{E(com)}" role="status"></p></li>'
+                    o+=f'<li class="ex" data-k="c">{ql}<div class="op">'+''.join(f'<button type="button" lang="{l if ol else L_(z,l)}"{" data-a" if z.endswith("*") else ""}>{inl(z[:-1] if z.endswith("*") else z)}</button>' for z in op)+f'</div><p class="fb" hidden data-c="{E(com)}" role="status"></p></li>'
                 elif k=='i':
                     nq+=1; an=[z.strip() for z in x[1].split(' / ')]
                     o+=f'<li class="ex" data-k="i" data-a="{E(json.dumps(an,ensure_ascii=False))}">{ql}<div class="in"><input type="text" lang="cs" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="{E(t["inp"])}"><button type="button" class="go">{E(t["chk"])}</button></div><p class="fb" hidden data-c="{E(com)}" role="status"></p></li>'
-                else: o+=f'<li><details><summary{" lang=cs" if L_(x[0])=="cs" else ""}>{inl(x[0])}</summary><p>{inl(x[1])}{" "+com if com else ""}</p></details></li>'
+                else: o+=f'<li><details><summary{" lang=cs" if qc else ""}>{inl(Q)}</summary><p>{inl(x[1])}{" "+com if com else ""}</p></details></li>'
             out.append(f'<section class="qz k{k}"><h3>{inl(ttl)}</h3><ol>{o}</ol></section>'); continue
         if re.match(r'- |\d+\. ',s):
             ol=s[0]!='-'; it=[s]
@@ -68,7 +71,7 @@ def parse(src,l,part):
 CSS=open(H+'/style.css',encoding='utf-8').read().split('/* сцена')[0]+open(H+'/lekce.css',encoding='utf-8').read(); JS=open(H+'/lekce.js',encoding='utf-8').read()
 def page(l,n,part):
     t=U[l]; f=f'{H}/lekce/{n:02d}.{part}.{l}.txt'; m,secs,nq=parse(open(f,encoding='utf-8').read(),l,f'{n:02d}.{part}'); u=f'{PX[l]}60dni/{n}/'; me=u+('praxe/' if part=='p' else '')
-    ls=[x for x in PX if os.path.exists(f'{H}/lekce/{n:02d}.{part}.{x}.txt')]; al=''.join(f'<link rel="alternate" hreflang="{x}" href="{BASE}{PX[x]}60dni/{n}/{"praxe/" if part=="p" else ""}">' for x in ls)
+    ls=[x for x in PX if os.path.exists(f'{H}/lekce/{n:02d}.{part}.{x}.txt')]; al=(f'<link rel="alternate" hreflang="x-default" href="{BASE}/60dni/{n}/{"praxe/" if part=="p" else ""}">' if len(ls)>1 else '')+''.join(f'<link rel="alternate" hreflang="{x}" href="{BASE}{PX[x]}60dni/{n}/{"praxe/" if part=="p" else ""}">' for x in ls)
     dd=datetime.date(2027,1,1)+datetime.timedelta(n-1); v=V.get(str(n),{}); vb=v.get(part)
     vid=f'<p class="vn"><a class="btn main" href="https://youtu.be/{vb}" target="_blank" rel="noopener">{E(t["vt" if part=="t" else "vp"])}</a></p>' if vb else f'<p class="vn">{E(t["vid"].format(d=f"{dd.day} {t["mon"][dd.month-1]}"))}</p>'
     tabs=f'<nav class="tabs" aria-label="{E(t["les"].format(n=n))}"><a href="{u}"{" aria-current=page" if part=="t" else ""}>{t["th"]}</a><a href="{u}praxe/"{" aria-current=page" if part=="p" else ""}>{t["pr"]}</a></nav>'
@@ -84,7 +87,7 @@ def page(l,n,part):
 <html lang="{l}">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{E(m['title'])} | Чеська за 60 днів</title>
+<title>{E(m['title'])} | {t['sfx']}</title>
 <meta name="description" content="{E(m['desc'])}">
 <link rel="canonical" href="{BASE}{me}">{al}
 <link rel="icon" type="image/png" sizes="32x32" href="/img/app/favicon-32.png">
@@ -98,7 +101,7 @@ def page(l,n,part):
 <header class="top"><a class="logo" href="{PX[l]}">Zkouška A2 nanečisto</a>
 <nav><a href="{PX[l]}60dni/">{t['home']}</a><a href="{PX[l]}60dni/#plan">{t['plan']}</a></nav><div class="langs">{lg}</div></header>
 <main>
-<section class="lh"><div><p class="ln"><span>{n}</span>{E(t['les'].format(n=n))} з 60</p><p class="lcz" lang="cs">{E(m['cz'])}</p><h1>{E(m['title'].split('. ',1)[1])}</h1><p class="ld">{inl(m['lead'])}</p>{vid}</div><div class="lp" aria-hidden="true">{his}</div></section>
+<section class="lh"><div><p class="ln"><span>{n}</span>{E(t['les'].format(n=n))} / 60</p><p class="lcz" lang="cs">{E(m['cz'])}</p><h1>{E(m['title'].split('. ',1)[1])}</h1><p class="ld">{inl(m['lead'])}</p>{vid}</div><div class="lp" aria-hidden="true">{his}</div></section>
 {tabs}
 <div class="cols"><aside class="toc"><details open><summary>{t['toc']}</summary><ol>{toc}</ol></details>{sc}</aside>
 <article>{body}

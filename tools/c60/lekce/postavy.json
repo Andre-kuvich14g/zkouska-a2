@@ -5,7 +5,7 @@
 "pozdravy":[{"img":"pani_v","side":"r","say":"Dobré ráno!"}],
 "abeceda":[{"img":"tomas_r","side":"l","say":"Á, bé, cé…"}],
 "znamenka":[{"img":"kot_oci","side":"r","say":"Háček? To jsem já!"}],
-"hluchne":[{"img":"pani_k","side":"r","say":"chléb [хле:п]"}],
+"hluchne":[{"img":"pani_k","side":"r","say":"Chléb, prosím!"}],
 "hlaskovani":[{"scene":"sc-balik"}],
 "prizvuk":[{"img":"tomas_r","side":"l","say":"Vždy první slabika!"}],
 "delka":[{"img":"nina_c","side":"r","say":"Byt, nebo být?"}],

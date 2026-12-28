@@ -1,0 +1,533 @@
+@gen згенеровано sklad.py з preklad/
+@title Lesson 1. Alphabet and stress: practice
+@cz Kdo ukradl písmena?
+@desc Practice for lesson 1 of Czech from zero: 40 words, 30 sentences, self-checking exercises, signs, dialogues, dictation and your first message in Czech. With answers and explanations.
+@lead It is dark in house number 60. The letters have vanished from the mailboxes and doorbells, and Nina can't find her name. Five floors, five levels. To bring the light back, you have to speak, read and write in Czech.
+
+## pravidla | How to play
+> Nina: Dobrý večer! Kde je moje jméno? = Good evening! Where is my name?
+> Daniel: A kde je moje jméno? = And where is my name?
+> Petr: Mám balík. Ale pro koho? = I have a parcel. But who is it for?
+
+Get a notebook and a pencil. In the exercises choose an answer or type it in the box: the page shows at once whether it is right and counts your points. If you have no Czech keyboard, use the letter buttons under the box. Read everything in Czech **aloud**: that is half the benefit.
+
+The lift is {mimo provoz} today, out of order. We'll take the stairs.
+
+## level1 | 1st floor. Rozcvička: warm-up
+Let's recall the theory. What do you say in each situation?
+
+?c Ten situations
+§Eight in the morning, your neighbour is on the stairs. || Dobré ráno!* / Dobrou noc! / Dobrý večer! || We say {Dobrou noc} only before going to sleep.
+§You enter a shop. || Ahoj! / Dobrý den!* / Na shledanou! || To strangers say {Dobrý den}, at any time of day.
+§Seven in the evening, you arrive for a visit. || Dobrou noc! / Dobré ráno! / Dobrý večer!* || In the evening we greet with {Dobrý večer}.
+§You are going to bed. || Dobrou noc!* / Dobrý večer! / Hezký den! || It is a goodbye for the night.
+§Your friend is coming towards you. || Na slyšenou! / Ahoj!* / Dobrou noc! || For a friend, {Ahoj} or {Čau} is enough.
+§You are leaving the pharmacy. || Dobrý den! / Na shledanou!* / Prosím! || A goodbye for everyone.
+§You finish a phone call with a doctor. || Na slyšenou!* / Na shledanou! / Dobrou noc! || On the phone we don't see the person, we only hear them.
+§Someone brings you a coffee. || Prosím! / Děkuji!* / Není zač! || “Thank you.”
+§Someone tells you: Děkuji! || Není zač!* / Vám také! / Ujde to. || “You're welcome.”
+§It's the first of January and someone wishes you a happy new year. || Děkuji, vám také!* / Prosím? / Není zač! || “Thank you, you too!”
+
+## level2 | 2nd floor. Čtyřicet slov: reading
+Behind each door there are ten words. Read the word aloud, then look at the translation. The first syllable is strong, the stroke makes it long.
+
+### Door 1. Jídlo a pití: food and drink
+| *Czech | Pronunciation | English |
+| káva | [ka:va] | coffee |
+| čaj | [chay] | tea |
+| voda | [voda] | water |
+| mléko | [mle:ko] | milk |
+| chléb | [khle:p] | bread |
+| sýr | [si:r] | cheese |
+| máslo | [ma:slo] | butter |
+| sůl | [su:l] | salt |
+| cukr | [tsukr] | sugar |
+| banán | [bana:n] | banana |
+
+### Door 2. Dům a město: house and town
+| *Czech | Pronunciation | English |
+| okno | [okno] | window |
+| stůl | [stu:l] | table |
+| židle | [zhidle] | chair |
+| lampa | [lampa] | lamp |
+| zahrada | [zahrada] | garden |
+| obchod | [opkhot] | shop |
+| škola | [shkola] | school |
+| ulice | [ulitse] | street |
+| nádraží | [na:drazhi:] | railway station |
+| kavárna | [kava:rna] | café |
+
+### Door 3. Lidé: people
+| *Czech | Pronunciation | English |
+| máma | [ma:ma] | mum |
+| táta | [ta:ta] | dad |
+| syn | [sin] | son |
+| dcera | [tsera] | daughter |
+| žena | [zhena] | woman |
+| muž | [mush] | man |
+| dítě | [dyi:tye] | child |
+| kamarád | [kamara:t] | friend (man) |
+| kamarádka | [kamara:tka] | friend (woman) |
+| učitel | [uchitel] | teacher |
+
+### Door 4. Den a rok: day and year
+| *Czech | Pronunciation | English |
+| ráno | [ra:no] | morning, in the morning |
+| den | [den] | day |
+| večer | [vecher] | evening, in the evening |
+| noc | [nots] | night |
+| dnes | [dnes] | today |
+| zítra | [zi:tra] | tomorrow |
+| leden | [leden] | January |
+| rok | [rok] | year |
+| zima | [zima] | winter |
+| léto | [le:to] | summer |
+
+~info Did you notice: At the end of a word a voiced sound goes voiceless: {chléb} [khle:p], {muž} [mush], {kamarád} [kamara:t]. The spelling does not change, only the sound.
+
+~warn Traps: {Den} is a day, not a den. {Rok} is a year, not a rock. {Pes} is a dog, {pas} is a passport. And {host}, which you will meet later, is a guest, not a host!
+
+?c Odd one out: one word doesn't belong
+káva, čaj, voda, … || mléko / škola* / džus || The rest are drinks. {Džus} [dzhus] is juice.
+stůl, židle, lampa, … || okno / syn* / dveře || {Syn} is a person, the rest are things in the house.
+máma, táta, dcera, … || syn / dítě / leden* || {Leden} is January.
+ráno, večer, noc, … || den / máslo* / dnes || {Máslo} is butter.
+chléb, sýr, máslo, … || sůl / banán / ulice* || {Ulice} is a street.
+
+### Let's clap
+Read in rhythm, clapping on the first syllable. Twice slowly, twice faster:
+
+{Káva, voda, mléko. Káva, voda, mléko!}
+{Máma, táta, dcera. Máma, táta, dcera!}
+{Zahrada, ulice, kavárna. Zahrada, ulice, kavárna!}
+
+?c How many syllables?
+čaj || 1* / 2 / 3 || One vowel, one syllable.
+autobus || 2 / 3* / 4 || {au-to-bus}. {Au} is one syllable.
+kamarádka || 3 / 4* / 5 || {ka-ma-rád-ka}
+soused || 2* / 3 / 4 || {sou-sed}. {Ou} is one syllable.
+nádraží || 2 / 3* / 4 || {ná-dra-ží}
+prst || 0 / 1* / 2 || There is no vowel, but {r} holds the syllable.
+
+## vety | Slova jdou do vět: words in sentences
+A word is a brick, a sentence is a wall. Read each sentence twice, then cover the right column and translate.
+
+| *Czech | English |
+| Káva je na stole. | The coffee is on the table. |
+| Voda je studená. | The water is cold. |
+| Chléb a máslo, prosím. | Bread and butter, please. |
+| Mám banán a sýr. | I have a banana and cheese. |
+| Okno je velké. | The window is big. |
+| Škola je tady. | The school is here. |
+| Obchod je tam. | The shop is there. |
+| Kavárna je dole. | The café is downstairs. |
+| Máma je doma. | Mum is at home. |
+| Táta je v práci. | Dad is at work. |
+| Syn a dcera jsou ve škole. | The son and daughter are at school. |
+| Kamarád má auto. | My friend has a car. |
+| Dítě spí. | The child is sleeping. |
+| Ráno mám čaj. | In the morning I have tea. |
+| Večer čtu. | In the evening I read. |
+| Dnes je pátek. | Today is Friday. |
+| Zítra je sobota. | Tomorrow is Saturday. |
+| V zimě je sníh. | There is snow in winter. |
+| V létě je teplo. | It is warm in summer. |
+| To je můj dům. | This is my house. |
+
+Now ten new sentences made of the same words. Try to understand them **without** a translation, then check.
+
+?o Work it out yourself
+Stůl je u okna. || §The table is by the window.
+Učitel je ve škole. || §The teacher is at school.
+Moje kamarádka má dítě. || §My friend has a child.
+Nádraží není daleko. || §The railway station is not far.
+Dnes je zima. || §It's cold today. {Zima} means both “winter” and “cold”.
+Cukr je tady, sůl je tam. || §The sugar is here, the salt is there.
+Kde je máslo? Na stole. || §Where is the butter? On the table.
+Můj syn má rád mléko. || §My son likes milk.
+Večer jsem doma. || §In the evening I am at home.
+Zítra jdu do obchodu. || §Tomorrow I'm going to the shop.
+
+?i Make a sentence from these words
+je / doma / máma || Máma je doma. / Doma je máma. || The neutral order is {Máma je doma.}
+kde / výtah / je || Kde je výtah? / Kde je výtah || The question word comes first.
+káva / na / je / stole || Káva je na stole. / Na stole je káva. || We say {na stole} as one word.
+to / můj / je / byt || To je můj byt. || {To je…} means “This is…”
+
+## kratke | Krátké, nebo dlouhé? Short or long
+Pay attention to the meaning of the sentence, and the stroke will find its place.
+
+?c Which word is right?
+§To je můj … . (This is my flat.) || byt* / být || A flat is {byt}, short.
+§Chci … doma. (I want to be at home.) || byt / být* || To be is {být}, long.
+§Tady je můj … . (Here is my passport.) || pas* / pás || {Pas} is a passport, {pás} is a belt.
+§Eva … čte. (Eva likes reading.) || rada / ráda* || {Rada} is advice.
+§Pojďte … ! (Come in!) || dal / dál* || {Dal} means “he gave”.
+§Petr mi … balík. (Petr gave me a parcel.) || dal* / dál || Past tense, short.
+§Babička … . (Grandma is baking.) || peče* / péče || {Péče} is care.
+§Jdu … . (I'm going home.) || domu / domů* || “Where to?” is {domů} with a ring.
+§… má zahradu. (The villa has a garden.) || Vila* / Víla || {Víla} is a fairy; she lives in fairy tales.
+§Mám dobrou … . (I have good news.) || zprava / zpráva / zprávu* || {Zpráva} is a message, news. After “I have” the ending is {-u}.
+
+### What is missing: a hook, a stroke or a ring?
+Type the word correctly, with all its marks.
+
+?i Repair the words
+§kava (coffee) || káva || Stroke: {ká-va}.
+§skola (school) || škola || Hook: {š}.
+§dum (house) || dům || Inside a word it is a ring.
+§caj (tea) || čaj || Hook: {č}.
+§dobry (good) || dobrý || Stroke on {ý}.
+§zena (woman) || žena || Hook: {ž}.
+§reka (river) || řeka || Hook: {ř}.
+§dekuji (thank you) || děkuji || Hook on {ě}.
+§ulice (street) || ulice || This one is already right! Not every word has marks.
+§utery (Tuesday) || úterý || At the beginning {ú} with a stroke, at the end {ý}.
+§stul (table) || stůl || Inside it is {ů}.
+§vecer (evening) || večer || Hook: {č}.
+
+## pravidla2 | Practising the rules
+These exercises go with the theory rules that are not in the video.
+
+?c I or y?
+§r…ba (fish) || i / y* || After hard {r} write {y}.
+§ž…dle (chair) || i* / y || After soft {ž} write {i}.
+§č…slo (number) || í* / ý || After soft {č} write {í}.
+§hod…na (hour) || i* / y || {Hodina}: {di} is soft. It is an exception to the “hard” list, and it is the {i} that softens the {d}.
+§t… a já (you and me) || i / y* || {Ty} is hard, so {y}.
+§ch…ba (mistake) || i / y* || After hard {ch} write {y}.
+
+?c Ú or ů?
+st…l || ú / ů* || Inside a word it is {ů}: {stůl}, a table.
+…řad || ú* / ů || At the beginning it is {ú}: {úřad}, an office.
+k…ň || ú / ů* || Inside it is {ů}: {kůň}, a horse.
+…terý || ú* / ů || At the beginning it is {ú}: {úterý}, Tuesday.
+n…ž || ú / ů* || Inside it is {ů}: {nůž}, a knife.
+§dom… (home, homewards) || ú / ů* || At the end it is {ů}.
+
+?c Which sound do we hear at the end or in the middle?
+muž || §[zh] / [sh]* || At the end a voiced consonant goes voiceless.
+chléb || §[b] / [p]* || [khle:p]
+kde || §[k] / [g]* || Voiced {d} makes {k} voiced too: [gde].
+sousedka || §[d] / [t]* || Before voiceless {k}: [sousetka].
+voda || §[d]* / [t] || Before a vowel nothing changes.
+
+?i Call the person. Write the vocative form
+Nina || Nino || {-a → -o}
+Petr || Petře || {r → ře}
+Tomáš || Tomáši || After soft {š} it is {-i}.
+Eva || Evo || {-a → -o}
+Marek || Marku || After {k} it is {-u}, and {e} drops out.
+Marie || Marie || Names in {-e} don't change.
+
+?i Man and woman. Write the wife's surname
+pan Novák, paní … || Nováková || + {-ová}
+pan Černý, paní … || Černá || {-ý → -á}
+pan Svoboda, paní … || Svobodová || {-a} disappears, + {-ová}
+pan Veselý, paní … || Veselá || {-ý → -á}
+pan Marek, paní … || Marková || {e} drops out
+pan Krejčí, paní … || Krejčí || Surnames in {-í} don't change.
+
+?i Change the sentence
+§To je klíč. (Make it negative.) || To není klíč. / Není to klíč. || {Je → není}
+§Je to káva? (Answer yes with a full sentence.) || Ano, to je káva. / Ano, je to káva. / To je káva. || 
+§To je Petr. (Ask who it is.) || Kdo je to? / Kdo to je? || Both word orders are correct.
+§To je zvonek. (Ask what it is.) || Co je to? / Co to je? || Both word orders are correct.
+§Výtah je tady. (Ask where the lift is.) || Kde je výtah? || The voice goes down.
+
+## level3 | 3rd floor. Uši: letters and hearing
+It's dark, you can only see the paper. Read the letter names **aloud** and write down the name. This is how dictation works on the phone: you hear {en, ó, vé, á s čárkou, ká} and write Novák.
+
+?i Who lives here? Write the surname
+en – ó – vé – á s čárkou – ká || Novák || {á s čárkou} = á
+čé – é – er – en – á s čárkou || Černá || {čé} = č
+há – ó – er – á s čárkou – ká || Horák || {há} is h
+em – á – el – á s čárkou || Malá || Literally “small”.
+es – vé – ó – bé – ó – dé – á || Svoboda || The most common surnames in Czechia are Novák, Svoboda and Dvořák.
+dé – vé – ó – eř – á s čárkou – ká || Dvořák || {eř} = ř
+ká – el – á s čárkou – er – á || Klára || This is a first name.
+ó – en – dé – eř – é – jé || Ondřej || The Czech “Andrew”.
+
+### Now you: spell your name
+Write your first name and surname in your notebook as they appear in your passport. Under each letter write its name. Read it aloud three times: slowly, normally, fast. It is one of the most useful phrases of your first year in Czechia.
+
+This is how Adam Miller would do it:
+> Paní v bance: Jaké je vaše jméno? = What is your name?
+> Adam: Adam Miller. = Adam Miller.
+> Paní v bance: Prosím? Jak se to píše? = Sorry? How is it spelled?
+> Adam: Jméno: á, dé, á, em. Příjmení: em, í, el, el, é, er. = First name: A, D, A, M. Surname: M, I, L, L, E, R.
+> Paní v bance: Děkuji, pane Millere. = Thank you, Mr Miller.
+
+### Recording 1. Balík
+Read the conversation twice: first quickly, then aloud, playing the roles.
+
+> Petr: Dobrý večer! Mám balík. = Good evening! I have a parcel.
+> Soused: Dobrý večer. Jaké je jméno? = Good evening. What's the name?
+> Petr: Dvořák. = Dvořák.
+> Soused: Prosím? Jak se to píše? = Sorry? How is it spelled?
+> Petr: Dé. Vé. Ó. Eř. Á s čárkou. Ká. = D. V. O. Ř. A with a stroke. K.
+> Soused: Ano! Pan Dvořák je soused. Druhé patro. = Yes! Mr Dvořák is a neighbour. Second floor.
+> Petr: Děkuji! A kde je výtah? = Thank you! And where is the lift?
+> Soused: Mimo provoz. Hezký večer! = Out of order. Have a nice evening!
+> Petr: Ach ne! Na shledanou! = Oh no! Goodbye!
+
+?c Did you understand?
+Je ráno, nebo večer? || ráno / večer* || Petr says {Dobrý večer}.
+Co má Petr? || balík* / kufr || {Mám balík.}
+Jaké je jméno? || Novák / Dvořák* || Letter by letter: dé, vé, ó, eř…
+Pan Dvořák je… || soused* / doktor || {Pan Dvořák je soused.}
+Kde bydlí pan Dvořák? || první patro / druhé patro* || {Druhé patro.} {Bydlí} means “lives”.
+Jede výtah? || ano / ne* || {Mimo provoz} means out of order.
+
+### Recording 2. Eva volá: Eva is calling
+> Eva: Ahoj, Danieli! Tady Eva. = Hi, Daniel! It's Eva.
+> Daniel: Ahoj, Evo! Jak se máš? = Hi, Eva! How are you?
+> Eva: Dobře, děkuju. Kde jsi? Doma? = Fine, thanks. Where are you? At home?
+> Daniel: Ne, v kavárně. = No, in the café.
+> Eva: Dáš si čaj? = Will you have tea?
+> Daniel: Čaj? Ne, děkuju. Kávu! = Tea? No, thanks. Coffee!
+> Eva: Jasně, káva. Tak ahoj večer! = Sure, coffee. See you tonight!
+> Daniel: Ahoj! = Bye!
+
+~tip Phone phrase: In English we say “It's Eva” or “Eva speaking”; Czechs say {Tady Eva}, literally “Here Eva”. Your version: {Dobrý den, tady Miller.}
+
+?c Check
+Kdo volá? || Nina / Eva* || {Tady Eva.} {Volá} means “is calling”.
+Jak se má Eva? || dobře* / špatně || {Dobře, děkuju.}
+Kde je Daniel? || doma / v kavárně* || {Ne, v kavárně.}
+Co chce Daniel? || čaj / kávu* || {Čaj? Ne, děkuju. Kávu!}
+Eva a Daniel si… || tykají* / vykají || {Tykat} is to use {ty}, {vykat} is to use {vy}.
+
+## level4 | 4th floor. Oči: reading the town
+You see these signs in Czechia every day.
+
+| *Sign | Pronunciation | Meaning |
+| Vchod | [fkhot] | Entrance |
+| Východ | [vi:khot] | Exit |
+| Otevřeno | [otevrzheno] | Open |
+| Zavřeno | [zavrzheno] | Closed |
+| Pozor, pes! | [pozor pes] | Beware of the dog! |
+| Mimo provoz | [mimo provoz] | Out of order |
+| Lékárna | [le:ka:rna] | Pharmacy |
+| Kavárna | [kava:rna] | Café |
+| Sem / Tam | [sem / tam] | Pull / Push (on doors) |
+| Vstup zakázán | [fstup zaka:za:n] | No entry |
+| Pokladna | [pokladna] | Cash desk, checkout |
+| Pošta | [poshta] | Post office |
+
+?c Which sign do you need?
+§Nina needs medicine. || Lékárna* / Kavárna / Pokladna || Pharmacy.
+§Petr wants to go outside. || Vchod / Východ* / Zavřeno || {Vchod} is the way in, {východ} is the way out.
+§It's dark in the shop, nobody is there. || Otevřeno / Zavřeno* / Sem || Closed.
+§The lift isn't running. || Pozor, pes! / Vstup zakázán / Mimo provoz* || Out of order.
+§You want to pay. || Pokladna* / Pošta / Východ || Cash desk.
+§You have to pull the door towards you. || Tam / Sem* / Zavřeno || {Sem} means “here, this way”, {tam} means “there”.
+
+### Czechs love abbreviations
+| Abbreviation | *We say | What it is |
+| ČR | čé er | the Czech Republic ({Česká republika}) |
+| ČT | čé té | Czech Television ({Česká televize}) |
+| MHD | em há dé | city transport: tram, bus, metro |
+| SMS | es em es | a text message |
+| PIN | pin | read as a word, not letter by letter |
+| WC | vé cé | toilet. The most important abbreviation of the day |
+
+### Doorbells: who lives here?
+A Czech doorbell shows not the first name but the **surname**. Looking for Pavel? Look for Dvořák. On the door of number 60 it says:
+
+{Karel Veselý · Marie Nováková · Daniel Černý · Eva Malá · Pavel Dvořák · Jana Svobodová · Tomáš Horák · Růžena Králová · Jiří Šťastný}
+
+Read them all aloud. Some surnames mean something: {veselý} is cheerful, {černý} is black, {malá} is small, {král} is a king, {šťastný} is happy. Hence the joke: {Šťastný nový rok, pane Šťastný!}
+
+### Messages on the phone
+> Nina: Ahoj, Danieli! Háček má písmena! = Hi, Daniel! Háček has the letters!
+> Daniel: Ahoj, Nino! Jaká písmena? = Hi, Nina! What letters?
+> Nina: Kde je moje N? A kde je moje Á? = Where is my N? And where is my Á?
+> Daniel: Kde je Háček? = Where is Háček?
+> Nina: Páté patro? Je tam tma. = The fifth floor? It's dark there.
+> Daniel: Mám lampu a kávu. Jdu! = I have a lamp and coffee. I'm coming!
+> Nina: Děkuju! = Thanks!
+
+### A note on the door
+{Dobrý den, Nino!}
+{Dnes peču koláč.}
+{Háček je u mě a spí.}
+{Máte ráda čaj, nebo kávu?}
+{Jsem doma celý večer.}
+{Hezký den! Nováková, páté patro.}
+
+**Translation:** Hello, Nina! I'm baking a cake today. Háček is at my place, asleep. Do you like tea or coffee? I'm at home all evening. Have a nice day! Nováková, fifth floor.
+
+### Text: Toto je dům číslo šedesát
+{Toto je dům číslo šedesát. Nina má malý byt. Je tam lampa, stůl a židle. Daniel má kavárnu. Jeho káva je dobrá. Paní Nováková ráda peče. Pan Dvořák má dnes balík. Výtah nejede, ale schody jsou zdravé. Petr je kurýr a dnes večer už nechce žádné schody. Háček spí. Celý den.}
+
+**Translation:** This is house number sixty. Nina has a small flat. There is a lamp, a table and a chair. Daniel has a café. His coffee is good. Mrs Nováková likes baking. Mr Dvořák has a parcel today. The lift isn't running, but stairs are healthy. Petr is a courier, and this evening he doesn't want any more stairs. Háček is sleeping. All day.
+
+?c Questions about the texts
+Kdo má písmena? || Petr / Háček* || {Háček má písmena!}
+Co má Daniel v ruce? || lampu a kávu* / telefon a klíč || {Mám lampu a kávu.}
+Co dnes peče paní Nováková? || chléb / koláč* || {Dnes peču koláč.}
+Kde je Háček? || u paní Novákové* / v kavárně || {Háček je u mě a spí.}
+Jaký byt má Nina? || velký / malý* || {Nina má malý byt.}
+Kdo má balík? || pan Dvořák* / pan Novák || {Pan Dvořák má dnes balík.}
+Co dělá Háček celý den? || čte / spí* || He is a cat.
+
+## level5 | 5th floor. Hlas: your turn to speak
+Short tasks first. Read the task, say it aloud in Czech and only then open the answer.
+
+?o Say it in Czech
+§You meet Daniel. Greet him. || {Ahoj, Danieli!}
+§Ask Daniel how he is. || {Jak se máš?}
+§You meet Mrs Nováková. Greet her. || {Dobrý den, paní Nováková!}
+§Ask her how she is. || {Jak se máte?}
+§You hear a new name. Ask how it is spelled. || {Jak se to píše?}
+§You don't understand. || {Nerozumím. Ještě jednou, prosím.}
+§You can't find the lift. || {Prosím, kde je výtah?}
+§Order a coffee. || §{Dobrý den! Kávu, prosím.} or {Dám si kávu, prosím.}
+§Politely refuse tea. || {Ne, děkuji.}
+§Wish someone a nice day and say goodbye. || {Hezký den! Na shledanou!}
+
+### Four scenes
+Read each scene playing both people. Then cover one person's lines with a sheet of paper and answer from memory.
+
+**Scene 1. In the street, 1 January**
+> Daniel: Ahoj! Šťastný nový rok! = Hi! Happy New Year!
+> Vy: Ahoj! Děkuju, tobě taky! = Hi! Thanks, you too!
+> Daniel: Jak se máš? = How are you?
+> Vy: Dobře. A ty? = Good. And you?
+> Daniel: Super! Tak čau! = Great! Bye then!
+> Vy: Čau! = Bye!
+
+**Scene 2. The café**
+> Daniel: Dobrý den! = Hello!
+> Vy: Dobrý den! Kávu, prosím. = Hello! A coffee, please.
+> Daniel: Tady je káva. = Here's your coffee.
+> Vy: Děkuji! = Thank you!
+> Daniel: Není zač. Na shledanou! = You're welcome. Goodbye!
+> Vy: Na shledanou! = Goodbye!
+
+**Scene 3. The neighbour, evening**
+> Paní Nováková: Dobrý večer! Jak se máte? = Good evening! How are you?
+> Vy: Dobrý večer! Děkuji, dobře. A vy? = Good evening! Fine, thank you. And you?
+> Paní Nováková: Také dobře. Dobrou noc! = Fine too. Good night!
+> Vy: Dobrou noc! = Good night!
+
+**Scene 4. Work, the first day**
+> Vedoucí: Dobré ráno! Jaké je vaše jméno? = Good morning! What is your name?
+> Vy: Dobré ráno! Adam Miller. = Good morning! Adam Miller.
+> Vedoucí: Jak se to píše? = How is it spelled?
+> Vy: Em, í, el, el, é, er. = M, I, L, L, E, R.
+> Vedoucí: Děkuji. Vítejte! = Thank you. Welcome!
+
+{Vedoucí} is a manager, man or woman; the word is the same. In scene 4 put in **your own** name.
+
+?c Ty or vy? Choose the right reply
+§A doctor says: Dobrý den, jak se máte? || Dobře. A ty? / Děkuji, dobře. A vy?* || With a doctor use {vy}.
+§A friend says: Šťastný nový rok! || Děkuju, tobě taky!* / Děkuji, vám také! || With a friend use {ty}.
+§Your neighbour says: Hezký den! || Děkuji, vám také!* / Není zač! || We return the wish.
+§A colleague your age says: Dáš si kávu? || Ano, prosím!* / Ano, na shledanou! || {Prosím} here means “yes, please”.
+§A shop assistant says: Na shledanou! || Čau! / Na shledanou!* || With strangers use the full form.
+
+## chyby | Find the mistake
+There is one mistake in each sentence. Write the sentence correctly.
+
+?i Correct it
+Dobry den! || Dobrý den! || Long {ý}.
+Chci byt doma. || Chci být doma. || {Být} means “to be”.
+To káva. || To je káva. || {Je} is required.
+Ahoj, paní Nováková! || Dobrý den, paní Nováková! || To a neighbour you address with {vy}, say {Dobrý den}.
+Jak se maš? || Jak se máš? || Long {á}.
+Dám si káva. || Dám si kávu. || “I want coffee”: the ending is {-u}.
+Dekuji, dobře. || Děkuji, dobře. || Hook on {ě}.
+§Tady je můj pás. (Here is my passport.) || Tady je můj pas. || {Pás} is a belt.
+
+## psani | Finále: paper and pencil
+### Translate into Czech
+Write with all the marks.
+
+?i Translate
+§Hello! (formal, during the day) || Dobrý den! || 
+§Fine, thank you. And you? (formal) || Děkuji, dobře. A vy? / Děkuju, dobře. A vy? || 
+§This is my house. || To je můj dům. || 
+§Where is the lift? || Kde je výtah? || 
+§The coffee is on the table. || Káva je na stole. / Na stole je káva. || 
+§I want to be at home. || Chci být doma. || 
+§I don't understand. || Nerozumím. || 
+§Slowly, please. || Pomalu, prosím. || 
+§Mum is at home, dad is at work. || Máma je doma, táta je v práci. / Máma je doma a táta je v práci. || We repeat {je} in both parts.
+§Goodbye! (formal) || Na shledanou! / Nashledanou! || You will see both spellings; {na shledanou} is the main one.
+
+### Your first message in Czech
+It's the first of January. Write a friend a short message of four lines: a greeting, a wish, a question, your name.
+
+~rule Model: {Ahoj, Danieli! Šťastný nový rok! Jak se máš? Adam}
+
+Now reply to Mrs Nováková's note: greet her, say what you like, thank her.
+
+~rule Model: {Dobrý den, paní Nováková! Mám rád čaj. Děkuji a hezký večer! Adam Miller}
+
+A man writes {Mám rád čaj}, a woman writes {Mám ráda čaj}. The difference is tiny, but Czechs notice it at once.
+
+### Mini exam: a form
+In the A2 exam you have to fill in a form. Boxes like these are common. Copy them into your notebook and fill them in about yourself:
+
+| *Formulář | What to write | *Model |
+| Jméno | first name | Adam |
+| Příjmení | surname | Miller |
+| Město | town | Mělník |
+| Telefon | phone number | 777 123 456 |
+| Podpis | signature | A. Miller |
+
+And this is how the speaking part begins:
+> Zkoušející: Dobrý den! Jak se jmenujete? = Hello! What is your name?
+> Vy: Dobrý den! Jmenuji se Adam Miller. = Hello! My name is Adam Miller.
+> Zkoušející: Jak se píše vaše příjmení? = How is your surname spelled?
+> Vy: Em, í, el, el, é, er. = M, I, L, L, E, R.
+> Zkoušející: Děkuji. Jak se máte? = Thank you. How are you?
+> Vy: Děkuji, dobře. A vy? = Fine, thank you. And you?
+
+## zivot | In real life: calling the doctor
+Today's words are already enough for a real conversation.
+
+> Sestra: Ordinace, dobrý den! = Doctor's surgery, hello!
+> Vy: Dobrý den! Tady Miller. Mluvím jenom trochu česky. = Hello! This is Miller. I speak only a little Czech.
+> Sestra: To nevadí. Prosím, jméno? = That's all right. Your name, please?
+> Vy: Adam Miller. Em, í, el, el, é, er. = Adam Miller. M, I, L, L, E, R.
+> Sestra: Děkuji. Zítra ráno, v osm hodin. Ano? = Thank you. Tomorrow morning at eight o'clock. Yes?
+> Vy: Pomalu, prosím. Zítra v osm? = Slowly, please. Tomorrow at eight?
+> Sestra: Ano, zítra v osm. = Yes, tomorrow at eight.
+> Vy: Děkuji. Na slyšenou! = Thank you. Goodbye!
+
+Repeating what you heard, {Zítra v osm?}, is the best way to check that you understood correctly. Czechs do it themselves.
+
+## heslo | The password for the door
+The attic door asks for a password. Say it slowly, then faster:
+
+~rule Heslo: {Strč prst skrz krk!}
+
+Literally: “Stick your finger through your throat.” Not a single vowel! Every Czech knows this tongue-twister, and now so do you. The {r} holds the syllables: {strč – prst – skrz – krk}.
+
+## konec | How many points do you have?
+The counter next to the contents counts answers that were right the first time.
+
+- **80% and more**: the golden key. You are ready for lesson 2.
+- **50–79%**: the silver key. Go back to the exercises with mistakes.
+- **less than 50%**: never mind. Read the theory again and try tomorrow.
+
+### ✓Can I do it? Tick what you can
+- I greet people correctly in the morning, during the day and in the evening.
+- I know who to say {ahoj} to and who {dobrý den}.
+- I can spell my surname without looking at the table.
+- I stress the first syllable.
+- I hear the difference between {byt} and {být}.
+
+### Homework
+1. Write out ten new words from this lesson and read them aloud.
+2. Spell your name to someone at home.
+3. Say {Dobrý den} to three strangers today: in the lift, in a shop, at the bus stop.
+
+> Paní Nováková: Dobrý večer. Nino, kdo jste? Odkud jste? = Good evening. Nina, who are you? Where are you from?
+> Nina: Já? Já jsem… = Me? I am…
+> Daniel: Má to háček! Zítra. Dobrou noc! = There's a catch! Tomorrow. Good night!
+
+{Má to háček} is a Czech saying: literally “it has a hook”, that is, “there's a catch”. We'll find out what Nina answers in lesson 2: {Já jsem, ty jsi}.

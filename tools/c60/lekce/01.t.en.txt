@@ -1,0 +1,707 @@
+@gen згенеровано sklad.py з preklad/
+@title Lesson 1. Alphabet and stress: theory
+@cz Abeceda a přízvuk
+@desc Czech from zero, lesson 1: greetings, the Czech alphabet with pronunciation, háček and čárka, stress on the first syllable, short and long vowels. Tables, translated dialogues, explanations in English.
+@lead Your first day at house number 60. Today you will learn to say hello, spell your name and hear how {byt} differs from {být}.
+
+## uvod | What you will be able to do
+- greet and say goodbye to anyone: a neighbour, a doctor, a friend;
+- read almost any Czech word aloud, even one you have never seen;
+- spell your first name and surname;
+- put the stress where Czechs put it;
+- tell a short vowel from a long one and never mix up “a flat” and “to be”.
+
+### How to use this lesson
+The lesson has two parts: **theory** (this page) and **practice** (exercises). Together they take about an hour. The topic is the same as in the video for lesson 1, but the rules are collected in more detail, and some of them are not in the video at all. Don't try to memorise everything at once. Read, practise, and come back to the tables as a reference. Read the Czech words **aloud**. Even if someone is nearby, whisper, but use your lips and tongue, not just your eyes. Pronunciation is born in the mouth, not on paper.
+
+Next to each word you will see its pronunciation in square brackets: {káva} [ka:va]. A colon means the vowel is **long**. In the brackets, “kh” is the sound in the Scottish “loch”, “zh” is the sound in “measure”, and “ts” is as in “cats”. This is only a crutch for the first few days. In a week you will read without it.
+
+~tip Tip: Get a notebook. Write new words with all their marks from the start. In Czech, a word without its marks is either a mistake or a completely different word.
+
+## trapas | Awkward moment of the day: Dobrou noc?!
+The first of January, eight in the morning. Nina has just moved to Prague, to house number 60. On the stairs she sees her neighbour, Mrs Nováková, smiles and says cheerfully:
+
+> Nina: Dobrou noc! = Good night!
+> Paní Nováková: Dobrou noc? Je osm hodin ráno! = Good night? It's eight in the morning!
+> Nina: Děkuji! = Thank you!
+
+Then Nina texts Daniel: {Chci byt.} Daniel laughs: “Nina, you already have a flat!”
+
+Nina has two problems today. First, she mixed up the greetings. Second, she lost one tiny mark. She wanted to write “I want to be at home”, but she wrote “I want a flat”. At the end of the lesson we will come back to these stairs, and Nina will get a second chance.
+
+## slova | First words: what the teacher says
+You will hear these words every day, in every video and on any course. The verbs are in the polite form, ending in {-te}: you use it to several people, or to one person you address formally.
+
+| *Czech | Pronunciation | English |
+| Poslouchejte. | [posloukheyte] | Listen. |
+| Opakujte. | [opakuyte] | Repeat. |
+| Dívejte se. | [dyi:veyte se] | Watch. / Look. |
+| Čtěte. | [chtyete] | Read. |
+| Pište. | [pishte] | Write. |
+| Mluvte. | [mlufte] | Speak. |
+| Ještě jednou. | [yeshtye yednou] | Once more. |
+| Pozor! | [pozor] | Attention! Careful! |
+| Správně! | [spra:vnye] | Correct! |
+| Pomalu. | [pomalu] | Slowly. |
+| Rychle. | [rikhle] | Quickly. |
+| Ano. / Ne. | [ano / ne] | Yes. / No. |
+
+~warn Trap: {Ano} means “yes”, although it may sound like “a no” to you. In everyday speech it is often shortened to {no}, and that also means “yes” or “well”! The real “no” is {ne}. And on doors you will see {Pozor, pes!}, “Beware of the dog!”.
+
+### Six phrases that save a beginner
+They are not in the video, but you will need them today. Learn them as whole chunks; we will look at the grammar later.
+
+| *Czech | Pronunciation | English |
+| Nerozumím. | [nerozumi:m] | I don't understand. |
+| Ještě jednou, prosím. | [yeshtye yednou prosi:m] | Once more, please. |
+| Pomalu, prosím. | [pomalu prosi:m] | Slowly, please. |
+| Co to znamená? | [tso to znamena:] | What does it mean? |
+| Jak se to řekne česky? | [yak se to rzhekne cheski] | How do you say it in Czech? |
+| Mluvím jenom trochu česky. | [mluvi:m yenom trokhu cheski] | I speak only a little Czech. |
+
+## dum | House number 60
+Nina has a suitcase and a key. Let's go in with her.
+
+| *Czech | Pronunciation | English | *Example |
+| dům | [du:m] | house | To je dům. |
+| dveře | [dverzhe] | door | Tady jsou dveře. |
+| klíč | [kli:ch] | key | To je klíč. |
+| zvonek | [zvonek] | doorbell | To je zvonek. |
+| jméno | [yme:no] | name | Jaké je vaše jméno? |
+| soused | [soused] | neighbour (man) | To je soused. |
+| sousedka | [sousetka] | neighbour (woman) | To je sousedka. |
+| výtah | [vi:takh] | lift | Kde je výtah? |
+| schody | [skhodi] | stairs | Tady jsou schody. |
+| kufr | [kufr] | suitcase | Nina má kufr. |
+| kocour | [kotsour] | tomcat | To je kocour. |
+| byt | [bit] | flat | To je můj byt. |
+
+The first useful pattern: {To je…}, “This is… / It is…”. Nothing changes: take {To je} and add a word. {To je klíč.} {To je káva.} {To je Nina.} There is no “a” or “the”, so {To je klíč} means both “This is a key” and “This is the key”. But {je} (“is”) is **required**. {To klíč} is wrong.
+
+### Man and woman: the little -ka
+A man is {soused}, a woman is {sousedka}. A man is {kamarád} (friend), a woman is {kamarádka}. English says “friend” or “teacher” for both; Czech nearly always shows which one it is, often with {-ka}: {učitel} – {učitelka}.
+
+## pozdravy | Dobré ráno or dobrou noc?
+Czech greetings depend on two things: **what time it is** and **who is in front of you**.
+
+### What time it is
+| When | *What we say | Pronunciation | English |
+| early morning, until about 9 | Dobré ráno! | [dobre: ra:no] | Good morning! |
+| all day | Dobrý den! | [dobri: den] | Hello! (literally “Good day!”) |
+| evening, from about 6 pm | Dobrý večer! | [dobri: vecher] | Good evening! |
+| when we go to bed | Dobrou noc! | [dobrou nots] | Good night! |
+
+{Dobrou noc} is a **farewell** before sleep, not a greeting. You arrive for a visit at ten in the evening: say {Dobrý večer}. You are going to bed: {Dobrou noc}. Exactly like the English “good night”.
+
+~tip A rule that always saves you: If you are not sure, say {Dobrý den}. In the morning, at noon, in the afternoon, it is always right.
+
+Why {dobré}, then {dobrý}, then {dobrou}? Because Czech adjectives change their endings to match the noun. English “good” never changes, so this is new for you. For now, learn each greeting as a whole. You will see the system in week two.
+
+### Who is in front of you: ahoj or dobrý den
+| To whom | *Hi | *Bye |
+| friend, mum, dad, child, colleague your age | Ahoj! / Čau! | Ahoj! / Čau! |
+| shop, doctor, office, new neighbour, stranger | Dobrý den! | Na shledanou! |
+
+A nice detail: people say {ahoj} and {čau} both when they arrive **and** when they leave. One word for both. But {dobrý den} is only a greeting.
+
+People in Czechia greet each other more often than you may be used to: in the lift, on the stairs, in the doctor's waiting room, on entering a small shop. Saying nothing is impolite. Say {Dobrý den}, and you will always get an answer.
+
+### How to say goodbye
+| *Czech | Pronunciation | When |
+| Na shledanou! | [naskhledanou] | “Goodbye”, for everyone |
+| Nashle! | [naskhle] | short and friendly: “Bye!” |
+| Na slyšenou! | [naslishenou] | only on the phone: literally “until we hear each other” |
+| Hezký den! | [heski: den] | “Have a nice day!”, always welcome |
+| Ahoj! / Čau! | [ahoy / chau] | to friends |
+
+{Na shledanou} looks long. Break it into pieces: {na – shle – da – nou}. Say it slowly three times, then faster three times. On the phone you cannot see the person, so Czechs don't use “until we see each other”; they say {Na slyšenou}.
+
+### Thank you and please
+| *Czech | Pronunciation | English |
+| Děkuji. / Děkuju. | [dyekuyi / dyekuyu] | Thank you. |
+| Prosím. | [prosi:m] | Please. / Here you are. |
+| Není zač. | [nenyi: zach] | You're welcome. |
+| Promiňte. | [prominyte] | Sorry. / Excuse me. |
+| Šťastný nový rok! | [shtyastni: novi: rok] | Happy New Year! |
+
+{Děkuji} and {děkuju} are the same word. The first is slightly more formal, the second is more common in conversation. The same goes for {také} and {taky} (“also”).
+
+The word {prosím} is a real Swiss army knife. It has at least four meanings:
+- **asking for something:** {Káva, prosím.} “Coffee, please.”
+- **giving something:** {Prosím!} “Here you are.”
+- **you didn't hear:** {Prosím?} “Sorry? Pardon?”
+- **answering the phone:** {Prosím?} “Hello?”
+
+### Wishes for different occasions
+| *Czech | When we say it | *Reply |
+| Dobrou chuť! | before a meal: “Enjoy your meal!” | Děkuji, vám také! |
+| Na zdraví! | when raising glasses, or when someone sneezes | Na zdraví! / Děkuji. |
+| Šťastnou cestu! | before a journey | Děkuji! |
+| Hezký víkend! | at work on Friday | Vám také! |
+| Všechno nejlepší! | on a birthday | Děkuji moc! |
+| Hodně štěstí! | before an exam or something important | Děkuji! |
+
+### Pan, paní, slečna: how to address people
+To a man say {pane}, to a woman {paní}. {Slečna} (“miss”) is for a very young woman; with an adult woman {paní} is safer, married or not. Czechs often add the job title:
+- {pane doktore, paní doktorko} to a doctor, man and woman;
+- {pane učiteli, paní učitelko} to a teacher, man and woman;
+- {pane vedoucí, paní vedoucí} to a manager, man and woman.
+
+Middle names are not used in everyday life in Czechia. Many forms have only two boxes: {jméno} (first name) and {příjmení} (surname).
+
+### Why Petr suddenly becomes Petře
+When a Czech calls someone, the name changes its ending. This is called the vocative case. English has nothing like it: Peter is always Peter. In Czech, though, you will hear it every day, and soon someone will change your name too.
+
+| *Who it is | *How we call them |
+| To je Petr. | Ahoj, Petře! |
+| To je Nina. | Ahoj, Nino! |
+| To je Daniel. | Ahoj, Danieli! |
+| To je Tomáš. | Ahoj, Tomáši! |
+| To je Eva. | Ahoj, Evo! |
+| To je kocour Háček. | Ahoj, Háčku! |
+
+For a start, remember the easiest part: a woman's name in {-a} gets {-o}: {Nina → Nino}, {Eva → Evo}, {Jana → Jano}, {Anna → Anno}. A woman's surname does not change: {Dobrý den, paní Nováková!}
+
+**Vocative rules in brief.** You don't need to memorise them; use them for reference.
+
+| The name ends in… | Change | *Example |
+| {-a} | {-o} | Jana → Jano, Oksana → Oksano |
+| {-e, -ie} | no change | Marie → Marie, Natálie → Natálie |
+| a hard consonant | {-e} | Petr → Petře, Ivan → Ivane, David → Davide |
+| {k, h, ch, g} | {-u} | Marek → Marku, Háček → Háčku, Oleh → Olehu |
+| a soft consonant {š, ž, č, ř, j, l} in many names | {-i} | Tomáš → Tomáši, Ondřej → Ondřeji, Andrij → Andriji |
+
+After {pane} the surname changes too: {pan Novák – pane Nováku}, {pan Miller – pane Millere}. In speech you will often hear the unchanged {pane Novák}, but in a letter follow the rule.
+
+## abeceda | Round 1. The Czech alphabet
+Good news first. You already know dozens of Czech words:
+
+{telefon, taxi, hotel, banán, park, doktor, muzeum, internet, autobus, restaurace}
+
+The second piece of good news: Czech is read **almost exactly as it is written**. One letter, one sound. No “though, through, tough”. Once you learn the alphabet, you can read. In English that takes years; in Czech a few days are enough.
+
+The Czech alphabet has **42 letters**. Don't panic: 34 are basic, and the other 8 are the same letters with a mark on top.
+
+### 34 letters and their names
+You need the letter names to spell your name. Read the table aloud twice: first the name, then the word.
+
+| *Letter | *Name | Sound | *Word | Translation |
+| A a | á | a in “father”, short | auto | car |
+| B b | bé | b | banán | banana |
+| C c | cé | ts in “cats” | cena | price |
+| Č č | čé | ch in “chair” | čaj | tea |
+| D d | dé | d | dům | house |
+| Ď ď | ďé | d + y, as in British “duke” | Láďa | Láďa (a name) |
+| E e | é | e in “bed” | Eva | Eva |
+| F f | ef | f | fotka | photo |
+| G g | gé | g in “go” | guláš | goulash |
+| H h | há | h, but voiced | hotel | hotel |
+| Ch ch | chá | ch in Scottish “loch” | chléb | bread |
+| I i | í | i in “bit” | Itálie | Italy |
+| J j | jé | y in “yes” | jogurt | yoghurt |
+| K k | ká | k, no puff of air | káva | coffee |
+| L l | el | l | lampa | lamp |
+| M m | em | m | máma | mum |
+| N n | en | n | noc | night |
+| Ň ň | eň | ny in “canyon” | kůň | horse |
+| O o | ó | o in “hot”, short | okno | window |
+| P p | pé | p, no puff of air | park | park |
+| Q q | kvé | kv | Quido | Quido (a name) |
+| R r | er | r, rolled | ryba | fish |
+| Ř ř | eř | rolled r + zh at once | řeka | river |
+| S s | es | s | sůl | salt |
+| Š š | eš | sh in “shop” | škola | school |
+| T t | té | t, no puff of air | taxi | taxi |
+| Ť ť | ťé | t + y, as in British “tune” | šťastný | happy |
+| U u | ú | u in “put” | ulice | street |
+| V v | vé | v | voda | water |
+| W w | dvojité vé | v | web | web |
+| X x | iks | ks | taxi | taxi |
+| Y y | ypsilon | same as i | syn | son |
+| Z z | zet | z | zima | winter |
+| Ž ž | žet | s in “measure” | žena | woman |
+
+The letter {Ř} is the calling card of Czech. Even Czech children struggle with it, so tomorrow's lesson is all about it. Today it is enough to say something between “r” and “zh”: {řeka}, {dveře}, {tři}.
+
+### Letters that trick English speakers
+The letters look familiar, but some of them are not read the way you expect.
+
+- **J is “y”, never “dj”.** {Jméno} [yme:no], {ahoj} [ahoy], {jogurt} [yogurt].
+- **C is always “ts”, never “k”.** {Cena} [tsena], {noc} [nots], {ulice} [ulitse].
+- **CH is one letter, the sound in “loch”, not in “chair”.** {Chléb} [khle:p], {kuchyň} [kukhiny]. For “chair” Czech has {č}: {čaj} [chay].
+- **R is rolled, W is “v”, and every vowel is said in full.** {Ryba} [riba], {web} [vep]. Final {e} is never silent: {ulice} has three syllables.
+
+~warn Dictionary trap: The letter {Ch} comes **after H** in the alphabet, not under C. So look for {chléb} like this: {hotel → chléb → internet}. H, CH, I.
+
+### I and Y: two letters, one sound
+Czech {i} and {y} are written differently but sound **the same**, like the “i” in “bit”. {Kino} and {byt} have the same vowel. {Y} is never read as in “my”. Czechs call them {měkké i} (“soft i”) and {tvrdé y} (“hard y”). The difference matters in writing, and you will learn one more trick about them tomorrow.
+
+### When to write i and when y: the system
+The sound is the same, so your ear won't tell you. The consonant before it will. Czechs sort consonants into three groups; every first-grader learns this rule.
+
+| Group | *Consonants | What we write | *Examples |
+| hard | h, ch, k, r, d, t, n | {y / ý} | ryba, chyba, kyselý, ty, dny |
+| soft | ž, š, č, ř, c, j, ď, ť, ň | {i / í} | židle, číslo, říct, cibule, jih |
+| both | b, f, l, m, p, s, v, z | either is possible | být — bít, syn — síla, vy — vítr |
+
+Words with the “both” consonants are learned one by one. Sometimes the letter decides the meaning although the sound is identical: {být} is to be, {bít} is to beat; {mýt} is to wash, {mít} is to have. Loanwords ignore the rule: {kino, historie, taxi, kilo}.
+
+~warn Careful with d, t, n: After {d, t, n} the letter {i} softens the sound, {y} does not. {Dítě} [dyi:tye], {ticho} [tyikho], {nic} [nyits] are soft, with a slight “y” inside. {Ty} [ti], {dny} [dni], {dým} [di:m] are hard. So with these three consonants {i} is possible, but only where you hear the soft sound: {hodina} [hodyina]. In loanwords {di, ti, ni} stay hard: {univerzita, politika, diktát}.
+
+### Two vowels in one syllable
+| *Combination | Pronunciation | *Examples |
+| ou | [ou] | soused, mouka, na shledanou |
+| au | [au] | auto, autobus, restaurace |
+| eu | [eu] | euro, neutrální |
+
+{Ou} sounds like the “o” in “go”, and it is typically Czech; {au} is like “ow” in “cow”; {au} and {eu} live in loanwords. Each is one syllable, and the second vowel is short.
+
+### Double letters and letters you don't hear
+- Two identical letters are read as one: {Anna} [ana], {měkký} [mnyeki:], {denní} [denyi:].
+- In {jméno, jsem, jdu} the first {j} is barely heard in normal speech: [me:no], [sem], [du]. We always write it.
+- In {dcera} we hear [tsera], in {srdce} [srtse].
+
+## znamenka | Háček, čárka, kroužek
+The cat in our house is called Háček, “Little Hook”. His tail looks like the small “v” over a letter, and that is no accident. Three marks live above Czech letters.
+
+| Mark | *Name | What it does | *Examples |
+| ˇ | háček | gives **a different sound** | c → č, s → š, z → ž, r → ř |
+| ´ | čárka | makes the vowel **long** | a → á, e → é, i → í, y → ý |
+| ˚ | kroužek | also makes the vowel **long**, only over u | u → ů |
+
+### The hook changes the sound
+{C} and {č} are different letters, like “ts” and “ch”. Read the pairs aloud:
+
+| Without the hook | With the hook |
+| {cena} [tsena] price | {čaj} [chay] tea |
+| {sůl} [su:l] salt | {škola} [shkola] school |
+| {zima} [zima] winter | {žena} [zhena] woman |
+| {ryba} [riba] fish | {řeka} [rzheka] river |
+
+In print, the hook over {d} and {t} looks like an apostrophe: {ď, ť}. It is the same háček; tall lower-case letters simply have no room on top. Capital {Ď} and {Ť} have a normal hook.
+
+The letter {ě} is {e} with a hook. It is always **short** and softens the sound before it: {děkuji} [dyekuyi], {město} [mnyesto]. More about it tomorrow.
+
+~info Where these marks come from: Czechs once wrote the “ch” sound with two or three letters, and every scribe did it his own way. In the early 15th century came the idea of putting one small mark above the letter. It is linked to the treatise “De orthographia Bohemica”, attributed to Jan Hus. Later the hook was adopted by Slovaks, Slovenes, Croats, Lithuanians and Latvians.
+
+### The letter ě: three cases
+| After | Pronunciation | *Examples |
+| d, t, n | [dye, tye, nye], soft | děti, tělo, něco |
+| b, p, v, f | we hear a short “y”: [bye, pye, vye] | oběd, pět, věta |
+| m | we hear “ny”: [mnye] | město, měsíc, mě |
+
+{Ě} never starts a word. It doesn't follow other consonants either: there we write a plain {e}.
+
+### The stroke and the ring change length
+{A} is short, {á} is long. The sound is the same, it just lasts twice as long. That is round three of the lesson: length is exactly what tripped Nina up.
+
+## hluchne | Voiced sounds go quiet: why chléb sounds like [khle:p]
+This is not in the first day's video, but without it you won't recognise half the words by ear. Consonants come in pairs: voiced and voiceless.
+
+| *Voiced | b | d | ď | g | h | v | z | ž |
+| *Voiceless | p | t | ť | k | ch | f | s | š |
+
+**Rule 1. At the end of a word a voiced consonant becomes voiceless.** In English “dog” and “dock” sound different at the end. In Czech such endings merge:
+
+| *We write | We hear | Translation |
+| chléb | [khle:p] | bread |
+| muž | [mush] | man, husband |
+| kamarád | [kamara:t] | friend |
+| sníh | [snyi:kh] | snow |
+| zub | [zup] | tooth |
+| teď | [tety] | now |
+
+**Rule 2. In a group of consonants, all adapt to the last one.** If the last is voiceless, all are: {sousedka} [sousetka], {obchod} [opkhot], {vchod} [fkhot], {v Praze} [f praze]. If the last is voiced, all are: {kdo} [gdo], {kde} [gde], {prosba} [prozba].
+
+**Exception:** the letter {v} itself goes voiceless but does not make its neighbours voiced: {svět} [svyet], {tvůj} [tvu:y].
+
+Nothing changes in writing. To check a letter, change the word: {chléb – bez chleba}, {zub – zuby}. You hear {b} again, so we write {b}.
+
+## hlaskovani | Jak se to píše? Spelling your name
+Why learn letter names? Because someone will ask you tomorrow: {Jak se to píše?}, “How is it spelled?” Doctors, banks, post offices and employers all ask it. Czechs answer letter by letter:
+
+| *Name | *Letter by letter |
+| Eva | é – vé – á |
+| Petr | pé – é – té – er |
+| Novák | en – ó – vé – á s čárkou – ká |
+| Dvořák | dé – vé – ó – eř – á s čárkou – ká |
+| Černá | čé – é – er – en – á s čárkou |
+| Tomáš | té – ó – em – á s čárkou – eš |
+
+The hook hides in the name itself: {čé, eš, eř}. But the long mark has to be said separately: {á s čárkou}, “a with a stroke”, {ú s kroužkem}, “u with a ring”.
+
+### Dialogue: Balík pro Ninu
+The doorbell rings. Petr the courier is in a great hurry.
+
+> Petr: Dobrý den! Balík! Rychle! Jméno? = Hello! A parcel! Quick! Name?
+> Nina: Nina Nová. = Nina Nová.
+> Petr: Mina? = Mina?
+> Nina: Ne! Nina! En, í, en, á. = No! Nina! N, I, N, A.
+> Petr: Aha! A příjmení? Nova? = Aha! And the surname? Nova?
+> Nina: Nová! En, ó, vé, á s čárkou! = Nová! N, O, V, A with a stroke!
+> Petr: S čárkou. Jasně. Děkuji, na shledanou! = With a stroke. Got it. Thank you, goodbye!
+
+Note two words that appear on every form: {jméno}, first name, and {příjmení} [przhi:menyi:], surname.
+
+### Pan Novák, paní Nováková
+Why is the man next door Novák and the woman Nováková? In Czech a woman's surname usually has its own ending:
+
+| *Pan | *Paní | Rule |
+| pan Novák | paní Nováková | + {-ová} |
+| pan Dvořák | paní Dvořáková | + {-ová} |
+| pan Nový | paní Nová | {-ý} → {-á} |
+| pan Černý | paní Černá | {-ý} → {-á} |
+
+Your surname in your documents stays as it is in your passport. But don't be surprised if Mrs Miller is called {paní Millerová} at school or at the doctor's: it sounds more natural to Czechs.
+
+### How to spell a foreign surname
+Spell the letters in your passport, not the sounds. Here are models:
+
+| *In the passport | *Letter by letter |
+| Miller | em – í – el – el – é – er |
+| Smith | es – em – í – té – há |
+| Johnson | jé – ó – há – en – es – ó – en |
+| Schwartz | es – cé – há – dvojité vé – á – er – té – zet |
+| Taylor | té – á – ypsilon – el – ó – er |
+
+~warn Careful with “sh” and “ch”: In a foreign name such as Schwartz, say every letter **separately**: {es, cé, há}. Don't say {eš} or {čé}: the Czech person will write Š or Č, and your document will have a mistake. Watch out for English habits too: Czech {é} is E and {í} is I, not the other way round.
+
+On the phone it is hard to tell {bé} from {pé} or {em} from {en}. Then Czechs name a person starting with that letter: {B jako Božena, P jako Petr, M jako Marie, N jako Norbert, D jako David, T jako Tomáš, V jako Václav, S jako Svatopluk}. The word {jako} means “as in”.
+
+### Surnames: the full rule
+| Man's surname | Woman's | *Example |
+| in a consonant | + {-ová} | Novák → Nováková |
+| in a consonant with a disappearing {e} | {e} disappears, + {-ová} | Marek → Marková, Havel → Havlová |
+| in {-a, -o} | the vowel disappears, + {-ová} | Svoboda → Svobodová, Kovalenko → Kovalenková |
+| in {-ý} | {-ý → -á} | Veselý → Veselá |
+| in {-í, -ů} | no change | Krejčí → Krejčí, Martinů → Martinů |
+
+## prizvuk | Round 2. Stress: always the first syllable
+Nina has learned the words and says proudly: {Banán, voda, telefon!} Daniel asks: “Are you singing?” The words are right, but the tune is foreign. The problem is stress.
+
+### What a syllable is
+A syllable is a piece of a word said in one push. Clap your hands:
+
+| *Word | *Syllables | How many |
+| čaj | čaj | 1 |
+| káva | ká – va | 2 |
+| telefon | te – le – fon | 3 |
+| autobus | au – to – bus | 3 |
+| restaurace | res – tau – ra – ce | 4 |
+| univerzita | u – ni – ver – zi – ta | 5 |
+
+{Au} and {ou} are **one** syllable: {au-to}, {sou-sed}. But in {muzeum} each vowel stands alone: {mu-ze-um}, three syllables.
+
+### The main rule of the day
+~rule Rule: In Czech the stress is **always on the first syllable**. Always. No exceptions to memorise.
+
+In English the stress jumps: PHO-to, pho-TO-graphy, photo-GRA-phic. You have to learn it with every word. In Czech it is a gift: you see a new word and already know where the stress is.
+
+| *Czech | Not like this | Like this |
+| telefon | telephone with a weak middle | **te**-le-fon |
+| hotel | ho-**TEL** | **ho**-tel |
+| doktor | dok-**ter** with a weak ending | **dok**-tor |
+| internet | internet with a lost “t” | **in**-ter-net |
+| autobus | au-to-**BUS** | **au**-to-bus |
+| nemocnice | ne-mots-**NI**-tse | **ne**-mots-nyi-tse |
+| univerzita | u-ni-**VER**-si-ty | **u**-ni-ver-zi-ta |
+| Olomouc | o-**LO**-mouts | **o**-lo-mouts |
+
+The rule also holds when a word starts with {ne-} (“not”): {**ne**rozumím}, {**ne**vím}, {**ne**mám}. The “not” itself carries the stress.
+
+The sneakiest words are the ones that look like English: {hotel, banán, univerzita, kamarád}. Your tongue runs to the usual place by itself. Clap on the first syllable until it becomes a habit.
+
+### A preposition steals the stress
+{Stůl} is “table”, {na stole} is “on the table”. These are two words, but a Czech says them as one, and the stress jumps to the little word:
+
+| *Czech | How it sounds | English |
+| na stole | [**na**stole] | on the table |
+| do Prahy | [**do**prahi] | to Prague |
+| ve škole | [**ve**shkole] | at school |
+| do parku | [**do**parku] | to the park |
+| od mámy | [**od**ma:mi] | from mum |
+| na shledanou | [**na**skhledanou] | goodbye |
+
+Short prepositions behave like this: {na, do, ve, od, za, po, u}. Now it is clear why {na shledanou} is stressed on {na}.
+
+### An unstressed syllable does not get weak
+This is the most important rule for English speakers. Czech stress is only a slightly stronger first syllable. The other syllables sound **just as clear**. Nothing is swallowed or changed:
+- {voda}: the final “a” is a full “a”, not “vod-uh”.
+- {doktor}: both “o” are the same, not “dokter”.
+- {telefon}: three clear vowels, e, e, o. Not “tel-uh-fone”.
+- {Olomouc}, {nemocnice}, {večer}: you hear every vowel.
+
+In English, unstressed vowels turn into a lazy “uh”: “banana” is really “buh-NAH-nuh”. This “uh” does not exist in Czech. It is what gives an English accent away first. Speak as if you were reading syllable by syllable: {ba-nán}, {po-ma-lu}, {o-pa-kuj-te}.
+
+### What about long words?
+In words of four or more syllables you hear one more, weaker stress, usually on the third syllable: {**re**stau**ra**ce}, {**u**ni**ver**zita}. Don't think about it on purpose: start the word strongly and the rest will follow.
+
+### Words without a single vowel
+A little oddity: {vlk} (wolf), {prst} (finger), {krk} (neck), {čtvrt} (quarter). Where is the vowel? There isn't one. The sounds {r} and {l} hold the syllable, a bit like the end of “bottle”. Don't insert a vowel: not [vilk], just [vlk]. Simply hold the “r” or “l” a little longer.
+
+### A sentence has a tune
+Stress belongs to a word, the tune to a whole sentence. Compare:
+
+| *Czech | Tune | Meaning |
+| Dobře. | voice goes down ↓ | Good. / All right. |
+| Dobře? | voice goes up ↑ | All right? |
+| To je Praha. | ↓ | This is Prague. |
+| To je Praha? | ↑ | Is this Prague? |
+
+The words are the same, the order is the same, only the voice changes. To ask a yes/no question, raise your voice on the last word; you need no “do” or “does”. If there is a question word ({jak, kde, co, kdo}), the voice usually **falls**: {Jak se máte?} ↓ {Kde je výtah?} ↓
+
+## delka | Round 3. Short and long vowels
+This is where Nina's second problem was hiding. In English a long vowel usually has a different sound too: “ship” and “sheep”. In Czech the sound stays the same; only the length **changes the word**.
+
+### What a long vowel sounds like
+A long vowel lasts about **twice as long** as a short one. Count in your head: short is “one”, long is “one-two”. The voice does not jump up or get louder, it simply goes on. And it stays pure: {é} is not “ay” as in “day”, and {ó} is not “oh” as in “go”.
+
+| *Short | *Word | *Long | *Word | The pair in English |
+| a | park | á | káva | park – coffee |
+| e | den | é | léto | day – summer |
+| i | kino | í | víno | cinema – wine |
+| y | byt | ý | sýr | flat – cheese |
+| o | okno | ó | móda | window – fashion |
+| u | ulice | ú | úterý | street – Tuesday |
+| u | ruka | ů | dům | hand – house |
+
+{Í} and {ý} sound the same, just like {i} and {y}. Long {ó} appears only in loanwords: {móda, tón, citrón}.
+
+### Ú or ů?
+One sound, two letters. The rule is simple:
+- at the **beginning** of a word write {ú} with a stroke: {úterý} (Tuesday), {únor} (February), {úřad} (office), {úkol} (task);
+- **in the middle and at the end** write {ů} with a ring: {dům} (house), {stůl} (table), {domů} (home), {kůň} (horse).
+
+No word ever starts with the ring. Remember the picture: the stroke stands at the door, the ring lives inside the house: {dům}. If there is a prefix, the stroke stays: {neúplný} (“incomplete”), because the root starts with {ú}.
+
+### Where to expect a long vowel
+Mostly you learn the length together with the word. But some endings are **always** long, and that helps a lot:
+- adjectives: {nový, nová, nové, moderní};
+- women's surnames: {Nováková, Černá};
+- nouns in {-ání, -ení}: {čtení} (reading), {psaní} (writing), {mluvení} (speaking);
+- the “I” form in {-ím, -ám}: {rozumím, mluvím, mám, dělám}.
+
+### A secret: ů is an old “o”
+Czech {ů} was once a long “o”; the little ring on top is a tiny o. That is why {ů} turns back into {o} in other forms of the word:
+
+| English | *Czech | Another form, where “o” returns |
+| table | stůl | {na stole}, on the table |
+| horse | kůň | {koně}, horses |
+| salt | sůl | {bez soli}, without salt |
+| yard | dvůr | {na dvoře}, in the yard |
+| knife | nůž | {nože}, knives |
+| house | dům | {domy}, houses |
+
+So don't be surprised that {stůl} becomes {stole}. It is the same word, not a new one.
+
+A few Czech words are also distant cousins of English ones: {máma} – mum, {syn} – son, {sůl} – salt, {voda} – water, {noc} – night, {nos} – nose, {tři} – three. Look for such pairs: they stick by themselves.
+
+### One stroke and it's a different word
+The most important table of the lesson. Read it in pairs: short, long.
+
+| *Short | Translation | *Long | Translation |
+| byt | flat | být | to be |
+| pas | passport | pás | belt, strip |
+| dal | he gave | dál | further |
+| vila | villa | víla | fairy |
+| rada | advice | ráda | glad, gladly |
+| pata | heel | pátá | fifth |
+| peče | he/she bakes | péče | care |
+| žila | she lived | žíla | vein |
+| domu | of the house | domů | (to) home |
+| drahá | expensive | dráha | track, route |
+| mile | kindly | míle | mile |
+| zprava | from the right | zpráva | message, news |
+
+Now in sentences. Feel how length saves the meaning:
+- {To je můj byt.} This is my flat. {Chci být doma.} I want to be at home.
+- {Tady je můj pas.} Here is my passport. {To je bezpečnostní pás.} This is a seat belt.
+- {Petr mi dal balík.} Petr gave me a parcel. {Pojďte dál!} Come in!
+- {To je dobrá rada.} That's good advice. {Eva ráda čte.} Eva likes reading.
+- {Babička peče.} Grandma is baking. {Péče o dítě.} Care for a child.
+- {Jdu domů.} I'm going home. {Jsem doma.} I'm at home.
+
+~tip An important difference: {Doma} answers “where?”: at home. {Domů} answers “where to?”: home. {Jsem doma. Jdu domů.}
+
+### Stress and length are not the same
+The most common confusion: we see a stroke and **stress** that syllable, because in Spanish or in dictionaries such a mark shows stress. In Czech the stroke means **length**, and the stress stays on the first syllable regardless.
+
+| *Word | Strong syllable | Long syllable |
+| dobrý | **do** | brý |
+| banán | **ba** | nán |
+| kamarád | **ka** | rád |
+| Novák | **No** | vák |
+| prosím | **pro** | sím |
+| káva | **ká** | ká (both strong and long) |
+| víno | **ví** | ví (both strong and long) |
+
+A coordination exercise: clap on the first syllable and at the same time stretch the long one. {**Ba**-náán.} {**Do**-brýý.} {**Ka**-ma-ráád.} Awkward at first; after five minutes it comes by itself.
+
+## konstrukce | First patterns: To je, to není, je to?
+So far we have learned sounds. Now let's build the first sentences from them. Czech has **no articles**, no “a” and no “the”, and that makes life easier.
+
+| What we do | Structure | *Example |
+| name something | {To je} + word | To je klíč. |
+| deny it | {To není} + word | To není klíč. |
+| ask “yes or no” | {Je to} + word? or just raise your voice | Je to klíč? To je klíč? |
+| ask “what is it?” | {Co je to?} | Co je to? To je zvonek. |
+| ask “who is it?” | {Kdo je to?} | Kdo je to? To je Petr. |
+| ask “where?” | {Kde je} + word? | Kde je výtah? |
+| point | {Tady je / Tam je} + word | Tady je byt. |
+| have something | {Mám} + what | Mám klíč. |
+
+{Není} [nenyi:] means “is not”, in one word. Short answers: {Ano, je. / Ne, není.}
+
+> Nina: Co je to? = What is it?
+> Daniel: To je klíč. = It's a key.
+> Nina: A to? Je to také klíč? = And that? Is it a key too?
+> Daniel: Ne, to není klíč. To je zvonek. = No, that's not a key. It's a doorbell.
+> Nina: Kde je výtah? = Where is the lift?
+> Daniel: Tady je výtah, ale nejede. = Here is the lift, but it isn't running.
+
+## kavu | Why káva one time and kávu another
+In today's dialogues coffee has two faces: {To je káva}, but {Dám si kávu}. Both are correct.
+
+When you name something, the word is in its dictionary form: {To je káva. To je voda.} When you **want, have or take** something, a feminine word in {-a} gets {-u}. English does this only with pronouns: “sh**e** is here”, but “I see h**er**”. Czech does it with nouns too.
+
+| *I name it | *I want, have, take it |
+| To je káva. | Dám si kávu. |
+| To je voda. | Chci vodu. |
+| To je lampa. | Mám lampu. |
+
+{Dám si…} is the most natural way to order in a café, literally “I'll give myself”. This case comes later in the course; today just learn to recognise it.
+
+## pravopis | Capital letters and punctuation
+A few rules where Czech differs from English.
+
+- **Lower case** for days, months, languages and adjectives: {pondělí, leden, čeština, česky, český}. In English these take a capital, so take care.
+- **A capital** for names, cities, countries and **names of nations**: {Nina, Praha, Česko, Čech, Angličan, Angličanka}. “I” ({já}) is written small.
+- In a letter to one person addressed formally, Czechs write {Vy, Vám, Váš} with a capital out of respect. In ordinary text, lower case.
+- Czech quotation marks look like this: „Dobrý den“. Low at the start, high at the end.
+- After the greeting in a letter you put a comma, and the next line starts with a small or a capital letter: {Dobrý den, paní Nováková,}
+
+## cisla | Numbers from 0 to 10
+You will need them to count points in the practice and to give your phone number. We study numbers in detail in lesson 6.
+
+| Number | *Czech | Pronunciation |
+| 0 | nula | [nula] |
+| 1 | jedna | [yedna] |
+| 2 | dva | [dva] |
+| 3 | tři | [trzhi] |
+| 4 | čtyři | [chtirzhi] |
+| 5 | pět | [pyet] |
+| 6 | šest | [shest] |
+| 7 | sedm | [sedum] |
+| 8 | osm | [osum] |
+| 9 | devět | [devyet] |
+| 10 | deset | [deset] |
+
+In {sedm} and {osm} Czechs slip in a very short “u”: [sedum], [osum]. Phone numbers are read digit by digit or in groups: {sedm sedm sedm, jedna dva tři, čtyři pět šest}.
+
+## chyby | Three mistakes of the first day
+**Mistake 1. A long vowel said short.** A beginner says {Dobry den}. A Czech will understand but will hear a foreign rhythm. Correct: {Dobrý den}, stretch the {ý}.
+
+**Mistake 2. Stress in the usual place.** Not “ba-NAN” but {**ba**nán}. Not “ho-TEL” but {**ho**tel}. Not “kama-RAD” but {**ka**marád}.
+
+**Mistake 3. Writing without the marks.** Czechs themselves sometimes skip them in messages to friends. But in the exam, on a form and in a letter to an office it is a mistake. The stroke and the hook are part of the letter, like the dot on “i”.
+
+~tip Your phone: Add a Czech keyboard right now. On most phones it is enough to hold a letter, for example {c} or {a}, and {č} and {á} will appear.
+
+## epizoda1 | Episode 1. Ráno v domě číslo 60
+Eight in the morning again. The stairs again. Nina gets a second chance.
+
+> Nina: Dobrý den, paní Nováková! = Hello, Mrs Nováková!
+> Paní Nováková: Dobrý den! Vy jste Nina, že? = Hello! You are Nina, aren't you?
+> Nina: Ano. Nina Nová. Šťastný nový rok! = Yes. Nina Nová. Happy New Year!
+> Paní Nováková: Děkuji, vám také! Jak se máte? = Thank you, you too! How are you?
+> Nina: Děkuji, dobře. A vy? = Fine, thank you. And you?
+> Paní Nováková: Také dobře. A to je kocour Háček. = Fine too. And this is Háček the cat.
+> Nina: Ahoj, Háčku! = Hi, Háček!
+> Paní Nováková: Hezký den, Nino! Na shledanou! = Have a nice day, Nina! Goodbye!
+> Nina: Na shledanou! = Goodbye!
+
+### Let's take it slowly
+- {Vy jste Nina, že?} The little {že?} at the end works like “aren't you?”, “isn't it?”. One word for all of them, and Czechs love it: {To je káva, že?}
+- {Vám také!} “You too!” A universal reply to any wish: for the holidays, a nice day, an enjoyable meal.
+- {Jak se máte?} “How are you?” In English this is often just a greeting. In Czech it is a real question, so expect a real answer. One word is enough:
+
+| *Reply | Pronunciation | English |
+| Děkuji, dobře. | [dyekuyi dobrzhe] | Fine, thank you. |
+| Výborně! | [vi:bornye] | Great! |
+| Ujde to. | [uyde to] | Not bad, OK. |
+| Špatně. | [shpatnye] | Bad. |
+| Nic moc. | [nyits mots] | So-so. |
+
+- {A vy?} “And you?” A polite way to return the question. Two words, and the conversation is alive.
+- {Ahoj, Háčku!} A cat is always addressed informally. Here {ahoj} is just right.
+
+## epizoda2 | Episode 2. V kavárně
+Daniel's café. He is a young neighbour and greets Nina as a friend.
+
+> Nina: Ahoj, Danieli! = Hi, Daniel!
+> Daniel: Čau, Nino! Šťastný nový rok! = Hey, Nina! Happy New Year!
+> Nina: Děkuju, tobě taky! = Thanks, you too!
+> Daniel: Jak se máš? = How are you?
+> Nina: Dobře. A ty? = Good. And you?
+> Daniel: Super! Dáš si kávu? = Great! Will you have a coffee?
+> Nina: Ano, prosím! = Yes, please!
+> Daniel: Tady je káva. = Here's your coffee.
+> Nina: Děkuju! Teď chci být doma. = Thanks! Now I want to be at home.
+> Daniel: Jasně! Tak ahoj! = Sure! Bye then!
+> Nina: Ahoj! = Bye!
+
+Nina said {být} with a long {ý}. Daniel isn't laughing any more.
+
+### Two conversations side by side
+English has one “you”; Czech has two. {Vy} is polite or for several people, {ty} is for friends, family and children. Nina says {vy} to Mrs Nováková and {ty} to Daniel. Compare:
+
+| Meaning | *Formal (vy) | *Informal (ty) |
+| greeting | Dobrý den! | Ahoj! Čau! |
+| how are you? | Jak se máte? | Jak se máš? |
+| and you? | A vy? | A ty? |
+| you too | Vám také! | Tobě taky! |
+| will you have a coffee? | Dáte si kávu? | Dáš si kávu? |
+| goodbye | Na shledanou! | Ahoj! |
+
+Do you see the pattern? The {vy} form ends in {-te}: {máte, dáte}. The {ty} form ends in {-š}: {máš, dáš}.
+
+~info Who offers “ty”: In Czechia it is usually the older person, the woman or the boss who suggests switching to {ty}. Until someone does, stay with {vy}. At work, especially in factories and warehouses, people switch quickly, often on the very first day.
+
+## shrnuti | Summary: three rules of the day
+~rule 1: The stress is always on the **first** syllable: {**te**lefon, **do**brý den}.
+~rule 2: Čárka and kroužek make the vowel **long**: {byt} is not {být}.
+~rule 3: Háček gives **a different sound**: {c} is not {č}.
+
+### Check yourself
+Answer in your head, then open the hint.
+
+?o Six theory questions
+§What time must it be to say Dobrou noc? || §Any time in the evening or at night when someone is going to bed. It is a farewell, not a greeting.
+§Where in the dictionary do you find chléb? || §After the words starting with H: h, ch, i.
+§Which syllable is stressed in nemocnice? || §The first: **ne**-moc-ni-ce.
+§What is the difference between byt and být? || §{Byt} is a flat, {být} is to be. The only difference is the length of the vowel.
+§When do we write ú and when ů? || §{Ú} at the beginning of a word, {ů} in the middle and at the end.
+§How do you reply to Šťastný nový rok!? || §{Děkuji, vám také!} or to a friend: {Děkuju, tobě taky!}
+
+## slovnicek | Lesson word list
+Words that were not in the tables above but appeared in the text or will be useful in the practice.
+
+| *Czech | Pronunciation | English |
+| tady / tam | [tadi / tam] | here / there |
+| teď | [tety] | now |
+| doma / domů | [doma / domu:] | at home / (to) home |
+| dole / nahoře | [dole / nahorzhe] | downstairs / upstairs |
+| dnes / zítra | [dnes / zi:tra] | today / tomorrow |
+| číslo | [chi:slo] | number |
+| patro | [patro] | floor, storey |
+| balík | [bali:k] | parcel |
+| otázka | [ota:ska] | question |
+| odpověď | [otpovyety] | answer |
+| slovo / věta | [slovo / vyeta] | word / sentence |
+| písmeno | [pi:smeno] | letter (of the alphabet) |
+| slabika | [slabika] | syllable |
+| přízvuk | [przhi:zvuk] | stress |
+| krátký / dlouhý | [kra:tki: / dlouhi:] | short / long |
+| jasně | [yasnye] | sure, of course |
+| malý / velký | [mali: / velki:] | small / big |
+| hezký | [heski:] | nice, pretty |

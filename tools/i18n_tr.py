@@ -1066,6 +1066,6 @@ T += [  # 23.12
 ("▶ Випуск 3", "▶ Episode 3", "▶ Выпуск 3", "▶ Tập 3"),
 ("▶ Випуск 4", "▶ Episode 4", "▶ Выпуск 4", "▶ Tập 4"),
 ("🏠 «Дім 60»: відкрито перший урок самовчителя.", "🏠 “House 60”: the first textbook lesson is open.", "🏠 «Дом 60»: открыт первый урок самоучителя.", "🏠 “Ngôi nhà 60”: đã mở bài đầu tiên của sách tự học."),
-("Абетка, вимова, наголос, перші фрази та 136 вправ із перевіркою. Безкоштовно.", "Alphabet, pronunciation, stress, first phrases and 136 self-checking exercises. Free. For now in Ukrainian, the translation is on its way.", "Алфавит, произношение, ударение, первые фразы и 136 упражнений с проверкой. Бесплатно. Пока на украинском, перевод скоро будет.", "Bảng chữ cái, phát âm, trọng âm, những câu đầu tiên và 136 bài tập tự kiểm tra. Miễn phí. Hiện bằng tiếng Ukraina, bản dịch sẽ có sớm."),
+("Абетка, вимова, наголос, перші фрази та 136 вправ із перевіркою. Безкоштовно.", "Alphabet, pronunciation, stress, first phrases and 136 self-checking exercises. Free.", "Алфавит, произношение, ударение, первые фразы и 136 упражнений с проверкой. Бесплатно.", "Bảng chữ cái, phát âm, trọng âm, những câu đầu tiên và 136 bài tập tự kiểm tra. Miễn phí."),
 ("📖 Відкрити урок 1", "📖 Open lesson 1", "📖 Открыть урок 1", "📖 Mở bài 1"),
 ]

@@ -1,0 +1,533 @@
+@gen згенеровано sklad.py з preklad/
+@title Bài 1. Bảng chữ cái và trọng âm: thực hành
+@cz Kdo ukradl písmena?
+@desc Thực hành cho bài 1 tiếng Séc từ con số không: 40 từ, 30 câu, bài tập tự chấm, biển báo, hội thoại, chính tả và tin nhắn tiếng Séc đầu tiên. Có đáp án và giải thích.
+@lead Ngôi nhà số 60 tối om. Chữ cái đã biến mất khỏi hộp thư và chuông cửa, Nina không tìm thấy tên mình. Năm tầng, năm cấp độ. Để ánh sáng trở lại, bạn phải nói, đọc và viết tiếng Séc.
+
+## pravidla | Cách chơi
+> Nina: Dobrý večer! Kde je moje jméno? = Chào buổi tối! Tên tôi đâu?
+> Daniel: A kde je moje jméno? = Còn tên tôi đâu?
+> Petr: Mám balík. Ale pro koho? = Tôi có bưu kiện. Nhưng của ai?
+
+Hãy lấy vở và bút chì. Trong bài tập, bạn chọn đáp án hoặc gõ vào ô: trang sẽ báo ngay đúng hay sai và tính điểm. Nếu không có bàn phím tiếng Séc, hãy dùng các nút chữ cái dưới ô. Mọi thứ viết bằng tiếng Séc hãy đọc **thành tiếng**: đó là một nửa lợi ích.
+
+Hôm nay thang máy {mimo provoz}, không hoạt động. Ta đi cầu thang.
+
+## level1 | Tầng 1. Rozcvička: khởi động
+Nhớ lại lý thuyết. Bạn sẽ nói gì trong từng tình huống?
+
+?c Mười tình huống
+§Tám giờ sáng, bà hàng xóm trên cầu thang. || Dobré ráno!* / Dobrou noc! / Dobrý večer! || {Dobrou noc} chỉ nói trước khi ngủ.
+§Bạn bước vào cửa hàng. || Ahoj! / Dobrý den!* / Na shledanou! || Với người lạ nói {Dobrý den}, bất kỳ lúc nào trong ngày.
+§Bảy giờ tối, bạn đến chơi nhà. || Dobrou noc! / Dobré ráno! / Dobrý večer!* || Buổi tối ta chào {Dobrý večer}.
+§Bạn đi ngủ. || Dobrou noc!* / Dobrý večer! / Hezký den! || Đó là lời tạm biệt ban đêm.
+§Bạn của bạn đang đi tới. || Na slyšenou! / Ahoj!* / Dobrou noc! || Với bạn bè chỉ cần {Ahoj} hoặc {Čau}.
+§Bạn ra khỏi hiệu thuốc. || Dobrý den! / Na shledanou!* / Prosím! || Lời tạm biệt cho mọi người.
+§Bạn kết thúc cuộc gọi với bác sĩ. || Na slyšenou!* / Na shledanou! / Dobrou noc! || Qua điện thoại ta không nhìn thấy nhau, chỉ nghe thấy.
+§Người ta mang cà phê cho bạn. || Prosím! / Děkuji!* / Není zač! || “Cảm ơn.”
+§Người ta nói với bạn: Děkuji! || Není zač!* / Vám také! / Ujde to. || “Không có gì.”
+§Ngày 1 tháng 1, người ta chúc bạn năm mới. || Děkuji, vám také!* / Prosím? / Není zač! || “Cảm ơn, chúc bạn cũng vậy!”
+
+## level2 | Tầng 2. Čtyřicet slov: tập đọc
+Sau mỗi cánh cửa có mười từ. Đọc to từ đó rồi mới nhìn nghĩa. Âm tiết đầu mạnh, dấu dài thì kéo dài.
+
+### Cửa 1. Jídlo a pití: đồ ăn và đồ uống
+| *Tiếng Séc | Phát âm | Tiếng Việt |
+| káva | [ka:va] | cà phê |
+| čaj | [chay] | trà |
+| voda | [vođa] | nước |
+| mléko | [mle:ko] | sữa |
+| chléb | [khle:p] | bánh mì |
+| sýr | [si:r] | phô mai |
+| máslo | [ma:slo] | bơ |
+| sůl | [su:l] | muối |
+| cukr | [tsukr] | đường |
+| banán | [bana:n] | chuối |
+
+### Cửa 2. Dům a město: nhà và thành phố
+| *Tiếng Séc | Phát âm | Tiếng Việt |
+| okno | [okno] | cửa sổ |
+| stůl | [stu:l] | cái bàn |
+| židle | [zhiđle] | cái ghế |
+| lampa | [lampa] | cái đèn |
+| zahrada | [zahrađa] | khu vườn |
+| obchod | [opkhot] | cửa hàng |
+| škola | [shkola] | trường học |
+| ulice | [ulitse] | đường phố |
+| nádraží | [na:đrazhi:] | nhà ga |
+| kavárna | [kava:rna] | quán cà phê |
+
+### Cửa 3. Lidé: con người
+| *Tiếng Séc | Phát âm | Tiếng Việt |
+| máma | [ma:ma] | mẹ |
+| táta | [ta:ta] | bố |
+| syn | [sin] | con trai |
+| dcera | [tsera] | con gái |
+| žena | [zhena] | phụ nữ |
+| muž | [mush] | đàn ông |
+| dítě | [đyi:tye] | đứa trẻ |
+| kamarád | [kamara:t] | bạn (nam) |
+| kamarádka | [kamara:tka] | bạn (nữ) |
+| učitel | [uchitel] | thầy giáo |
+
+### Cửa 4. Den a rok: ngày và năm
+| *Tiếng Séc | Phát âm | Tiếng Việt |
+| ráno | [ra:no] | buổi sáng |
+| den | [đen] | ngày |
+| večer | [vecher] | buổi tối |
+| noc | [nots] | đêm |
+| dnes | [đnes] | hôm nay |
+| zítra | [zi:tra] | ngày mai |
+| leden | [leđen] | tháng Giêng |
+| rok | [rok] | năm |
+| zima | [zima] | mùa đông |
+| léto | [le:to] | mùa hè |
+
+~info Bạn có để ý không: Ở cuối từ, âm hữu thanh thành vô thanh: {chléb} [khle:p], {muž} [mush], {kamarád} [kamara:t]. Chữ viết không đổi, chỉ âm đổi.
+
+~warn Bẫy: {Muž} vừa là “đàn ông” vừa là “chồng”, {žena} vừa là “phụ nữ” vừa là “vợ”. {Káva} là cà phê, còn {kavárna} là quán cà phê. {Zima} vừa là “mùa đông” vừa là “lạnh”.
+
+?c Từ nào thừa? Một từ không thuộc nhóm này
+káva, čaj, voda, … || mléko / škola* / džus || Những từ kia là đồ uống. {Džus} [dzhus] là nước ép.
+stůl, židle, lampa, … || okno / syn* / dveře || {Syn} là người, những từ kia là đồ vật trong nhà.
+máma, táta, dcera, … || syn / dítě / leden* || {Leden} là tháng Giêng.
+ráno, večer, noc, … || den / máslo* / dnes || {Máslo} là bơ.
+chléb, sýr, máslo, … || sůl / banán / ulice* || {Ulice} là đường phố.
+
+### Ta vỗ tay
+Đọc theo nhịp, vỗ tay ở âm tiết đầu. Hai lần chậm, hai lần nhanh hơn:
+
+{Káva, voda, mléko. Káva, voda, mléko!}
+{Máma, táta, dcera. Máma, táta, dcera!}
+{Zahrada, ulice, kavárna. Zahrada, ulice, kavárna!}
+
+?c Có mấy âm tiết?
+čaj || 1* / 2 / 3 || Một nguyên âm, một âm tiết.
+autobus || 2 / 3* / 4 || {au-to-bus}. {Au} là một âm tiết.
+kamarádka || 3 / 4* / 5 || {ka-ma-rád-ka}
+soused || 2* / 3 / 4 || {sou-sed}. {Ou} là một âm tiết.
+nádraží || 2 / 3* / 4 || {ná-dra-ží}
+prst || 0 / 1* / 2 || Không có nguyên âm, nhưng {r} giữ âm tiết.
+
+## vety | Slova jdou do vět: từ trong câu
+Từ là viên gạch, câu là bức tường. Đọc mỗi câu hai lần, rồi che cột bên phải và tự dịch.
+
+| *Tiếng Séc | Tiếng Việt |
+| Káva je na stole. | Cà phê ở trên bàn. |
+| Voda je studená. | Nước lạnh. |
+| Chléb a máslo, prosím. | Cho tôi bánh mì và bơ. |
+| Mám banán a sýr. | Tôi có chuối và phô mai. |
+| Okno je velké. | Cửa sổ to. |
+| Škola je tady. | Trường học ở đây. |
+| Obchod je tam. | Cửa hàng ở kia. |
+| Kavárna je dole. | Quán cà phê ở dưới. |
+| Máma je doma. | Mẹ ở nhà. |
+| Táta je v práci. | Bố ở chỗ làm. |
+| Syn a dcera jsou ve škole. | Con trai và con gái ở trường. |
+| Kamarád má auto. | Bạn tôi có ô tô. |
+| Dítě spí. | Đứa trẻ đang ngủ. |
+| Ráno mám čaj. | Buổi sáng tôi uống trà. (nghĩa đen “có trà”) |
+| Večer čtu. | Buổi tối tôi đọc sách. |
+| Dnes je pátek. | Hôm nay là thứ Sáu. |
+| Zítra je sobota. | Ngày mai là thứ Bảy. |
+| V zimě je sníh. | Mùa đông có tuyết. |
+| V létě je teplo. | Mùa hè ấm áp. |
+| To je můj dům. | Đây là nhà của tôi. |
+
+Giờ là mười câu mới từ chính những từ ấy. Hãy thử hiểu **không cần** dịch, rồi kiểm tra.
+
+?o Tự hiểu câu
+Stůl je u okna. || §Cái bàn ở cạnh cửa sổ.
+Učitel je ve škole. || §Thầy giáo ở trường.
+Moje kamarádka má dítě. || §Bạn (nữ) của tôi có con.
+Nádraží není daleko. || §Nhà ga không xa.
+Dnes je zima. || §Hôm nay trời lạnh. {Zima} vừa là “mùa đông” vừa là “lạnh”.
+Cukr je tady, sůl je tam. || §Đường ở đây, muối ở kia.
+Kde je máslo? Na stole. || §Bơ đâu? Ở trên bàn.
+Můj syn má rád mléko. || §Con trai tôi thích sữa.
+Večer jsem doma. || §Buổi tối tôi ở nhà.
+Zítra jdu do obchodu. || §Ngày mai tôi đi cửa hàng.
+
+?i Ghép câu từ các từ này
+je / doma / máma || Máma je doma. / Doma je máma. || Thứ tự thông thường: {Máma je doma.}
+kde / výtah / je || Kde je výtah? / Kde je výtah || Từ để hỏi đứng đầu.
+káva / na / je / stole || Káva je na stole. / Na stole je káva. || {Na stole} đọc liền như một từ.
+to / můj / je / byt || To je můj byt. || {To je…} nghĩa là “Đây là…”
+
+## kratke | Krátké, nebo dlouhé? Ngắn hay dài
+Hãy chú ý nghĩa của câu, dấu dài sẽ tự vào chỗ.
+
+?c Từ nào đúng?
+§To je můj … . (Đây là căn hộ của tôi.) || byt* / být || Căn hộ là {byt}, ngắn.
+§Chci … doma. (Tôi muốn ở nhà.) || byt / být* || Ở, là: {být}, dài.
+§Tady je můj … . (Hộ chiếu của tôi đây.) || pas* / pás || {Pas} là hộ chiếu, {pás} là thắt lưng.
+§Eva … čte. (Eva thích đọc sách.) || rada / ráda* || {Rada} là lời khuyên.
+§Pojďte … ! (Mời vào!) || dal / dál* || {Dal} là “anh ấy đã đưa”.
+§Petr mi … balík. (Petr đã đưa tôi bưu kiện.) || dal* / dál || Thì quá khứ, ngắn.
+§Babička … . (Bà nướng bánh.) || peče* / péče || {Péče} là sự chăm sóc.
+§Jdu … . (Tôi đi về nhà.) || domu / domů* || “Đi đâu?” là {domů} có vòng tròn.
+§… má zahradu. (Biệt thự có vườn.) || Vila* / Víla || {Víla} là nàng tiên, sống trong truyện cổ tích.
+§Mám dobrou … . (Tôi có tin vui.) || zprava / zpráva / zprávu* || {Zpráva} là tin tức, tin nhắn. Sau “tôi có” đuôi là {-u}.
+
+### Thiếu gì: dấu móc, dấu dài hay vòng tròn?
+Hãy gõ từ cho đúng, đủ mọi dấu.
+
+?i Sửa lại các từ
+§kava (cà phê) || káva || Dấu dài: {ká-va}.
+§skola (trường học) || škola || Dấu móc: {š}.
+§dum (ngôi nhà) || dům || Giữa từ là vòng tròn.
+§caj (trà) || čaj || Dấu móc: {č}.
+§dobry (tốt) || dobrý || Dấu dài trên {ý}.
+§zena (phụ nữ) || žena || Dấu móc: {ž}.
+§reka (sông) || řeka || Dấu móc: {ř}.
+§dekuji (cảm ơn) || děkuji || Dấu móc trên {ě}.
+§ulice (đường phố) || ulice || Từ này đã đúng rồi! Không phải từ nào cũng có dấu.
+§utery (thứ Ba) || úterý || Đầu từ {ú} có dấu dài, cuối từ {ý}.
+§stul (cái bàn) || stůl || Giữa từ là {ů}.
+§vecer (buổi tối) || večer || Dấu móc: {č}.
+
+## pravidla2 | Luyện quy tắc
+Các bài tập này dành cho những quy tắc trong phần lý thuyết không có trong video.
+
+?c I hay y?
+§r…ba (cá) || i / y* || Sau {r} cứng viết {y}.
+§ž…dle (cái ghế) || i* / y || Sau {ž} mềm viết {i}.
+§č…slo (số) || í* / ý || Sau {č} mềm viết {í}.
+§hod…na (giờ) || i* / y || {Hodina}: {di} mềm. Đây là ngoại lệ của nhóm “cứng”, chính {i} làm mềm {d}.
+§t… a já (bạn và tôi) || i / y* || {Ty} cứng, nên viết {y}.
+§ch…ba (lỗi) || i / y* || Sau {ch} cứng viết {y}.
+
+?c Ú hay ů?
+st…l || ú / ů* || Giữa từ là {ů}: {stůl}, cái bàn.
+…řad || ú* / ů || Đầu từ là {ú}: {úřad}, cơ quan.
+k…ň || ú / ů* || Giữa từ là {ů}: {kůň}, con ngựa.
+…terý || ú* / ů || Đầu từ là {ú}: {úterý}, thứ Ba.
+n…ž || ú / ů* || Giữa từ là {ů}: {nůž}, con dao.
+§dom… (về nhà) || ú / ů* || Cuối từ là {ů}.
+
+?c Ta nghe thấy âm nào ở cuối hoặc giữa từ?
+muž || §[zh] / [sh]* || Ở cuối từ, âm hữu thanh thành vô thanh.
+chléb || §[b] / [p]* || [khle:p]
+kde || §[k] / [g]* || {d} hữu thanh làm {k} cũng hữu thanh: [gđe].
+sousedka || §[đ] / [t]* || Trước {k} vô thanh: [sousetka].
+voda || §[đ]* / [t] || Trước nguyên âm không có gì thay đổi.
+
+?i Hãy gọi người này. Viết dạng hô cách
+Nina || Nino || {-a → -o}
+Petr || Petře || {r → ře}
+Tomáš || Tomáši || Sau {š} mềm là {-i}.
+Eva || Evo || {-a → -o}
+Marek || Marku || Sau {k} là {-u}, còn {e} mất đi.
+Marie || Marie || Tên đuôi {-e} không đổi.
+
+?i Chồng và vợ. Viết họ của người vợ
+pan Novák, paní … || Nováková || + {-ová}
+pan Černý, paní … || Černá || {-ý → -á}
+pan Svoboda, paní … || Svobodová || {-a} mất, + {-ová}
+pan Veselý, paní … || Veselá || {-ý → -á}
+pan Marek, paní … || Marková || {e} mất đi
+pan Krejčí, paní … || Krejčí || Họ đuôi {-í} không đổi.
+
+?i Biến đổi câu
+§To je klíč. (Hãy phủ định.) || To není klíč. / Není to klíč. || {Je → není}
+§Je to káva? (Trả lời “có” bằng câu đầy đủ.) || Ano, to je káva. / Ano, je to káva. / To je káva. || 
+§To je Petr. (Hỏi đó là ai.) || Kdo je to? / Kdo to je? || Cả hai thứ tự đều đúng.
+§To je zvonek. (Hỏi đó là cái gì.) || Co je to? / Co to je? || Cả hai thứ tự đều đúng.
+§Výtah je tady. (Hỏi thang máy ở đâu.) || Kde je výtah? || Giọng đi xuống.
+
+## level3 | Tầng 3. Uši: chữ cái và tai nghe
+Trời tối, chỉ nhìn thấy tờ giấy. Đọc **to** tên các chữ cái rồi viết ra tên người. Đánh vần qua điện thoại diễn ra như vậy: bạn nghe {en, ó, vé, á s čárkou, ká} và viết Novák.
+
+?i Ai sống ở đây? Viết họ của người đó
+en – ó – vé – á s čárkou – ká || Novák || {á s čárkou} = á
+čé – é – er – en – á s čárkou || Černá || {čé} = č
+há – ó – er – á s čárkou – ká || Horák || {há} là h
+em – á – el – á s čárkou || Malá || Nghĩa đen là “nhỏ”.
+es – vé – ó – bé – ó – dé – á || Svoboda || Những họ phổ biến nhất ở Séc là Novák, Svoboda, Dvořák.
+dé – vé – ó – eř – á s čárkou – ká || Dvořák || {eř} = ř
+ká – el – á s čárkou – er – á || Klára || Đây là tên.
+ó – en – dé – eř – é – jé || Ondřej || Tên “Andrew” kiểu Séc.
+
+### Đến lượt bạn: đánh vần tên mình
+Hãy viết vào vở họ và tên của bạn đúng như trong hộ chiếu, không có dấu tiếng Việt. Dưới mỗi chữ ghi tên chữ cái. Đọc to ba lần: chậm, bình thường, nhanh. Đây là một trong những câu có ích nhất của năm đầu bạn ở Séc.
+
+Anh Phạm Minh sẽ làm như thế này:
+> Paní v bance: Jaké je vaše jméno? = Tên anh là gì?
+> Minh: Minh Pham. = Minh Pham.
+> Paní v bance: Prosím? Jak se to píše? = Xin lỗi? Viết thế nào ạ?
+> Minh: Jméno: em, í, en, há. Příjmení: pé, há, á, em. = Tên: M, I, N, H. Họ: P, H, A, M.
+> Paní v bance: Děkuji, pane Phame. = Cảm ơn anh Pham.
+
+### Đoạn 1. Balík
+Đọc hội thoại hai lần: lần đầu nhanh, lần hai đọc to theo vai.
+
+> Petr: Dobrý večer! Mám balík. = Chào buổi tối! Tôi có bưu kiện.
+> Soused: Dobrý večer. Jaké je jméno? = Chào buổi tối. Tên người nhận là gì?
+> Petr: Dvořák. = Dvořák.
+> Soused: Prosím? Jak se to píše? = Xin lỗi? Viết thế nào?
+> Petr: Dé. Vé. Ó. Eř. Á s čárkou. Ká. = D. V. O. Ř. A có dấu dài. K.
+> Soused: Ano! Pan Dvořák je soused. Druhé patro. = À! Ông Dvořák là hàng xóm. Tầng hai.
+> Petr: Děkuji! A kde je výtah? = Cảm ơn! Thang máy ở đâu?
+> Soused: Mimo provoz. Hezký večer! = Không hoạt động. Chúc buổi tối vui vẻ!
+> Petr: Ach ne! Na shledanou! = Ôi không! Tạm biệt!
+
+?c Bạn hiểu không?
+Je ráno, nebo večer? || ráno / večer* || Petr nói {Dobrý večer}.
+Co má Petr? || balík* / kufr || {Mám balík.}
+Jaké je jméno? || Novák / Dvořák* || Từng chữ: dé, vé, ó, eř…
+Pan Dvořák je… || soused* / doktor || {Pan Dvořák je soused.}
+Kde bydlí pan Dvořák? || první patro / druhé patro* || {Druhé patro.} {Bydlí} nghĩa là “sống, ở”.
+Jede výtah? || ano / ne* || {Mimo provoz} nghĩa là không hoạt động.
+
+### Đoạn 2. Eva volá: Eva gọi điện
+> Eva: Ahoj, Danieli! Tady Eva. = Chào Daniel! Eva đây.
+> Daniel: Ahoj, Evo! Jak se máš? = Chào Eva! Em khỏe không?
+> Eva: Dobře, děkuju. Kde jsi? Doma? = Khỏe, cảm ơn. Anh đang ở đâu? Ở nhà à?
+> Daniel: Ne, v kavárně. = Không, ở quán cà phê.
+> Eva: Dáš si čaj? = Anh uống trà nhé?
+> Daniel: Čaj? Ne, děkuju. Kávu! = Trà? Không, cảm ơn. Cà phê!
+> Eva: Jasně, káva. Tak ahoj večer! = Rồi, cà phê. Tối gặp nhé!
+> Daniel: Ahoj! = Chào em!
+
+~tip Câu nói qua điện thoại: Tiếng Việt nói “Eva đây”, người Séc nói {Tady Eva}, nghĩa đen là “Ở đây Eva”. Câu của bạn: {Dobrý den, tady Pham.}
+
+?c Kiểm tra
+Kdo volá? || Nina / Eva* || {Tady Eva.} {Volá} nghĩa là “gọi điện”.
+Jak se má Eva? || dobře* / špatně || {Dobře, děkuju.}
+Kde je Daniel? || doma / v kavárně* || {Ne, v kavárně.}
+Co chce Daniel? || čaj / kávu* || {Čaj? Ne, děkuju. Kávu!}
+Eva a Daniel si… || tykají* / vykají || {Tykat} là xưng hô bằng {ty}, {vykat} là xưng hô bằng {vy}.
+
+## level4 | Tầng 4. Oči: đọc thành phố
+Ở Séc bạn nhìn thấy những biển này mỗi ngày.
+
+| *Biển | Phát âm | Nghĩa |
+| Vchod | [fkhot] | Lối vào |
+| Východ | [vi:khot] | Lối ra |
+| Otevřeno | [otevrzheno] | Mở cửa |
+| Zavřeno | [zavrzheno] | Đóng cửa |
+| Pozor, pes! | [pozor pes] | Coi chừng chó! |
+| Mimo provoz | [mimo provoz] | Không hoạt động |
+| Lékárna | [le:ka:rna] | Hiệu thuốc |
+| Kavárna | [kava:rna] | Quán cà phê |
+| Sem / Tam | [sem / tam] | Kéo / Đẩy (trên cửa) |
+| Vstup zakázán | [fstup zaka:za:n] | Cấm vào |
+| Pokladna | [poklađna] | Quầy thu ngân |
+| Pošta | [poshta] | Bưu điện |
+
+?c Bạn cần biển nào?
+§Nina cần thuốc. || Lékárna* / Kavárna / Pokladna || Hiệu thuốc.
+§Petr muốn đi ra ngoài. || Vchod / Východ* / Zavřeno || {Vchod} là lối vào, {východ} là lối ra.
+§Trong cửa hàng tối om, không có ai. || Otevřeno / Zavřeno* / Sem || Đóng cửa.
+§Thang máy không chạy. || Pozor, pes! / Vstup zakázán / Mimo provoz* || Không hoạt động.
+§Bạn muốn trả tiền. || Pokladna* / Pošta / Východ || Quầy thu ngân.
+§Phải kéo cửa về phía mình. || Tam / Sem* / Zavřeno || {Sem} là “lại đây”, {tam} là “ra kia”.
+
+### Người Séc thích viết tắt
+| Viết tắt | *Ta đọc | Là gì |
+| ČR | čé er | Cộng hòa Séc ({Česká republika}) |
+| ČT | čé té | Truyền hình Séc ({Česká televize}) |
+| MHD | em há dé | giao thông công cộng: tàu điện, xe buýt, tàu điện ngầm |
+| SMS | es em es | tin nhắn ngắn |
+| PIN | pin | đọc như một từ, không đọc từng chữ |
+| WC | vé cé | nhà vệ sinh. Chữ viết tắt quan trọng nhất trong ngày |
+
+### Chuông cửa: ai sống ở đây?
+Trên chuông cửa ở Séc người ta ghi **họ**, không ghi tên. Bạn tìm ông Pavel? Hãy tìm Dvořák. Trên cửa nhà số 60 có ghi:
+
+{Karel Veselý · Marie Nováková · Daniel Černý · Eva Malá · Pavel Dvořák · Jana Svobodová · Tomáš Horák · Růžena Králová · Jiří Šťastný}
+
+Hãy đọc to tất cả. Một số họ có nghĩa: {veselý} là vui vẻ, {černý} là đen, {malá} là nhỏ, {král} là vua, {šťastný} là hạnh phúc. Từ đó có câu đùa: {Šťastný nový rok, pane Šťastný!}
+
+### Tin nhắn trong điện thoại
+> Nina: Ahoj, Danieli! Háček má písmena! = Chào Daniel! Háček đang giữ chữ cái!
+> Daniel: Ahoj, Nino! Jaká písmena? = Chào Nina! Chữ nào?
+> Nina: Kde je moje N? A kde je moje Á? = Chữ N của em đâu? Còn chữ Á của em đâu?
+> Daniel: Kde je Háček? = Háček đâu rồi?
+> Nina: Páté patro? Je tam tma. = Tầng năm à? Trên đó tối lắm.
+> Daniel: Mám lampu a kávu. Jdu! = Anh có đèn và cà phê. Anh tới đây!
+> Nina: Děkuju! = Cảm ơn anh!
+
+### Mảnh giấy trên cửa
+{Dobrý den, Nino!}
+{Dnes peču koláč.}
+{Háček je u mě a spí.}
+{Máte ráda čaj, nebo kávu?}
+{Jsem doma celý večer.}
+{Hezký den! Nováková, páté patro.}
+
+**Bản dịch:** Chào Nina! Hôm nay tôi nướng bánh. Háček đang ở chỗ tôi và ngủ. Cô thích trà hay cà phê? Tôi ở nhà cả buổi tối. Chúc một ngày tốt lành! Nováková, tầng năm.
+
+### Bài đọc: Toto je dům číslo šedesát
+{Toto je dům číslo šedesát. Nina má malý byt. Je tam lampa, stůl a židle. Daniel má kavárnu. Jeho káva je dobrá. Paní Nováková ráda peče. Pan Dvořák má dnes balík. Výtah nejede, ale schody jsou zdravé. Petr je kurýr a dnes večer už nechce žádné schody. Háček spí. Celý den.}
+
+**Bản dịch:** Đây là ngôi nhà số sáu mươi. Nina có một căn hộ nhỏ. Trong đó có đèn, bàn và ghế. Daniel có quán cà phê. Cà phê của anh ngon. Bà Nováková thích làm bánh. Hôm nay ông Dvořák có bưu kiện. Thang máy không chạy, nhưng cầu thang tốt cho sức khỏe. Petr là người giao hàng, tối nay anh không muốn leo cầu thang nào nữa. Háček ngủ. Cả ngày.
+
+?c Câu hỏi về các bài đọc
+Kdo má písmena? || Petr / Háček* || {Háček má písmena!}
+Co má Daniel v ruce? || lampu a kávu* / telefon a klíč || {Mám lampu a kávu.}
+Co dnes peče paní Nováková? || chléb / koláč* || {Dnes peču koláč.}
+Kde je Háček? || u paní Novákové* / v kavárně || {Háček je u mě a spí.}
+Jaký byt má Nina? || velký / malý* || {Nina má malý byt.}
+Kdo má balík? || pan Dvořák* / pan Novák || {Pan Dvořák má dnes balík.}
+Co dělá Háček celý den? || čte / spí* || Nó là mèo mà.
+
+## level5 | Tầng 5. Hlas: đến lượt bạn nói
+Trước tiên là những nhiệm vụ ngắn. Đọc nhiệm vụ, nói to bằng tiếng Séc, rồi mới mở đáp án.
+
+?o Hãy nói bằng tiếng Séc
+§Bạn gặp Daniel. Hãy chào anh ấy. || {Ahoj, Danieli!}
+§Hỏi Daniel có khỏe không. || {Jak se máš?}
+§Bạn gặp bà Nováková. Hãy chào bà. || {Dobrý den, paní Nováková!}
+§Hỏi bà có khỏe không. || {Jak se máte?}
+§Bạn nghe một cái tên mới. Hỏi viết thế nào. || {Jak se to píše?}
+§Bạn không hiểu. || {Nerozumím. Ještě jednou, prosím.}
+§Bạn không tìm thấy thang máy. || {Prosím, kde je výtah?}
+§Gọi cà phê. || §{Dobrý den! Kávu, prosím.} hoặc {Dám si kávu, prosím.}
+§Lịch sự từ chối trà. || {Ne, děkuji.}
+§Chúc một ngày tốt lành và tạm biệt. || {Hezký den! Na shledanou!}
+
+### Bốn cảnh
+Đọc mỗi cảnh, đóng cả hai vai. Sau đó che lời của một người bằng tờ giấy và trả lời theo trí nhớ.
+
+**Cảnh 1. Ngoài phố, ngày 1 tháng 1**
+> Daniel: Ahoj! Šťastný nový rok! = Chào! Chúc mừng năm mới!
+> Vy: Ahoj! Děkuju, tobě taky! = Chào! Cảm ơn, bạn cũng vậy nhé!
+> Daniel: Jak se máš? = Bạn khỏe không?
+> Vy: Dobře. A ty? = Khỏe. Còn bạn?
+> Daniel: Super! Tak čau! = Tuyệt! Thôi, chào nhé!
+> Vy: Čau! = Chào!
+
+**Cảnh 2. Quán cà phê**
+> Daniel: Dobrý den! = Xin chào!
+> Vy: Dobrý den! Kávu, prosím. = Xin chào! Cho tôi cà phê.
+> Daniel: Tady je káva. = Cà phê đây ạ.
+> Vy: Děkuji! = Cảm ơn!
+> Daniel: Není zač. Na shledanou! = Không có gì. Tạm biệt!
+> Vy: Na shledanou! = Tạm biệt!
+
+**Cảnh 3. Bà hàng xóm, buổi tối**
+> Paní Nováková: Dobrý večer! Jak se máte? = Chào buổi tối! Anh khỏe không?
+> Vy: Dobrý večer! Děkuji, dobře. A vy? = Chào buổi tối! Cảm ơn, tôi khỏe. Còn bà?
+> Paní Nováková: Také dobře. Dobrou noc! = Cũng khỏe. Chúc ngủ ngon!
+> Vy: Dobrou noc! = Chúc ngủ ngon!
+
+**Cảnh 4. Chỗ làm, ngày đầu tiên**
+> Vedoucí: Dobré ráno! Jaké je vaše jméno? = Chào buổi sáng! Tên anh là gì?
+> Vy: Dobré ráno! Minh Pham. = Chào buổi sáng! Minh Pham.
+> Vedoucí: Jak se to píše? = Viết thế nào?
+> Vy: Pé, há, á, em. = P, H, A, M.
+> Vedoucí: Děkuji. Vítejte! = Cảm ơn. Chào mừng anh!
+
+{Vedoucí} là quản lý, nam hay nữ đều dùng một từ. Trong cảnh 4 hãy thay bằng tên **của bạn**.
+
+?c Ty hay vy? Chọn câu trả lời đúng
+§Bác sĩ nói: Dobrý den, jak se máte? || Dobře. A ty? / Děkuji, dobře. A vy?* || Với bác sĩ dùng {vy}.
+§Bạn thân nói: Šťastný nový rok! || Děkuju, tobě taky!* / Děkuji, vám také! || Với bạn dùng {ty}.
+§Bà hàng xóm nói: Hezký den! || Děkuji, vám také!* / Není zač! || Ta chúc lại.
+§Đồng nghiệp cùng tuổi nói: Dáš si kávu? || Ano, prosím!* / Ano, na shledanou! || {Prosím} ở đây nghĩa là “vâng, cho tôi xin”.
+§Cô bán hàng nói: Na shledanou! || Čau! / Na shledanou!* || Với người lạ dùng dạng đầy đủ.
+
+## chyby | Tìm lỗi sai
+Mỗi câu có một lỗi. Hãy viết lại câu cho đúng.
+
+?i Hãy sửa
+Dobry den! || Dobrý den! || {ý} dài.
+Chci byt doma. || Chci být doma. || {Být} nghĩa là “ở, là”.
+To káva. || To je káva. || {Je} là bắt buộc.
+Ahoj, paní Nováková! || Dobrý den, paní Nováková! || Với bà hàng xóm dùng {vy}, nên nói {Dobrý den}.
+Jak se maš? || Jak se máš? || {á} dài.
+Dám si káva. || Dám si kávu. || “Tôi muốn cà phê”: đuôi {-u}.
+Dekuji, dobře. || Děkuji, dobře. || Dấu móc trên {ě}.
+§Tady je můj pás. (Hộ chiếu của tôi đây.) || Tady je můj pas. || {Pás} là thắt lưng.
+
+## psani | Finále: giấy và bút chì
+### Dịch sang tiếng Séc
+Viết đủ mọi dấu.
+
+?i Hãy dịch
+§Xin chào! (lịch sự, ban ngày) || Dobrý den! || 
+§Cảm ơn, tôi khỏe. Còn bạn? (lịch sự) || Děkuji, dobře. A vy? / Děkuju, dobře. A vy? || 
+§Đây là ngôi nhà của tôi. || To je můj dům. || 
+§Thang máy ở đâu? || Kde je výtah? || 
+§Cà phê ở trên bàn. || Káva je na stole. / Na stole je káva. || 
+§Tôi muốn ở nhà. || Chci být doma. || 
+§Tôi không hiểu. || Nerozumím. || 
+§Làm ơn nói chậm thôi. || Pomalu, prosím. || 
+§Mẹ ở nhà, bố ở chỗ làm. || Máma je doma, táta je v práci. / Máma je doma a táta je v práci. || Lặp lại {je} ở cả hai phần.
+§Tạm biệt! (lịch sự) || Na shledanou! / Nashledanou! || Có cả hai cách viết, {na shledanou} là chính.
+
+### Tin nhắn tiếng Séc đầu tiên của bạn
+Ngày 1 tháng 1. Hãy viết cho bạn mình một tin nhắn ngắn bốn dòng: lời chào, lời chúc, câu hỏi, tên bạn.
+
+~rule Mẫu: {Ahoj, Danieli! Šťastný nový rok! Jak se máš? Minh}
+
+Bây giờ hãy trả lời mảnh giấy của bà Nováková: chào bà, nói bạn thích gì, cảm ơn bà.
+
+~rule Mẫu: {Dobrý den, paní Nováková! Mám rád čaj. Děkuji a hezký večer! Minh Pham}
+
+Nam viết {Mám rád čaj}, nữ viết {Mám ráda čaj}. Khác biệt nhỏ, nhưng người Séc nhận ra ngay.
+
+### Bài thi nhỏ: tờ khai
+Trong kỳ thi A2 có phần điền tờ khai. Những ô như thế này rất hay gặp. Hãy chép vào vở và điền về mình:
+
+| *Formulář | Viết gì | *Mẫu |
+| Jméno | tên | Minh |
+| Příjmení | họ | Pham |
+| Město | thành phố | Mělník |
+| Telefon | số điện thoại | 777 123 456 |
+| Podpis | chữ ký | M. Pham |
+
+Còn đây là phần đầu của bài thi nói:
+> Zkoušející: Dobrý den! Jak se jmenujete? = Xin chào! Anh tên là gì?
+> Vy: Dobrý den! Jmenuji se Minh Pham. = Xin chào! Tôi tên là Minh Pham.
+> Zkoušející: Jak se píše vaše příjmení? = Họ của anh viết thế nào?
+> Vy: Pé, há, á, em. = P, H, A, M.
+> Zkoušející: Děkuji. Jak se máte? = Cảm ơn. Anh khỏe không?
+> Vy: Děkuji, dobře. A vy? = Cảm ơn, tôi khỏe. Còn ông?
+
+## zivot | Trong cuộc sống: gọi điện đến phòng khám
+Những từ hôm nay đã đủ cho một cuộc nói chuyện thật.
+
+> Sestra: Ordinace, dobrý den! = Phòng khám xin nghe!
+> Vy: Dobrý den! Tady Pham. Mluvím jenom trochu česky. = Xin chào! Tôi là Pham. Tôi chỉ nói được một ít tiếng Séc.
+> Sestra: To nevadí. Prosím, jméno? = Không sao đâu. Tên anh là gì ạ?
+> Vy: Minh Pham. Pé, há, á, em. = Minh Pham. P, H, A, M.
+> Sestra: Děkuji. Zítra ráno, v osm hodin. Ano? = Cảm ơn. Sáng mai, tám giờ. Được không?
+> Vy: Pomalu, prosím. Zítra v osm? = Làm ơn nói chậm thôi. Ngày mai lúc tám giờ?
+> Sestra: Ano, zítra v osm. = Vâng, ngày mai lúc tám giờ.
+> Vy: Děkuji. Na slyšenou! = Cảm ơn. Tạm biệt!
+
+Nhắc lại điều vừa nghe, {Zítra v osm?}, là cách tốt nhất để kiểm tra bạn đã hiểu đúng. Chính người Séc cũng làm vậy.
+
+## heslo | Mật khẩu mở cửa
+Cánh cửa lên gác mái hỏi mật khẩu. Hãy nói chậm, rồi nhanh hơn:
+
+~rule Heslo: {Strč prst skrz krk!}
+
+Nghĩa đen: “Hãy thọc ngón tay qua cổ họng”. Không có một nguyên âm nào! Người Séc nào cũng biết câu nói líu lưỡi này, và giờ bạn cũng biết. Chữ {r} giữ âm tiết: {strč – prst – skrz – krk}.
+
+## konec | Bạn được bao nhiêu điểm?
+Bộ đếm cạnh mục lục tính những câu đúng ngay lần đầu.
+
+- **Từ 80 %**: chìa khóa vàng. Bạn đã sẵn sàng cho bài 2.
+- **50–79 %**: chìa khóa bạc. Hãy quay lại những bài tập còn sai.
+- **dưới 50 %**: không sao cả. Hãy đọc lại lý thuyết và thử lại vào ngày mai.
+
+### ✓Tôi làm được chưa? Hãy đánh dấu
+- Tôi chào đúng vào buổi sáng, ban ngày và buổi tối.
+- Tôi biết nói {ahoj} với ai và {dobrý den} với ai.
+- Tôi đánh vần được họ của mình mà không nhìn bảng.
+- Tôi nhấn vào âm tiết đầu.
+- Tôi nghe ra sự khác nhau giữa {byt} và {být}.
+
+### Bài tập về nhà
+1. Chép ra mười từ mới của bài này và đọc to.
+2. Đánh vần tên mình cho một người ở nhà nghe.
+3. Hôm nay hãy nói {Dobrý den} với ba người lạ: trong thang máy, trong cửa hàng, ở bến xe.
+
+> Paní Nováková: Dobrý večer. Nino, kdo jste? Odkud jste? = Chào buổi tối. Nina, cô là ai? Cô từ đâu đến?
+> Nina: Já? Já jsem… = Cháu ạ? Cháu là…
+> Daniel: Má to háček! Zítra. Dobrou noc! = Có điều rắc rối đây! Để mai nhé. Chúc ngủ ngon!
+
+{Má to háček} là một thành ngữ Séc: nghĩa đen là “cái này có móc”, tức là “có một điều rắc rối”. Nina sẽ trả lời gì, ta sẽ biết ở bài 2: {Já jsem, ty jsi}.
