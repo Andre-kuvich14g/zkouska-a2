@@ -58,6 +58,9 @@ def sitemap():
     urls += f'  <url><loc>{BASE}learn/</loc><lastmod>{today}</lastmod></url>\n'
     urls += f'  <url><loc>{BASE}realna/</loc><lastmod>{today}</lastmod></url>\n'  # 22.12: рубрика Reálná zkouška 2026
     for q in ['', 'ru/', 'en/', 'vi/']: urls += f'  <url><loc>{BASE}{q}60dni/</loc><lastmod>{today}</lastmod></url>\n'  # 27.12: курс Čeština A2 za 60 dní
+    for f in sorted(os.listdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'c60/lekce'))):  # уроки самовчителя
+        m = re.match(r'(\d\d)\.([tp])\.(\w\w)\.txt$', f)
+        if m: urls += f"  <url><loc>{BASE}{'' if m[3]=='uk' else m[3]+'/'}60dni/{int(m[1])}/{'praxe/' if m[2]=='p' else ''}</loc><lastmod>{today}</lastmod></url>\n"
     urls += f'  <url><loc>{BASE}faq/</loc><lastmod>{today}</lastmod></url>\n  <url><loc>{BASE}ru/faq/</loc><lastmod>{today}</lastmod></url>\n  <url><loc>{BASE}en/faq/</loc><lastmod>{today}</lastmod></url>\n  <url><loc>{BASE}vi/faq/</loc><lastmod>{today}</lastmod></url>\n'
     try: urls += ''.join(f'  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n' for u in json.load(open('tools/topics/urls.json')))  # 23.11: окремі сторінки тем
     except Exception: pass

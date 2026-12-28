@@ -1065,4 +1065,7 @@ T += [  # 23.12
 ("Mluvení 4 — що сказати, коли екзаменатор не погоджується (4 реальні ситуації), і Mluvení 1 — 15 реальних питань про здоров’я та їжу.", "Mluvení 4 – what to say when the examiner disagrees (4 real situations), and Mluvení 1 – 15 real questions about health and food.", "Mluvení 4 — что сказать, когда экзаменатор не соглашается (4 реальные ситуации), и Mluvení 1 — 15 реальных вопросов о здоровье и еде.", "Mluvení 4 – nói gì khi giám khảo không đồng ý (4 tình huống thật), và Mluvení 1 – 15 câu hỏi thật về sức khỏe và ăn uống."),
 ("▶ Випуск 3", "▶ Episode 3", "▶ Выпуск 3", "▶ Tập 3"),
 ("▶ Випуск 4", "▶ Episode 4", "▶ Выпуск 4", "▶ Tập 4"),
+("🏠 «Дім 60»: відкрито перший урок самовчителя.", "🏠 “House 60”: the first textbook lesson is open.", "🏠 «Дом 60»: открыт первый урок самоучителя.", "🏠 “Ngôi nhà 60”: đã mở bài đầu tiên của sách tự học."),
+("Абетка, вимова, наголос, перші фрази та 136 вправ із перевіркою. Безкоштовно.", "Alphabet, pronunciation, stress, first phrases and 136 self-checking exercises. Free. For now in Ukrainian, the translation is on its way.", "Алфавит, произношение, ударение, первые фразы и 136 упражнений с проверкой. Бесплатно. Пока на украинском, перевод скоро будет.", "Bảng chữ cái, phát âm, trọng âm, những câu đầu tiên và 136 bài tập tự kiểm tra. Miễn phí. Hiện bằng tiếng Ukraina, bản dịch sẽ có sớm."),
+("📖 Відкрити урок 1", "📖 Open lesson 1", "📖 Открыть урок 1", "📖 Mở bài 1"),
 ]

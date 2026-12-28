@@ -62,14 +62,14 @@ gtag('config', 'G-YMHXGCMMH4');
 <script>try{var __t=localStorage.getItem('a2-theme');if(__t==='dark'||__t==='light')document.documentElement.setAttribute('data-theme',__t);}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@700;800;900&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
 <style>
 /* Layout: an exam answer sheet — a single paper column, sticky section tabs with the clock, numbered answer boxes like the official odpovědní list */
 :root{
-  --paper:#eef1f6; --sheet:#ffffff; --ink:#15213a; --muted:#59647a; --rule:#d5dbe6; --soft:#f4f6fa;
+  --paper:#fff6df; --sheet:#ffffff; --ink:#17204f; --muted:#56608a; --rule:#eadfc4; --soft:#fff9ea; --hs1:#a9d8ff; --hs2:#e9f7ff; --hsn:#f4f9ff; --fac:#f8c35a;
   --accent:#1f4e9c; --accent-ink:#ffffff; --accent-soft:#e3ebf8;
   --mark:#c4342b; --mark-soft:#fbe7e5; --ok:#1b7a4b; --ok-soft:#e2f3ea; --warn:#9a6200; --warn-soft:#fbf0dc;
-  --f-display:"Bitter", Georgia, "Times New Roman", serif;
+  --f-display:"Geologica","Segoe UI",Roboto,Arial,sans-serif;
   --f-body:"IBM Plex Sans", "Segoe UI", Roboto, Arial, sans-serif;
   --f-mono:"IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
   --r:6px;
@@ -78,14 +78,14 @@ gtag('config', 'G-YMHXGCMMH4');
   --c-exam:#15213a; --c-exam-soft:#e6e9f0; --c-tips:#a15c00; --c-tips-soft:#fbf0dc;
 }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
-  --paper:#0d121c; --sheet:#151c2a; --ink:#e5e9f1; --muted:#9aa4b8; --rule:#29334a; --soft:#1b2335;
+  --paper:#10163a; --sheet:#1a2150; --ink:#f3f1ff; --muted:#b3bae0; --rule:#333c78; --soft:#222a5e; --hs1:#1a2561; --hs2:#34499b; --hsn:#c9d6f5; --fac:#c98f35;
   --accent:#7ea4ff; --accent-ink:#0d121c; --accent-soft:#1d2a47;
   --mark:#ff7b70; --mark-soft:#3a1e1d; --ok:#5fcf98; --ok-soft:#173226; --warn:#f0b65a; --warn-soft:#352813;
   --c-read:#86a9ff; --c-read-soft:#1d2a47; --c-write:#4fd1c0; --c-write-soft:#123432; --c-listen:#b99eff; --c-listen-soft:#2a2145;
   --c-speak:#ff9a5c; --c-speak-soft:#3a2414; --c-exam:#e5e9f1; --c-exam-soft:#232c40; --c-tips:#f0b65a; --c-tips-soft:#352813;
   color-scheme:dark } }
 :root[data-theme="dark"]{
-  --paper:#0d121c; --sheet:#151c2a; --ink:#e5e9f1; --muted:#9aa4b8; --rule:#29334a; --soft:#1b2335;
+  --paper:#10163a; --sheet:#1a2150; --ink:#f3f1ff; --muted:#b3bae0; --rule:#333c78; --soft:#222a5e; --hs1:#1a2561; --hs2:#34499b; --hsn:#c9d6f5; --fac:#c98f35;
   --accent:#7ea4ff; --accent-ink:#0d121c; --accent-soft:#1d2a47;
   --mark:#ff7b70; --mark-soft:#3a1e1d; --ok:#5fcf98; --ok-soft:#173226; --warn:#f0b65a; --warn-soft:#352813;
   --c-read:#86a9ff; --c-read-soft:#1d2a47; --c-write:#4fd1c0; --c-write-soft:#123432; --c-listen:#b99eff; --c-listen-soft:#2a2145;
@@ -914,20 +914,25 @@ a.tile{text-decoration:none;color:inherit}
     <div class="sheet home">
       <style>
 .home{gap:22px}.home h1,.g h2{font-family:var(--f-display);line-height:1.1;margin:0;letter-spacing:-.015em}
-.hm{padding:14px 0 4px}.home .hm h1{font-size:clamp(2rem,5vw,3.2rem);max-width:20ch}.hm p{margin:12px 0 0;color:var(--muted);font-size:clamp(1.02rem,2vw,1.18rem)}
-.g1{--g:#f6a12e;--gi:#2b1500}.g2{--g:#0f766e;--gi:#fff}.g3{--g:#11457e;--gi:#fff}
+.hm{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:20px;border-radius:26px;overflow:hidden;padding:36px 34px 0;background:linear-gradient(var(--hs1),var(--hs2) 80%);isolation:isolate}.hm:after{content:"";position:absolute;left:0;right:0;bottom:0;height:34px;background:var(--hsn);border-top:5px solid #fff;z-index:1}
+.home .hm h1{font-size:clamp(2rem,4.8vw,3.3rem);font-weight:900;max-width:15ch;color:var(--ink)}.hm p{margin:14px 0 0;color:var(--ink);font-size:clamp(1.02rem,2vw,1.18rem);max-width:44ch}.hm-t{padding-bottom:226px}
+.hh{align-self:end;position:relative;padding-bottom:30px;text-decoration:none;display:block}.hh i{display:block}.hh .rf{height:30px;background:#b5472d;clip-path:polygon(8% 0,92% 0,100% 100%,0 100%);margin:0 4px}.hh .wl{background:linear-gradient(90deg,var(--fac) 86%,rgba(200,120,0,.35)) var(--fac);margin:0 10px;border-top:9px solid #fff1cf;padding:12px 14px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:11px}.hh .wl u{height:46px;border:3px solid #fff1cf;border-bottom-width:6px;border-radius:18px 18px 4px 4px;background:linear-gradient(160deg,#3b70dc,#1d3f97)}.hh .wl u.on{background:radial-gradient(circle at 50% 35%,#fffbd8,#ffd93b 75%);box-shadow:0 0 16px 5px rgba(255,217,59,.75)}.hh .dr{grid-column:1/-1;height:112px;position:relative}.hh .dr:before{content:"";position:absolute;left:50%;bottom:0;width:82px;height:88px;margin-left:-41px;border:7px solid #fff1cf;border-bottom:0;border-radius:41px 41px 0 0;background:radial-gradient(circle at 50% 36px,#8fc7ff 0 23px,transparent 24px),linear-gradient(90deg,#7a3f1d 49%,#5a2c12 49% 51%,#7a3f1d 51%)}.hh .dr b{position:absolute;left:50%;top:-4px;transform:translateX(-50%);background:#1f57d6;color:#fff;border:3px solid #fff;border-radius:7px;font:900 1.15rem/1 var(--f-display);padding:4px 10px}
+.hp{position:absolute;inset:auto 0 12px;height:186px;z-index:2;pointer-events:none}.hp img{position:absolute;bottom:0;height:100%;width:auto;max-width:none}.hp .a{left:34px}.hp .b{left:19%}.hp .c{left:32%;height:46%}.hp .d{left:45%;height:94%}.hp .e{right:20px;height:92%}
+.g1{--g:#ffb21e;--gi:#17204f}.g2{--g:#0c7a70;--gi:#fff}.g3{--g:#1f4fc4;--gi:#fff}
 .doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.door3{display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:18px;background:var(--g);color:var(--gi);text-decoration:none}.door3:hover{filter:brightness(1.07)}.door3:focus-visible,.g .c60:focus-visible{outline:3px solid #ffd500;outline-offset:3px}
 .gn{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font:700 1.35rem var(--f-display);border:2px solid currentColor}.door3 b{display:block;font:700 1.28rem/1.15 var(--f-display)}.door3 span span{display:block;font-size:.93rem;margin-top:3px}
-.g{border-radius:24px;background:var(--sheet);border:1px solid var(--rule);overflow:hidden;scroll-margin-top:12px}.g-h{display:flex;align-items:center;gap:16px;padding:18px 24px;background:var(--g);color:var(--gi)}.g-h h2{font-size:clamp(1.45rem,3.4vw,2rem)}.g-h p{margin:4px 0 0}
+.g{border-radius:24px;background:var(--sheet);border:3px solid var(--g);overflow:hidden;scroll-margin-top:12px}.g-h{position:relative;min-height:112px;display:flex;align-items:center;gap:16px;padding:18px 190px 18px 24px;background:var(--g);color:var(--gi)}.g-h h2{font-size:clamp(1.45rem,3.4vw,2rem)}.g-h p{margin:4px 0 0}.g-c{position:absolute;right:26px;bottom:0;height:106px;width:150px;overflow:hidden}.g-c img{position:absolute;right:0;top:0;height:200px;width:auto;max-width:none}
 .g-b{display:grid;gap:18px;padding:22px 24px 24px}.g-b>*{min-width:0}.g .st-l{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;--lc:var(--g)}.g .sl{padding:14px 16px;align-content:start}.g .sl b{font-size:1.06rem}.g .sl span{font-size:.9rem}
-.c60{display:flex;align-items:center;gap:20px;padding:20px 22px;border-radius:16px;background:#fdf0d6;color:#2b1500;text-decoration:none;border:2px solid #f6a12e}.c60-n{flex:none;background:#1c4fa0;color:#fff;border:3px solid #fff;outline:2px solid #1c4fa0;border-radius:4px;font:700 1.9rem/1 var(--f-display);padding:9px 12px}.c60-t{flex:1;min-width:0}.c60-t b{display:block;font:700 1.4rem/1.2 var(--f-display)}.c60-t span{display:block;margin-top:4px}.c60-b{flex:none;background:#2b1500;color:#fff;font-weight:700;padding:13px 20px;border-radius:12px}.c60:hover .c60-b{background:#4a2600}
+.c60{display:flex;align-items:center;gap:20px;padding:20px 22px;border-radius:16px;background:#ffe9a8;color:#17204f;text-decoration:none;border:0}.c60-n{flex:none;background:#1c4fa0;color:#fff;border:3px solid #fff;outline:2px solid #1c4fa0;border-radius:7px;font:900 1.9rem/1 var(--f-display);padding:9px 12px}.c60-t{flex:1;min-width:0}.c60-t b{display:block;font:700 1.4rem/1.2 var(--f-display)}.c60-t span{display:block;margin-top:4px}.c60-b{flex:none;background:#d62828;color:#fff;font-weight:700;padding:13px 20px;border-radius:12px}.c60:hover .c60-b{background:#b51f1f}
 .g .rz{padding:20px 0 0;border:0;border-top:1px solid var(--rule);border-radius:0;background:none}.g .rz h3{font:700 1.3rem/1.2 var(--f-display);margin:0}
 .ex{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,340px);gap:10px 32px;align-items:center}.ex p{margin:0}.ex .lvl-facts{margin:10px 0 0}.ex .gbtn{margin:0}.ex .codebox{margin:0}.g3 .news{background:var(--soft)}
-@media(max-width:760px){.doors{grid-template-columns:minmax(0,1fr);gap:10px}.door3{padding:13px 16px}.g .st-l,.ex{grid-template-columns:minmax(0,1fr)}.g-h{padding:16px}.g-b{padding:16px}.c60{flex-wrap:wrap;gap:12px 14px;padding:16px}.c60-t b{font-size:1.2rem}.c60-b{width:100%;text-align:center}}
+@media(max-width:760px){.hm{grid-template-columns:minmax(0,1fr);padding:22px 18px 0;gap:14px}.hm-t{padding:0}.hh{max-width:320px;width:100%;margin:0 auto}.hp{height:128px}.hp .a{left:0}.hp .b{display:none}.hp .c{left:17%}.hp .d{left:auto;right:19%}.hp .e{right:2px}.g-c{right:6px;width:92px;height:96px}.g-c img{height:126px}.g .g-h{padding-right:100px;min-height:100px}.doors{grid-template-columns:minmax(0,1fr);gap:10px}.door3{padding:13px 16px}.g .st-l,.ex{grid-template-columns:minmax(0,1fr)}.g-h{padding:16px}.g-b{padding:16px}.c60{flex-wrap:wrap;gap:12px 14px;padding:16px}.c60-t b{font-size:1.2rem}.c60-b{width:100%;text-align:center}}
       </style>
-      <header class="hm">
+      <header class="hm"><div class="hm-t">
         <h1 id="hxTitle">Чешский A2: от первого слова до экзамена</h1>
-        <p>Для постоянного проживания в Чехии, по новому формату 2026. Бесплатно, без регистрации.</p>
+        <p>Для постоянного проживания в Чехии, по новому формату 2026. Бесплатно, без регистрации.</p></div>
+        <a class="hh" href="/ru/60dni/" aria-label="60"><i class="rf"></i><i class="wl"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u class="on"></u><u></u><u></u><u></u><span class="dr"><b>60</b></span></i></a>
+        <div class="hp" aria-hidden="true"><img class="a" src="/img/c60/tomas.webp" alt=""><img class="b" src="/img/c60/daniel.webp" alt=""><img class="c" src="/img/c60/kot.webp" alt=""><img class="d" src="/img/c60/nina.webp" alt=""><img class="e" src="/img/c60/pani_k.webp" alt=""></div>
       </header>
       <nav class="doors" aria-label="Разделы сайта">
         <a class="door3 g1" href="#vchymosia"><span class="gn" aria-hidden="true">1</span><span><b>Учимся</b><span>Начинаю или хочу вспомнить основы</span></span></a>
@@ -936,7 +941,7 @@ a.tile{text-decoration:none;color:inherit}
       </nav>
       <div class="realbar" id="realBar">🔥 Reálná zkouška 2026 — реальные темы экзамена. <a href="./">← основные варианты</a></div>
       <section class="g g1" id="vchymosia" aria-labelledby="g1t">
-        <div class="g-h"><span class="gn" aria-hidden="true">1</span><div><h2 id="g1t">Учимся</h2><p>Курс с нуля и готовые образцы к каждой теме</p></div></div>
+        <div class="g-h"><span class="gn" aria-hidden="true">1</span><div><h2 id="g1t">Учимся</h2><p>Курс с нуля и готовые образцы к каждой теме</p></div><span class="g-c" aria-hidden="true"><img src="/img/c60/tomas_r.webp" alt="" loading="lazy"></span></div>
         <div class="g-b">
           <a class="c60" href="/ru/60dni/"><span class="c60-n" aria-hidden="true">60</span><span class="c60-t"><b>Чешский с нуля до A2 за 60 дней</b><span>Новый бесплатный курс. Старт 1 января, каждый день два видео.</span></span><span class="c60-b">Открыть курс</span></a>
           <div class="st-l">
@@ -948,7 +953,7 @@ a.tile{text-decoration:none;color:inherit}
         </div>
       </section>
       <section class="g g2" id="trenuiemosia" aria-labelledby="g2t">
-        <div class="g-h"><span class="gn" aria-hidden="true">2</span><div><h2 id="g2t">Тренируемся</h2><p>Без спешки: подсказки, объяснения и образцы ответов</p></div></div>
+        <div class="g-h"><span class="gn" aria-hidden="true">2</span><div><h2 id="g2t">Тренируемся</h2><p>Без спешки: подсказки, объяснения и образцы ответов</p></div><span class="g-c" aria-hidden="true"><img src="/img/c60/nina_c.webp" alt="" loading="lazy"></span></div>
         <div class="g-b">
           <div class="st-l">
             <button type="button" class="sl" data-go="practice"><b>Весь экзамен без таймера</b><span>Аудио сколько угодно, тексты и объяснения</span></button>
@@ -968,7 +973,7 @@ a.tile{text-decoration:none;color:inherit}
         </div>
       </section>
       <section class="g g3" id="skladaiemo" aria-labelledby="g3t">
-        <div class="g-h"><span class="gn" aria-hidden="true">3</span><div><h2 id="g3t">Сдаём экзамен</h2><p>20 полных вариантов в формате 2026</p></div></div>
+        <div class="g-h"><span class="gn" aria-hidden="true">3</span><div><h2 id="g3t">Сдаём экзамен</h2><p>20 полных вариантов в формате 2026</p></div><span class="g-c" aria-hidden="true"><img src="/img/c60/eva.webp" alt="" loading="lazy"></span></div>
         <div class="g-b">
           <div class="ex">
             <div><p>Полный экзамен, как настоящий: чтение, письмо, аудирование и говорение. Таймер, а в конце честный результат: сдали или нет.</p>
@@ -1009,6 +1014,7 @@ a.tile{text-decoration:none;color:inherit}
       <div class="more">
         <details class="news" id="news"><summary>🆕 Что нового · обновлено <time id="updDate" datetime="2026-12-28">28.12.2026</time></summary>
           <p class="nh nh-hot">🔥 Новое на этой неделе</p><ul id="newsHot" class="nclip">
+          <li><b>🏠 «Дом 60»: открыт первый урок самоучителя.</b> Алфавит, произношение, ударение, первые фразы и 136 упражнений с проверкой. Бесплатно. Пока на украинском, перевод скоро будет. <a href="/60dni/1/">📖 Открыть урок 1</a></li>
           <li><b>🎧 Аудиокурс «Zkouška A2 do sluchátek»: 449 Kč только до 6 января.</b> Примерно как одно занятие с репетитором, а курс остаётся у вас: 6 частей по 40 тем, MP3 и тексты в PDF. С 7 января — 499 Kč. <a href="/kurz/">🎧 Послушать образец</a></li>
           <li><b>🆕 Чешский A2 за 60 дней: бесплатный курс с нуля, старт 1 января.</b> 120 уроков на YouTube, каждый день два видео: утром теория, вечером практика. <a href="/ru/60dni/">📘 План на 60 дней</a></li>
           <li><b>📅 18 новых выпусков Reálná zkouška за 4 дня: 27–30 декабря.</b> Письма, анкеты, карточки, истории, вопросы, ловушки и три генеральные репетиции. <a href="/realna/#rozvrh">📅 Расписание выпусков</a></li>
