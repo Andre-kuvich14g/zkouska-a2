@@ -3,10 +3,10 @@ import re,os,json,html,datetime
 H=os.path.dirname(os.path.abspath(__file__)); import subprocess,sys; subprocess.run([sys.executable,H+'/sklad.py'],check=True); R=os.path.dirname(os.path.dirname(H)); BASE='https://zkouska-a2.cz'
 PX=dict(uk='/',ru='/ru/',en='/en/',vi='/vi/'); V=json.load(open(H+'/videa.json',encoding='utf-8')); PO=json.load(open(H+'/lekce/postavy.json',encoding='utf-8'))
 E=lambda s:html.escape(s,quote=True)
-U=dict(uk=dict(home='Дім 60',les='Урок {n}',th='Теорія',pr='Практика',site='На головну',toc='Зміст',vid='Відео до уроку: теорія о 9:00, практика о 18:00, {d}. Читати й робити вправи можна вже зараз.',vt='Дивитися теорію',vp='Дивитися практику',np='Далі: практика',nt='Повернутися до теорії',plan='План на 60 днів',done='Урок пройдено',chk='Перевірити',ok='Правильно!',no='Правильна відповідь:',dia='Майже! Перевірте гачки й рисочки.',again='Ще ні. Спробуйте ще раз.',show='Показати відповідь',score='Ваш результат: {a} з {b} ({p} %)',sc0='Тут рахуються ваші відповіді: 0 з {b}',inp='Ваша відповідь',reset='Почати вправи спочатку',foot='Незалежний навчальний проєкт. Вправи й тексти авторські, це не офіційні матеріали іспиту.',priv='Приватність',mon=['січня','лютого','березня'],tab='',of='{n} з 60',sfx='Чеська за 60 днів'),
-ru=dict(home='Дом 60',les='Урок {n}',th='Теория',pr='Практика',site='На главную',toc='Содержание',vid='Видео к уроку: теория в 9:00, практика в 18:00, {d}. Читать и делать упражнения можно уже сейчас.',vt='Смотреть теорию',vp='Смотреть практику',np='Дальше: практика',nt='Вернуться к теории',plan='План на 60 дней',done='Урок пройден',chk='Проверить',ok='Правильно!',no='Правильный ответ:',dia='Почти! Проверьте крючки и чёрточки.',again='Пока нет. Попробуйте ещё раз.',show='Показать ответ',score='Ваш результат: {a} из {b} ({p} %)',sc0='Здесь считаются ваши ответы: 0 из {b}',inp='Ваш ответ',foot='Независимый учебный проект. Упражнения и тексты авторские, это не официальные материалы экзамена.',priv='Конфиденциальность',mon=['января','февраля','марта'],sfx='Чешский за 60 дней'),
-en=dict(home='House 60',les='Lesson {n}',th='Theory',pr='Practice',site='Home',toc='Contents',vid='Videos for this lesson: theory at 9:00, practice at 18:00, {d}. You can read and do the exercises right now.',vt='Watch the theory',vp='Watch the practice',np='Next: practice',nt='Back to theory',plan='60-day plan',done='Lesson done',chk='Check',ok='Correct!',no='Correct answer:',dia='Almost! Check the hooks and strokes.',again='Not yet. Try again.',show='Show the answer',score='Your score: {a} of {b} ({p}%)',sc0='Your answers are counted here: 0 of {b}',inp='Your answer',foot='An independent learning project. Exercises and texts are our own; these are not official exam materials.',priv='Privacy',mon=['January','February','March'],sfx='Czech in 60 days'),
-vi=dict(home='Ngôi nhà 60',les='Bài {n}',th='Lý thuyết',pr='Thực hành',site='Trang chủ',toc='Mục lục',vid='Video của bài: lý thuyết lúc 9:00, thực hành lúc 18:00, {d}. Bạn có thể đọc và làm bài tập ngay bây giờ.',vt='Xem lý thuyết',vp='Xem thực hành',np='Tiếp theo: thực hành',nt='Quay lại lý thuyết',plan='Kế hoạch 60 ngày',done='Đã học xong bài',chk='Kiểm tra',ok='Đúng rồi!',no='Đáp án đúng:',dia='Gần đúng! Hãy kiểm tra lại các dấu.',again='Chưa đúng. Hãy thử lại.',show='Xem đáp án',score='Kết quả của bạn: {a} trên {b} ({p} %)',sc0='Câu trả lời của bạn được tính ở đây: 0 trên {b}',inp='Câu trả lời của bạn',foot='Dự án học tập độc lập. Bài tập và bài đọc do chúng tôi biên soạn, không phải tài liệu thi chính thức.',priv='Quyền riêng tư',mon=['tháng 1','tháng 2','tháng 3'],sfx='Tiếng Séc trong 60 ngày'))
+U=dict(uk=dict(all='Слухати діалог',zh='Натисніть на чеське слово або речення, і ви його почуєте.',home='Дім 60',les='Урок {n}',th='Теорія',pr='Практика',site='На головну',toc='Зміст',vid='Відео до уроку: теорія о 9:00, практика о 18:00, {d}. Читати й робити вправи можна вже зараз.',vt='Дивитися теорію',vp='Дивитися практику',np='Далі: практика',nt='Повернутися до теорії',plan='План на 60 днів',done='Урок пройдено',chk='Перевірити',ok='Правильно!',no='Правильна відповідь:',dia='Майже! Перевірте гачки й рисочки.',again='Ще ні. Спробуйте ще раз.',show='Показати відповідь',score='Ваш результат: {a} з {b} ({p} %)',sc0='Тут рахуються ваші відповіді: 0 з {b}',inp='Ваша відповідь',reset='Почати вправи спочатку',foot='Незалежний навчальний проєкт. Вправи й тексти авторські, це не офіційні матеріали іспиту.',priv='Приватність',mon=['січня','лютого','березня'],tab='',of='{n} з 60',sfx='Чеська за 60 днів'),
+ru=dict(all='Слушать диалог',zh='Нажмите на чешское слово или предложение, и вы его услышите.',home='Дом 60',les='Урок {n}',th='Теория',pr='Практика',site='На главную',toc='Содержание',vid='Видео к уроку: теория в 9:00, практика в 18:00, {d}. Читать и делать упражнения можно уже сейчас.',vt='Смотреть теорию',vp='Смотреть практику',np='Дальше: практика',nt='Вернуться к теории',plan='План на 60 дней',done='Урок пройден',chk='Проверить',ok='Правильно!',no='Правильный ответ:',dia='Почти! Проверьте крючки и чёрточки.',again='Пока нет. Попробуйте ещё раз.',show='Показать ответ',score='Ваш результат: {a} из {b} ({p} %)',sc0='Здесь считаются ваши ответы: 0 из {b}',inp='Ваш ответ',foot='Независимый учебный проект. Упражнения и тексты авторские, это не официальные материалы экзамена.',priv='Конфиденциальность',mon=['января','февраля','марта'],sfx='Чешский за 60 дней'),
+en=dict(all='Play the dialogue',zh='Tap any Czech word or sentence to hear it.',home='House 60',les='Lesson {n}',th='Theory',pr='Practice',site='Home',toc='Contents',vid='Videos for this lesson: theory at 9:00, practice at 18:00, {d}. You can read and do the exercises right now.',vt='Watch the theory',vp='Watch the practice',np='Next: practice',nt='Back to theory',plan='60-day plan',done='Lesson done',chk='Check',ok='Correct!',no='Correct answer:',dia='Almost! Check the hooks and strokes.',again='Not yet. Try again.',show='Show the answer',score='Your score: {a} of {b} ({p}%)',sc0='Your answers are counted here: 0 of {b}',inp='Your answer',foot='An independent learning project. Exercises and texts are our own; these are not official exam materials.',priv='Privacy',mon=['January','February','March'],sfx='Czech in 60 days'),
+vi=dict(all='Nghe hội thoại',zh='Bấm vào từ hoặc câu tiếng Séc để nghe.',home='Ngôi nhà 60',les='Bài {n}',th='Lý thuyết',pr='Thực hành',site='Trang chủ',toc='Mục lục',vid='Video của bài: lý thuyết lúc 9:00, thực hành lúc 18:00, {d}. Bạn có thể đọc và làm bài tập ngay bây giờ.',vt='Xem lý thuyết',vp='Xem thực hành',np='Tiếp theo: thực hành',nt='Quay lại lý thuyết',plan='Kế hoạch 60 ngày',done='Đã học xong bài',chk='Kiểm tra',ok='Đúng rồi!',no='Đáp án đúng:',dia='Gần đúng! Hãy kiểm tra lại các dấu.',again='Chưa đúng. Hãy thử lại.',show='Xem đáp án',score='Kết quả của bạn: {a} trên {b} ({p} %)',sc0='Câu trả lời của bạn được tính ở đây: 0 trên {b}',inp='Câu trả lời của bạn',foot='Dự án học tập độc lập. Bài tập và bài đọc do chúng tôi biên soạn, không phải tài liệu thi chính thức.',priv='Quyền riêng tư',mon=['tháng 1','tháng 2','tháng 3'],sfx='Tiếng Séc trong 60 ngày'))
 AV={'Nina':'nina','Daniel':'daniel','Petr':'petr','Tomáš':'tomas','Paní Nováková':'pani','Eva':'eva','Háček':'kot','Kocour Háček':'kot'}; COL=dict(nina='#ffcf5c',tomas='#8fe0d2',daniel='#b9e4bd',pani='#f3b7d2',petr='#ffd0b0',kot='#c9d4ff',eva='#b7ead9')
 def L_(s,l='uk'): return l if s.startswith('§') or re.search('[а-яіїєґ]',s,re.I) else 'cs'
 def inl(s):
@@ -44,7 +44,7 @@ def parse(src,l,part):
                 if last is not None and n!=last: side^=1
                 last=n; im=f'<img src="/img/c60/av-{a}.webp" alt="" width="52" height="52" loading="lazy" style="--c:{COL[a]}">' if a else f'<span class="ini" aria-hidden="true">{E(n[0])}</span>'
                 o+=f'<li class="{"b" if side else "a"}">{im}<div><b class="nm" lang="cs">{E(n)}</b><p lang="cs">{inl(c)}</p>{f"<small>{inl(u)}</small>" if u else ""}</div></li>'
-            out.append(f'<ul class="dlg">{o}</ul>'); continue
+            out.append(f'<div class="dw"><button type="button" class="all" hidden>{E(t["all"])}</button><ul class="dlg">{o}</ul></div>'); continue
         if s[0]=='?':
             k=s[1]; ttl=s[3:]; q=[]
             while i<len(lines) and lines[i].strip(): q.append([x.strip() for x in lines[i].strip().split('||')]); i+=1
@@ -68,6 +68,20 @@ def parse(src,l,part):
     for _,_,o in secs:
         if o and o[0].startswith('<figure') and not (len(o)>1 and o[1].startswith('<p>') and len(re.sub('<.+?>','',o[1]))>=170): o[0]=o[0].replace('class="ch ','class="ch row ',1)
     return meta,secs,nq
+Z=json.load(open(H+'/zvuk.json',encoding='utf-8')) if os.path.exists(H+'/zvuk.json') else {}
+BAD=re.compile(r'[а-яіїєґ_…*]|^-|\w-\w',re.I)
+def zv(body,used):
+    # чеські фрагменти з озвученням: data-z=хеш запису з наших відео, порожній = голос браузера
+    def f(m):
+        tag,at,inn=m[1],m[2],m[3]; t=html.unescape(re.sub(r'\s+',' ',re.sub('<.+?>','',inn))).strip(); ws=re.findall(r'[^\W\d_]+',t)
+        if t in Z: used.add(t); z=Z[t]
+        elif BAD.search(t) or not ws or any(len(w)<2 and w.lower() not in 'aiouváéíóúsz' for w in ws) or max(map(len,ws))<3 and len(ws)<3: return m[0]
+        else: z=''
+        return f'<{tag}{at} data-z="{z}">{inn}</{tag}>'
+    body=re.sub(r'<(td)( lang=cs class=k)>(.*?)</td>',f,body,flags=re.S)
+    body=re.sub(r'<(p)( lang="cs")>(.*?)</p>',f,body,flags=re.S)
+    body=re.sub(r'<(button)( type="button" lang="cs"[^>]*)>(.*?)</button>',f,body,flags=re.S)
+    return re.sub(r'<(span)( class="cz" lang="cs")>(.*?)</span>',f,body,flags=re.S)
 CSS=open(H+'/style.css',encoding='utf-8').read().split('/* сцена')[0]+open(H+'/lekce.css',encoding='utf-8').read(); JS=open(H+'/lekce.js',encoding='utf-8').read()
 def page(l,n,part):
     t=U[l]; f=f'{H}/lekce/{n:02d}.{part}.{l}.txt'; m,secs,nq=parse(open(f,encoding='utf-8').read(),l,f'{n:02d}.{part}'); u=f'{PX[l]}60dni/{n}/'; me=u+('praxe/' if part=='p' else '')
@@ -76,7 +90,7 @@ def page(l,n,part):
     vid=f'<p class="vn"><a class="btn main" href="https://youtu.be/{vb}" target="_blank" rel="noopener">{E(t["vt" if part=="t" else "vp"])}</a></p>' if vb else f'<p class="vn">{E(t["vid"].format(d=f"{dd.day} {t["mon"][dd.month-1]}"))}</p>'
     tabs=f'<nav class="tabs" aria-label="{E(t["les"].format(n=n))}"><a href="{u}"{" aria-current=page" if part=="t" else ""}>{t["th"]}</a><a href="{u}praxe/"{" aria-current=page" if part=="p" else ""}>{t["pr"]}</a></nav>'
     toc=''.join(f'<li><a href="#{a}">{inl(b)}</a></li>' for a,b,_ in secs)
-    body=''.join(f'<section class="s" id="{a}"><h2>{inl(b)}</h2>{"".join(o)}</section>' for a,b,o in secs)
+    body=''.join(f'<section class="s" id="{a}"><h2>{inl(b)}</h2>{zv("".join(o),set())}</section>' for a,b,o in secs)
     hp=PO[f'{n:02d}.{part}']['_hero']; his=''.join(f'<img src="/img/c60/{x}.webp" alt="">' for x in hp)
     ld=json.dumps({"@context":"https://schema.org","@type":"LearningResource","name":m['title'],"description":m['desc'],"inLanguage":[l,"cs"],"learningResourceType":"lesson","educationalLevel":"A1","isAccessibleForFree":True,"isPartOf":{"@type":"Course","name":"Čeština A2 za 60 dní","url":BASE+PX[l]+"60dni/"},"url":BASE+me},ensure_ascii=False)
     lg=''.join(f'<a href="{PX[x]}60dni/{n}/{"praxe/" if part=="p" else ""}" lang="{x}"{" aria-current=page" if x==l else ""}>{dict(uk="UA",ru="RU",en="EN",vi="VI")[x]}</a>' for x in ls) if len(ls)>1 else ''
@@ -103,6 +117,7 @@ def page(l,n,part):
 <main>
 <section class="lh"><div><p class="ln"><span>{n}</span>{E(t['les'].format(n=n))} / 60</p><p class="lcz" lang="cs">{E(m['cz'])}</p><h1>{E(m['title'].split('. ',1)[1])}</h1><p class="ld">{inl(m['lead'])}</p>{vid}</div><div class="lp" aria-hidden="true">{his}</div></section>
 {tabs}
+<p class="zh">{t['zh']}</p>
 <div class="cols"><aside class="toc"><details open><summary>{t['toc']}</summary><ol>{toc}</ol></details>{sc}</aside>
 <article>{body}
 <div class="end act">{end}<a class="btn" href="{PX[l]}60dni/#d{n}">{t['plan']}</a></div></article></div>
