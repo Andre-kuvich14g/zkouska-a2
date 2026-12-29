@@ -1,0 +1,416 @@
+{
+ "Úloha jedna. Uslyšíte pět krátkých dialogů. Ke každému dialogu vyberte jednu správnou odpověď A, B, C nebo D.": {
+  "uk": "Завдання один. Ви почуєте п’ять коротких діалогів. До кожного діалогу виберіть одну правильну відповідь A, B, C або D.",
+  "ru": "Задание один. Вы услышите пять коротких диалогов. К каждому диалогу выберите один правильный ответ A, B, C или D.",
+  "en": "Task one. You will hear five short dialogues. For each dialogue choose one correct answer A, B, C or D.",
+  "vi": "Bài một. Bạn sẽ nghe năm đoạn hội thoại ngắn. Với mỗi đoạn, chọn một đáp án đúng A, B, C hoặc D."
+ },
+ "Číslo 1.": {
+  "uk": "Номер 1.",
+  "ru": "Номер 1.",
+  "en": "Number 1.",
+  "vi": "Câu 1."
+ },
+ "Číslo 2.": {
+  "uk": "Номер 2.",
+  "ru": "Номер 2.",
+  "en": "Number 2.",
+  "vi": "Câu 2."
+ },
+ "Číslo 3.": {
+  "uk": "Номер 3.",
+  "ru": "Номер 3.",
+  "en": "Number 3.",
+  "vi": "Câu 3."
+ },
+ "Číslo 4.": {
+  "uk": "Номер 4.",
+  "ru": "Номер 4.",
+  "en": "Number 4.",
+  "vi": "Câu 4."
+ },
+ "Číslo 5.": {
+  "uk": "Номер 5.",
+  "ru": "Номер 5.",
+  "en": "Number 5.",
+  "vi": "Câu 5."
+ },
+ "Úloha dvě. Uslyšíte pět krátkých oznámení. Ke každému vyberte jednu správnou odpověď A, B, C nebo D.": {
+  "uk": "Завдання два. Ви почуєте п’ять коротких оголошень. До кожного виберіть одну правильну відповідь A, B, C або D.",
+  "ru": "Задание два. Вы услышите пять коротких объявлений. К каждому выберите один правильный ответ A, B, C или D.",
+  "en": "Task two. You will hear five short announcements. For each one choose one correct answer A, B, C or D.",
+  "vi": "Bài hai. Bạn sẽ nghe năm thông báo ngắn. Với mỗi thông báo, chọn một đáp án đúng A, B, C hoặc D."
+ },
+ "Číslo 6.": {
+  "uk": "Номер 6.",
+  "ru": "Номер 6.",
+  "en": "Number 6.",
+  "vi": "Câu 6."
+ },
+ "Číslo 7.": {
+  "uk": "Номер 7.",
+  "ru": "Номер 7.",
+  "en": "Number 7.",
+  "vi": "Câu 7."
+ },
+ "Číslo 8.": {
+  "uk": "Номер 8.",
+  "ru": "Номер 8.",
+  "en": "Number 8.",
+  "vi": "Câu 8."
+ },
+ "Číslo 9.": {
+  "uk": "Номер 9.",
+  "ru": "Номер 9.",
+  "en": "Number 9.",
+  "vi": "Câu 9."
+ },
+ "Číslo 10.": {
+  "uk": "Номер 10.",
+  "ru": "Номер 10.",
+  "en": "Number 10.",
+  "vi": "Câu 10."
+ },
+ "Úloha tři. Uslyšíte pět krátkých textů. Ke každému textu vyberte správnou možnost A až G. Dvě možnosti jsou navíc.": {
+  "uk": "Завдання три. Ви почуєте п’ять коротких текстів. До кожного тексту виберіть правильний варіант від A до G. Два варіанти зайві.",
+  "ru": "Задание три. Вы услышите пять коротких текстов. К каждому тексту выберите правильный вариант от A до G. Два варианта лишние.",
+  "en": "Task three. You will hear five short texts. For each text choose the correct option A to G. Two options are extra.",
+  "vi": "Bài ba. Bạn sẽ nghe năm đoạn ngắn. Với mỗi đoạn, chọn phương án đúng từ A đến G. Có hai phương án thừa."
+ },
+ "Číslo 11.": {
+  "uk": "Номер 11.",
+  "ru": "Номер 11.",
+  "en": "Number 11.",
+  "vi": "Câu 11."
+ },
+ "Číslo 12.": {
+  "uk": "Номер 12.",
+  "ru": "Номер 12.",
+  "en": "Number 12.",
+  "vi": "Câu 12."
+ },
+ "Číslo 13.": {
+  "uk": "Номер 13.",
+  "ru": "Номер 13.",
+  "en": "Number 13.",
+  "vi": "Câu 13."
+ },
+ "Číslo 14.": {
+  "uk": "Номер 14.",
+  "ru": "Номер 14.",
+  "en": "Number 14.",
+  "vi": "Câu 14."
+ },
+ "Číslo 15.": {
+  "uk": "Номер 15.",
+  "ru": "Номер 15.",
+  "en": "Number 15.",
+  "vi": "Câu 15."
+ },
+ "Úloha čtyři. Uslyšíte pět krátkých dialogů. Ke každému dialogu vyberte správný obrázek A až F. Jeden obrázek je navíc.": {
+  "uk": "Завдання чотири. Ви почуєте п’ять коротких діалогів. До кожного діалогу виберіть правильну картинку від A до F. Одна картинка зайва.",
+  "ru": "Задание четыре. Вы услышите пять коротких диалогов. К каждому диалогу выберите правильную картинку от A до F. Одна картинка лишняя.",
+  "en": "Task four. You will hear five short dialogues. For each dialogue choose the correct picture A to F. One picture is extra.",
+  "vi": "Bài bốn. Bạn sẽ nghe năm đoạn hội thoại ngắn. Với mỗi đoạn, chọn hình đúng từ A đến F. Có một hình thừa."
+ },
+ "Číslo 16.": {
+  "uk": "Номер 16.",
+  "ru": "Номер 16.",
+  "en": "Number 16.",
+  "vi": "Câu 16."
+ },
+ "Číslo 17.": {
+  "uk": "Номер 17.",
+  "ru": "Номер 17.",
+  "en": "Number 17.",
+  "vi": "Câu 17."
+ },
+ "Číslo 18.": {
+  "uk": "Номер 18.",
+  "ru": "Номер 18.",
+  "en": "Number 18.",
+  "vi": "Câu 18."
+ },
+ "Číslo 19.": {
+  "uk": "Номер 19.",
+  "ru": "Номер 19.",
+  "en": "Number 19.",
+  "vi": "Câu 19."
+ },
+ "Číslo 20.": {
+  "uk": "Номер 20.",
+  "ru": "Номер 20.",
+  "en": "Number 20.",
+  "vi": "Câu 20."
+ },
+ "Úloha pět. Uslyšíte hlasovou zprávu. Doplňte pět informací.": {
+  "uk": "Завдання п’ять. Ви почуєте голосове повідомлення. Доповніть п’ять відомостей.",
+  "ru": "Задание пять. Вы услышите голосовое сообщение. Дополните пять сведений.",
+  "en": "Task five. You will hear a voice message. Fill in five pieces of information.",
+  "vi": "Bài năm. Bạn sẽ nghe một tin nhắn thoại. Điền năm thông tin."
+ },
+ "Ještě jednou.": {
+  "uk": "Ще раз.",
+  "ru": "Ещё раз.",
+  "en": "Once more.",
+  "vi": "Nghe lại lần nữa."
+ },
+ "To je konec testu. Spočítejte si body. Za každou správnou odpověď máte jeden bod. Celou zkoušku si můžete zdarma vyzkoušet na webu Zkouška A2 nanečisto. Odkaz najdete v popisu videa. Audiokurz Zkouška A2 do sluchátek si můžete koupit, odkaz je v popisu. Každý den nový kvíz najdete na našem Telegramu. A odebírejte kanál, každý den je tu nové video.": {
+  "uk": "Це кінець тесту. Порахуйте бали: за кожну правильну відповідь — один бал. Увесь іспит можна безкоштовно спробувати на сайті Zkouška A2 nanečisto, посилання в описі. Аудіокурс «Zkouška A2 do sluchátek» можна купити, посилання в описі. Щодня новий квіз у нашому Telegram. І підписуйтеся на канал! Посилання є в описі відео. Аудіокурс «Zkouška A2 do sluchátek» можна купити, посилання в описі. Щодня нова вікторина — у нашому Telegram. І підписуйтеся на канал: тут щодня нове відео.",
+  "ru": "Это конец теста. Посчитайте баллы: за каждый правильный ответ — один балл. Весь экзамен можно бесплатно попробовать на сайте Zkouška A2 nanečisto, ссылка в описании. Аудиокурс «Zkouška A2 do sluchátek» можно купить, ссылка в описании. Каждый день новый квиз в нашем Telegram. И подписывайтесь на канал! Ссылка в описании видео. Аудиокурс «Zkouška A2 do sluchátek» можно купить, ссылка в описании. Каждый день новая викторина — в нашем Telegram. И подписывайтесь на канал: здесь каждый день новое видео.",
+  "en": "That's the end of the test. Count your points: one point for each correct answer. You can try the whole exam free on the Zkouška A2 nanečisto website, link in the description. You can buy the audio course “Zkouška A2 do sluchátek”, link in the description. A new quiz every day on our Telegram. And subscribe! The link is in the video description. You can buy the audio course “Zkouška A2 do sluchátek” – the link is in the description. A new quiz every day on our Telegram. And subscribe – there is a new video here every day.",
+  "vi": "Bài thi kết thúc. Hãy tính điểm: mỗi câu đúng một điểm. Bạn có thể thi thử toàn bộ miễn phí trên trang Zkouška A2 nanečisto, link trong mô tả. Có thể mua khóa audio “Zkouška A2 do sluchátek”, link trong mô tả. Mỗi ngày một câu đố mới trên Telegram. Và hãy đăng ký kênh! Đường link có trong phần mô tả video. Bạn có thể mua khóa học audio “Zkouška A2 do sluchátek”, link trong phần mô tả. Mỗi ngày có câu đố mới trên Telegram của chúng tôi. Và hãy đăng ký kênh, mỗi ngày đều có video mới."
+ },
+ "Poslech. Uslyšíte pět úloh. Každou nahrávku uslyšíte dvakrát. Připravte si papír a tužku.": {
+  "uk": "Аудіювання. Ви почуєте п'ять завдань. Кожен запис прозвучить двічі. Приготуйте папір і олівець.",
+  "ru": "Аудирование. Вы услышите пять заданий. Каждая запись прозвучит дважды. Приготовьте бумагу и карандаш.",
+  "en": "Listening. You will hear five tasks. Each recording is played twice. Get a piece of paper and a pencil.",
+  "vi": "Phần nghe. Bạn sẽ nghe năm bài. Mỗi đoạn nghe hai lần. Hãy chuẩn bị giấy và bút chì."
+ },
+ "Dneska mají svíčkovou a guláš.": {
+  "uk": "Сьогодні в них свічкова і гуляш.",
+  "ru": "Сегодня у них свичкова и гуляш.",
+  "en": "Today they have svíčková and goulash.",
+  "vi": "Hôm nay họ có món svíčková và goulash."
+ },
+ "Maso nejím, jsem vegetariánka.": {
+  "uk": "Я не їм м'яса, я вегетаріанка.",
+  "ru": "Я не ем мясо, я вегетарианка.",
+  "en": "I don't eat meat, I'm a vegetarian.",
+  "vi": "Tôi không ăn thịt, tôi ăn chay."
+ },
+ "Tak smažený sýr?": {
+  "uk": "То, може, смажений сир?",
+  "ru": "Тогда жареный сыр?",
+  "en": "How about fried cheese, then?",
+  "vi": "Vậy phô mai chiên nhé?"
+ },
+ "Ano, ten si dám, s hranolky.": {
+  "uk": "Так, його візьму, з картоплею фрі.",
+  "ru": "Да, его возьму, с картошкой фри.",
+  "en": "Yes, I'll have that, with chips.",
+  "vi": "Vâng, tôi lấy món đó, với khoai tây chiên."
+ },
+ "Babička bude mít v neděli narozeniny.": {
+  "uk": "У бабусі в неділю день народження.",
+  "ru": "У бабушки в воскресенье день рождения.",
+  "en": "It's Grandma's birthday on Sunday.",
+  "vi": "Chủ nhật này là sinh nhật bà."
+ },
+ "Kolik jí bude? Sedmdesát pět?": {
+  "uk": "Скільки їй буде? Сімдесят п'ять?",
+  "ru": "Сколько ей будет? Семьдесят пять?",
+  "en": "How old will she be? Seventy-five?",
+  "vi": "Bà bao nhiêu tuổi? Bảy mươi lăm à?"
+ },
+ "Ne, už osmdesát!": {
+  "uk": "Ні, вже вісімдесят!",
+  "ru": "Нет, уже восемьдесят!",
+  "en": "No, eighty already!",
+  "vi": "Không, tám mươi rồi!"
+ },
+ "To je krásné, uděláme velkou oslavu.": {
+  "uk": "Чудово, влаштуємо велике свято.",
+  "ru": "Прекрасно, устроим большой праздник.",
+  "en": "That's lovely, we'll have a big party.",
+  "vi": "Tuyệt quá, chúng ta sẽ làm tiệc lớn."
+ },
+ "Co děláš teď? Pořád jsi kuchař?": {
+  "uk": "Що ти зараз робиш? Досі працюєш кухарем?",
+  "ru": "Чем ты сейчас занимаешься? Всё ещё повар?",
+  "en": "What are you doing now? Are you still a cook?",
+  "vi": "Bây giờ bạn làm gì? Vẫn là đầu bếp à?"
+ },
+ "Ne, teď pracuju na stavbě. Stavíme nový dům v centru.": {
+  "uk": "Ні, тепер працюю на будівництві. Будуємо новий дім у центрі.",
+  "ru": "Нет, теперь работаю на стройке. Строим новый дом в центре.",
+  "en": "No, I work in construction now. We're building a new house in the centre.",
+  "vi": "Không, giờ tôi làm xây dựng. Chúng tôi đang xây nhà mới ở trung tâm."
+ },
+ "Je to těžká práce?": {
+  "uk": "Це важка робота?",
+  "ru": "Это тяжёлая работа?",
+  "en": "Is it hard work?",
+  "vi": "Công việc có nặng không?"
+ },
+ "Ano, ale mám lepší plat.": {
+  "uk": "Так, але в мене краща зарплата.",
+  "ru": "Да, но у меня зарплата лучше.",
+  "en": "Yes, but the pay is better.",
+  "vi": "Có, nhưng lương tốt hơn."
+ },
+ "Nepojedeš k doktorovi v pondělí?": {
+  "uk": "Ти не їдеш до лікаря в понеділок?",
+  "ru": "Ты не едешь к врачу в понедельник?",
+  "en": "Aren't you going to the doctor on Monday?",
+  "vi": "Thứ Hai bạn không đi bác sĩ à?"
+ },
+ "V pondělí neordinuje. Měla jsem jít ve středu, ale termín se změnil.": {
+  "uk": "У понеділок він не приймає. Я мала йти в середу, але час змінився.",
+  "ru": "В понедельник он не принимает. Я должна была идти в среду, но время изменилось.",
+  "en": "He has no surgery on Monday. I was supposed to go on Wednesday, but the appointment changed.",
+  "vi": "Thứ Hai bác sĩ không khám. Đáng lẽ tôi đi thứ Tư, nhưng lịch hẹn đã đổi."
+ },
+ "Na kdy?": {
+  "uk": "На коли?",
+  "ru": "На когда?",
+  "en": "To when?",
+  "vi": "Đổi sang khi nào?"
+ },
+ "Na čtvrtek v deset.": {
+  "uk": "На четвер, на десяту.",
+  "ru": "На четверг, на десять.",
+  "en": "To Thursday at ten.",
+  "vi": "Sang thứ Năm lúc mười giờ."
+ },
+ "Kup prosím ovoce, třeba jablka.": {
+  "uk": "Купи, будь ласка, фруктів, наприклад яблук.",
+  "ru": "Купи, пожалуйста, фруктов, например яблок.",
+  "en": "Please buy some fruit, maybe apples.",
+  "vi": "Mua giúp em ít hoa quả, ví dụ táo."
+ },
+ "Jablka máme ještě doma. Hrušky nemáš ráda.": {
+  "uk": "Яблука ще є вдома. Груш ти не любиш.",
+  "ru": "Яблоки ещё есть дома. Груши ты не любишь.",
+  "en": "We still have apples at home. You don't like pears.",
+  "vi": "Táo ở nhà vẫn còn. Lê thì em không thích."
+ },
+ "Tak pomeranče, jsou zdravé.": {
+  "uk": "То апельсини, вони корисні.",
+  "ru": "Тогда апельсины, они полезные.",
+  "en": "Oranges, then, they're healthy.",
+  "vi": "Vậy cam nhé, cam tốt cho sức khỏe."
+ },
+ "Dobře, koupím kilo pomerančů.": {
+  "uk": "Добре, куплю кілограм апельсинів.",
+  "ru": "Хорошо, куплю килограмм апельсинов.",
+  "en": "All right, I'll buy a kilo of oranges.",
+  "vi": "Được, anh sẽ mua một cân cam."
+ },
+ "Nová kniha oblíbené autorky je v našem knihkupectví za dvě stě devadesát devět korun. Brzy bude i elektronická verze za sto devadesát devět korun.": {
+  "uk": "Нова книга улюбленої авторки в нашій книгарні коштує двісті дев'яносто дев'ять крон. Незабаром буде й електронна версія за сто дев'яносто дев'ять крон.",
+  "ru": "Новая книга любимой писательницы в нашем книжном магазине стоит двести девяносто девять крон. Скоро будет и электронная версия за сто девяносто девять крон.",
+  "en": "The new book by a favourite author is in our bookshop for 299 crowns. An electronic version for 199 crowns is coming soon.",
+  "vi": "Sách mới của nữ tác giả được yêu thích có tại hiệu sách chúng tôi với giá 299 korun. Sắp có cả bản điện tử giá 199 korun."
+ },
+ "Kvůli dešti je dnešní trh výjimečně ve sportovní hale, ne na náměstí. Prodejci tam budou od osmi do dvanácti.": {
+  "uk": "Через дощ сьогоднішній ринок, як виняток, у спортивній залі, а не на площі. Продавці будуть там з восьмої до дванадцятої.",
+  "ru": "Из-за дождя сегодняшний рынок в виде исключения в спортивном зале, а не на площади. Продавцы будут там с восьми до двенадцати.",
+  "en": "Because of the rain, today's market is exceptionally in the sports hall, not on the square. The sellers will be there from eight to twelve.",
+  "vi": "Vì trời mưa, hôm nay chợ họp trong nhà thi đấu chứ không ở quảng trường. Người bán có mặt từ tám đến mười hai giờ."
+ },
+ "Od pondělí autobus číslo pět nejezdí na zastávku Hřbitov. Na zastávky Nádraží, Poliklinika a Sídliště jezdí normálně.": {
+  "uk": "З понеділка автобус номер п'ять не їздить на зупинку Hřbitov. На зупинки Nádraží, Poliklinika і Sídliště їздить як завжди.",
+  "ru": "С понедельника автобус номер пять не ездит на остановку Hřbitov. На остановки Nádraží, Poliklinika и Sídliště ездит как обычно.",
+  "en": "From Monday, bus number five does not go to the Hřbitov stop. It runs normally to Nádraží, Poliklinika and Sídliště.",
+  "vi": "Từ thứ Hai xe buýt số năm không đến bến Hřbitov. Các bến Nádraží, Poliklinika và Sídliště vẫn chạy bình thường."
+ },
+ "Milé děti, dnes je ke svačině koláč a mléko. Ovoce a jogurt budou zítra.": {
+  "uk": "Любі діти, сьогодні на полуденок пиріг і молоко. Фрукти та йогурт будуть завтра.",
+  "ru": "Дорогие дети, сегодня на полдник пирог и молоко. Фрукты и йогурт будут завтра.",
+  "en": "Dear children, today's snack is cake and milk. Fruit and yoghurt will be tomorrow.",
+  "vi": "Các cháu thân mến, bữa phụ hôm nay có bánh và sữa. Hoa quả và sữa chua sẽ có ngày mai."
+ },
+ "Vážení diváci, dnešní představení začíná v devatenáct hodin, ne v osmnáct, jak bylo na vstupenkách. Divadlo otevře v osmnáct hodin.": {
+  "uk": "Шановні глядачі, сьогоднішня вистава починається о дев'ятнадцятій, а не о вісімнадцятій, як було на квитках. Театр відчиниться о вісімнадцятій.",
+  "ru": "Уважаемые зрители, сегодняшний спектакль начинается в девятнадцать часов, а не в восемнадцать, как было на билетах. Театр откроется в восемнадцать часов.",
+  "en": "Dear audience, today's performance starts at 7 pm, not at 6 pm as printed on the tickets. The theatre opens at 6 pm.",
+  "vi": "Kính thưa quý khán giả, buổi diễn hôm nay bắt đầu lúc 19 giờ, không phải 18 giờ như ghi trên vé. Nhà hát mở cửa lúc 18 giờ."
+ },
+ "Jsem Mykyta. Firma, kde jsem pracoval, zavřela. Teď už dva měsíce hledám novou práci.": {
+  "uk": "Я Микита. Фірма, де я працював, закрилася. Уже два місяці шукаю нову роботу.",
+  "ru": "Я Никита. Фирма, где я работал, закрылась. Уже два месяца ищу новую работу.",
+  "en": "I'm Mykyta. The company I worked for closed down. I've been looking for a new job for two months.",
+  "vi": "Tôi là Mykyta. Công ty tôi làm đã đóng cửa. Hai tháng nay tôi đang tìm việc mới."
+ },
+ "Jsem Diana. Majitel bytu ho prodal a my musíme do konce měsíce odejít. Nový byt jsme ještě nenašli.": {
+  "uk": "Я Діана. Власник продав квартиру, і ми маємо до кінця місяця виїхати. Нової квартири ще не знайшли.",
+  "ru": "Я Диана. Владелец продал квартиру, и мы должны до конца месяца выехать. Новую квартиру ещё не нашли.",
+  "en": "I'm Diana. The owner sold the flat and we have to leave by the end of the month. We haven't found a new one yet.",
+  "vi": "Tôi là Diana. Chủ nhà đã bán căn hộ và chúng tôi phải đi trước cuối tháng. Chúng tôi chưa tìm được căn hộ mới."
+ },
+ "Jsem Pedro. Ráno moje auto nenastartovalo. Teď je v servisu a já musím jezdit autobusem.": {
+  "uk": "Я Педро. Вранці моя машина не завелася. Тепер вона в сервісі, а я мушу їздити автобусом.",
+  "ru": "Я Педро. Утром моя машина не завелась. Теперь она в сервисе, а я должен ездить на автобусе.",
+  "en": "I'm Pedro. My car didn't start this morning. Now it's at the garage and I have to go by bus.",
+  "vi": "Tôi là Pedro. Sáng nay xe tôi không nổ máy. Giờ xe ở xưởng còn tôi phải đi xe buýt."
+ },
+ "Jsem Anna. Pracuju na dvě směny a mám tři děti. Nemám čas na nic, ani na spaní.": {
+  "uk": "Я Анна. Працюю у дві зміни і маю трьох дітей. Не маю часу ні на що, навіть на сон.",
+  "ru": "Я Анна. Работаю в две смены, и у меня трое детей. Нет времени ни на что, даже на сон.",
+  "en": "I'm Anna. I work two shifts and have three children. I have no time for anything, not even sleep.",
+  "vi": "Tôi là Anna. Tôi làm hai ca và có ba con. Tôi không có thời gian cho việc gì, kể cả ngủ."
+ },
+ "Jsem Ivan. Ve vlaku mi někdo ukradl tašku s pasem a povolením k pobytu. Musím na policii a na úřad.": {
+  "uk": "Я Іван. У поїзді в мене вкрали сумку з паспортом і дозволом на проживання. Мушу йти в поліцію та в установу.",
+  "ru": "Я Иван. В поезде у меня украли сумку с паспортом и видом на жительство. Должен идти в полицию и в ведомство.",
+  "en": "I'm Ivan. Someone stole my bag with my passport and residence permit on the train. I have to go to the police and the office.",
+  "vi": "Tôi là Ivan. Trên tàu có người lấy trộm túi của tôi có hộ chiếu và giấy phép cư trú. Tôi phải đến công an và cơ quan."
+ },
+ "Chceme jít bruslit. Kde je tady stadion?": {
+  "uk": "Ми хочемо піти на ковзани. Де тут стадіон?",
+  "ru": "Мы хотим пойти на каток. Где здесь стадион?",
+  "en": "We want to go skating. Where is the stadium here?",
+  "vi": "Chúng tôi muốn đi trượt băng. Sân ở đâu?"
+ },
+ "Zimní stadion je u řeky.": {
+  "uk": "Зимовий стадіон біля річки.",
+  "ru": "Зимний стадион у реки.",
+  "en": "The ice rink is by the river.",
+  "vi": "Sân băng ở cạnh sông."
+ },
+ "Potřebuju noviny a jízdenku na tramvaj.": {
+  "uk": "Мені потрібні газета і квиток на трамвай.",
+  "ru": "Мне нужны газета и билет на трамвай.",
+  "en": "I need a newspaper and a tram ticket.",
+  "vi": "Tôi cần tờ báo và vé tàu điện."
+ },
+ "Trafika je hned na rohu.": {
+  "uk": "Кіоск одразу на розі.",
+  "ru": "Киоск сразу на углу.",
+  "en": "The newsagent's is right on the corner.",
+  "vi": "Quầy báo ngay ở góc phố."
+ },
+ "Je takové horko, chceme se jít koupat. Kde je koupaliště?": {
+  "uk": "Така спека, ми хочемо піти купатися. Де купальня?",
+  "ru": "Такая жара, мы хотим пойти купаться. Где купальня?",
+  "en": "It's so hot, we want to go swimming. Where is the swimming pool?",
+  "vi": "Nóng quá, chúng tôi muốn đi bơi. Bể bơi ngoài trời ở đâu?"
+ },
+ "Za lesem, je tam velký bazén.": {
+  "uk": "За лісом, там великий басейн.",
+  "ru": "За лесом, там большой бассейн.",
+  "en": "Behind the forest, there's a big pool.",
+  "vi": "Sau khu rừng, ở đó có bể bơi lớn."
+ },
+ "Máme lístky na operu. Jak se dostaneme do divadla?": {
+  "uk": "У нас квитки на оперу. Як дістатися до театру?",
+  "ru": "У нас билеты на оперу. Как добраться до театра?",
+  "en": "We have tickets for the opera. How do we get to the theatre?",
+  "vi": "Chúng tôi có vé opera. Đến nhà hát đi thế nào?"
+ },
+ "Je to na náměstí, budova se zlatou střechou.": {
+  "uk": "Це на площі, будівля із золотим дахом.",
+  "ru": "Это на площади, здание с золотой крышей.",
+  "en": "It's on the square, the building with the golden roof.",
+  "vi": "Ở quảng trường, tòa nhà có mái vàng."
+ },
+ "Musím vrátit knihy. Kde je tady knihovna?": {
+  "uk": "Мушу повернути книжки. Де тут бібліотека?",
+  "ru": "Мне нужно вернуть книги. Где здесь библиотека?",
+  "en": "I have to return some books. Where is the library here?",
+  "vi": "Tôi phải trả sách. Thư viện ở đâu?"
+ },
+ "V kulturním domě, v prvním patře.": {
+  "uk": "У будинку культури, на другому поверсі (1. patro).",
+  "ru": "В доме культуры, на втором этаже (1. patro).",
+  "en": "In the community centre, on the first floor.",
+  "vi": "Trong nhà văn hóa, ở tầng một (trên tầng trệt)."
+ },
+ "Ahoj Olegu, tady Táňa. Přijedu za vámi na návštěvu! Přiletím do Prahy ve čtvrtek sedmnáctého září. Letadlo přistane v šest hodin dvacet minut večer. Přiletím z Varšavy, číslo letu je LO pět set dvacet sedm. Prosím tě, přijeď pro mě na letiště, budu mít dva velké kufry. Zůstanu u vás deset dní. Kdyby něco, moje polské číslo je plus čtyřicet osm, pět jedna dva, tři čtyři pět, šest sedm osm. Moc se těším!": {
+  "uk": "Привіт, Олеже, це Таня. Приїду до вас у гості! Прилечу до Праги в четвер, сімнадцятого вересня. Літак сідає о шостій двадцять вечора. Лечу з Варшави, номер рейсу LO 527. Будь ласка, приїдь по мене в аеропорт, у мене будуть дві великі валізи. Побуду у вас десять днів. Якщо що, мій польський номер: +48 512 345 678. Дуже чекаю!",
+  "ru": "Привет, Олег, это Таня. Приеду к вам в гости! Прилечу в Прагу в четверг, семнадцатого сентября. Самолёт садится в шесть двадцать вечера. Лечу из Варшавы, номер рейса LO 527. Пожалуйста, приезжай за мной в аэропорт, у меня будут два больших чемодана. Пробуду у вас десять дней. Если что, мой польский номер: +48 512 345 678. Очень жду!",
+  "en": "Hi Oleg, it's Táňa. I'm coming to visit you! I'm flying to Prague on Thursday 17 September. The plane lands at 6:20 pm. I'm flying from Warsaw, flight number LO 527. Please pick me up at the airport, I'll have two big suitcases. I'll stay with you for ten days. Just in case, my Polish number is +48 512 345 678. I can't wait!",
+  "vi": "Chào Oleg, Táňa đây. Mình sẽ đến chơi! Mình bay đến Praha thứ Năm ngày 17 tháng 9. Máy bay hạ cánh lúc 6 giờ 20 tối. Mình bay từ Warszawa, số chuyến LO 527. Làm ơn ra sân bay đón mình, mình có hai vali to. Mình ở lại mười ngày. Có gì thì số Ba Lan của mình là +48 512 345 678. Mong gặp lắm!"
+ }
+}
