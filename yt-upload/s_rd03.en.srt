@@ -1,0 +1,23 @@
+1
+00:00:01,500 --> 00:00:03,020
+Where do you work?
+
+2
+00:00:06,020 --> 00:00:10,141
+I work in a warehouse. I load and unload goods.
+
+3
+00:00:10,841 --> 00:00:12,686
+How long have you been learning Czech?
+
+4
+00:00:15,686 --> 00:00:21,107
+I have been learning Czech for three years. First I took a course, now I learn on my own online.
+
+5
+00:00:21,807 --> 00:00:23,096
+Where are you from?
+
+6
+00:00:26,096 --> 00:00:30,078
+I am from Ukraine, from Kyiv. I have lived in Czechia for five years.

@@ -1,0 +1,23 @@
+1
+00:00:01,500 --> 00:00:03,020
+Kde pracujete?
+
+2
+00:00:06,020 --> 00:00:10,141
+Pracuju ve skladu jako skladník. Nakládám a vykládám zboží.
+
+3
+00:00:10,841 --> 00:00:12,686
+Jak dlouho se učíte česky?
+
+4
+00:00:15,686 --> 00:00:21,107
+Česky se učím tři roky. Nejdřív jsem chodil na kurz, teď se učím sám z internetu.
+
+5
+00:00:21,807 --> 00:00:23,096
+Odkud jste?
+
+6
+00:00:26,096 --> 00:00:30,078
+Jsem z Ukrajiny, z Kyjeva. V Česku žiju pět let.
