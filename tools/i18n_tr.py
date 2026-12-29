@@ -1068,4 +1068,6 @@ T += [  # 23.12
 ("🏠 «Дім 60»: відкрито перший урок самовчителя.", "🏠 “House 60”: the first textbook lesson is open.", "🏠 «Дом 60»: открыт первый урок самоучителя.", "🏠 “Ngôi nhà 60”: đã mở bài đầu tiên của sách tự học."),
 ("Абетка, вимова, наголос, перші фрази та 136 вправ із перевіркою. Безкоштовно.", "Alphabet, pronunciation, stress, first phrases and 136 self-checking exercises. Free.", "Алфавит, произношение, ударение, первые фразы и 136 упражнений с проверкой. Бесплатно.", "Bảng chữ cái, phát âm, trọng âm, những câu đầu tiên và 136 bài tập tự kiểm tra. Miễn phí."),
 ("📖 Відкрити урок 1", "📖 Open lesson 1", "📖 Открыть урок 1", "📖 Mở bài 1"),
+("🎧 Poslech-тест 13/20: новий тест на аудіювання.", "🎧 Listening test 13/20: a new full test.", "🎧 Poslech-тест 13/20: новый тест по аудированию.", "🎧 Bài nghe 13/20: đề nghe mới."),
+("5 завдань, 25 питань, кожен запис двічі, відповіді з текстом. 16 хвилин.", "5 tasks, 25 questions, every recording twice, answers with transcripts. 16 minutes.", "5 заданий, 25 вопросов, каждая запись дважды, ответы с текстом. 16 минут.", "5 bài, 25 câu, mỗi đoạn nghe hai lần, đáp án kèm lời thoại. 16 phút."),
 ]
