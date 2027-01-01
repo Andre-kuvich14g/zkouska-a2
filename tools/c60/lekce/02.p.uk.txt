@@ -1,0 +1,477 @@
+@title Урок 2. Jsem, jsi, je: практика
+@cz Kdo je kdo?
+@desc Практика до уроку 2 чеської з нуля: дієслово být, заперечення, запитання, ty чи vy, звідки ви. Вправи з автоматичною перевіркою, діалоги, візитки, листівка, диктант і представлення себе. З відповідями.
+@lead Вечірка в кав'ярні Даніела. На кожному гостеві картка з ім'ям, але хтось їх переплутав. П'ять столів — п'ять рівнів. Щоб повернути всім імена, треба говорити, читати й писати чеською.
+
+## pravidla | Як грати
+> Nina: Dobrý večer! Já jsem... paní Nováková? = Добрий вечір! Я... пані Новакова?
+> Paní Nováková: A já jsem Petr! = А я Петро!
+> Petr: Já nejsem Nina! = Я не Ніна!
+> Tomáš: Jména nejsou v pořádku. Kdo je kdo? = З іменами безлад. Хто є хто?
+
+Обирайте відповідь або пишіть її в поле: сторінка одразу покаже, чи правильно, і порахує бали. Кнопки з чеськими літерами — під полем. Натискайте на чеські слова й слухайте, а потім повторюйте **вголос**. Відповідаєте за персонажів, але наприкінці представите себе самі.
+
+## level1 | 1-й стіл. Rychlé odpovědi: швидкі відповіді
+Що ви скажете? Читайте ситуацію й не думайте довше чотирьох секунд.
+
+?c Десять ситуацій
+Ви дуже голодні. || Mám hlad!* / Je mi hlad! / Jsem hlad! || Голод ми «маємо»: {Mám hlad}.
+Вікно відчинене, надворі сніг. || Mám zima! / Je mi zima!* / Jsem zima! || «Мені холодно» — {Je mi zima}.
+У трамваї ви наступили комусь на ногу. || Promiňte!* / Prosím! / Těší mě! || «Вибачте!»
+Людина говорить дуже швидко. || Dobrou chuť! / Pomalu, prosím!* / To nevadí! || «Повільно, будь ласка!»
+Вам кажуть: Jsem Petr. || Těší mě!* / Není zač! / Dobrou noc! || «Приємно познайомитися!»
+Ви хочете пити. || Mám žízeň!* / Mám hlad! / Je mi dobře! || {Žízeň} — спрага.
+Друг каже: Promiň! || To nevadí!* / Na zdraví! / Děkuji! || «Нічого страшного!»
+Суп уже на столі. || Hezký den! / Dobrou chuť!* / Těší mě! || «Смачного!»
+Гість стоїть у дверях. || Pojďte dál!* / Na shledanou! / Nerozumím. || «Заходьте!»
+Ви не дочули. || Prosím?* / Prosím! / Promiň! || З голосом угору: «Перепрошую, що?»
+
+### Де Гачек?
+?c Оберіть правильне слово
+Гачек на даху. Je … || nahoře!* / dole! / uvnitř! || {Nahoře} — нагорі.
+Гачек у підвалі. Je … || venku! / dole!* / nahoře! || {Dole} — внизу.
+Гачек гуляє в снігу. Je … || doma! / uvnitř! / venku!* || {Venku} — надворі.
+Гачек спить на своєму дивані. Je … || doma!* / v práci! / tam! || {Doma} — удома.
+Гачек просто перед вами. Je … || tady!* / tam! / venku! || {Tady} — тут, {tam} — там.
+
+## lide | Lidé na fotce: хто це?
+Скажіть повне речення: {To je…} про одного, {To jsou…} про кількох.
+
+?c To je, чи to jsou?
+… student. || To je* / To jsou || Один — {je}.
+… děti. || To je / To jsou* || {Děti} — множина.
+… kamarádi. || To je / To jsou* || Кілька друзів — {jsou}.
+… paní Nováková. || To je* / To jsou || Одна людина — {je}.
+… Nina a Daniel. || To je / To jsou* || Двоє — {jsou}.
+… moje sousedka. || To je* / To jsou || Одна сусідка — {je}.
+
+?i Він — вона. Напишіть жіночу форму
+student || studentka || + {-ka}
+učitel || učitelka || + {-ka}
+cizinec || cizinka || {-ec} зникає
+soused || sousedka || У вимові: [соусетка]
+kolega || kolegyně || Запам'ятовуємо
+doktor || doktorka || + {-ka}
+kamarád || kamarádka || + {-ka}
+kluk || holka || Зовсім інше слово: хлопець — дівчина
+
+## level2 | 2-й стіл. Slova a zvuky: звуки й форми
+### H, чи CH?
+Прочитайте вголос, покладіть руку на горло й оберіть.
+
+?c Яка літера?
+Nina má …lad. (Вона голодна.) || h* / ch || {Hlad} — голод, з голосом.
+Venku je …ladno. (Холодно.) || h / ch* || {Chladno} — холодно, лише повітря.
+…ora je velká. (Гора) || H* / Ch || {Hora}, як українська «гора».
+…ata je malá. (Дача) || H / Ch* || {Chata}, як українська «хата».
+Mám no…u. (Нога) || h* / ch || {Noha}, {nohu}.
+V domě je ti…o. (Тихо) || h / ch* || {Ticho}.
+Tady je …léb. || h / ch* || {Chléb} — хліб.
+…udba je dobrá. (Музика) || H* / Ch || {Hudba} — музика.
+
+### М'яко чи твердо?
+?c Як читаємо виділене?
+**di**vadlo || [ди] / [дьі]* || {di} м'яке.
+ho**di**ny || [ди] / [дьі]* || Годинник: {di} м'яке, {ny} тверде.
+**ty**kat || [ти]* / [тьі] || {ty} тверде.
+**ti**cho || [ти] / [тьі]* || {ti} м'яке.
+**ně**co || [не] / [нє]* || {ě} пом'якшує {n}.
+**di**ktát || [ди]* / [дьі] || Запозичене слово — твердо.
+m**ě**sto || [мєсто] / [мнєсто]* || Після {m} чуємо «нь».
+p**ě**t || [пет] / [пйет]* || Після {p} чуємо «й».
+
+?i Впишіть i, y, ě або e
+d…ti (діти) || děti / ě || {dě} — м'яко
+t…cho (тиша) || ticho / i || М'яке {ti}
+hrad… (замки) || hrady / y || Тверде {dy}
+m…sto (місто) || město / ě || Чуємо [мнє], пишемо {mě}
+n…co (щось) || něco / ě || {ně} — м'яко
+ned…le (неділя) || neděle / ě || {dě} — м'яко
+t… a já (ти і я) || ty / y / ty a já || {Ty} — твердо
+n…c (нічого) || nic / i || М'яке {ni}
+
+### Язик займається спортом
+Кожне речення — тричі: повільно, нормально, швидко.
+- {Tři sta třicet tři.} — Триста тридцять три.
+- {Děti tiše sedí.} — Діти тихо сидять.
+- {Řidič řídí dobře.} — Водій добре кермує.
+- {Teta tyká, hodiny tikají.} — Тітка каже «ти», годинник цокає.
+- {Dědeček má doma kotě.} — Дідусь має вдома кошеня.
+- {Hana hledá chleba v kuchyni.} — Гана шукає хліб на кухні.
+- {U dveří stojí Jiří.} — Біля дверей стоїть Їржі.
+
+~rule Королева скоромовок: {Tři sta třicet tři stříbrných stříkaček stříkalo přes tři sta třicet tři stříbrných střech.} Триста тридцять три срібні пожежні помпи лили через триста тридцять три срібні дахи. Не виходить? Чехи теж тренуються.
+
+### Být: ланцюжок
+?i Допишіть форму дієслова být
+Já … doma. || jsem || {já jsem}
+Ty … venku. || jsi || {ty jsi}
+On … v práci. || je || {on je}
+Ona … nahoře. || je || {ona je}
+My … v kavárně. || jsme || {my jsme}
+Vy … ve škole. || jste || {vy jste}
+Oni … dole. || jsou || {oni jsou}
+Petr a Eva … tady. || jsou || Двоє — {jsou}.
+Nina a já … sousedi. || jsme || Ніна + я = ми, {jsme}.
+Praha … krásná. || je || Одне місто — {je}.
+
+## vety | Dům v noci: хто де?
+Ніч, у будинку світяться вікна. Прочитайте двічі, потім закрийте праву колонку й перекладіть.
+
+| *Чеською | Українською |
+| Pan Dvořák je doma. | Пан Дворжак удома. |
+| Jeho kotě je na stole. | Його кошеня на столі. |
+| Děti jsou v kuchyni. | Діти на кухні. |
+| Kde je jejich máma? | Де їхня мама? |
+| Máma je v práci. | Мама на роботі. |
+| Babička a dědeček jsou v divadle. | Бабуся і дідусь у театрі. |
+| Studenti nejsou doma. | Студентів немає вдома. |
+| Jsou venku na sněhu. | Вони надворі, на снігу. |
+| Výtah není v pořádku. | Ліфт несправний. |
+| Petr je u dveří. | Петро біля дверей. |
+| Je mu zima. | Йому холодно. |
+| Nina je dole v kavárně. | Ніна внизу, у кав'ярні. |
+| Není tady sama. | Вона тут не сама. |
+| My jsme také tady. | Ми теж тут. |
+| A kde jste vy? | А де ви? |
+
+?c Правда чи ні?
+Pan Dvořák je v práci. || ano / ne* || {Pan Dvořák je doma.}
+Děti jsou v kuchyni. || ano* / ne || Саме так.
+Babička je v divadle. || ano* / ne || {Babička a dědeček jsou v divadle.}
+Studenti jsou doma. || ano / ne* || {Studenti nejsou doma.}
+Petrovi je zima. || ano* / ne || {Je mu zima.}
+Nina je v kavárně sama. || ano / ne* || {Není tady sama.}
+
+?i Складіть речення з цих слів
+je / v práci / Petr || Petr je v práci. / V práci je Petr. || Нейтрально: {Petr je v práci.}
+doma / nejsem || Nejsem doma. || {Já} не обов'язкове.
+jsou / kde / děti || Kde jsou děti? || Питальне слово перше, дієслово друге.
+z Brna / jste || Jste z Brna? / Jste z Brna. / Z Brna jste? || Дієслово на початку — це запитання.
+není / výtah / v pořádku || Výtah není v pořádku. || {Není} — одне слово.
+
+## ne | Háček lže: Гачек каже неправду
+Гачек тримає таблички, але на них усе неправда. Заперечте повним реченням.
+
+?i Скажіть «ні»
+Petr je doktor. || Petr není doktor. / Ne, Petr není doktor. / Není doktor. || {je → není}. Він кур'єр.
+Kavárna je nahoře. || Kavárna není nahoře. / Ne, kavárna není nahoře. / Není nahoře. || Вона внизу: {Je dole!}
+Jsme v Brně. || Nejsme v Brně. / Ne, nejsme v Brně. / My nejsme v Brně. || {jsme → nejsme}. {Jsme v Praze!}
+Háček je pes. || Háček není pes. / Ne, Háček není pes. / Není pes. || {Je to kocour!}
+Oni jsou venku. || Oni nejsou venku. / Nejsou venku. / Ne, nejsou venku. || {jsou → nejsou}
+Jsi doktor. || Nejsi doktor. / Ty nejsi doktor. || {jsi → nejsi}
+Mám hlad. || Nemám hlad. / Já nemám hlad. || {ne-} додаємо й до інших дієслів.
+Je mi zima. || Není mi zima. || {je → není}
+
+?c Коротка відповідь
+Jste Petr? (Ні.) || Ne, nejsem.* / Ne, není. / Ne, nejste. || Запитали «ви», відповідаємо «я».
+Je Daniel doma? (Так.) || Ano, jsem. / Ano, je.* / Ano, jsou. || Він — {je}.
+Jsou tady děti? (Ні.) || Ne, není. / Ne, nejsou.* / Ne, nejsme. || Вони — {nejsou}.
+Jsi student? (Так.) || Ano, jsem.* / Ano, jsi. / Ano, je. || Запитали «ти», відповідаємо «я».
+Je to daleko? (Ні.) || Ne, není.* / Ne, nejsou. / Ne, neje. || Форми «neje» не існує.
+
+### Вгадайте, хто я
+?c Три речення — одна людина
+Nejsem doma. Jsem venku a je mi zima. Mám balík. || Petr* / Daniel / Tomáš || Кур'єр Петро.
+Nejsem dole. Jsem nahoře, v pátém patře. Mám polévku. || Nina / Paní Nováková* / Eva || Пані Новакова.
+Nejsem kurýr. Jsem dole a mám zástěru. Moje káva je dobrá. || Petr / Daniel* / Háček || {Zástěra} — фартух.
+On není člověk. Není pes. Je pod stolem a má sýr. || Háček* / Daniel / Petr || {Člověk} — людина.
+
+## level3 | 3-й стіл. Uši: дві розмови
+Прочитайте кожну розмову двічі: спершу швидко, потім уголос за ролями. Кнопка над розмовою програє її цілком.
+
+### Запис 1. Je tady volno?
+> Petr: Dobrý večer! Promiňte, je tady volno? = Добрий вечір! Вибачте, тут вільно?
+> Eva: Ano, je. Prosím! = Так. Прошу!
+> Petr: Děkuji. Já jsem Petr. A vy? = Дякую. Я Петро. А ви?
+> Eva: Eva Malá. Těší mě. = Єва Мала. Приємно познайомитися.
+> Petr: Těší mě. Jste z Prahy? = Навзаєм. Ви з Праги?
+> Eva: Ne, nejsem. Jsem z Olomouce. A vy? = Ні. Я з Оломоуца. А ви?
+> Petr: Já jsem z Brna. Jste tady sama? = Я з Брна. Ви тут самі?
+> Eva: Ne. Kamarádka je venku. Telefonuje. = Ні. Подруга надворі. Розмовляє телефоном.
+> Petr: Aha! Můžeme si tykat? = Ага! Перейдемо на «ти»?
+> Eva: Jasně! Ahoj, Petře! = Звісно! Привіт, Петре!
+
+?c Чи зрозуміли ви?
+Odkud je Eva? || z Prahy / z Olomouce* || {Jsem z Olomouce.}
+Odkud je Petr? || z Brna* / z Prahy || {Já jsem z Brna.}
+Kde je kamarádka? || venku* / nahoře || {Kamarádka je venku.}
+Co dělá kamarádka? || telefonuje* / spí || {Telefonuje.}
+Na konci je to… || ty* / vy || {Ahoj, Petře!} — уже на «ти».
+
+~tip Корисна фраза: {Je tady volno?} — «Тут вільно?» Кажіть її в трамваї, кав'ярні, приймальні лікаря. Відповідь: {Ano, prosím} або {Bohužel, není}.
+
+### Запис 2. Kdo je ten pán?
+> Nina: Paní Nováková, kdo je ten pán u okna? = Пані Новакова, хто цей пан біля вікна?
+> Paní Nováková: To je pan Dvořák. Je to soused. = Це пан Дворжак. Він сусід.
+> Nina: A ta paní venku? = А та пані надворі?
+> Paní Nováková: To je Jana. Je učitelka. = Це Яна. Вона вчителька.
+> Nina: Je z Prahy? = Вона з Праги?
+> Paní Nováková: Není. Je ze Slovenska. = Ні. Вона зі Словаччини.
+> Nina: A kde je Daniel? = А де Даніел?
+> Paní Nováková: Daniel je v kuchyni. Dělá čaj. = Даніел на кухні. Робить чай.
+> Nina: A Háček? = А Гачек?
+> Paní Nováková: Háček je pod stolem. A má... sýr! = Гачек під столом. І в нього... сир!
+
+?c Перевірка
+Kdo je u okna? || pan Dvořák* / Petr || {To je pan Dvořák.}
+Jana je… || učitelka* / doktorka || {Je učitelka.}
+Odkud je Jana? || z Prahy / ze Slovenska* || {Je ze Slovenska.}
+Kde je Daniel? || v kuchyni* / venku || {Daniel je v kuchyni.}
+Co má Háček? || chléb / sýr* || {A má sýr!}
+
+### Бонус. Kde je Jana?
+Яна заблукала в снігу й телефонує Даніелові.
+
+> Daniel: Haló, Jano? Kde jsi? = Алло, Яно? Де ти?
+> Jana: Ahoj! Jsem venku. Kde je ta kavárna? = Привіт! Я надворі. Де та кав'ярня?
+> Daniel: Jsi u řeky? = Ти біля річки?
+> Jana: Ne, nejsem. Tady je škola a obchod. = Ні. Тут школа і крамниця.
+> Daniel: Dobře! To je blízko. Vidíš dům číslo šedesát? = Добре! Це близько. Бачиш будинок номер шістдесят?
+> Jana: Ne. Vidím jenom sníh! = Ні. Бачу лише сніг!
+> Daniel: A vidíš kocoura? = А кота бачиш?
+> Jana: Ano! Je tady kocour! = Так! Тут кіт!
+> Daniel: To je Háček. Jdi za ním! = Це Гачек. Іди за ним!
+> Jana: Haha! Vidím světlo! Jste tam všichni? = Ха-ха! Бачу світло! Ви там усі?
+> Daniel: Ano, jsme tady! Pojď dál! = Так, ми тут! Заходь!
+
+?c Де Яна?
+Kde je Jana na začátku? || doma / venku* || {Jsem venku.}
+Co je blízko? || škola a obchod* / řeka a nádraží || {Tady je škola a obchod.}
+Kdo jí pomáhá? || Petr / Háček* || {Jdi za ním!} — «Іди за ним!»
+
+## level4 | 4-й стіл. Oči: візитки й листівка
+### Три візитки
+{Dobrý den. Jsem Pavel Dvořák. Jsem z Prahy. Jsem soused. Mám rád moře.}
+
+{Ahoj! Jsem Jana. Jsem ze Slovenska. Jsem učitelka. Teď nejsem ve škole, jsem na párty!}
+
+{Dobrý den. Jmenuju se Petr. Jsem z Brna. Jsem kurýr. Nejsem doma, jsem v práci.}
+
+?c Ano, nebo ne?
+Pan Dvořák je z Brna. || ano / ne* || {Jsem z Prahy.}
+Jana je učitelka. || ano* / ne || {Jsem učitelka.}
+Jana je teď ve škole. || ano / ne* || {Teď nejsem ve škole.}
+Petr je kurýr. || ano* / ne || {Jsem kurýr.}
+Petr je doma. || ano / ne* || {Nejsem doma, jsem v práci.}
+
+### Листівка: Ніна пише додому
+{Ahoj, mami! Jsem v Praze!}
+{Je tady zima, ale město je krásné.}
+{Můj byt je malý. Je nahoře v pátém patře.}
+{Dole je kavárna. Daniel je můj soused a kamarád.}
+{Paní Nováková je také sousedka. Její polévka je dobrá!}
+{Nejsem tady sama. Mám kocoura. Nebo má on mě?}
+{Kde jste vy? Jste doma? Tvoje Nina.}
+
+**Переклад:** Привіт, мамо! Я в Празі! Тут холодно, але місто прекрасне. Моя квартира маленька. Вона нагорі, на п'ятому поверсі. Внизу кав'ярня. Даніел — мій сусід і друг. Пані Новакова теж сусідка. Її суп смачний! Я тут не сама. Маю кота. Чи це він має мене? Де ви? Ви вдома? Твоя Ніна.
+
+?c Запитання до листівки
+Kde je Nina? || v Brně / v Praze* || {Jsem v Praze!}
+Jaký je její byt? || malý* / velký || {Můj byt je malý.}
+Kde je kavárna? || nahoře / dole* || {Dole je kavárna.}
+Čí polévka je dobrá? || paní Novákové* / Daniela || {Její polévka je dobrá!}
+Je Nina v Praze sama? || ano / ne* || {Nejsem tady sama.}
+
+~info Дві пастки поверхів: У Чехії {přízemí} — це наш перший поверх, а {první patro} — наш другий. Тому {páté patro} пані Новакової українською був би шостий.
+
+### Ty, чи vy?
+Прочитайте повідомлення й визначте, як люди звертаються одне до одного.
+
+?c Ty, чи vy?
+Ahoj! Kde jsi? || ty* / vy || {jsi} — ти
+Dobrý den, jste doma? || ty / vy* || {jste} — ви
+Promiň, nejsem tady. || ty* / vy || {Promiň} — «вибач»
+Odkud jste, prosím? || ty / vy* || {jste} — ви
+Máš hlad? Mám pizzu! || ty* / vy || {máš} — ти
+Dáte si čaj, nebo kávu? || ty / vy* || {dáte} — ви
+
+## level5 | 5-й стіл. Hlas: говорите ви
+Прочитайте завдання, скажіть чеською вголос і лише тоді відкрийте відповідь.
+
+?o Скажіть чеською
+Нова пані. Запитайте, як її звати. || {Jak se jmenujete?}
+Запитайте її, звідки вона. || {Odkud jste?}
+Юна дівчина, ваша ровесниця. Запитайте ім'я. || {Jak se jmenuješ?}
+Запитайте, звідки вона. || {Odkud jsi?}
+Запропонуйте перейти на «ти». || {Můžeme si tykat?}
+Погодьтеся (ви чоловік). || {Rád!}
+Погодьтеся (ви жінка). || {Ráda!}
+Запитайте, чи вільне місце. || {Je tady volno?}
+Скажіть, що ви не з Праги. || {Nejsem z Prahy.}
+Запитайте сусідку, чи їй холодно. || {Je vám zima?}
+
+?i З vy на ty. Скажіть те саме другові
+Jak se máte? || Jak se máš? || {máte → máš}
+Kde jste? || Kde jsi? || {jste → jsi}
+Jste doma? || Jsi doma? || {jste → jsi}
+Máte hlad? || Máš hlad? || {máte → máš}
+Dáte si kávu? || Dáš si kávu? || {dáte → dáš}
+Promiňte! || Promiň! || Без {-te}
+Na shledanou! || Ahoj! / Čau! / Nashle! / Měj se! || Друзям — {Ahoj!}
+Jak se jmenujete? || Jak se jmenuješ? || {-ete → -eš}
+
+### Чотири сцени
+Прочитайте кожну сцену за обох. Потім закрийте репліки Ніни й відповідайте замість неї, але про себе.
+
+**Сцена 1. На вечірці: пані Новакова**
+> Paní Nováková: Dobrý večer! Jak se jmenujete? = Добрий вечір! Як вас звати?
+> Nina: Dobrý večer! Jsem Nina. A vy? = Добрий вечір! Я Ніна. А ви?
+> Paní Nováková: Marie Nováková. Těší mě. = Марія Новакова. Приємно познайомитися.
+> Nina: Těší mě! Jste z Prahy? = Навзаєм! Ви з Праги?
+> Paní Nováková: Ano, jsem. A odkud jste vy? = Так. А звідки ви?
+> Nina: Já? Promiňte, telefon! = Я? Вибачте, телефон!
+
+**Сцена 2. На вечірці: Єва**
+> Eva: Ahoj! Jsem Eva. A ty? = Привіт! Я Єва. А ти?
+> Nina: Ahoj! Já jsem Nina. = Привіт! Я Ніна.
+> Eva: Těší mě! Jsi studentka? = Приємно познайомитися! Ти студентка?
+> Nina: Ne, nejsem. Jsi z Prahy? = Ні. Ти з Праги?
+> Eva: Nejsem. Jsem z Olomouce. A odkud jsi ty? = Ні. Я з Оломоуца. А звідки ти?
+> Nina: Já? Moment... mám hlad! = Я? Хвилинку... я голодна!
+
+**Сцена 3. Перший день на роботі**
+> Karel: Dobrý den! Vy jste nová kolegyně? = Добрий день! Ви нова колежанка?
+> Nina: Dobrý den! Ano, jsem. Jmenuju se Nina. = Добрий день! Так. Мене звати Ніна.
+> Karel: Vítejte! Já jsem Karel. Tady je váš stůl. = Ласкаво просимо! Я Карел. Ось ваш стіл.
+> Nina: Děkuji! A kde je kuchyně? = Дякую! А де кухня?
+> Karel: Kuchyně je dole. Můžeme si tykat? = Кухня внизу. Перейдемо на «ти»?
+> Nina: Ráda! Tak ahoj, Karle! = Охоче! Тоді привіт, Карле!
+
+**Сцена 4. У трамваї**
+> Nina: Promiňte! = Вибачте!
+> Pán: To nevadí. Nejste z Prahy? = Нічого страшного. Ви не з Праги?
+> Nina: Ne, nejsem. Je tady volno? = Ні. Тут вільно?
+> Pán: Ano, prosím. = Так, прошу.
+> Nina: Děkuji. Kde jsme teď? = Дякую. Де ми зараз?
+> Pán: Jsme na náměstí. = Ми на площі.
+
+## odkud | Jsem z… Звідки ви?
+?i Поставте назву в правильну форму
+Praha → Jsem z … || Prahy / Jsem z Prahy. || {-a → -y}
+Brno → Jsem z … || Brna / Jsem z Brna. || {-o → -a}
+Ostrava → Jsem z … || Ostravy / Jsem z Ostravy. || {-a → -y}
+Slovensko → Jsem ze … || Slovenska / Jsem ze Slovenska. || {-o → -a}
+Ukrajina → Jsem z … || Ukrajiny / Jsem z Ukrajiny. || {-a → -y}
+Vietnam → Jsem z … || Vietnamu / Jsem z Vietnamu. || + {-u}
+Anglie → Jsem z … || Anglie / Jsem z Anglie. || На {-ie} без змін
+Polsko → Jsem z … || Polska / Jsem z Polska. || {-o → -a}
+
+?c Z, чи ze? V, чи ve?
+Jsem … Slovenska. || z / ze* || Перед {s} — {ze}.
+Jsem … Prahy. || z* / ze || Звичайно {z}.
+Děti jsou … škole. || v / ve* || Перед {šk} — {ve}.
+Petr je … práci. || v* / ve || Звичайно {v}.
+Háček je … výtahu. || v / ve* || Перед {v} — {ve}.
+Bydlím … Praze. || v* / ve || Звичайно {v}.
+
+## chyby | Знайдіть помилку
+У кожному реченні одна помилка. Напишіть речення правильно.
+
+?i Виправте
+Já je Nina. || Já jsem Nina. / Jsem Nina. || {já jsem}
+Petr doma. || Petr je doma. || {Je} обов'язкове.
+Jsem hlad. || Mám hlad. || Голод «маємо».
+On neje v práci. || On není v práci. / Není v práci. || {je → není}
+Nina a Daniel je dole. || Nina a Daniel jsou dole. || Двоє — {jsou}.
+Ahoj, paní Nováková! Jsi doma? || Dobrý den, paní Nováková! Jste doma? || Із сусідкою на «ви».
+Jsem z Brno. || Jsem z Brna. || {-o → -a}
+My jste sousedi. || My jsme sousedi. || {my jsme, vy jste}
+Ne jsem doma. || Nejsem doma. || Пишемо разом.
+Mám zima. || Je mi zima. || «Мені холодно».
+
+## psani | Finále: папір і олівець
+### Переклад на чеську
+Пишіть з усіма знаками.
+
+?i Перекладіть
+Я голодний. || Mám hlad. || 
+Мені холодно. || Je mi zima. || 
+Я не вдома. || Nejsem doma. / Já nejsem doma. || 
+Де ти? || Kde jsi? || 
+Звідки ви? || Odkud jste? || 
+Ми друзі. || Jsme kamarádi. / My jsme kamarádi. / Jsme přátelé. / My jsme přátelé. || 
+Це не пес, це кіт. || To není pes, to je kocour. / Není to pes, je to kocour. || 
+Вони в школі. || Jsou ve škole. / Oni jsou ve škole. || {Ve}, а не {v}.
+Ви пані Новакова? || Jste paní Nováková? / Vy jste paní Nováková? || 
+Приємно познайомитися! || Těší mě! || 
+
+### Чотири речення про себе
+Так представляється Петро:
+
+~rule Взірець: {Dobrý den, jsem Petr. Jsem z Brna. Nejsem student. Jsem kurýr. Těší mě!}
+
+А так Андрій:
+
+~rule Взірець: {Dobrý den, jmenuju se Andrij Koval. Jsem z Kyjeva. Nejsem doktor. Teď jsem v Praze. Těší mě!}
+
+Напишіть у зошиті свої чотири речення:
+1. Привітання та ім'я.
+2. Звідки ви: {Jsem z…}
+3. Ким ви **не** є: {Nejsem…}
+4. Де ви зараз: {Teď jsem…}
+
+Прочитайте їх уголос тричі, а потім скажіть, не дивлячись у зошит. Це готовий початок будь-якої розмови, і на іспиті теж.
+
+### Міні-іспит: перші запитання
+Усна частина іспиту A2 починається з простих запитань про вас. Прочитайте розмову, а потім дайте власні відповіді.
+
+> Zkoušející: Dobrý den! Jak se jmenujete? = Добрий день! Як вас звати?
+> Vy: Dobrý den! Jmenuji se Andrij Koval. = Добрий день! Мене звати Андрій Коваль.
+> Zkoušející: Těší mě. Odkud jste? = Приємно познайомитися. Звідки ви?
+> Vy: Jsem z Kyjeva. = Я з Києва.
+> Zkoušející: Kde je vaše rodina? = Де ваша родина?
+> Vy: Moje rodina je tady v Praze. = Моя родина тут, у Празі.
+> Zkoušející: Jste student? = Ви студент?
+> Vy: Ne, nejsem student. Jsem řidič. = Ні, я не студент. Я водій.
+
+~tip Порада: На іспиті краще відповідати **цілим реченням**: не {Ne}, а {Ne, nejsem student. Jsem řidič.} Так екзаменатор чує, що ви знаєте форми.
+
+## zivot | У житті: новий сусід
+Ви переїхали й уперше зустріли сусідку на сходах. Сьогоднішніх слів уже вистачає.
+
+> Sousedka: Dobrý den! Vy jste nový soused? = Добрий день! Ви новий сусід?
+> Vy: Dobrý den! Ano, jsem. Jmenuju se Andrij Koval. = Добрий день! Так. Мене звати Андрій Коваль.
+> Sousedka: Těší mě. Já jsem Alena Malá. Odkud jste? = Приємно познайомитися. Я Алена Мала. Звідки ви?
+> Vy: Prosím? Ještě jednou, pomalu. = Перепрошую? Ще раз, повільно.
+> Sousedka: Odkud... jste? = Звідки... ви?
+> Vy: Aha! Jsem z Kyjeva. A vy jste z Prahy? = Ага! Я з Києва. А ви з Праги?
+> Sousedka: Ne, nejsem. Jsem z Ostravy. = Ні. Я з Острави.
+> Vy: Promiňte, kde je tady obchod? = Вибачте, де тут крамниця?
+> Sousedka: Je dole, blízko. = Унизу, недалеко.
+> Vy: Děkuji! Hezký den! = Дякую! Гарного дня!
+
+## heslo | Пароль від дверей
+Сьогодні двері на горище хочуть почути {ř}. Повільно, потім швидше:
+
+~rule Heslo: {Tři přátelé u řeky, čtyři kuřata u dveří!}
+
+Троє друзів біля річки, четверо курчат біля дверей. Перші два {ř} тихі, решта дзвінкі. Вийшло хоча б раз? Двері відчинено.
+
+## konec | Скільки у вас балів?
+Лічильник поруч зі змістом рахує правильні відповіді з першої спроби.
+
+- **80 % і більше** — золотий ключ. Ви готові до уроку 3.
+- **50–79 %** — срібний ключ. Поверніться до вправ із помилками.
+- **менше ніж 50 %** — нічого страшного. Прочитайте теорію ще раз і спробуйте завтра.
+
+### Чи вмію я це? Поставте собі галочку
+- Я знаю шість форм: {jsem, jsi, je, jsme, jste, jsou}.
+- Я заперечую: {nejsem, není}.
+- Я відповідаю коротко: {Ano, jsem. Ne, nejsem.}
+- Я знаю, кому казати {ty}, а кому {vy}.
+- Я скажу, звідки я: {Jsem z…}
+- Я чую різницю між {hlad} і {chlad}.
+
+### Домашнє завдання
+1. Скажіть свої чотири речення комусь удома або запишіть на телефон.
+2. Щоразу, коли сьогодні захочете їсти, скажіть уголос {Mám hlad!}
+3. Одна хвилина {ř} перед дзеркалом: {řeka, tři, dobře}.
+
+> Daniel: Čí je ten pas? = Чий це паспорт?
+> Nina: Moje jméno! = Моє ім'я!
+> Daniel: Tak odkud jsi, Nino? = То звідки ти, Ніно?
+> Paní Nováková: Já nevidím! Já nemám brýle! = Я не бачу! У мене немає окулярів!
+> Daniel: Háčku! Má to háček! = Гачку! Є тут заковика!
+
+Кіт утік із паспортом, і ми знову не дізналися, звідки Ніна. Завтра урок 3: {ten, ta, to}.

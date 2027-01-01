@@ -1,0 +1,540 @@
+@gen згенеровано sklad.py з preklad/
+@title Bài 2. Jsem, jsi, je: lý thuyết
+@cz Já jsem, ty jsi
+@desc Tiếng Séc từ con số không, bài 2: động từ být (jsem, jsi, je), phủ định và câu hỏi, ty hay vy, bạn từ đâu đến, các âm khó ř, h, ch, ď, ť, ň. Bảng, hội thoại có bản dịch, giải thích bằng tiếng Việt.
+@lead Ngày thứ hai ở ngôi nhà số 60. Hôm nay bạn sẽ nói mình là ai, đang ở đâu và từ đâu đến, học cách chọn giữa {ty} và {vy}, và làm quen với ngôi sao của tiếng Séc: âm {ř}.
+
+## uvod | Sau bài này bạn làm được gì
+- nói về mình và người khác: “tôi là”, “anh ấy là”, “họ là”;
+- phủ định và đặt câu hỏi: {Nejsem doma. Jsi doma?};
+- nói rằng bạn đói, khát hoặc lạnh;
+- biết khi nào nói {ty}, khi nào nói {vy};
+- trả lời câu hỏi {Odkud jste?};
+- phát âm {h} và {ch}, {ď, ť, ň} và cả {ř}.
+
+### Học bài này thế nào
+Thứ tự giống hôm qua: lý thuyết trước, thực hành sau. Chủ đề giống video bài 2, nhưng ở đây có nhiều bảng, ví dụ và quy tắc hơn. Video sẽ ra riêng, còn bài đọc và bài tập thì bạn có thể làm ngay bây giờ. Hãy bấm vào các từ tiếng Séc, nghe rồi nhắc lại **thành tiếng**.
+
+~tip Lời khuyên: Quan trọng nhất hôm nay là sáu dạng của động từ {být}. Nếu ít thời gian, hãy học thuộc chúng, còn các âm thì luyện mỗi ngày một phút.
+
+## trapas | Sự cố trong ngày: Já je hlad?!
+Nina đứng trước cửa nhà bà Nováková. Cô bị lạnh và rất đói.
+
+> Paní Nováková: Dobrý den, Nino! = Chào cháu, Nina!
+> Nina: Dobrý den! Já... mám chlad! = Chào bà! Cháu... có lạnh!
+> Paní Nováková: Chlad? Moment! = Lạnh à? Đợi một chút!
+> Nina: Ne, ne! Já... je... hlad! = Không, không! Cháu... là... cơn đói!
+> Paní Nováková: Kdo je Hlad? Nový soused? = Ai là Đói? Hàng xóm mới à?
+
+Bà Nováková mang ra một cái chăn, rồi cái thứ hai, cái thứ ba. Còn đồ ăn thì không có.
+
+Nina lại có hai vấn đề. Thứ nhất: {hlad} (cơn đói) và {chlad} (cái lạnh) chỉ khác nhau một âm. Thứ hai: không có {já je}. Phải là {já jsem}. Cuối bài Nina sẽ thử lại, và lần này cô được một bát súp.
+
+## kde | Bạn ở đâu? Doma, tady, nahoře
+Những từ hữu ích nhất hôm nay. Chúng không thay đổi, bạn chỉ cần đặt sau {je}.
+
+| *Tiếng Séc | Phát âm | Tiếng Việt | *Ví dụ |
+| doma | [đoma] | ở nhà | Nina je doma. |
+| tady | [tađi] | ở đây | Klíč je tady. |
+| tam | [tam] | ở kia | Obchod je tam. |
+| nahoře | [nahorzhe] | ở trên | Byt je nahoře. |
+| dole | [đole] | ở dưới | Kavárna je dole. |
+| venku | [venku] | ở ngoài | Háček je venku. |
+| uvnitř | [uvnhitrsh] | ở trong | Je uvnitř teplo? |
+| v práci | [f pra:tsi] | ở chỗ làm | Petr je v práci. |
+| ve škole | [ve shkole] | ở trường | Děti jsou ve škole. |
+| v obchodě | [f opkhođye] | ở cửa hàng | Eva je v obchodě. |
+
+### V hay ve?
+Từ “trong, ở” trong tiếng Séc có hai dạng. Thông thường ta nói {v}: {v práci, v Praze, v kavárně}. Trước từ bắt đầu bằng {v, f} hoặc bằng một nhóm phụ âm khó, ta thêm {e} cho dễ đọc: {ve škole, ve městě, ve výtahu, ve Zlíně}.
+
+Trước âm vô thanh, {v} đọc là [f]: {v parku} [f parku], {v práci} [f pra:tsi].
+
+~warn Bẫy: Tiếng Việt chỉ cần một chữ “ở”. Tiếng Séc thì chỗ làm, trường, cửa hàng đi với {v}: {v práci}, còn bưu điện và quảng trường đi với {na}: {na poště, na náměstí}.
+
+## kdo | Ai đây? Nam và nữ
+| *Nam | Phát âm | *Nữ | Phát âm | Tiếng Việt |
+| pán | [pa:n] | paní | [panhi:] | ông — bà |
+| kluk | [kluk] | holka | [holka] | con trai — con gái |
+| student | [stuđent] | studentka | [stuđentka] | sinh viên nam — nữ |
+| kolega | [kolega] | kolegyně | [koleginhe] | đồng nghiệp nam — nữ |
+| cizinec | [tsizinets] | cizinka | [tsizinka] | người nước ngoài nam — nữ |
+| učitel | [uchitel] | učitelka | [uchitelka] | thầy giáo — cô giáo |
+| doktor | [đoktor] | doktorka | [đoktorka] | bác sĩ nam — nữ |
+| soused | [souset] | sousedka | [sousetka] | hàng xóm nam — nữ |
+
+Từ chỉ nữ thường có {-ka}. Nếu từ chỉ nam kết thúc bằng {-ec} thì {-ec} biến mất: {cizinec → cizinka}. Còn {kolega → kolegyně} thì bạn học thuộc.
+
+~info Cách gọi phụ nữ: Tiếng Việt nói “bác sĩ” cho cả hai giới. Tiếng Séc **bắt buộc** dùng dạng nữ: không nói {Ona je doktor}, chỉ nói {Ona je doktorka}. Nghề nghiệp và giấy tờ cũng vậy: {prodavač — prodavačka, řidič — řidička, kuchař — kuchařka} (người bán hàng, tài xế, đầu bếp).
+
+## pomoc | Tám câu khi bạn không hiểu
+Một số câu bạn đã gặp hôm qua. Bây giờ hãy học hết: nhờ chúng cuộc nói chuyện không bị dừng lại.
+
+| *Tiếng Séc | Phát âm | Khi nào nói |
+| Promiňte. | [prominhte] | xin lỗi hoặc gọi ai đó chú ý |
+| Prosím? | [prosi:m] | không nghe rõ: “Dạ, gì ạ?” |
+| Nerozumím. | [nerozumi:m] | tôi không hiểu |
+| Ještě jednou, prosím. | [yeshtye yeđnou prosi:m] | xin nhắc lại |
+| Pomalu, prosím. | [pomalu prosi:m] | xin nói chậm hơn |
+| Moment, prosím. | [moment prosi:m] | “Xin đợi một chút” |
+| Těší mě. | [tyeshi: mnhe] | “Rất vui được gặp” |
+| To nevadí. | [to nevađyi:] | “Không sao đâu” |
+
+> Petr: Dobrý den, mám balík pro Novákovou! Kde je páté patro? = Xin chào, tôi có bưu kiện cho bà Nováková! Tầng năm ở đâu?
+> Nina: Prosím? = Dạ, gì ạ?
+> Petr: Balík pro paní! = Bưu kiện cho bà!
+> Nina: Nerozumím. Pomalu, prosím! = Tôi không hiểu. Xin nói chậm thôi!
+> Petr: Mám... balík... pro... paní... Novákovou. = Tôi có... bưu kiện... cho... bà... Nováková.
+> Nina: Aha! Nahoře! = À! Ở trên!
+
+~tip Đừng ngại: Người Séc đã quen với người nước ngoài. {Pomalu, prosím} cho họ biết bạn đang học tiếng, và đa số sẽ nói chậm lại ngay.
+
+## pocity | Mám hlad, je mi zima: bạn cảm thấy thế nào
+Tiếng Việt nói “tôi đói”, “tôi lạnh” theo cùng một kiểu. Tiếng Séc có hai kiểu câu khác nhau, không được lẫn lộn.
+
+### Mám + danh từ: “tôi có cơn đói”
+| *Tiếng Séc | Phát âm | Nghĩa đen | Tiếng Việt |
+| Mám hlad. | [ma:m hlat] | tôi có cơn đói | Tôi đói. |
+| Mám žízeň. | [ma:m zhi:zenh] | tôi có cơn khát | Tôi khát. |
+| Mám čas. | [ma:m chas] | tôi có thời gian | Tôi có thời gian. |
+| Mám strach. | [ma:m strakh] | tôi có nỗi sợ | Tôi sợ. |
+
+### Je mi + từ: “lạnh đối với tôi”
+| *Tiếng Séc | Phát âm | Tiếng Việt |
+| Je mi zima. | [ye mi zima] | Tôi lạnh. |
+| Je mi teplo. | [ye mi teplo] | Tôi thấy ấm, nóng. |
+| Je mi dobře. | [ye mi đobrzhe] | Tôi thấy khỏe. |
+| Je mi špatně. | [ye mi shpatnhe] | Tôi thấy khó chịu, buồn nôn. |
+| Je mi líto. | [ye mi li:to] | Tôi rất tiếc. |
+| Je mi dvacet. | [ye mi đvatset] | Tôi hai mươi tuổi. |
+
+Dịch sát nghĩa, {je mi zima} là “lạnh đối với tôi”. Từ nhỏ {mi} nghĩa là “cho tôi, đối với tôi”, và bạn có thể thay nó:
+
+| *Với ai | *Ví dụ | Tiếng Việt |
+| mi | Je mi zima. | Tôi lạnh. |
+| ti | Je ti zima? | Bạn có lạnh không? |
+| mu | Je mu zima. | Anh ấy lạnh. |
+| jí | Je jí zima. | Cô ấy lạnh. |
+| nám | Je nám zima. | Chúng tôi lạnh. |
+| vám | Je vám zima? | Ông / bà có lạnh không? |
+| jim | Je jim zima. | Họ lạnh. |
+
+~warn Bẫy: {Jsem zima} sẽ có nghĩa “Tôi là mùa đông”, còn {Jsem teplý} trong văn nói có nghĩa hoàn toàn khác (“tôi là người đồng tính”). Khi nói về nóng lạnh, hãy luôn dùng {Je mi teplo}.
+
+Phủ định: {Nemám hlad.} (Tôi không đói.) {Není mi zima.} (Tôi không lạnh.)
+
+## hch | Vòng 1. H và CH: đói hay lạnh
+Bây giờ hãy giải quyết lỗi của Nina.
+
+- {H} là âm có giọng, cổ họng rung nhẹ. Nó **gần với “h” tiếng Việt nhưng trầm hơn**: {hlad}, {hora}, {Praha}.
+- {CH} chỉ có hơi, **giống “kh” tiếng Việt** trong “không”: {chlad} [khlat], {chata} [khata], {chléb} [khle:p]. Nó không bao giờ đọc như “ch” trong “cho”; âm đó trong tiếng Séc là {č}.
+
+Đặt tay lên cổ. Nói {ha, ha, ha} có giọng: cổ rung. Nói {cha, cha, cha}: cổ im lặng, chỉ nghe thấy hơi.
+
+| *H | Nghĩa | *CH | Nghĩa |
+| hlad | cơn đói | chlad | cái lạnh |
+| hodí | ném | chodí | đi lại |
+| hrad | lâu đài | chrám | nhà thờ lớn, đền |
+| hlava | cái đầu | chlap | người đàn ông |
+| hora | ngọn núi | chata | nhà nghỉ ở quê |
+| hudba | âm nhạc | chyba | lỗi |
+
+Ở cuối từ, {h} mất giọng và nghe như [kh]: {sníh} [snyi:kh], {Bůh} [bu:kh].
+
+Đọc to, chậm rãi:
+- {Hana má hlad.} — Hana đói.
+- {Venku je chladno.} — Ngoài trời lạnh.
+- {Chlap má na hlavě chleba.} — Người đàn ông có bánh mì trên đầu.
+- {Kuchyně je dole, chodba je nahoře.} — Bếp ở dưới, hành lang ở trên.
+
+~info Nhóm phụ âm: Trong tiếng Séc, {h} và {ch} có thể đứng ngay trước một phụ âm khác: {hlava, hrad, chlap, chrám}. Đừng chèn thêm nguyên âm: không đọc [halava], mà [hlava] liền một hơi.
+
+## mekke | Ď, ť, ň: các âm mềm
+{ň} chính là “nh” trong “nhà”. {ď} và {ť} được tạo ra ở cùng chỗ đó: áp mặt lưỡi lên vòm miệng rồi nói “đ” hoặc “t”. Cái khó là cách **viết** chúng.
+
+| Cứng | *Ví dụ | Mềm | *Ví dụ |
+| {d} | dům | {ď} | ďábel |
+| {t} | teta | {ť} | ťukat |
+| {n} | nos | {ň} | kůň |
+
+### Dấu móc không nhìn thấy
+~rule Quy tắc: {dě, tě, ně} và {di, ti, ni} đọc **mềm**, dù trên {d, t, n} không có dấu gì. {dy, ty, ny} và {de, te, ne} đọc **cứng**.
+
+| *Viết | Nghe | *Ví dụ | Nghĩa |
+| dě | [đye] | děti, dědeček, neděle | trẻ em, ông, chủ nhật |
+| tě | [tye] | kotě, tělo, těžký | mèo con, cơ thể, nặng |
+| ně | [nhe] | něco, německy, kuchyně | cái gì đó, bằng tiếng Đức, bếp |
+| di | [đyi] | divadlo, hodina | nhà hát, giờ |
+| ti | [tyi] | ticho, tisíc | sự im lặng, nghìn |
+| ni | [nhi] | nic, nikdo | không có gì, không ai |
+
+Nghĩa là {i} và {y} đọc giống nhau, nhưng sau {d, t, n} chúng cho biết âm đứng trước mềm hay cứng:
+
+| *Mềm | Nghĩa | *Cứng | Nghĩa |
+| tiká | (đồng hồ) kêu tích tắc | tyká | xưng hô “ty” |
+| ti | cho bạn | ty | bạn |
+| nic | không có gì | nyní | bây giờ (văn viết) |
+| děti | trẻ em | dým | khói |
+
+{Hodiny tikají.} — Đồng hồ kêu tích tắc. {Nina a Daniel si tykají.} — Nina và Daniel gọi nhau là “ty”.
+
+~warn Ngoại lệ: Trong từ mượn, {di, ti, ni} đọc cứng: {diktát, politika, univerzita, matematika, panika}.
+
+## be | Bě, pě, vě, mě
+Sau {b, p, v, f}, dấu móc trên {e} thêm một âm “y” ngắn, còn sau {m} thì thêm âm “nh”.
+
+| *Âm tiết | Nghe | *Ví dụ | Nghĩa |
+| bě | [bye] | oběd, běžet | bữa trưa, chạy |
+| pě | [pye] | pět, pěna | năm, bọt |
+| vě | [vye] | věta, květina, věc | câu, bông hoa, đồ vật |
+| mě | [mnhe] | město, měsíc, náměstí | thành phố, tháng, quảng trường |
+
+Âm này hơi giống “biê” trong “biết”, “viê” trong “viết” nhưng ngắn hơn. Chữ {ě} luôn ngắn, không kéo dài.
+
+## rz | Ř: ngôi sao của tiếng Séc
+Đây là phụ âm tiếng Séc mà tiếng Việt và hầu hết các thứ tiếng khác không có. Tin vui: ngay cả người Séc sinh ra cũng chưa biết nói. Trẻ em học ř đến năm, sáu tuổi.
+
+### Ba bước
+1. Nói {r} rung lưỡi: {ra, ra, ra}. Đầu lưỡi rung ở phía trên, sau răng.
+2. Nói {ž}: {ža, ža, ža}. Giống “s” uốn lưỡi của miền Nam nhưng có giọng. Hãy nhớ hai hàm răng gần nhau thế nào.
+3. Răng giữ vị trí của {ž}, lưỡi làm việc của {r}. Cùng một lúc: {řa, řa, řa}.
+
+Quan trọng: {ř} là **một** âm, không phải “r” rồi “ž”. Nếu bạn nói “rž” thật nhanh, người ta vẫn hiểu. Nhưng hãy cố gắng nói thành một âm.
+
+### Có giọng và không giọng
+- **Ř có giọng** giữa các nguyên âm và cạnh âm hữu thanh: {řeka} (sông), {moře} (biển), {dveře} (cửa), {kuře} (gà), {dobře} (tốt), {Jiří, Dvořák}.
+- **Ř không giọng** cạnh {p, t, k} và ở cuối từ: {tři} (ba), {přítel} (bạn), {příklad} (ví dụ), {kuchař} (đầu bếp). Nghe gần như “rš”.
+
+| *Từ | Phát âm | Nghĩa |
+| řeka | [rzheka] | con sông |
+| ředitel | [rzheđyitel] | giám đốc |
+| moře | [morzhe] | biển |
+| dveře | [đverzhe] | cánh cửa |
+| kuře | [kurzhe] | con gà |
+| dobře | [đobrzhe] | tốt |
+| čtyři | [chtirzhi] | bốn |
+| tři | [trshi] | ba |
+| přítel | [prshi:tel] | người bạn |
+| příklad | [prshi:klat] | ví dụ |
+
+Câu để luyện mỗi ngày: {Tři přátelé u řeky.} (Ba người bạn bên sông.) Và cho người dũng cảm: {Čtyři kuřata u dveří.} (Bốn con gà bên cửa.)
+
+~tip Mẹo cho người Việt: Trước hết hãy luyện {r} rung, vì tiếng Việt phần lớn không có. Nói nhanh {tr, tr, tr} hoặc {dr, dr, dr}, đầu lưỡi thả lỏng. Khi có {r} thì {ř} sẽ đến sau.
+
+~info Không được? Không sao: {Nejde to? To nevadí!} Mỗi ngày luyện một phút. Ở kỳ thi A2 không ai đòi hỏi {ř} hoàn hảo, quan trọng là người ta hiểu bạn.
+
+## slysim | Viết D, nghe T: ôn lại
+Hôm qua bạn đã biết: ở cuối từ, âm hữu thanh mất giọng. Sự cố hôm nay cũng vì thế: {hlad} đọc là [hlat]. Hãy kiểm tra bằng dạng khác của từ:
+
+| *Viết | Nghe | *Kiểm tra | Nghĩa |
+| hlad | [hlat] | hladový | cơn đói — đói |
+| hrad | [hrat] | hrady | lâu đài — các lâu đài |
+| dub | [đup] | duby | cây sồi — các cây sồi |
+| chléb | [khle:p] | chleba | bánh mì |
+| muž | [mush] | muži | người đàn ông — những người đàn ông |
+| sníh | [snhi:kh] | sněhy | tuyết |
+| lev | [lef] | lvi | sư tử — các con sư tử |
+
+Thêm một điều: {ou} luôn là **một** âm tiết, gần như “âu” tiếng Việt: {sou-sed, hou-ska, mou-ka, kou-pel-na}. {Houska} là bánh mì nhỏ, {mouka} là bột mì, {koupelna} là phòng tắm.
+
+## byt | Vòng 2. Být: sáu dạng làm nền cho cả ngôn ngữ
+Tiếng Việt nói “Tôi **là** Nina” nhưng “Tôi **ở** nhà”. Tiếng Séc chỉ dùng một động từ cho cả hai: {být}. Nó **bắt buộc** phải có, và mỗi ngôi có một dạng riêng.
+
+| Ngôi | *Dạng | Phát âm | *Ví dụ | Tiếng Việt |
+| tôi | já jsem | [ya: sem] | Já jsem Nina. | Tôi là Nina. |
+| bạn | ty jsi | [ti si] | Ty jsi Daniel. | Bạn là Daniel. |
+| anh ấy | on je | [on ye] | On je Petr. | Anh ấy là Petr. |
+| cô ấy | ona je | [ona ye] | Ona je doma. | Cô ấy ở nhà. |
+| nó | ono je | [ono ye] | Ono je malé. | Nó nhỏ. |
+| chúng tôi | my jsme | [mi sme] | My jsme sousedi. | Chúng tôi là hàng xóm. |
+| ông, bà / các bạn | vy jste | [vi ste] | Vy jste studenti. | Các bạn là sinh viên. |
+| họ | oni jsou | [onhi sou] | Oni jsou venku. | Họ ở ngoài. |
+
+Hãy học như một bài vè, vừa đọc vừa vỗ tay:
+
+{Já jsem, ty jsi, on je.}
+{My jsme, vy jste, oni jsou.}
+
+### Chữ j không nghe thấy
+Trong {jsem, jsi, jsme, jste, jsou} ta viết {j}, nhưng khi nói bình thường gần như không nghe thấy: [sem, si, sme, ste, sou]. Người Séc nào cũng nói vậy, đó không phải là lỗi. Khi viết thì {j} **bắt buộc**: {sem} là từ khác, nghĩa là “lại đây”.
+
+### Không phải lúc nào cũng cần já
+Dạng của động từ đã cho biết ai đang nói. Vì thế người Séc thường bỏ {já, ty, my}:
+- {Jsem Nina.} — Tôi là Nina.
+- {Jsme v Praze.} — Chúng tôi ở Praha.
+- {Jsi doma?} — Bạn có ở nhà không?
+
+Ta thêm {já} khi muốn nhấn mạnh hoặc so sánh: {Já jsem z Brna a on je z Prahy.} (Tôi từ Brno, còn anh ấy từ Praha.) Cả hai cách đều đúng, nhưng nếu câu nào cũng bắt đầu bằng {já} thì nghe hơi tự cao.
+
+### Hai người đã là jsou
+{Nina a Daniel jsou nahoře.} Hai tên nghĩa là “họ”, nên dùng {jsou}. Nếu trong đó có “tôi” thì là “chúng tôi”: {Nina a já jsme kamarádi.}
+
+### To jsem já
+Khi chỉ vào một người, động từ chia theo **người đó**, không theo từ {to}:
+
+| *Tiếng Séc | Tiếng Việt |
+| To jsem já. | Là tôi đây. |
+| To jsi ty? | Bạn đấy à? |
+| To je Daniel. | Đây là Daniel. |
+| To jsme my. | Là chúng tôi đây. |
+| To jsou naše děti. | Đây là các con của chúng tôi. |
+
+### Album ảnh của bà Nováková
+> Paní Nováková: To jsem já. Je mi dvacet! = Đây là bà. Lúc ấy bà hai mươi tuổi!
+> Paní Nováková: To je můj muž. On je v práci. = Đây là chồng bà. Ông ấy đang ở chỗ làm.
+> Paní Nováková: To jsou naše děti. Jsou u moře. = Đây là các con của ông bà. Chúng ở biển.
+> Nina: A kdo je ten malý kluk? = Còn cậu bé này là ai ạ?
+> Paní Nováková: To je Daniel! = Là Daniel đấy!
+> Daniel: Ne, ne, ne! Zavřete to album! = Không, không, không! Đóng album lại đi ạ!
+
+~info Oni, ony, ona: Trong văn viết, “họ” có ba từ: {oni} (nam hoặc nhóm cả nam lẫn nữ), {ony} (nữ), {ona} (trẻ em, {děvčata}). Khi nói, bạn hầu như chỉ nghe {oni}. Tạm thời thế là đủ.
+
+## ne | Nejsem, není: phủ định
+Thêm {ne-} vào đầu và viết **liền**. Trọng âm chuyển sang {ne-}.
+
+| *Có | *Không | Tiếng Việt |
+| jsem | nejsem | tôi không (là, ở) |
+| jsi | nejsi | bạn không |
+| je | není | anh ấy, cô ấy, nó không |
+| jsme | nejsme | chúng tôi không |
+| jste | nejste | ông, bà, các bạn không |
+| jsou | nejsou | họ không |
+
+~rule Một dạng khác hẳn: {On je}, nhưng {on není}. Không có từ “neje”. {Petr není doma. Výtah není v pořádku. To není pes, to je kocour.}
+
+Ở đây {j} nghe rõ: {nejsem} [neysem], {nejsou} [neysou].
+
+Tiếng Việt viết “không” riêng: “tôi không ở nhà”. Tiếng Séc gắn liền vào động từ: {Nejsem doma}. Đừng nói {Já ne doma}: người Séc sẽ không hiểu.
+
+## otazka | Jsi doma? Câu hỏi và trả lời ngắn
+Để hỏi “có … không”, hãy đặt động từ **lên đầu** và lên giọng. Không cần thêm từ nào như “có”, “không”, “à”.
+
+| *Câu kể | *Câu hỏi |
+| Daniel je doma. | Je Daniel doma? |
+| Jsi student. | Jsi student? |
+| Je to daleko. | Je to daleko? |
+| Jsou tady. | Jsou tady? |
+
+Trả lời ngắn bằng cách **lặp lại động từ**:
+- {Jsi doma? — Ano, jsem. / Ne, nejsem.}
+- {Je to daleko? — Ano, je. / Ne, není.}
+- {Jste paní Nováková? — Ano, jsem.}
+- {Jsou tady? — Ne, nejsou.}
+
+Chỉ nói {ano} hoặc {ne} cũng đúng, nhưng {Ano, jsem} nghe tự nhiên và lịch sự hơn.
+
+### Từ để hỏi
+Trong tiếng Việt từ hỏi thường ở cuối: “Bạn ở đâu?” Trong tiếng Séc từ hỏi đứng đầu, động từ đứng thứ hai.
+
+| *Từ | Tiếng Việt | *Câu hỏi |
+| kdo | ai | Kdo je to? |
+| co | cái gì | Co je to? |
+| kde | ở đâu | Kde jsi? |
+| odkud | từ đâu | Odkud jste? |
+| jak | thế nào | Jak se jmenujete? |
+| jaký / jaká | như thế nào (nam / nữ) | Jaká je káva? |
+| čí | của ai | Čí je ten pas? |
+
+### Cuộc gọi điện thoại
+Nina và Daniel đang tìm nhau. Hãy theo dõi các dạng {jsem} và {jsi}.
+
+> Daniel: Ahoj, Nino! Kde jsi? = Chào Nina! Bạn ở đâu?
+> Nina: Jsem nahoře! A ty? Kde jsi ty? = Mình ở trên! Còn bạn? Bạn ở đâu?
+> Daniel: Já jsem dole! = Mình ở dưới!
+> Nina: Moment! Teď jsem dole! = Đợi chút! Giờ mình ở dưới!
+> Daniel: Ach ne! Já jsem nahoře! = Ôi không! Mình đang ở trên!
+> Nina: Jsi doma? = Bạn ở nhà à?
+> Daniel: Ne, nejsem. Jsem u tebe! = Không. Mình đang ở nhà bạn!
+> Nina: A kde je Háček? = Còn Háček ở đâu?
+> Daniel: Není nahoře. Není dole. = Không ở trên. Không ở dưới.
+> Nina: Já vím! Je ve výtahu! = Mình biết rồi! Nó ở trong thang máy!
+
+{U tebe} là “ở chỗ bạn”, {u mě} là “ở chỗ tôi”, {u okna} là “bên cửa sổ”. Một từ {u} có cả hai nghĩa.
+
+## tyvy | Vòng 3. Ty hay vy?
+Nina đã học các dạng và tự hào nói với bà Nováková: {Ahoj! Ty jsi paní Nováková!} Ngữ pháp hoàn hảo, nhưng bà Nováková ngạc nhiên. Vì sao? Tiếng Việt có rất nhiều cách xưng hô: anh, chị, cô, chú, bác… Tiếng Séc chỉ có hai: {ty} và {vy}.
+
+| *Ty — thân mật | *Vy — lịch sự |
+| kamarád, kamarádka | paní v obchodě |
+| rodina | doktor, doktorka |
+| dítě | úřad, banka, pošta |
+| kocour, pes | nový soused |
+
+Với **một** người lớn không quen, ta nói {vy}: {Vy jste paní Nováková?} Với **nhiều** người thì luôn là {vy}, kể cả bạn bè: {Vy jste kamarádi!}
+
+### Một câu hỏi, hai dạng
+| Nghĩa | *Ty | *Vy |
+| Bạn / ông bà có ở nhà không? | Jsi doma? | Jste doma? |
+| Bạn / ông bà khỏe không? | Jak se máš? | Jak se máte? |
+| Bạn / ông bà tên là gì? | Jak se jmenuješ? | Jak se jmenujete? |
+| Bạn / ông bà từ đâu đến? | Odkud jsi? | Odkud jste? |
+| Bạn / ông bà có đói không? | Máš hlad? | Máte hlad? |
+| Bạn / ông bà uống cà phê nhé? | Dáš si kávu? | Dáte si kávu? |
+| Xin lỗi. | Promiň. | Promiňte. |
+
+Quy luật giống hôm qua: {-š} là {ty}, {-te} là {vy}.
+
+~rule Không biết chọn gì?: Hãy nói {vy}. Lúc nào, ở đâu cũng an toàn.
+
+### Můžeme si tykat?
+Một ngày nào đó sẽ có người hỏi: {Můžeme si tykat?}, “Chúng ta gọi nhau là ty nhé?” Đó là một khoảnh khắc dễ chịu. Nam trả lời {Rád!}, nữ trả lời {Ráda!} Sau đó mỗi người nói lại tên mình:
+
+> Daniel: Můžeme si tykat? = Mình gọi nhau là “ty” nhé?
+> Nina: Ráda. Já jsem Nina. = Rất vui lòng. Mình là Nina.
+> Daniel: Já jsem Daniel. Těší mě! = Mình là Daniel. Rất vui được gặp!
+
+Thường thì phụ nữ đề nghị với nam, người lớn tuổi với người trẻ, hoặc sếp với nhân viên. {Tykat si} là gọi nhau “ty”, {vykat si} là gọi nhau “vy”.
+
+~info Cho người tò mò: Khi nói “vy” với một người, động từ ở số nhiều nhưng tính từ vẫn ở **số ít**: {Paní Nováková, vy jste moc milá!} (Bà tốt bụng quá!) Không nói {milí}.
+
+## odkud | Odkud jste? Bạn từ đâu đến
+Đây là điều đầu tiên người ta hỏi sau tên. Trả lời: {Jsem z…} + tên nước hoặc thành phố. Đuôi của tên sẽ thay đổi, điều không có trong tiếng Việt. Trước hết hãy học thuộc câu của mình: {Jsem z Vietnamu.}
+
+| *Nước | *Từ đâu | Tiếng Việt |
+| Ukrajina | Jsem z Ukrajiny. | Tôi từ Ukraina. |
+| Slovensko | Jsem ze Slovenska. | Tôi từ Slovakia. |
+| Česko | Jsem z Česka. | Tôi từ Séc. |
+| Polsko | Jsem z Polska. | Tôi từ Ba Lan. |
+| Německo | Jsem z Německa. | Tôi từ Đức. |
+| Moldavsko | Jsem z Moldavska. | Tôi từ Moldova. |
+| Kazachstán | Jsem z Kazachstánu. | Tôi từ Kazakhstan. |
+| Mongolsko | Jsem z Mongolska. | Tôi từ Mông Cổ. |
+| Vietnam | Jsem z Vietnamu. | Tôi từ Việt Nam. |
+| Anglie | Jsem z Anglie. | Tôi từ Anh. |
+| Indie | Jsem z Indie. | Tôi từ Ấn Độ. |
+| USA | Jsem z USA. | Tôi từ Mỹ. |
+
+### Quy luật
+| Tên kết thúc bằng | Thay đổi | *Ví dụ |
+| {-a} | {-a → -y} | Praha → z Prahy, Ostrava → z Ostravy, Oděsa → z Oděsy |
+| {-o} | {-o → -a} | Brno → z Brna, Slovensko → ze Slovenska |
+| {-ie} | không đổi | Anglie → z Anglie, Francie → z Francie |
+| phụ âm (nước) | {+ -u} | Vietnam → z Vietnamu, Kazachstán → z Kazachstánu |
+| phụ âm (thành phố) | thường {+ -a} hoặc {-e} | Kyjev → z Kyjeva, Londýn → z Londýna, Hanoj → z Hanoje |
+
+{Z} hay {ze}? Ta nói {ze} trước {s, z, š, ž} và trước nhóm phụ âm khó: {ze Slovenska, ze Zlína, ze Lvova}. Thành phố Hồ Chí Minh: {Jsem ze Saigonu.}
+
+### Quốc tịch
+Tên các dân tộc trong tiếng Séc viết **hoa**, và có hai dạng: cho nam và cho nữ.
+
+| *Nam | *Nữ | Tiếng Việt |
+| Ukrajinec | Ukrajinka | người Ukraina |
+| Čech | Češka | người Séc |
+| Slovák | Slovenka | người Slovakia |
+| Polák | Polka | người Ba Lan |
+| Němec | Němka | người Đức |
+| Vietnamec | Vietnamka | người Việt Nam |
+| Angličan | Angličanka | người Anh |
+
+{Jsem Vietnamec. Jsem Vietnamka.} Không cần thêm từ nào khác.
+
+## predstaveni | Giới thiệu bản thân: bốn câu
+Chừng này là đủ ở chỗ làm, ở trường, với hàng xóm và khi bắt đầu phần thi nói.
+
+| Bước | *Nam | *Nữ |
+| 1. Chào và nói tên | Dobrý den, jsem Petr. | Dobrý den, jsem Nina. |
+| 2. Từ đâu đến | Jsem z Brna. | Nejsem z Prahy. |
+| 3. Làm gì | Jsem kurýr. | Jsem studentka. |
+| 4. Kết thúc lịch sự | Těší mě! | Těší mě! |
+
+Có ba cách nói tên:
+- {Jsem Nina.} — Tôi là Nina. Đơn giản, thân thiện.
+- {Jmenuju se Nina Nová.} — Tôi tên là Nina Nová. Trung tính.
+- {Jmenuji se Nina Nová.} — Cũng vậy, trang trọng hơn một chút, dùng trong thư hoặc giấy tờ.
+
+Khi nghe {Těší mě}, hãy đáp {Těší mě} hoặc {Mě taky}.
+
+## chyby | Bốn lỗi của ngày thứ hai
+**Lỗi 1. Câu thiếu động từ.** Tiếng Việt nói “Nhà đẹp”, không cần “là”. Tiếng Séc thì phải có: {Dům je krásný. Petr je doma.} Không bao giờ bỏ động từ {být}.
+
+**Lỗi 2. “Je” cho mọi người.** Không phải {já je} mà là {já jsem}. Không phải {oni je} mà là {oni jsou}.
+
+**Lỗi 3. Jsem hlad.** Cơn đói thì ta **có**: {Mám hlad. Mám žízeň.} Còn cái lạnh thì “đến với tôi”: {Je mi zima.}
+
+**Lỗi 4. Ty với tất cả mọi người.** Với người bán hàng, bác sĩ, hàng xóm ta nói {vy}. Chuyển sang {ty} thì lúc nào cũng kịp.
+
+## epizoda1 | Tập 1. Oběd nahoře
+Nina lại đứng trước cửa nhà bà Nováková. Lần thử thứ hai.
+
+> Nina: Dobrý den, paní Nováková! = Chào bà Nováková ạ!
+> Paní Nováková: Dobrý den, Nino! Je vám zima? = Chào cháu, Nina! Cháu có lạnh không?
+> Nina: Ne, děkuji. Není mi zima. Mám hlad! = Không ạ, cảm ơn bà. Cháu không lạnh. Cháu đói!
+> Paní Nováková: Aha! Vy máte hlad! Pojďte dál! = À! Cháu đói! Vào đi!
+> Nina: Děkuji. Jste moc milá. = Cảm ơn bà. Bà tốt bụng quá.
+> Paní Nováková: Tady je polévka. A chléb. = Súp đây. Và bánh mì.
+> Nina: Děkuji! Kde je kocour? = Cảm ơn bà! Con mèo đâu rồi ạ?
+> Paní Nováková: Háček? Je pod stolem. Také má hlad. = Háček à? Nó ở dưới bàn. Nó cũng đói.
+> Nina: Dobrou chuť! = Chúc ngon miệng!
+
+### Xem lại thật chậm
+- {Je vám zima?} Bà Nováková nói “vy” nên dùng {vám}. Với bạn bè thì nói {Je ti zima?}
+- {Není mi zima.} Dùng {není}, vì đó là phủ định của {je}.
+- {Pojďte dál!} — “Mời vào!” Nói với khách ở cửa. Với “ty”: {Pojď dál!}
+- {Jste moc milá.} Động từ theo “vy”, tính từ ở số ít.
+- {Je pod stolem.} {Pod} là “dưới”, và đuôi từ thay đổi: {stůl → pod stolem}.
+
+## epizoda2 | Tập 2. Nový host
+Một vị khách mới bước vào quán cà phê. Anh và Daniel bắt đầu bằng “vy” và kết thúc bằng “ty”. Hãy tìm lúc điều đó thay đổi.
+
+> Daniel: Dobrý den! Vítejte! = Xin chào! Mời vào!
+> Petr: Dobrý den! Promiňte, jste Daniel? = Xin chào! Xin lỗi, anh là Daniel phải không?
+> Daniel: Ano, jsem. A vy? Jak se jmenujete? = Vâng. Còn anh? Anh tên là gì?
+> Petr: Jsem Petr. Těší mě! = Tôi là Petr. Rất vui được gặp!
+> Daniel: Těší mě! Odkud jste? = Rất vui được gặp! Anh từ đâu đến?
+> Petr: Jsem z Brna. Jsem kurýr. = Tôi từ Brno. Tôi là người giao hàng.
+> Daniel: Můžeme si tykat? = Mình gọi nhau là “ty” nhé?
+> Petr: Rád! Já jsem Petr! = Vui lòng thôi! Mình là Petr!
+> Daniel: A já Daniel. Ahoj! = Còn mình là Daniel. Chào cậu!
+> Petr: Ahoj! A kdo je ona? = Chào cậu! Còn cô ấy là ai?
+> Daniel: To je Nina. Není odtud. = Đó là Nina. Cô ấy không phải người ở đây.
+> Petr: A odkud je? = Thế cô ấy từ đâu đến?
+> Daniel: To nikdo neví! = Không ai biết cả!
+
+### Hai mẩu mới
+- {Není odtud.} — “Cô ấy không phải người ở đây”. {Odtud} là “từ đây”, {odkud} là “từ đâu”.
+- {To nikdo neví.} — “Không ai biết điều đó”. Dịch từng chữ là “không ai không biết”: tiếng Séc bắt buộc phủ định hai lần.
+
+## shrnuti | Tóm tắt: ba quy tắc trong ngày
+~rule 1: Không bỏ động từ {být}: {já jsem, ty jsi, on je, my jsme, vy jste, oni jsou}. Phủ định: {nejsem}, nhưng {není}.
+~rule 2: {Dě, tě, ně, di, ti, ni} đọc mềm, còn {hlad} ở cuối nghe là [hlat].
+~rule 3: Bạn bè, trẻ em, con mèo: {ty}. Tất cả những người khác: {vy}. Không chắc: {vy}.
+
+### Tự kiểm tra
+Hãy trả lời trong đầu rồi mở gợi ý.
+
+?o Tám câu hỏi về lý thuyết
+§“Tôi không ở nhà” tiếng Séc nói thế nào? || {Nejsem doma.}
+§Phủ định câu On je doma thế nào? || §{On není doma.} Không có dạng “neje”.
+§hlad và chlad khác nhau thế nào? || §{Hlad} là cơn đói, có giọng. {Chlad} là cái lạnh, chỉ có hơi.
+§“Tôi đói” và “Tôi lạnh” nói thế nào? || §{Mám hlad.} và {Je mi zima.}
+§Vì sao chữ d trong děti đọc mềm? || §Vì {ě} làm mềm {d}.
+§Trả lời ngắn câu Jste z Prahy? thế nào, nếu không phải? || {Ne, nejsem.}
+§Ty hay vy với đồng nghiệp mới? || §{Vy}, cho đến khi có người hỏi {Můžeme si tykat?}
+Ukrajina → Jsem z…? || {Jsem z Ukrajiny.}
+
+## slovnicek | Từ vựng của bài
+| *Tiếng Séc | Phát âm | Tiếng Việt |
+| oběd | [obyet] | bữa trưa |
+| polévka | [pole:fka] | súp |
+| stůl / pod stolem | [stu:l / pot stolem] | cái bàn / dưới bàn |
+| host | [host] | khách |
+| kurýr | [kuri:r] | người giao hàng |
+| rodina | [rođyina] | gia đình |
+| dítě / děti | [đyi:tye / đyetyi] | đứa trẻ / trẻ em |
+| muž / žena | [mush / zhena] | đàn ông / phụ nữ |
+| kluk / holka | [kluk / holka] | con trai / con gái |
+| přátelé | [prsha:tele:] | bạn bè |
+| země | [zemnhe] | đất nước, đất |
+| město | [mnhesto] | thành phố |
+| náměstí | [na:mnhestyi:] | quảng trường |
+| kuchyně | [kukhinhe] | nhà bếp |
+| chodba | [khođba] | hành lang |
+| daleko / blízko | [đaleko / bli:sko] | xa / gần |
+| nový / nová | [novi: / nova:] | mới (nam / nữ) |
+| krásný | [kra:sni:] | đẹp |
+| milý / milá | [mili: / mila:] | dễ thương, tốt (nam / nữ) |
+| sám / sama | [sa:m / sama] | một mình (nam / nữ) |
+| také / taky | [take: / taki] | cũng |
+| nikdo / nic | [nhikđo / nhits] | không ai / không có gì |
+| v pořádku | [f porzha:tku] | ổn, bình thường |
+| že jo? | [zhe yo] | đúng không? |

@@ -299,7 +299,7 @@ Không từ nào bắt đầu bằng {ě}. Sau các phụ âm khác cũng không
 Phần này không có trong video ngày đầu, nhưng không biết nó, bạn sẽ không nhận ra một nửa số từ khi nghe. Phụ âm đi theo cặp: hữu thanh và vô thanh.
 
 | *Hữu thanh | b | d | ď | g | h | v | z | ž |
-| *Vô thanh | p | t | ť | k | ch | f | s | š |
+| Vô thanh | p | t | ť | k | ch | f | s | š |
 
 **Quy tắc 1. Ở cuối từ, phụ âm hữu thanh thành vô thanh.** Điều này dễ với người Việt: cuối từ tiếng Việt cũng chỉ có “p, t, c, ch”, không có “b, đ, g”:
 

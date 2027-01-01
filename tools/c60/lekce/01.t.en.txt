@@ -299,7 +299,7 @@ The letter {ě} is {e} with a hook. It is always **short** and softens the sound
 This is not in the first day's video, but without it you won't recognise half the words by ear. Consonants come in pairs: voiced and voiceless.
 
 | *Voiced | b | d | ď | g | h | v | z | ž |
-| *Voiceless | p | t | ť | k | ch | f | s | š |
+| Voiceless | p | t | ť | k | ch | f | s | š |
 
 **Rule 1. At the end of a word a voiced consonant becomes voiceless.** In English “dog” and “dock” sound different at the end. In Czech such endings merge:
 

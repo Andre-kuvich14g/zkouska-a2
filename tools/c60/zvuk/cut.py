@@ -32,8 +32,8 @@ def comp(t):
     return out
 def frags():
     S={}
-    for p in glob.glob(R+'60dni/1/**/index.html',recursive=True)+glob.glob(R+'??/60dni/1/**/index.html',recursive=True):
-        t=re.sub(r'<(style|script).*?</\1>','',open(p).read(),flags=re.S)
+    for p in glob.glob(R+'60dni/[0-9]*/**/index.html',recursive=True)+glob.glob(R+'??/60dni/[0-9]*/**/index.html',recursive=True):
+        t=re.sub(r'<(style|script).*?</\1>','',re.sub(r' data-z="[^"]*"','',open(p).read()),flags=re.S)
         for m in re.finditer(r'<(span class="cz" lang="cs"|td lang=cs class=k|p lang="cs"|p class="q" lang=cs|summary lang=cs|button type="button" lang="cs"[^>]*)>(.*?)</(span|td|p|button|summary)>',t,re.S):
             s=re.sub(r'\s+',' ',re.sub('<.+?>','',m[2])).strip().replace('&quot;','"')
             if not re.search('[а-яіїєґ]',s,re.I): S.setdefault(s,set()).add(p.replace(R,'')[:3])

@@ -1,0 +1,478 @@
+@gen згенеровано sklad.py з preklad/
+@title Bài 2. Jsem, jsi, je: thực hành
+@cz Kdo je kdo?
+@desc Thực hành cho bài 2 tiếng Séc từ con số không: động từ být, phủ định, câu hỏi, ty hay vy, bạn từ đâu đến. Bài tập tự động chấm, hội thoại, thẻ tên, bưu thiếp, bài viết và tự giới thiệu. Có đáp án.
+@lead Bữa tiệc ở quán cà phê của Daniel. Mỗi vị khách có một thẻ tên, nhưng ai đó đã làm lẫn lộn. Năm bàn là năm cấp độ. Để trả lại tên cho mọi người, bạn cần nói, đọc và viết tiếng Séc.
+
+## pravidla | Cách chơi
+> Nina: Dobrý večer! Já jsem... paní Nováková? = Chào buổi tối! Tôi là... bà Nováková?
+> Paní Nováková: A já jsem Petr! = Còn tôi là Petr!
+> Petr: Já nejsem Nina! = Tôi không phải Nina!
+> Tomáš: Jména nejsou v pořádku. Kdo je kdo? = Tên của mọi người lộn xộn cả. Ai là ai?
+
+Hãy chọn đáp án hoặc viết vào ô: trang web cho biết ngay đúng hay sai và tính điểm. Các chữ cái tiếng Séc ở dưới ô. Hãy bấm vào từ tiếng Séc để nghe rồi nhắc lại **thành tiếng**. Bạn trả lời thay các nhân vật, nhưng cuối bài bạn sẽ tự giới thiệu mình.
+
+## level1 | Bàn 1. Rychlé odpovědi: trả lời nhanh
+Bạn sẽ nói gì? Đọc tình huống và đừng nghĩ quá bốn giây.
+
+?c Mười tình huống
+§Bạn rất đói. || Mám hlad!* / Je mi hlad! / Jsem hlad! || Cơn đói thì ta “có”: {Mám hlad}.
+§Cửa sổ mở, ngoài trời có tuyết. || Mám zima! / Je mi zima!* / Jsem zima! || “Tôi lạnh” là {Je mi zima}.
+§Trên tàu điện, bạn giẫm phải chân người khác. || Promiňte!* / Prosím! / Těší mě! || “Xin lỗi!”
+§Người ta nói quá nhanh. || Dobrou chuť! / Pomalu, prosím!* / To nevadí! || “Xin nói chậm thôi!”
+§Có người nói với bạn: Jsem Petr. || Těší mě!* / Není zač! / Dobrou noc! || “Rất vui được gặp!”
+§Bạn muốn uống nước. || Mám žízeň!* / Mám hlad! / Je mi dobře! || {Žízeň} là cơn khát.
+§Bạn của bạn nói: Promiň! || To nevadí!* / Na zdraví! / Děkuji! || “Không sao đâu!”
+§Súp đã ở trên bàn. || Hezký den! / Dobrou chuť!* / Těší mě! || “Chúc ngon miệng!”
+§Khách đang đứng ở cửa. || Pojďte dál!* / Na shledanou! / Nerozumím. || “Mời vào!”
+§Bạn nghe không rõ. || Prosím?* / Prosím! / Promiň! || Lên giọng: “Dạ, gì ạ?”
+
+### Háček ở đâu?
+?c Chọn từ đúng
+§Háček ở trên mái nhà. Je … || nahoře!* / dole! / uvnitř! || {Nahoře} là ở trên.
+§Háček ở dưới tầng hầm. Je … || venku! / dole!* / nahoře! || {Dole} là ở dưới.
+§Háček đang đi dạo trong tuyết. Je … || doma! / uvnitř! / venku!* || {Venku} là ở ngoài.
+§Háček ngủ trên ghế của mình. Je … || doma!* / v práci! / tam! || {Doma} là ở nhà.
+§Háček ở ngay trước mặt bạn. Je … || tady!* / tam! / venku! || {Tady} là ở đây, {tam} là ở kia.
+
+## lide | Lidé na fotce: ai đây?
+Hãy nói cả câu: {To je…} cho một người, {To jsou…} cho nhiều người.
+
+?c To je hay to jsou?
+… student. || To je* / To jsou || Một người: {je}.
+… děti. || To je / To jsou* || {Děti} là số nhiều.
+… kamarádi. || To je / To jsou* || Nhiều người bạn: {jsou}.
+… paní Nováková. || To je* / To jsou || Một người: {je}.
+… Nina a Daniel. || To je / To jsou* || Hai người: {jsou}.
+… moje sousedka. || To je* / To jsou || Một cô hàng xóm: {je}.
+
+?i Nam và nữ. Viết dạng nữ
+student || studentka || + {-ka}
+učitel || učitelka || + {-ka}
+cizinec || cizinka || {-ec} biến mất
+soused || sousedka || Phát âm: [sousetka]
+kolega || kolegyně || Hãy học thuộc
+doktor || doktorka || + {-ka}
+kamarád || kamarádka || + {-ka}
+kluk || holka || Một từ hoàn toàn khác: con trai — con gái
+
+## level2 | Bàn 2. Slova a zvuky: âm và dạng từ
+### H hay CH?
+Đọc to, đặt tay lên cổ rồi chọn.
+
+?c Chữ nào?
+§Nina má …lad. (Cô ấy đói.) || h* / ch || {Hlad} là cơn đói, có giọng.
+§Venku je …ladno. (Trời lạnh.) || h / ch* || {Chladno}, chỉ có hơi, như “kh”.
+§…ora je velká. (Ngọn núi) || H* / Ch || {Hora}, có giọng.
+§…ata je malá. (Nhà nghỉ) || H / Ch* || {Chata}, như “kh”.
+§Mám no…u. (Cái chân) || h* / ch || {Noha}, {nohu}.
+§V domě je ti…o. (Yên tĩnh) || h / ch* || {Ticho}.
+Tady je …léb. || h / ch* || {Chléb} là bánh mì.
+§…udba je dobrá. (Âm nhạc) || H* / Ch || {Hudba} là âm nhạc.
+
+### Mềm hay cứng?
+?c Phần in đậm đọc thế nào?
+**di**vadlo || §[đi] / [đyi]* || {di} mềm.
+ho**di**ny || §[đi] / [đyi]* || Đồng hồ: {di} mềm, {ny} cứng.
+**ty**kat || §[ti]* / [tyi] || {ty} cứng.
+**ti**cho || §[ti] / [tyi]* || {ti} mềm.
+**ně**co || §[ne] / [nhe]* || {ě} làm mềm {n}.
+**di**ktát || §[đi]* / [đyi] || Từ mượn nên đọc cứng.
+m**ě**sto || §[mesto] / [mnhesto]* || Sau {m} nghe thấy “nh”.
+p**ě**t || §[pet] / [pyet]* || Sau {p} nghe thấy “y”.
+
+?i Điền i, y, ě hoặc e
+§d…ti (trẻ em) || děti / ě || {dě} đọc mềm
+§t…cho (sự im lặng) || ticho / i || {ti} mềm
+§hrad… (các lâu đài) || hrady / y || {dy} cứng
+§m…sto (thành phố) || město / ě || Nghe [mnhe], viết {mě}
+§n…co (cái gì đó) || něco / ě || {ně} đọc mềm
+§ned…le (chủ nhật) || neděle / ě || {dě} đọc mềm
+§t… a já (bạn và tôi) || ty / y / ty a já || {Ty} đọc cứng
+§n…c (không có gì) || nic / i || {ni} mềm
+
+### Thể thao cho lưỡi
+Mỗi câu nói ba lần: chậm, bình thường, nhanh.
+- {Tři sta třicet tři.} — Ba trăm ba mươi ba.
+- {Děti tiše sedí.} — Bọn trẻ ngồi yên lặng.
+- {Řidič řídí dobře.} — Người tài xế lái xe giỏi.
+- {Teta tyká, hodiny tikají.} — Cô xưng hô “ty”, đồng hồ kêu tích tắc.
+- {Dědeček má doma kotě.} — Ông có một chú mèo con ở nhà.
+- {Hana hledá chleba v kuchyni.} — Hana tìm bánh mì trong bếp.
+- {U dveří stojí Jiří.} — Jiří đứng bên cửa.
+
+~rule Nữ hoàng của các câu líu lưỡi: {Tři sta třicet tři stříbrných stříkaček stříkalo přes tři sta třicet tři stříbrných střech.} Ba trăm ba mươi ba máy bơm bạc phun nước qua ba trăm ba mươi ba mái nhà bạc. Không nói được? Người Séc cũng phải luyện.
+
+### Být: chuỗi động từ
+?i Điền dạng đúng của být
+Já … doma. || jsem || {já jsem}
+Ty … venku. || jsi || {ty jsi}
+On … v práci. || je || {on je}
+Ona … nahoře. || je || {ona je}
+My … v kavárně. || jsme || {my jsme}
+Vy … ve škole. || jste || {vy jste}
+Oni … dole. || jsou || {oni jsou}
+Petr a Eva … tady. || jsou || Hai người: {jsou}.
+Nina a já … sousedi. || jsme || Nina + tôi = chúng tôi, {jsme}.
+Praha … krásná. || je || Một thành phố: {je}.
+
+## vety | Dům v noci: ai ở đâu?
+Đêm, các cửa sổ sáng đèn. Đọc hai lần, rồi che cột bên phải và dịch.
+
+| *Tiếng Séc | Tiếng Việt |
+| Pan Dvořák je doma. | Ông Dvořák ở nhà. |
+| Jeho kotě je na stole. | Chú mèo con của ông ở trên bàn. |
+| Děti jsou v kuchyni. | Bọn trẻ ở trong bếp. |
+| Kde je jejich máma? | Mẹ của chúng đâu? |
+| Máma je v práci. | Mẹ ở chỗ làm. |
+| Babička a dědeček jsou v divadle. | Ông bà ở nhà hát. |
+| Studenti nejsou doma. | Các sinh viên không ở nhà. |
+| Jsou venku na sněhu. | Họ ở ngoài, trên tuyết. |
+| Výtah není v pořádku. | Thang máy bị hỏng. |
+| Petr je u dveří. | Petr đứng ở cửa. |
+| Je mu zima. | Anh ấy lạnh. |
+| Nina je dole v kavárně. | Nina ở dưới, trong quán cà phê. |
+| Není tady sama. | Cô ấy không ở đây một mình. |
+| My jsme také tady. | Chúng tôi cũng ở đây. |
+| A kde jste vy? | Còn bạn ở đâu? |
+
+?c Đúng hay sai?
+Pan Dvořák je v práci. || ano / ne* || {Pan Dvořák je doma.}
+Děti jsou v kuchyni. || ano* / ne || Chính xác.
+Babička je v divadle. || ano* / ne || {Babička a dědeček jsou v divadle.}
+Studenti jsou doma. || ano / ne* || {Studenti nejsou doma.}
+Petrovi je zima. || ano* / ne || {Je mu zima.}
+Nina je v kavárně sama. || ano / ne* || {Není tady sama.}
+
+?i Ghép câu từ những từ này
+je / v práci / Petr || Petr je v práci. / V práci je Petr. || Thứ tự trung tính: {Petr je v práci.}
+doma / nejsem || Nejsem doma. || Không bắt buộc có {já}.
+jsou / kde / děti || Kde jsou děti? || Từ hỏi đứng đầu, động từ đứng thứ hai.
+z Brna / jste || Jste z Brna? / Jste z Brna. / Z Brna jste? || Động từ đứng đầu thì là câu hỏi.
+není / výtah / v pořádku || Výtah není v pořádku. || {Není} là một từ.
+
+## ne | Háček lže: Háček nói dối
+Háček giơ các tấm bảng, nhưng không có gì là thật. Hãy phủ định bằng cả câu.
+
+?i Hãy nói “không”
+Petr je doktor. || Petr není doktor. / Ne, Petr není doktor. / Není doktor. || {je → není}. Anh ấy là người giao hàng.
+Kavárna je nahoře. || Kavárna není nahoře. / Ne, kavárna není nahoře. / Není nahoře. || Quán ở dưới: {Je dole!}
+Jsme v Brně. || Nejsme v Brně. / Ne, nejsme v Brně. / My nejsme v Brně. || {jsme → nejsme}. {Jsme v Praze!}
+Háček je pes. || Háček není pes. / Ne, Háček není pes. / Není pes. || {Je to kocour!}
+Oni jsou venku. || Oni nejsou venku. / Nejsou venku. / Ne, nejsou venku. || {jsou → nejsou}
+Jsi doktor. || Nejsi doktor. / Ty nejsi doktor. || {jsi → nejsi}
+Mám hlad. || Nemám hlad. / Já nemám hlad. || Ta thêm {ne-} vào cả các động từ khác.
+Je mi zima. || Není mi zima. || {je → není}
+
+?c Trả lời ngắn
+§Jste Petr? (Không.) || Ne, nejsem.* / Ne, není. / Ne, nejste. || Người ta hỏi “vy”, ta trả lời “já”.
+§Je Daniel doma? (Có.) || Ano, jsem. / Ano, je.* / Ano, jsou. || Anh ấy: {je}.
+§Jsou tady děti? (Không.) || Ne, není. / Ne, nejsou.* / Ne, nejsme. || Chúng: {nejsou}.
+§Jsi student? (Có.) || Ano, jsem.* / Ano, jsi. / Ano, je. || Người ta hỏi “ty”, ta trả lời “já”.
+§Je to daleko? (Không.) || Ne, není.* / Ne, nejsou. / Ne, neje. || Không có dạng “neje”.
+
+### Đoán xem tôi là ai
+?c Ba câu, một người
+Nejsem doma. Jsem venku a je mi zima. Mám balík. || Petr* / Daniel / Tomáš || Petr, người giao hàng.
+Nejsem dole. Jsem nahoře, v pátém patře. Mám polévku. || Nina / Paní Nováková* / Eva || Bà Nováková.
+Nejsem kurýr. Jsem dole a mám zástěru. Moje káva je dobrá. || Petr / Daniel* / Háček || {Zástěra} là tạp dề.
+On není člověk. Není pes. Je pod stolem a má sýr. || Háček* / Daniel / Petr || {Člověk} là con người.
+
+## level3 | Bàn 3. Uši: hai cuộc nói chuyện
+Đọc mỗi cuộc nói chuyện hai lần: lần đầu đọc nhanh, lần sau đọc to theo vai. Nút phía trên phát toàn bộ cuộc nói chuyện.
+
+### Bản ghi 1. Je tady volno?
+> Petr: Dobrý večer! Promiňte, je tady volno? = Chào buổi tối! Xin lỗi, chỗ này còn trống không?
+> Eva: Ano, je. Prosím! = Còn ạ. Mời anh!
+> Petr: Děkuji. Já jsem Petr. A vy? = Cảm ơn. Tôi là Petr. Còn chị?
+> Eva: Eva Malá. Těší mě. = Eva Malá. Rất vui được gặp.
+> Petr: Těší mě. Jste z Prahy? = Rất vui được gặp. Chị từ Praha à?
+> Eva: Ne, nejsem. Jsem z Olomouce. A vy? = Không. Tôi từ Olomouc. Còn anh?
+> Petr: Já jsem z Brna. Jste tady sama? = Tôi từ Brno. Chị ở đây một mình à?
+> Eva: Ne. Kamarádka je venku. Telefonuje. = Không. Bạn tôi ở ngoài. Cô ấy đang gọi điện.
+> Petr: Aha! Můžeme si tykat? = À! Mình gọi nhau là “ty” nhé?
+> Eva: Jasně! Ahoj, Petře! = Tất nhiên! Chào Petr!
+
+?c Bạn có hiểu không?
+Odkud je Eva? || z Prahy / z Olomouce* || {Jsem z Olomouce.}
+Odkud je Petr? || z Brna* / z Prahy || {Já jsem z Brna.}
+Kde je kamarádka? || venku* / nahoře || {Kamarádka je venku.}
+Co dělá kamarádka? || telefonuje* / spí || {Telefonuje.}
+Na konci je to… || ty* / vy || {Ahoj, Petře!} đã là “ty” rồi.
+
+~tip Câu hữu ích: {Je tady volno?} nghĩa là “Chỗ này còn trống không?” Hãy dùng trên tàu điện, trong quán, ở phòng chờ bác sĩ. Trả lời: {Ano, prosím} hoặc {Bohužel, není}.
+
+### Bản ghi 2. Kdo je ten pán?
+> Nina: Paní Nováková, kdo je ten pán u okna? = Bà Nováková ơi, người đàn ông bên cửa sổ là ai ạ?
+> Paní Nováková: To je pan Dvořák. Je to soused. = Đó là ông Dvořák. Ông ấy là hàng xóm.
+> Nina: A ta paní venku? = Còn người phụ nữ ở ngoài kia ạ?
+> Paní Nováková: To je Jana. Je učitelka. = Đó là Jana. Cô ấy là giáo viên.
+> Nina: Je z Prahy? = Cô ấy từ Praha ạ?
+> Paní Nováková: Není. Je ze Slovenska. = Không. Cô ấy từ Slovakia.
+> Nina: A kde je Daniel? = Thế Daniel ở đâu ạ?
+> Paní Nováková: Daniel je v kuchyni. Dělá čaj. = Daniel ở trong bếp. Cậu ấy đang pha trà.
+> Nina: A Háček? = Còn Háček ạ?
+> Paní Nováková: Háček je pod stolem. A má... sýr! = Háček ở dưới bàn. Và nó có... miếng phô mai!
+
+?c Kiểm tra
+Kdo je u okna? || pan Dvořák* / Petr || {To je pan Dvořák.}
+Jana je… || učitelka* / doktorka || {Je učitelka.}
+Odkud je Jana? || z Prahy / ze Slovenska* || {Je ze Slovenska.}
+Kde je Daniel? || v kuchyni* / venku || {Daniel je v kuchyni.}
+Co má Háček? || chléb / sýr* || {A má sýr!}
+
+### Phần thưởng. Kde je Jana?
+Jana bị lạc trong tuyết và gọi điện cho Daniel.
+
+> Daniel: Haló, Jano? Kde jsi? = Alô, Jana à? Bạn ở đâu?
+> Jana: Ahoj! Jsem venku. Kde je ta kavárna? = Chào bạn! Mình ở ngoài trời. Quán cà phê ở đâu thế?
+> Daniel: Jsi u řeky? = Bạn ở bên sông à?
+> Jana: Ne, nejsem. Tady je škola a obchod. = Không. Ở đây có trường học và cửa hàng.
+> Daniel: Dobře! To je blízko. Vidíš dům číslo šedesát? = Tốt! Gần rồi. Bạn có thấy ngôi nhà số sáu mươi không?
+> Jana: Ne. Vidím jenom sníh! = Không. Mình chỉ thấy tuyết!
+> Daniel: A vidíš kocoura? = Thế bạn có thấy con mèo không?
+> Jana: Ano! Je tady kocour! = Có! Ở đây có con mèo!
+> Daniel: To je Háček. Jdi za ním! = Đó là Háček. Hãy đi theo nó!
+> Jana: Haha! Vidím světlo! Jste tam všichni? = Ha ha! Mình thấy ánh đèn rồi! Các bạn ở đó cả à?
+> Daniel: Ano, jsme tady! Pojď dál! = Ừ, bọn mình ở đây! Vào đi!
+
+?c Jana ở đâu?
+Kde je Jana na začátku? || doma / venku* || {Jsem venku.}
+Co je blízko? || škola a obchod* / řeka a nádraží || {Tady je škola a obchod.}
+Kdo jí pomáhá? || Petr / Háček* || {Jdi za ním!} nghĩa là “Hãy đi theo nó!”
+
+## level4 | Bàn 4. Oči: thẻ tên và bưu thiếp
+### Ba tấm thẻ
+{Dobrý den. Jsem Pavel Dvořák. Jsem z Prahy. Jsem soused. Mám rád moře.}
+
+{Ahoj! Jsem Jana. Jsem ze Slovenska. Jsem učitelka. Teď nejsem ve škole, jsem na párty!}
+
+{Dobrý den. Jmenuju se Petr. Jsem z Brna. Jsem kurýr. Nejsem doma, jsem v práci.}
+
+?c Ano, nebo ne?
+Pan Dvořák je z Brna. || ano / ne* || {Jsem z Prahy.}
+Jana je učitelka. || ano* / ne || {Jsem učitelka.}
+Jana je teď ve škole. || ano / ne* || {Teď nejsem ve škole.}
+Petr je kurýr. || ano* / ne || {Jsem kurýr.}
+Petr je doma. || ano / ne* || {Nejsem doma, jsem v práci.}
+
+### Bưu thiếp: Nina viết về nhà
+{Ahoj, mami! Jsem v Praze!}
+{Je tady zima, ale město je krásné.}
+{Můj byt je malý. Je nahoře v pátém patře.}
+{Dole je kavárna. Daniel je můj soused a kamarád.}
+{Paní Nováková je také sousedka. Její polévka je dobrá!}
+{Nejsem tady sama. Mám kocoura. Nebo má on mě?}
+{Kde jste vy? Jste doma? Tvoje Nina.}
+
+**Bản dịch:** Chào mẹ! Con đang ở Praha! Ở đây lạnh, nhưng thành phố rất đẹp. Căn hộ của con nhỏ. Nó ở trên, tầng năm. Ở dưới có quán cà phê. Daniel là hàng xóm và là bạn của con. Bà Nováková cũng là hàng xóm. Súp của bà rất ngon! Con không ở đây một mình. Con có một con mèo. Hay là nó có con nhỉ? Mọi người ở đâu? Có ở nhà không? Nina của mẹ.
+
+?c Câu hỏi về bưu thiếp
+Kde je Nina? || v Brně / v Praze* || {Jsem v Praze!}
+Jaký je její byt? || malý* / velký || {Můj byt je malý.}
+Kde je kavárna? || nahoře / dole* || {Dole je kavárna.}
+Čí polévka je dobrá? || paní Novákové* / Daniela || {Její polévka je dobrá!}
+Je Nina v Praze sama? || ano / ne* || {Nejsem tady sama.}
+
+~info Cách đếm tầng: Ở Séc, {přízemí} là tầng trệt (miền Bắc gọi là tầng một), còn {první patro} là tầng ngay phía trên. Vì vậy {páté patro} của bà Nováková theo cách gọi miền Bắc là tầng sáu.
+
+### Ty hay vy?
+Đọc tin nhắn và xác định người ta xưng hô thế nào.
+
+?c Ty hay vy?
+Ahoj! Kde jsi? || ty* / vy || {jsi} là ty
+Dobrý den, jste doma? || ty / vy* || {jste} là vy
+Promiň, nejsem tady. || ty* / vy || {Promiň} là xin lỗi với bạn bè
+Odkud jste, prosím? || ty / vy* || {jste} là vy
+Máš hlad? Mám pizzu! || ty* / vy || {máš} là ty
+Dáte si čaj, nebo kávu? || ty / vy* || {dáte} là vy
+
+## level5 | Bàn 5. Hlas: đến lượt bạn nói
+Đọc nhiệm vụ, nói to bằng tiếng Séc rồi mới mở đáp án.
+
+?o Hãy nói bằng tiếng Séc
+§Một phụ nữ bạn chưa quen. Hỏi tên bà ấy. || {Jak se jmenujete?}
+§Hỏi bà ấy từ đâu đến. || {Odkud jste?}
+§Một cô gái bằng tuổi bạn. Hỏi tên. || {Jak se jmenuješ?}
+§Hỏi cô ấy từ đâu đến. || {Odkud jsi?}
+§Đề nghị gọi nhau là “ty”. || {Můžeme si tykat?}
+§Đồng ý (bạn là nam). || {Rád!}
+§Đồng ý (bạn là nữ). || {Ráda!}
+§Hỏi chỗ này còn trống không. || {Je tady volno?}
+§Nói rằng bạn không phải người Praha. || {Nejsem z Prahy.}
+§Hỏi bà hàng xóm có lạnh không. || {Je vám zima?}
+
+?i Từ vy sang ty. Nói điều đó với bạn bè
+Jak se máte? || Jak se máš? || {máte → máš}
+Kde jste? || Kde jsi? || {jste → jsi}
+Jste doma? || Jsi doma? || {jste → jsi}
+Máte hlad? || Máš hlad? || {máte → máš}
+Dáte si kávu? || Dáš si kávu? || {dáte → dáš}
+Promiňte! || Promiň! || Bỏ {-te}
+Na shledanou! || Ahoj! / Čau! / Nashle! / Měj se! || Với bạn bè: {Ahoj!}
+Jak se jmenujete? || Jak se jmenuješ? || {-ete → -eš}
+
+### Bốn cảnh
+Đọc mỗi cảnh cho cả hai người. Sau đó che lời của Nina và trả lời thay cô ấy, nhưng nói về mình.
+
+**Cảnh 1. Ở bữa tiệc: bà Nováková**
+> Paní Nováková: Dobrý večer! Jak se jmenujete? = Chào buổi tối! Cháu tên là gì?
+> Nina: Dobrý večer! Jsem Nina. A vy? = Chào buổi tối! Cháu là Nina. Còn bà ạ?
+> Paní Nováková: Marie Nováková. Těší mě. = Marie Nováková. Rất vui được gặp cháu.
+> Nina: Těší mě! Jste z Prahy? = Rất vui được gặp bà! Bà là người Praha ạ?
+> Paní Nováková: Ano, jsem. A odkud jste vy? = Đúng rồi. Còn cháu từ đâu đến?
+> Nina: Já? Promiňte, telefon! = Cháu ạ? Xin lỗi bà, điện thoại!
+
+**Cảnh 2. Ở bữa tiệc: Eva**
+> Eva: Ahoj! Jsem Eva. A ty? = Chào! Mình là Eva. Còn bạn?
+> Nina: Ahoj! Já jsem Nina. = Chào! Mình là Nina.
+> Eva: Těší mě! Jsi studentka? = Rất vui được gặp! Bạn là sinh viên à?
+> Nina: Ne, nejsem. Jsi z Prahy? = Không. Bạn từ Praha à?
+> Eva: Nejsem. Jsem z Olomouce. A odkud jsi ty? = Không. Mình từ Olomouc. Còn bạn từ đâu?
+> Nina: Já? Moment... mám hlad! = Mình à? Đợi chút... mình đói!
+
+**Cảnh 3. Ngày đầu tiên đi làm**
+> Karel: Dobrý den! Vy jste nová kolegyně? = Xin chào! Chị là đồng nghiệp mới phải không?
+> Nina: Dobrý den! Ano, jsem. Jmenuju se Nina. = Xin chào! Vâng. Tôi tên là Nina.
+> Karel: Vítejte! Já jsem Karel. Tady je váš stůl. = Chào mừng chị! Tôi là Karel. Đây là bàn của chị.
+> Nina: Děkuji! A kde je kuchyně? = Cảm ơn! Còn bếp ở đâu ạ?
+> Karel: Kuchyně je dole. Můžeme si tykat? = Bếp ở dưới. Mình gọi nhau là “ty” nhé?
+> Nina: Ráda! Tak ahoj, Karle! = Vui lòng! Vậy chào Karel nhé!
+
+**Cảnh 4. Trên tàu điện**
+> Nina: Promiňte! = Xin lỗi!
+> Pán: To nevadí. Nejste z Prahy? = Không sao đâu. Cô không phải người Praha à?
+> Nina: Ne, nejsem. Je tady volno? = Không ạ. Chỗ này còn trống không ạ?
+> Pán: Ano, prosím. = Còn, mời cô.
+> Nina: Děkuji. Kde jsme teď? = Cảm ơn. Bây giờ chúng ta đang ở đâu ạ?
+> Pán: Jsme na náměstí. = Chúng ta đang ở quảng trường.
+
+## odkud | Jsem z… Bạn từ đâu đến?
+?i Đổi tên sang dạng đúng
+Praha → Jsem z … || Prahy / Jsem z Prahy. || {-a → -y}
+Brno → Jsem z … || Brna / Jsem z Brna. || {-o → -a}
+Ostrava → Jsem z … || Ostravy / Jsem z Ostravy. || {-a → -y}
+Slovensko → Jsem ze … || Slovenska / Jsem ze Slovenska. || {-o → -a}
+Ukrajina → Jsem z … || Ukrajiny / Jsem z Ukrajiny. || {-a → -y}
+Vietnam → Jsem z … || Vietnamu / Jsem z Vietnamu. || + {-u}
+Anglie → Jsem z … || Anglie / Jsem z Anglie. || Tên có đuôi {-ie} không đổi
+Polsko → Jsem z … || Polska / Jsem z Polska. || {-o → -a}
+
+?c Z hay ze? V hay ve?
+Jsem … Slovenska. || z / ze* || Trước {s} ta nói {ze}.
+Jsem … Prahy. || z* / ze || Thông thường là {z}.
+Děti jsou … škole. || v / ve* || Trước {šk} ta nói {ve}.
+Petr je … práci. || v* / ve || Thông thường là {v}.
+Háček je … výtahu. || v / ve* || Trước {v} ta nói {ve}.
+Bydlím … Praze. || v* / ve || Thông thường là {v}.
+
+## chyby | Tìm lỗi
+Mỗi câu có một lỗi. Hãy viết lại cho đúng.
+
+?i Sửa lỗi
+Já je Nina. || Já jsem Nina. / Jsem Nina. || {já jsem}
+Petr doma. || Petr je doma. || {Je} là bắt buộc.
+Jsem hlad. || Mám hlad. || Cơn đói thì ta “có”.
+On neje v práci. || On není v práci. / Není v práci. || {je → není}
+Nina a Daniel je dole. || Nina a Daniel jsou dole. || Hai người: {jsou}.
+Ahoj, paní Nováková! Jsi doma? || Dobrý den, paní Nováková! Jste doma? || Với bà hàng xóm ta dùng “vy”.
+Jsem z Brno. || Jsem z Brna. || {-o → -a}
+My jste sousedi. || My jsme sousedi. || {my jsme, vy jste}
+Ne jsem doma. || Nejsem doma. || Viết liền.
+Mám zima. || Je mi zima. || “Lạnh đối với tôi.”
+
+## psani | Finále: giấy và bút chì
+### Dịch sang tiếng Séc
+Hãy viết đủ các dấu.
+
+?i Hãy dịch
+§Tôi đói. || Mám hlad. || 
+§Tôi lạnh. || Je mi zima. || 
+§Tôi không ở nhà. || Nejsem doma. / Já nejsem doma. || 
+§Bạn ở đâu? (ty) || Kde jsi? || 
+§Ông / bà từ đâu đến? (vy) || Odkud jste? || 
+§Chúng tôi là bạn bè. || Jsme kamarádi. / My jsme kamarádi. / Jsme přátelé. / My jsme přátelé. || 
+§Đây không phải con chó, đây là con mèo. || To není pes, to je kocour. / Není to pes, je to kocour. || 
+§Họ ở trường. || Jsou ve škole. / Oni jsou ve škole. || {Ve}, không phải {v}.
+§Bà là bà Nováková phải không? || Jste paní Nováková? / Vy jste paní Nováková? || 
+§Rất vui được gặp! || Těší mě! || 
+
+### Bốn câu về bản thân
+Petr tự giới thiệu như thế này:
+
+~rule Mẫu: {Dobrý den, jsem Petr. Jsem z Brna. Nejsem student. Jsem kurýr. Těší mě!}
+
+Còn đây là Minh:
+
+~rule Mẫu: {Dobrý den, jmenuju se Minh Pham. Jsem z Hanoje. Nejsem doktor. Teď jsem v Praze. Těší mě!}
+
+Hãy viết vào vở bốn câu của bạn:
+1. Lời chào và tên.
+2. Bạn từ đâu đến: {Jsem z…}
+3. Bạn **không** phải là ai: {Nejsem…}
+4. Bây giờ bạn ở đâu: {Teď jsem…}
+
+Đọc to ba lần, rồi nói lại mà không nhìn vở. Đây là phần mở đầu sẵn sàng cho mọi cuộc nói chuyện, kể cả trong kỳ thi.
+
+### Thi thử: những câu hỏi đầu tiên
+Phần thi nói A2 bắt đầu bằng những câu hỏi đơn giản về bạn. Hãy đọc cuộc nói chuyện rồi đưa ra câu trả lời của mình.
+
+> Zkoušející: Dobrý den! Jak se jmenujete? = Xin chào! Anh tên là gì?
+> Vy: Dobrý den! Jmenuji se Minh Pham. = Xin chào! Tôi tên là Minh Pham.
+> Zkoušející: Těší mě. Odkud jste? = Rất vui được gặp. Anh từ đâu đến?
+> Vy: Jsem z Hanoje. = Tôi từ Hà Nội.
+> Zkoušející: Kde je vaše rodina? = Gia đình anh ở đâu?
+> Vy: Moje rodina je tady v Praze. = Gia đình tôi ở đây, tại Praha.
+> Zkoušející: Jste student? = Anh là sinh viên à?
+> Vy: Ne, nejsem student. Jsem řidič. = Không, tôi không phải sinh viên. Tôi là tài xế.
+
+~tip Lời khuyên: Trong kỳ thi, hãy trả lời bằng **cả câu**: không chỉ {Ne}, mà {Ne, nejsem student. Jsem řidič.} Như vậy giám khảo biết bạn nắm được các dạng động từ.
+
+## zivot | Trong đời sống: hàng xóm mới
+Bạn vừa chuyển nhà và lần đầu gặp cô hàng xóm ở cầu thang. Những từ của hôm nay là đủ.
+
+> Sousedka: Dobrý den! Vy jste nový soused? = Xin chào! Anh là hàng xóm mới phải không?
+> Vy: Dobrý den! Ano, jsem. Jmenuju se Minh Pham. = Xin chào! Vâng. Tôi tên là Minh Pham.
+> Sousedka: Těší mě. Já jsem Alena Malá. Odkud jste? = Rất vui được gặp. Tôi là Alena Malá. Anh từ đâu đến?
+> Vy: Prosím? Ještě jednou, pomalu. = Dạ, gì ạ? Xin nhắc lại, chậm thôi.
+> Sousedka: Odkud... jste? = Anh... từ đâu... đến?
+> Vy: Aha! Jsem z Hanoje. A vy jste z Prahy? = À! Tôi từ Hà Nội. Còn chị là người Praha ạ?
+> Sousedka: Ne, nejsem. Jsem z Ostravy. = Không. Tôi từ Ostrava.
+> Vy: Promiňte, kde je tady obchod? = Xin lỗi, ở đây cửa hàng ở đâu ạ?
+> Sousedka: Je dole, blízko. = Ở dưới, gần đây.
+> Vy: Děkuji! Hezký den! = Cảm ơn! Chúc chị một ngày tốt lành!
+
+## heslo | Mật khẩu của cánh cửa
+Hôm nay cánh cửa gác mái muốn nghe âm {ř}. Chậm, rồi nhanh dần:
+
+~rule Heslo: {Tři přátelé u řeky, čtyři kuřata u dveří!}
+
+Ba người bạn bên sông, bốn con gà bên cửa. Hai âm {ř} đầu không giọng, các âm còn lại có giọng. Bạn nói được ít nhất một lần chưa? Cửa đã mở.
+
+## konec | Bạn được bao nhiêu điểm?
+Bộ đếm cạnh mục lục tính các câu bạn trả lời đúng ngay lần đầu.
+
+- **80 % trở lên**: chìa khóa vàng. Bạn sẵn sàng cho bài 3.
+- **50–79 %**: chìa khóa bạc. Hãy quay lại các bài còn lỗi.
+- **dưới 50 %**: không sao đâu. Đọc lại lý thuyết và thử lại ngày mai.
+
+### ✓Tôi đã làm được chưa? Hãy đánh dấu
+- Tôi biết sáu dạng: {jsem, jsi, je, jsme, jste, jsou}.
+- Tôi biết phủ định: {nejsem, není}.
+- Tôi trả lời ngắn được: {Ano, jsem. Ne, nejsem.}
+- Tôi biết nói {ty} với ai và {vy} với ai.
+- Tôi nói được mình từ đâu đến: {Jsem z…}
+- Tôi nghe được sự khác nhau giữa {hlad} và {chlad}.
+
+### Bài tập về nhà
+1. Nói bốn câu của bạn cho ai đó ở nhà nghe, hoặc ghi âm vào điện thoại.
+2. Hôm nay mỗi lần thấy đói, hãy nói to {Mám hlad!}
+3. Một phút luyện {ř} trước gương: {řeka, tři, dobře}.
+
+> Daniel: Čí je ten pas? = Hộ chiếu này của ai?
+> Nina: Moje jméno! = Tên của mình!
+> Daniel: Tak odkud jsi, Nino? = Vậy bạn từ đâu đến, Nina?
+> Paní Nováková: Já nevidím! Já nemám brýle! = Bà không thấy gì cả! Bà không có kính!
+> Daniel: Háčku! Má to háček! = Háček! Có điều gì đó không ổn rồi!
+
+Con mèo chạy mất cùng cuốn hộ chiếu, và chúng ta lại không biết Nina từ đâu đến. Ngày mai là bài 3: {ten, ta, to}.

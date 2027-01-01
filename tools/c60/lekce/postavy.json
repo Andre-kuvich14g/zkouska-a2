@@ -1,33 +1,448 @@
-{"01.t":{"_hero":["tomas_r","kot_k"],
-"trapas":[{"img":"nina","side":"r","say":"Dobrou noc!"}],
-"slova":[{"img":"tomas_r","side":"l","say":"Opakujte!"}],
-"dum":[{"scene":"sc-ulice"}],
-"pozdravy":[{"img":"pani_v","side":"r","say":"Dobré ráno!"}],
-"abeceda":[{"img":"tomas_r","side":"l","say":"Á, bé, cé…"}],
-"znamenka":[{"img":"kot_oci","side":"r","say":"Háček? To jsem já!"}],
-"hluchne":[{"img":"pani_k","side":"r","say":"Chléb, prosím!"}],
-"hlaskovani":[{"scene":"sc-balik"}],
-"prizvuk":[{"img":"tomas_r","side":"l","say":"Vždy první slabika!"}],
-"delka":[{"img":"nina_c","side":"r","say":"Byt, nebo být?"}],
-"konstrukce":[{"img":"kot","side":"r","say":"To není pes!"}],
-"kavu":[{"img":"daniel_r","side":"l","say":"Jednu kávu?"}],
-"cisla":[{"img":"petr","side":"r","say":"Číslo pět?"}],
-"chyby":[{"img":"eva","side":"r","say":"Pozor!"}],
-"epizoda1":[{"scene":"sc-schody"}],
-"epizoda2":[{"img":"daniel","side":"r","say":"Tady je káva!"}],
-"shrnuti":[{"img":"tomas","side":"r","say":"Výborně!"}]},
-"01.p":{"_hero":["nina_c","kot_oci"],
-"pravidla":[{"img":"petr","side":"r","say":"Mám balík!"}],
-"level1":[{"img":"nina","side":"r","say":"Dobré ráno!"}],
-"level2":[{"img":"tomas_r","side":"l","say":"Čtěte nahlas!"}],
-"vety":[{"img":"daniel_r","side":"l","say":"Káva je na stole."}],
-"kratke":[{"img":"kot","side":"r","say":"Kde je čárka?"}],
-"pravidla2":[{"img":"tomas","side":"r","say":"Ú, nebo ů?"}],
-"level3":[{"img":"petr","side":"r","say":"Jak se to píše?"}],
-"level4":[{"scene":"sc-ulice"}],
-"level5":[{"img":"pani_v","side":"r","say":"Jak se máte?"}],
-"chyby":[{"img":"kot_oci","side":"r","say":"To jsem nebyl já!"}],
-"psani":[{"img":"eva","side":"r","say":"Jméno a příjmení?"}],
-"zivot":[{"scene":"sc-recepce"}],
-"heslo":[{"img":"kot","side":"r","say":"Heslo?"}],
-"konec":[{"scene":"sc-patro"}]}}
+{
+"01.t": {
+"_hero": [
+"tomas_r",
+"kot_k"
+],
+"trapas": [
+{
+"img": "nina",
+"side": "r",
+"say": "Dobrou noc!"
+}
+],
+"slova": [
+{
+"img": "tomas_r",
+"side": "l",
+"say": "Opakujte!"
+}
+],
+"dum": [
+{
+"scene": "sc-ulice"
+}
+],
+"pozdravy": [
+{
+"img": "pani_v",
+"side": "r",
+"say": "Dobré ráno!"
+}
+],
+"abeceda": [
+{
+"img": "tomas_r",
+"side": "l",
+"say": "Á, bé, cé…"
+}
+],
+"znamenka": [
+{
+"img": "kot_oci",
+"side": "r",
+"say": "Háček? To jsem já!"
+}
+],
+"hluchne": [
+{
+"img": "pani_k",
+"side": "r",
+"say": "Chléb, prosím!"
+}
+],
+"hlaskovani": [
+{
+"scene": "sc-balik"
+}
+],
+"prizvuk": [
+{
+"img": "tomas_r",
+"side": "l",
+"say": "Vždy první slabika!"
+}
+],
+"delka": [
+{
+"img": "nina_c",
+"side": "r",
+"say": "Byt, nebo být?"
+}
+],
+"konstrukce": [
+{
+"img": "kot",
+"side": "r",
+"say": "To není pes!"
+}
+],
+"kavu": [
+{
+"img": "daniel_r",
+"side": "l",
+"say": "Jednu kávu?"
+}
+],
+"cisla": [
+{
+"img": "petr",
+"side": "r",
+"say": "Číslo pět?"
+}
+],
+"chyby": [
+{
+"img": "eva",
+"side": "r",
+"say": "Pozor!"
+}
+],
+"epizoda1": [
+{
+"scene": "sc-schody"
+}
+],
+"epizoda2": [
+{
+"img": "daniel",
+"side": "r",
+"say": "Tady je káva!"
+}
+],
+"shrnuti": [
+{
+"img": "tomas",
+"side": "r",
+"say": "Výborně!"
+}
+]
+},
+"01.p": {
+"_hero": [
+"nina_c",
+"kot_oci"
+],
+"pravidla": [
+{
+"img": "petr",
+"side": "r",
+"say": "Mám balík!"
+}
+],
+"level1": [
+{
+"img": "nina",
+"side": "r",
+"say": "Dobré ráno!"
+}
+],
+"level2": [
+{
+"img": "tomas_r",
+"side": "l",
+"say": "Čtěte nahlas!"
+}
+],
+"vety": [
+{
+"img": "daniel_r",
+"side": "l",
+"say": "Káva je na stole."
+}
+],
+"kratke": [
+{
+"img": "kot",
+"side": "r",
+"say": "Kde je čárka?"
+}
+],
+"pravidla2": [
+{
+"img": "tomas",
+"side": "r",
+"say": "Ú, nebo ů?"
+}
+],
+"level3": [
+{
+"img": "petr",
+"side": "r",
+"say": "Jak se to píše?"
+}
+],
+"level4": [
+{
+"scene": "sc-ulice"
+}
+],
+"level5": [
+{
+"img": "pani_v",
+"side": "r",
+"say": "Jak se máte?"
+}
+],
+"chyby": [
+{
+"img": "kot_oci",
+"side": "r",
+"say": "To jsem nebyl já!"
+}
+],
+"psani": [
+{
+"img": "eva",
+"side": "r",
+"say": "Jméno a příjmení?"
+}
+],
+"zivot": [
+{
+"scene": "sc-recepce"
+}
+],
+"heslo": [
+{
+"img": "kot",
+"side": "r",
+"say": "Heslo?"
+}
+],
+"konec": [
+{
+"scene": "sc-patro"
+}
+]
+},
+"02.t": {
+"_hero": [
+"nina_c",
+"kot_k"
+],
+"trapas": [
+{
+"img": "nina",
+"side": "r",
+"say": "Já je hlad?!"
+}
+],
+"kde": [
+{
+"img": "kot",
+"side": "r",
+"say": "Jsem doma!"
+}
+],
+"kdo": [
+{
+"img": "eva",
+"side": "r",
+"say": "Jsem studentka."
+}
+],
+"pomoc": [
+{
+"scene": "sc-balik"
+}
+],
+"pocity": [
+{
+"img": "nina_c",
+"side": "r",
+"say": "Je mi zima!"
+}
+],
+"hch": [
+{
+"img": "tomas_r",
+"side": "l",
+"say": "Hlad, nebo chlad?"
+}
+],
+"mekke": [
+{
+"img": "kot_oci",
+"side": "r",
+"say": "Kde je háček?"
+}
+],
+"rz": [
+{
+"img": "tomas_r",
+"side": "l",
+"say": "Řa, řa, řa!"
+}
+],
+"byt": [
+{
+"img": "tomas",
+"side": "r",
+"say": "Já jsem, ty jsi…"
+}
+],
+"ne": [
+{
+"img": "kot",
+"side": "r",
+"say": "Nejsem pes!"
+}
+],
+"otazka": [
+{
+"scene": "sc-schody"
+}
+],
+"tyvy": [
+{
+"img": "pani_v",
+"side": "r",
+"say": "Ty, nebo vy?"
+}
+],
+"odkud": [
+{
+"img": "petr",
+"side": "r",
+"say": "Jsem z Brna!"
+}
+],
+"predstaveni": [
+{
+"scene": "sc-recepce"
+}
+],
+"chyby": [
+{
+"img": "eva",
+"side": "r",
+"say": "Pozor!"
+}
+],
+"epizoda1": [
+{
+"img": "pani_k",
+"side": "r",
+"say": "Pojďte dál!"
+}
+],
+"epizoda2": [
+{
+"scene": "sc-kavarna"
+}
+],
+"shrnuti": [
+{
+"img": "tomas",
+"side": "r",
+"say": "Výborně!"
+}
+]
+},
+"02.p": {
+"_hero": [
+"eva",
+"kot_oci"
+],
+"pravidla": [
+{
+"img": "tomas",
+"side": "r",
+"say": "Kdo je kdo?"
+}
+],
+"level1": [
+{
+"img": "petr",
+"side": "r",
+"say": "Mám hlad!"
+}
+],
+"lide": [
+{
+"img": "nina",
+"side": "r",
+"say": "To jsem já!"
+}
+],
+"level2": [
+{
+"img": "tomas_r",
+"side": "l",
+"say": "Čtěte nahlas!"
+}
+],
+"vety": [
+{
+"scene": "sc-patro"
+}
+],
+"ne": [
+{
+"img": "kot",
+"side": "r",
+"say": "Jsem pes!"
+}
+],
+"level3": [
+{
+"scene": "sc-kavarna"
+}
+],
+"level4": [
+{
+"img": "nina_c",
+"side": "r",
+"say": "Ahoj, mami!"
+}
+],
+"level5": [
+{
+"img": "pani_v",
+"side": "r",
+"say": "Odkud jste?"
+}
+],
+"odkud": [
+{
+"img": "eva",
+"side": "r",
+"say": "Jsem z Olomouce."
+}
+],
+"chyby": [
+{
+"img": "kot_oci",
+"side": "r",
+"say": "To jsem nebyl já!"
+}
+],
+"psani": [
+{
+"img": "daniel",
+"side": "r",
+"say": "Těší mě!"
+}
+],
+"zivot": [
+{
+"scene": "sc-ulice"
+}
+],
+"heslo": [
+{
+"img": "kot",
+"side": "r",
+"say": "Heslo?"
+}
+],
+"konec": [
+{
+"img": "pani_k",
+"side": "r",
+"say": "Dobrou noc!"
+}
+]
+}
+}

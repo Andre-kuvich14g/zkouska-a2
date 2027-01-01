@@ -59,9 +59,9 @@ def build(n,part,l,sub=()):
     if l in('en','vi'):
         for i,x in enumerate(r.split('\n'),1):
             if C.search(x): print('  кирилиця',i,x)
-S={('p','ru'):[('Andrij Koval','Andrej Volkov'),('A. Koval','A. Volkov'),('Koval |','Volkov |'),('tady Koval','tady Volkov'),('Tady Koval','Tady Volkov'),('Kovale','Volkove'),('Andrij','Andrej'),('á, en, dé, er, í, jé','á, en, dé, er, é, jé'),('Ká, ó, vé, á, el','Vé, ó, el, ká, ó, vé'),('ká, ó, vé, á, el','vé, ó, el, ká, ó, vé')],
-('p','en'):[('Andrij Koval','Adam Miller'),('A. Koval','A. Miller'),('Koval |','Miller |'),('tady Koval','tady Miller'),('Tady Koval','Tady Miller'),('Kovale','Millere'),('Andrij','Adam'),('á, en, dé, er, í, jé','á, dé, á, em'),('Ká, ó, vé, á, el','Em, í, el, el, é, er'),('ká, ó, vé, á, el','em, í, el, el, é, er')],
-('p','vi'):[('Andrij Koval','Minh Pham'),('A. Koval','M. Pham'),('Koval |','Pham |'),('tady Koval','tady Pham'),('Tady Koval','Tady Pham'),('Kovale','Phame'),('Andrij','Minh'),('á, en, dé, er, í, jé','em, í, en, há'),('Ká, ó, vé, á, el','Pé, há, á, em'),('ká, ó, vé, á, el','pé, há, á, em')]}
+S={('p','ru'):[('z Kyjeva','z Almaty'),('Andrij Koval','Andrej Volkov'),('A. Koval','A. Volkov'),('Koval |','Volkov |'),('tady Koval','tady Volkov'),('Tady Koval','Tady Volkov'),('Kovale','Volkove'),('Andrij','Andrej'),('á, en, dé, er, í, jé','á, en, dé, er, é, jé'),('Ká, ó, vé, á, el','Vé, ó, el, ká, ó, vé'),('ká, ó, vé, á, el','vé, ó, el, ká, ó, vé')],
+('p','en'):[('z Kyjeva','z Londýna'),('Andrij Koval','Adam Miller'),('A. Koval','A. Miller'),('Koval |','Miller |'),('tady Koval','tady Miller'),('Tady Koval','Tady Miller'),('Kovale','Millere'),('Andrij','Adam'),('á, en, dé, er, í, jé','á, dé, á, em'),('Ká, ó, vé, á, el','Em, í, el, el, é, er'),('ká, ó, vé, á, el','em, í, el, el, é, er')],
+('p','vi'):[('z Kyjeva','z Hanoje'),('Andrij Koval','Minh Pham'),('A. Koval','M. Pham'),('Koval |','Pham |'),('tady Koval','tady Pham'),('Tady Koval','Tady Pham'),('Kovale','Phame'),('Andrij','Minh'),('á, en, dé, er, í, jé','em, í, en, há'),('Ká, ó, vé, á, el','Pé, há, á, em'),('ká, ó, vé, á, el','pé, há, á, em')]}
 if __name__=='__main__':
     for f in sorted(os.listdir(H+'/preklad')):
         m=re.match(r'(\d\d)\.([tp])\.(\w\w)\.tr$',f)

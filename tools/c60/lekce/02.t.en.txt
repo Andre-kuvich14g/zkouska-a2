@@ -1,0 +1,540 @@
+@gen згенеровано sklad.py з preklad/
+@title Lesson 2. Jsem, jsi, je: theory
+@cz Já jsem, ty jsi
+@desc Czech from zero, lesson 2: the verb být (jsem, jsi, je), negatives and questions, ty or vy, where you are from, and the hard sounds ř, h, ch, ď, ť, ň. Tables, dialogues with translations, explanations in English.
+@lead Day two in house number 60. Today you will say who you are, where you are and where you are from, learn to choose between {ty} and {vy}, and meet the star of the Czech language: the sound {ř}.
+
+## uvod | What you will be able to do after this lesson
+- talk about yourself and others: “I am”, “he is”, “they are”;
+- say no and ask questions: {Nejsem doma. Jsi doma?};
+- say that you are hungry, thirsty or cold;
+- decide when to say {ty} and when {vy};
+- answer the question {Odkud jste?};
+- pronounce {h} and {ch}, {ď, ť, ň} and even {ř}.
+
+### How to work with this lesson
+The order is the same as yesterday: theory first, then practice. The topic matches the lesson 2 video, but here you get more tables, examples and rules. The video comes out separately; you can read and do the exercises right now. Tap the Czech words, listen, and repeat them **out loud**.
+
+~tip Tip: The most important thing today is the six forms of the verb {být}. If you are short of time, learn those, and practise the sounds for one minute a day.
+
+## trapas | Blunder of the day: Já je hlad?!
+Nina is standing at Mrs Nováková's door. She is freezing and very hungry.
+
+> Paní Nováková: Dobrý den, Nino! = Hello, Nina!
+> Nina: Dobrý den! Já... mám chlad! = Hello! I... have cold!
+> Paní Nováková: Chlad? Moment! = Cold? One moment!
+> Nina: Ne, ne! Já... je... hlad! = No, no! I... is... hunger!
+> Paní Nováková: Kdo je Hlad? Nový soused? = Who is Hunger? A new neighbour?
+
+Mrs Nováková brought a blanket, then a second one, then a third. But no food.
+
+Nina has two problems again. First: {hlad} (hunger) and {chlad} (cold) differ by a single sound. Second: {já je} does not exist. It is {já jsem}. At the end of the lesson Nina tries again, and this time she gets a bowl of soup.
+
+## kde | Where are you? Doma, tady, nahoře
+The most useful words of the day. They never change, so just add them to {je}.
+
+| *Czech | Pronunciation | English | *Example |
+| doma | [doma] | at home | Nina je doma. |
+| tady | [tadi] | here | Klíč je tady. |
+| tam | [tam] | there | Obchod je tam. |
+| nahoře | [nahorzhe] | upstairs, up | Byt je nahoře. |
+| dole | [dole] | downstairs, down | Kavárna je dole. |
+| venku | [venku] | outside | Háček je venku. |
+| uvnitř | [uvnyitrsh] | inside | Je uvnitř teplo? |
+| v práci | [f pra:tsi] | at work | Petr je v práci. |
+| ve škole | [ve shkole] | at school | Děti jsou ve škole. |
+| v obchodě | [f opkhodye] | in the shop | Eva je v obchodě. |
+
+### V or ve?
+The Czech word for “in” has two forms, a bit like “a / an”. Usually we say {v}: {v práci, v Praze, v kavárně}. Before a word that starts with {v, f} or with a difficult group of consonants we add {e} to keep it pronounceable: {ve škole, ve městě, ve výtahu, ve Zlíně}.
+
+Before a voiceless sound {v} is read as [f]: {v parku} [f parku], {v práci} [f pra:tsi].
+
+~warn Trap: English says “**at** work” and “at school”; Czech says {**v** práci} and {ve škole}, literally “in work”, “in school”. But the post office and the square take {na}: {na poště, na náměstí}.
+
+## kdo | Who is it? Men and women
+| *He | Pronunciation | *She | Pronunciation | English |
+| pán | [pa:n] | paní | [panyi:] | gentleman, Mr — lady, Mrs |
+| kluk | [kluk] | holka | [holka] | boy — girl |
+| student | [student] | studentka | [studentka] | student (m) — student (f) |
+| kolega | [kolega] | kolegyně | [koleginye] | colleague (m) — colleague (f) |
+| cizinec | [tsizinets] | cizinka | [tsizinka] | foreigner (m) — foreigner (f) |
+| učitel | [uchitel] | učitelka | [uchitelka] | teacher (m) — teacher (f) |
+| doktor | [doktor] | doktorka | [doktorka] | doctor (m) — doctor (f) |
+| soused | [souset] | sousedka | [sousetka] | neighbour (m) — neighbour (f) |
+
+The word for a woman usually has {-ka}. If the masculine word ends in {-ec}, that {-ec} disappears: {cizinec → cizinka}. And {kolega → kolegyně} you simply learn by heart.
+
+~info Czechs on women: In English “doctor” works for everyone. In Czech the feminine form is **obligatory**: not {Ona je doktor}, only {Ona je doktorka}. The same goes for jobs and forms: {prodavač — prodavačka, řidič — řidička, kuchař — kuchařka} (shop assistant, driver, cook).
+
+## pomoc | Eight phrases for when you don't understand
+You saw some of them yesterday. Now learn them all: they keep a conversation going.
+
+| *Czech | Pronunciation | When we say it |
+| Promiňte. | [prominyte] | to apologise or get someone's attention |
+| Prosím? | [prosi:m] | you didn't catch it: “Sorry, what?” |
+| Nerozumím. | [nerozumi:m] | I don't understand |
+| Ještě jednou, prosím. | [yeshtye yednou prosi:m] | asking someone to repeat |
+| Pomalu, prosím. | [pomalu prosi:m] | asking someone to speak more slowly |
+| Moment, prosím. | [moment prosi:m] | “One moment, please” |
+| Těší mě. | [tyeshi: mnye] | “Nice to meet you” |
+| To nevadí. | [to nevadyi:] | “Never mind”, “That's all right” |
+
+> Petr: Dobrý den, mám balík pro Novákovou! Kde je páté patro? = Hello, I have a parcel for Nováková! Where is the fifth floor?
+> Nina: Prosím? = Sorry?
+> Petr: Balík pro paní! = A parcel for the lady!
+> Nina: Nerozumím. Pomalu, prosím! = I don't understand. Slowly, please!
+> Petr: Mám... balík... pro... paní... Novákovou. = I have... a parcel... for... Mrs... Nováková.
+> Nina: Aha! Nahoře! = Aha! Upstairs!
+
+~tip No need to be shy: Czechs are used to foreigners. {Pomalu, prosím} tells them that you are learning the language, and most of them slow down at once.
+
+## pocity | Mám hlad, je mi zima: how you feel
+There are two different patterns here, and English hides the difference: “I'm hungry” and “I'm cold” look the same. In Czech they don't.
+
+### Mám + noun: “I have hunger”
+| *Czech | Pronunciation | Literally | English |
+| Mám hlad. | [ma:m hlat] | I have hunger | I'm hungry. |
+| Mám žízeň. | [ma:m zhi:zeny] | I have thirst | I'm thirsty. |
+| Mám čas. | [ma:m chas] | I have time | I have time. |
+| Mám strach. | [ma:m strakh] | I have fear | I'm scared. |
+
+### Je mi + word: “it is cold to me”
+| *Czech | Pronunciation | English |
+| Je mi zima. | [ye mi zima] | I'm cold. |
+| Je mi teplo. | [ye mi teplo] | I'm warm. |
+| Je mi dobře. | [ye mi dobrzhe] | I feel good. |
+| Je mi špatně. | [ye mi shpatnye] | I feel sick. |
+| Je mi líto. | [ye mi li:to] | I'm sorry. (I feel sorry) |
+| Je mi dvacet. | [ye mi dvatset] | I'm twenty. |
+
+Literally, {je mi zima} is “it is cold to me”. The little word {mi} means “to me”, and you can swap it:
+
+| *To whom | *Example | English |
+| mi | Je mi zima. | I'm cold. |
+| ti | Je ti zima? | Are you cold? (ty) |
+| mu | Je mu zima. | He's cold. |
+| jí | Je jí zima. | She's cold. |
+| nám | Je nám zima. | We're cold. |
+| vám | Je vám zima? | Are you cold? (vy) |
+| jim | Je jim zima. | They're cold. |
+
+~warn Trap: {Jsem zima} would mean “I am winter”, and {Jsem teplý} has quite a different meaning in colloquial Czech (“I'm gay”). For temperature always say {Je mi teplo}.
+
+The negative: {Nemám hlad.} (I'm not hungry.) {Není mi zima.} (I'm not cold.)
+
+## hch | Round 1. H and CH: hunger or cold
+Let's finally sort out Nina's mistake.
+
+- {H} has voice. It is **deeper and softer than the English “h”**: your throat hums, as in “a**h**ead” said quickly: {hlad}, {hora}, {Praha}.
+- {CH} is pure air, as in the Scottish “lo**ch**” or German “Ba**ch**”: {chlad} [khlat], {chata} [khata], {chléb} [khle:p]. It is never the “ch” of “church”; that sound is {č}.
+
+Put your hand on your throat. Say {ha, ha, ha} with your voice: the throat vibrates. Say {cha, cha, cha}: silence, only air.
+
+| *H | Translation | *CH | Translation |
+| hlad | hunger | chlad | cold |
+| hodí | throws | chodí | walks, goes |
+| hrad | castle | chrám | temple, cathedral |
+| hlava | head | chlap | bloke, man |
+| hora | mountain | chata | cottage |
+| hudba | music | chyba | mistake |
+
+At the end of a word {h} loses its voice and sounds like [kh]: {sníh} [snyi:kh], {Bůh} [bu:kh].
+
+Read out loud, slowly:
+- {Hana má hlad.} — Hana is hungry.
+- {Venku je chladno.} — It's cold outside.
+- {Chlap má na hlavě chleba.} — The man has bread on his head.
+- {Kuchyně je dole, chodba je nahoře.} — The kitchen is downstairs, the corridor is upstairs.
+
+~info An H everywhere: Unlike in “hour” or “honest”, the Czech {h} is never silent. You hear it at the beginning ({hotel}), in the middle ({Praha}) and even before another consonant ({hlava}, {hrad}).
+
+## mekke | Ď, ť, ň: the soft sounds
+{ň} is the “ny” in “ca**ny**on”. {ď} and {ť} are made in the same place: press the flat of your tongue to the roof of your mouth and say “d” or “t”. British “**d**uke” and “**t**une” come close. The tricky part is how they are **spelled**.
+
+| Hard | *Example | Soft | *Example |
+| {d} | dům | {ď} | ďábel |
+| {t} | teta | {ť} | ťukat |
+| {n} | nos | {ň} | kůň |
+
+### The háček you cannot see
+~rule Rule: read {dě, tě, ně} and {di, ti, ni} **softly**, although there is nothing above {d, t, n}. {dy, ty, ny} and {de, te, ne} are **hard**.
+
+| *Spelling | Sound | *Examples | Translation |
+| dě | [dye] | děti, dědeček, neděle | children, grandfather, Sunday |
+| tě | [tye] | kotě, tělo, těžký | kitten, body, heavy |
+| ně | [nye] | něco, německy, kuchyně | something, in German, kitchen |
+| di | [dyi] | divadlo, hodina | theatre, hour |
+| ti | [tyi] | ticho, tisíc | silence, thousand |
+| ni | [nyi] | nic, nikdo | nothing, nobody |
+
+So {i} and {y} themselves sound the same, but after {d, t, n} they show whether the sound before them is soft or hard:
+
+| *Soft | Translation | *Hard | Translation |
+| tiká | (a clock) ticks | tyká | says “ty” to someone |
+| ti | to you | ty | you |
+| nic | nothing | nyní | now (formal) |
+| děti | children | dým | smoke |
+
+{Hodiny tikají.} — The clock is ticking. {Nina a Daniel si tykají.} — Nina and Daniel say “ty” to each other.
+
+~warn Exception: In borrowed words {di, ti, ni} stay hard: {diktát, politika, univerzita, matematika, panika}.
+
+## be | Bě, pě, vě, mě
+After {b, p, v, f} the háček on {e} adds a little “y” sound, and after {m} it adds “ny”.
+
+| *Syllable | Sound | *Examples | Translation |
+| bě | [bye] | oběd, běžet | lunch, to run |
+| pě | [pye] | pět, pěna | five, foam |
+| vě | [vye] | věta, květina, věc | sentence, flower, thing |
+| mě | [mnye] | město, měsíc, náměstí | town, month, square |
+
+English does something similar without showing it: “few” is really “f-y-oo” and “music” is “m-y-oozik”. In Czech the háček tells you it's there.
+
+## rz | Ř: the star of the Czech language
+This is the one Czech consonant you will not find in English or almost any other language. The good news: even Czechs are not born with it. Children learn ř until the age of five or six.
+
+### Three steps
+1. Say a rolled {r}: {ra, ra, ra}. The tip of your tongue taps behind your upper teeth, as in Spanish or Italian.
+2. Say {ž}, the “s” in “plea**s**ure”: {ža, ža, ža}. Remember how close your teeth are.
+3. Teeth in the position for {ž}, tongue doing the job of {r}. At the same time: {řa, řa, řa}.
+
+The key point: {ř} is **one** sound, not “r” and then “zh”. If you say “rzh” very quickly, people will understand you. But aim for a single sound.
+
+### Loud and quiet
+- **Voiced ř** between vowels and next to voiced sounds: {řeka} (river), {moře} (sea), {dveře} (door), {kuře} (chicken), {dobře} (well), {Jiří, Dvořák}.
+- **Quiet ř** next to {p, t, k} and at the end of a word: {tři} (three), {přítel} (friend), {příklad} (example), {kuchař} (cook). It is closer to “rsh”.
+
+| *Word | Pronunciation | Translation |
+| řeka | [rzheka] | river |
+| ředitel | [rzhedyitel] | director |
+| moře | [morzhe] | sea |
+| dveře | [dverzhe] | door |
+| kuře | [kurzhe] | chicken |
+| dobře | [dobrzhe] | well, good |
+| čtyři | [chtirzhi] | four |
+| tři | [trshi] | three |
+| přítel | [prshi:tel] | friend |
+| příklad | [prshi:klat] | example |
+
+A sentence for daily training: {Tři přátelé u řeky.} (Three friends by the river.) And for the brave: {Čtyři kuřata u dveří.} (Four chickens at the door.)
+
+~tip You already know this name: Antonín {Dvořák}, the composer. Most English speakers say “Dvor-zhak”. Now you can say it the Czech way, with one sound in the middle.
+
+~info Not working? Never mind: {Nejde to? To nevadí!} Practise one minute a day. Nobody expects a perfect {ř} at the A2 exam; what matters is that people understand you.
+
+## slysim | I write D, I hear T: revision
+Yesterday you learned that a voiced sound loses its voice at the end of a word. Today's blunder depends on it: {hlad} sounds like [hlat]. Check with another form of the word:
+
+| *Spelling | Sound | *Check | Translation |
+| hlad | [hlat] | hladový | hunger — hungry |
+| hrad | [hrat] | hrady | castle — castles |
+| dub | [dup] | duby | oak — oaks |
+| chléb | [khle:p] | chleba | bread — of bread |
+| muž | [mush] | muži | man — men |
+| sníh | [snyi:kh] | sněhy | snow — snows |
+| lev | [lef] | lvi | lion — lions |
+
+One more thing: {ou} is always **one** syllable: {sou-sed, hou-ska, mou-ka, kou-pel-na}. It sounds like the “o” in “go”, never like “ou” in “house”. {Houska} is a bread roll, {mouka} is flour, {koupelna} is a bathroom.
+
+## byt | Round 2. Být: six forms the language stands on
+{Být} is “to be”, and it works much like in English: you cannot leave it out. The difference is that every person has its own form.
+
+| Person | *Form | Pronunciation | *Example | English |
+| I | já jsem | [ya: sem] | Já jsem Nina. | I am Nina. |
+| you (one friend) | ty jsi | [ti si] | Ty jsi Daniel. | You are Daniel. |
+| he | on je | [on ye] | On je Petr. | He is Petr. |
+| she | ona je | [ona ye] | Ona je doma. | She is at home. |
+| it | ono je | [ono ye] | Ono je malé. | It is small. |
+| we | my jsme | [mi sme] | My jsme sousedi. | We are neighbours. |
+| you (formal or several people) | vy jste | [vi ste] | Vy jste studenti. | You are students. |
+| they | oni jsou | [onyi sou] | Oni jsou venku. | They are outside. |
+
+Learn it like a rhyme, clapping your hands:
+
+{Já jsem, ty jsi, on je.}
+{My jsme, vy jste, oni jsou.}
+
+### The silent j
+In {jsem, jsi, jsme, jste, jsou} we write {j}, but in normal speech you hardly hear it: [sem, si, sme, ste, sou]. All Czechs speak like this; it is not a mistake. In writing the {j} is **obligatory**: {sem} is a different word, “here, this way”.
+
+### You don't always need já
+The form of the verb already says who is speaking. That is why Czechs usually drop {já, ty, my}, which English never does:
+- {Jsem Nina.} — I'm Nina.
+- {Jsme v Praze.} — We're in Prague.
+- {Jsi doma?} — Are you at home?
+
+We add {já} for emphasis or contrast: {Já jsem z Brna a on je z Prahy.} (I'm from Brno and he's from Prague.) Both versions are correct, but if you start every sentence with {já}, you will sound a little self-centred.
+
+### Two people are already jsou
+{Nina a Daniel jsou nahoře.} Two names mean “they”, so {jsou}. If “I” is one of them, it is “we”: {Nina a já jsme kamarádi.}
+
+### To jsem já
+When we point at a person, the verb agrees with **that person**, not with {to}. Literally “it am I”:
+
+| *Czech | English |
+| To jsem já. | It's me. |
+| To jsi ty? | Is it you? |
+| To je Daniel. | It's Daniel. |
+| To jsme my. | It's us. |
+| To jsou naše děti. | These are our children. |
+
+### Mrs Nováková's photo album
+> Paní Nováková: To jsem já. Je mi dvacet! = That's me. I'm twenty!
+> Paní Nováková: To je můj muž. On je v práci. = This is my husband. He's at work.
+> Paní Nováková: To jsou naše děti. Jsou u moře. = These are our children. They're at the seaside.
+> Nina: A kdo je ten malý kluk? = And who is that little boy?
+> Paní Nováková: To je Daniel! = That's Daniel!
+> Daniel: Ne, ne, ne! Zavřete to album! = No, no, no! Close that album!
+
+~info Oni, ony, ona: Written Czech has three words for “they”: {oni} (men or a mixed group), {ony} (women), {ona} (children, {děvčata}). In conversation you will nearly always hear {oni}. That is enough for now.
+
+## ne | Nejsem, není: saying no
+Add {ne-} at the beginning and write it as **one word**. The stress moves to {ne-}.
+
+| *Yes | *No | English |
+| jsem | nejsem | I'm not |
+| jsi | nejsi | you're not |
+| je | není | he, she, it isn't |
+| jsme | nejsme | we're not |
+| jste | nejste | you're not |
+| jsou | nejsou | they're not |
+
+~rule One form is different: {On je}, but {on není}. The word “neje” does not exist. {Petr není doma. Výtah není v pořádku. To není pes, to je kocour.}
+
+Here you can hear the {j} clearly: {nejsem} [neysem], {nejsou} [neysou].
+
+English puts “not” after the verb: “I am not at home”. Czech puts it in front and joins it on: {Nejsem doma}. Not {Jsem ne doma}.
+
+## otazka | Jsi doma? Questions and short answers
+To ask a yes/no question, put the verb **first** and raise your voice. Just like “You are — Are you?”, and there is no “do” or “does” to worry about.
+
+| *Statement | *Question |
+| Daniel je doma. | Je Daniel doma? |
+| Jsi student. | Jsi student? |
+| Je to daleko. | Je to daleko? |
+| Jsou tady. | Jsou tady? |
+
+Answer briefly by **repeating the verb**, as in “Yes, I am”:
+- {Jsi doma? — Ano, jsem. / Ne, nejsem.}
+- {Je to daleko? — Ano, je. / Ne, není.}
+- {Jste paní Nováková? — Ano, jsem.}
+- {Jsou tady? — Ne, nejsou.}
+
+A simple {ano} or {ne} is fine too, but {Ano, jsem} sounds more natural and polite.
+
+### Question words
+If there is a question word, it comes first and the verb comes second.
+
+| *Word | English | *Question |
+| kdo | who | Kdo je to? |
+| co | what | Co je to? |
+| kde | where | Kde jsi? |
+| odkud | where from | Odkud jste? |
+| jak | how | Jak se jmenujete? |
+| jaký / jaká | what kind of (m / f) | Jaká je káva? |
+| čí | whose | Čí je ten pas? |
+
+### A phone call
+Nina and Daniel are looking for each other. Watch the forms {jsem} and {jsi}.
+
+> Daniel: Ahoj, Nino! Kde jsi? = Hi, Nina! Where are you?
+> Nina: Jsem nahoře! A ty? Kde jsi ty? = I'm upstairs! And you? Where are you?
+> Daniel: Já jsem dole! = I'm downstairs!
+> Nina: Moment! Teď jsem dole! = One moment! Now I'm downstairs!
+> Daniel: Ach ne! Já jsem nahoře! = Oh no! I'm upstairs!
+> Nina: Jsi doma? = Are you at home?
+> Daniel: Ne, nejsem. Jsem u tebe! = No, I'm not. I'm at your place!
+> Nina: A kde je Háček? = And where is Háček?
+> Daniel: Není nahoře. Není dole. = He isn't upstairs. He isn't downstairs.
+> Nina: Já vím! Je ve výtahu! = I know! He's in the lift!
+
+{U tebe} is “at your place”, {u mě} is “at my place”, {u okna} is “by the window”. One little word, {u}, covers both meanings.
+
+## tyvy | Round 3. Ty or vy?
+Nina has learned the forms and proudly tells Mrs Nováková: {Ahoj! Ty jsi paní Nováková!} The grammar is perfect, but Mrs Nováková is surprised. Why? English has one “you”; Czech has two.
+
+| *Ty — close | *Vy — polite |
+| kamarád, kamarádka | paní v obchodě |
+| rodina | doktor, doktorka |
+| dítě | úřad, banka, pošta |
+| kocour, pes | nový soused |
+
+To **one** adult you don't know, say {vy}: {Vy jste paní Nováková?} To **several** people it is always {vy}, even if they are friends: {Vy jste kamarádi!}
+
+### One question, two forms
+| Meaning | *Ty | *Vy |
+| Are you at home? | Jsi doma? | Jste doma? |
+| How are you? | Jak se máš? | Jak se máte? |
+| What's your name? | Jak se jmenuješ? | Jak se jmenujete? |
+| Where are you from? | Odkud jsi? | Odkud jste? |
+| Are you hungry? | Máš hlad? | Máte hlad? |
+| Will you have a coffee? | Dáš si kávu? | Dáte si kávu? |
+| Sorry. | Promiň. | Promiňte. |
+
+The pattern is the same as yesterday: {-š} is {ty}, {-te} is {vy}.
+
+~rule Not sure which one?: Say {vy}. It is always safe, everywhere.
+
+### Můžeme si tykat?
+One day somebody will ask: {Můžeme si tykat?}, “Can we say ty to each other?” It is a nice moment, a bit like “Please, call me Nina”. A man answers {Rád!}, a woman {Ráda!} Then everybody says their name again:
+
+> Daniel: Můžeme si tykat? = Shall we say “ty”?
+> Nina: Ráda. Já jsem Nina. = I'd love to. I'm Nina.
+> Daniel: Já jsem Daniel. Těší mě! = I'm Daniel. Nice to meet you!
+
+Usually a woman offers it to a man, an older person to a younger one, or a boss to an employee. {Tykat si} is to use “ty”, {vykat si} is to use “vy”.
+
+~info For the curious: With one person on “vy” the verb is plural, but the adjective stays **singular**: {Paní Nováková, vy jste moc milá!} (You are very kind!) Not {milí}.
+
+## odkud | Odkud jste? Where are you from
+This is the first thing people ask after your name. Answer {Jsem z…} + country or town. The ending of the name changes, which never happens in English, so learn your own country and town by heart first.
+
+| *Country | *From where | English |
+| Ukrajina | Jsem z Ukrajiny. | I'm from Ukraine. |
+| Slovensko | Jsem ze Slovenska. | I'm from Slovakia. |
+| Česko | Jsem z Česka. | I'm from Czechia. |
+| Polsko | Jsem z Polska. | I'm from Poland. |
+| Německo | Jsem z Německa. | I'm from Germany. |
+| Irsko | Jsem z Irska. | I'm from Ireland. |
+| Kanada | Jsem z Kanady. | I'm from Canada. |
+| Austrálie | Jsem z Austrálie. | I'm from Australia. |
+| Vietnam | Jsem z Vietnamu. | I'm from Vietnam. |
+| Anglie | Jsem z Anglie. | I'm from England. |
+| Indie | Jsem z Indie. | I'm from India. |
+| USA | Jsem z USA. | I'm from the USA. |
+
+### The pattern
+| The name ends in | Change | *Examples |
+| {-a} | {-a → -y} | Praha → z Prahy, Ostrava → z Ostravy, Oděsa → z Oděsy |
+| {-o} | {-o → -a} | Brno → z Brna, Slovensko → ze Slovenska |
+| {-ie} | no change | Anglie → z Anglie, Francie → z Francie |
+| a consonant (country) | {+ -u} | Vietnam → z Vietnamu, Kazachstán → z Kazachstánu |
+| a consonant (town) | often {+ -a} or {-e} | Kyjev → z Kyjeva, Londýn → z Londýna, Olomouc → z Olomouce |
+
+{Z} or {ze}? Say {ze} before {s, z, š, ž} and before a difficult group of consonants: {ze Slovenska, ze Zlína, ze Lvova}.
+
+### Nationality
+Names of nationalities have a **capital** letter, as in English. And there are two forms, for a man and for a woman.
+
+| *He | *She | English |
+| Ukrajinec | Ukrajinka | Ukrainian |
+| Čech | Češka | Czech |
+| Slovák | Slovenka | Slovak |
+| Polák | Polka | Polish |
+| Němec | Němka | German |
+| Vietnamec | Vietnamka | Vietnamese |
+| Angličan | Angličanka | English |
+
+{Jsem Angličan. Jsem Angličanka.} There is no article in Czech, so you don't need to add anything.
+
+## predstaveni | Introducing yourself: four sentences
+This is enough at work, at school, with the neighbours and at the start of the exam interview.
+
+| Step | *A man | *A woman |
+| 1. Say hello and your name | Dobrý den, jsem Petr. | Dobrý den, jsem Nina. |
+| 2. Where you are from | Jsem z Brna. | Nejsem z Prahy. |
+| 3. What you do | Jsem kurýr. | Jsem studentka. |
+| 4. A polite ending | Těší mě! | Těší mě! |
+
+There are three ways to give your name:
+- {Jsem Nina.} — I'm Nina. Simple and friendly.
+- {Jmenuju se Nina Nová.} — My name is Nina Nová. Neutral.
+- {Jmenuji se Nina Nová.} — The same, a little more formal, for a letter or a form.
+
+The answer to {Těší mě} is {Těší mě} or {Mě taky}.
+
+## chyby | Four mistakes of day two
+**Mistake 1. A missing verb.** {Já Nina. Petr doma.} does not work. Correct: {Já jsem Nina. Petr je doma.} You can drop {já}, but never the verb {být}.
+
+**Mistake 2. “Je” for everybody.** Not {já je} but {já jsem}. Not {oni je} but {oni jsou}.
+
+**Mistake 3. Jsem hlad.** This is the classic mistake of English speakers. In Czech we **have** hunger: {Mám hlad. Mám žízeň.} And cold comes “to me”: {Je mi zima.}
+
+**Mistake 4. Ty to everybody.** Say {vy} to a shop assistant, a doctor and a neighbour. There will be time for {ty} later.
+
+## epizoda1 | Episode 1. Oběd nahoře
+Nina is at Mrs Nováková's door again. Second try.
+
+> Nina: Dobrý den, paní Nováková! = Hello, Mrs Nováková!
+> Paní Nováková: Dobrý den, Nino! Je vám zima? = Hello, Nina! Are you cold?
+> Nina: Ne, děkuji. Není mi zima. Mám hlad! = No, thank you. I'm not cold. I'm hungry!
+> Paní Nováková: Aha! Vy máte hlad! Pojďte dál! = Aha! You're hungry! Come in!
+> Nina: Děkuji. Jste moc milá. = Thank you. You're very kind.
+> Paní Nováková: Tady je polévka. A chléb. = Here is some soup. And bread.
+> Nina: Děkuji! Kde je kocour? = Thank you! Where's the cat?
+> Paní Nováková: Háček? Je pod stolem. Také má hlad. = Háček? He's under the table. He's hungry too.
+> Nina: Dobrou chuť! = Enjoy your meal!
+
+### Let's look at it slowly
+- {Je vám zima?} Mrs Nováková uses “vy”, so {vám}. To a friend she would say {Je ti zima?}
+- {Není mi zima.} The form is {není}, the negative of {je}.
+- {Pojďte dál!} — “Come in!” We say it to a guest at the door. With “ty”: {Pojď dál!}
+- {Jste moc milá.} The verb is for “vy”, the adjective is singular.
+- {Je pod stolem.} {Pod} is “under”, and the ending changes: {stůl → pod stolem}.
+
+## epizoda2 | Episode 2. Nový host
+A new guest walks into the café. He and Daniel start with “vy” and finish with “ty”. Find the moment when it changes.
+
+> Daniel: Dobrý den! Vítejte! = Hello! Welcome!
+> Petr: Dobrý den! Promiňte, jste Daniel? = Hello! Excuse me, are you Daniel?
+> Daniel: Ano, jsem. A vy? Jak se jmenujete? = Yes, I am. And you? What's your name?
+> Petr: Jsem Petr. Těší mě! = I'm Petr. Nice to meet you!
+> Daniel: Těší mě! Odkud jste? = Nice to meet you! Where are you from?
+> Petr: Jsem z Brna. Jsem kurýr. = I'm from Brno. I'm a courier.
+> Daniel: Můžeme si tykat? = Shall we say “ty”?
+> Petr: Rád! Já jsem Petr! = Gladly! I'm Petr!
+> Daniel: A já Daniel. Ahoj! = And I'm Daniel. Hi!
+> Petr: Ahoj! A kdo je ona? = Hi! And who is she?
+> Daniel: To je Nina. Není odtud. = That's Nina. She isn't from here.
+> Petr: A odkud je? = And where is she from?
+> Daniel: To nikdo neví! = Nobody knows!
+
+### Two new pieces
+- {Není odtud.} — “She isn't from here.” {Odtud} is “from here”, {odkud} is “from where”.
+- {To nikdo neví.} — “Nobody knows that.” Literally “nobody doesn't know”: in Czech a double negative is not a mistake, it is obligatory.
+
+## shrnuti | Summary: three rules of the day
+~rule 1: Never leave out the verb {být}: {já jsem, ty jsi, on je, my jsme, vy jste, oni jsou}. The negative is {nejsem}, but {není}.
+~rule 2: Read {dě, tě, ně, di, ti, ni} softly, and hear {hlad} as [hlat] at the end.
+~rule 3: A friend, a child, a cat: {ty}. Everybody else: {vy}. In doubt: {vy}.
+
+### Check yourself
+Answer in your head, then open the hint.
+
+?o Eight questions about the theory
+§How do you say “I'm not at home”? || {Nejsem doma.}
+§How do you make On je doma negative? || §{On není doma.} The form “neje” does not exist.
+§What is the difference between hlad and chlad? || §{Hlad} is hunger, with voice. {Chlad} is cold, only air.
+§How do you say “I'm hungry” and “I'm cold”? || §{Mám hlad.} and {Je mi zima.}
+§Why is the d in děti soft? || §Because {ě} softens the {d}.
+§What is the short answer to Jste z Prahy? if you are not? || {Ne, nejsem.}
+§Ty or vy to a new colleague? || §{Vy}, until somebody asks {Můžeme si tykat?}
+Ukrajina → Jsem z…? || {Jsem z Ukrajiny.}
+
+## slovnicek | Lesson vocabulary
+| *Czech | Pronunciation | English |
+| oběd | [obyet] | lunch |
+| polévka | [pole:fka] | soup |
+| stůl / pod stolem | [stu:l / pot stolem] | table / under the table |
+| host | [host] | guest |
+| kurýr | [kuri:r] | courier |
+| rodina | [rodyina] | family |
+| dítě / děti | [dyi:tye / dyetyi] | child / children |
+| muž / žena | [mush / zhena] | man / woman |
+| kluk / holka | [kluk / holka] | boy / girl |
+| přátelé | [prsha:tele:] | friends |
+| země | [zemnye] | country, land |
+| město | [mnyesto] | town, city |
+| náměstí | [na:mnyestyi:] | square |
+| kuchyně | [kukhinye] | kitchen |
+| chodba | [khodba] | corridor |
+| daleko / blízko | [daleko / bli:sko] | far / near |
+| nový / nová | [novi: / nova:] | new (m / f) |
+| krásný | [kra:sni:] | beautiful |
+| milý / milá | [mili: / mila:] | kind, nice (m / f) |
+| sám / sama | [sa:m / sama] | alone (m / f) |
+| také / taky | [take: / taki] | also, too |
+| nikdo / nic | [nyikdo / nyits] | nobody / nothing |
+| v pořádku | [f porzha:tku] | in order, OK |
+| že jo? | [zhe yo] | right? |

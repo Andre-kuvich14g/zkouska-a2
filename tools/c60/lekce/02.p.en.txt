@@ -1,0 +1,478 @@
+@gen згенеровано sklad.py з preklad/
+@title Lesson 2. Jsem, jsi, je: practice
+@cz Kdo je kdo?
+@desc Practice for lesson 2 of Czech from zero: the verb být, negatives, questions, ty or vy, where you are from. Exercises with instant feedback, dialogues, name cards, a postcard, writing and introducing yourself. With answers.
+@lead A party at Daniel's café. Every guest has a name card, but somebody mixed them up. Five tables, five levels. To give everyone their name back, you need to speak, read and write Czech.
+
+## pravidla | How to play
+> Nina: Dobrý večer! Já jsem... paní Nováková? = Good evening! I am... Mrs Nováková?
+> Paní Nováková: A já jsem Petr! = And I am Petr!
+> Petr: Já nejsem Nina! = I am not Nina!
+> Tomáš: Jména nejsou v pořádku. Kdo je kdo? = The names are all mixed up. Who is who?
+
+Choose an answer or type it in the box: the page tells you at once if it is right and counts your points. The Czech letters are below the box. Tap the Czech words to hear them, then repeat them **out loud**. You answer for the characters, but at the end you will introduce yourself.
+
+## level1 | Table 1. Rychlé odpovědi: quick answers
+What would you say? Read the situation and don't think for more than four seconds.
+
+?c Ten situations
+§You are very hungry. || Mám hlad!* / Je mi hlad! / Jsem hlad! || In Czech we “have” hunger: {Mám hlad}.
+§The window is open and it's snowing outside. || Mám zima! / Je mi zima!* / Jsem zima! || “I'm cold” is {Je mi zima}.
+§You stepped on someone's foot on the tram. || Promiňte!* / Prosím! / Těší mě! || “Sorry!”
+§Someone is speaking very fast. || Dobrou chuť! / Pomalu, prosím!* / To nevadí! || “Slowly, please!”
+§Someone says to you: Jsem Petr. || Těší mě!* / Není zač! / Dobrou noc! || “Nice to meet you!”
+§You want a drink of water. || Mám žízeň!* / Mám hlad! / Je mi dobře! || {Žízeň} is thirst.
+§A friend says: Promiň! || To nevadí!* / Na zdraví! / Děkuji! || “Never mind!”
+§The soup is on the table. || Hezký den! / Dobrou chuť!* / Těší mě! || “Enjoy your meal!”
+§A guest is standing at the door. || Pojďte dál!* / Na shledanou! / Nerozumím. || “Come in!”
+§You didn't catch what was said. || Prosím?* / Prosím! / Promiň! || With a rising voice: “Sorry, what?”
+
+### Where is Háček?
+?c Choose the right word
+§Háček is on the roof. Je … || nahoře!* / dole! / uvnitř! || {Nahoře} is up, upstairs.
+§Háček is in the cellar. Je … || venku! / dole!* / nahoře! || {Dole} is down, downstairs.
+§Háček is walking in the snow. Je … || doma! / uvnitř! / venku!* || {Venku} is outside.
+§Háček is asleep on his own sofa. Je … || doma!* / v práci! / tam! || {Doma} is at home.
+§Háček is right in front of you. Je … || tady!* / tam! / venku! || {Tady} is here, {tam} is there.
+
+## lide | Lidé na fotce: who is it?
+Say a full sentence: {To je…} for one person, {To jsou…} for several.
+
+?c To je or to jsou?
+… student. || To je* / To jsou || One person: {je}.
+… děti. || To je / To jsou* || {Děti} is plural.
+… kamarádi. || To je / To jsou* || Several friends: {jsou}.
+… paní Nováková. || To je* / To jsou || One person: {je}.
+… Nina a Daniel. || To je / To jsou* || Two people: {jsou}.
+… moje sousedka. || To je* / To jsou || One neighbour: {je}.
+
+?i He and she. Write the form for a woman
+student || studentka || + {-ka}
+učitel || učitelka || + {-ka}
+cizinec || cizinka || {-ec} disappears
+soused || sousedka || Pronounced [sousetka]
+kolega || kolegyně || Learn it by heart
+doktor || doktorka || + {-ka}
+kamarád || kamarádka || + {-ka}
+kluk || holka || A completely different word: boy — girl
+
+## level2 | Table 2. Slova a zvuky: sounds and forms
+### H or CH?
+Read out loud with your hand on your throat, then choose.
+
+?c Which letter?
+§Nina má …lad. (She is hungry.) || h* / ch || {Hlad} is hunger, with voice.
+§Venku je …ladno. (It's cold.) || h / ch* || {Chladno}, only air.
+§…ora je velká. (Mountain) || H* / Ch || {Hora}, with voice.
+§…ata je malá. (Cottage) || H / Ch* || {Chata}, only air.
+§Mám no…u. (Leg) || h* / ch || {Noha}, {nohu}.
+§V domě je ti…o. (Quiet) || h / ch* || {Ticho}.
+Tady je …léb. || h / ch* || {Chléb} is bread.
+§…udba je dobrá. (Music) || H* / Ch || {Hudba} is music.
+
+### Soft or hard?
+?c How do we read the part in bold?
+**di**vadlo || §[di] / [dyi]* || {di} is soft.
+ho**di**ny || §[di] / [dyi]* || Clock: {di} is soft, {ny} is hard.
+**ty**kat || §[ti]* / [tyi] || {ty} is hard.
+**ti**cho || §[ti] / [tyi]* || {ti} is soft.
+**ně**co || §[ne] / [nye]* || {ě} softens the {n}.
+**di**ktát || §[di]* / [dyi] || A borrowed word, so it is hard.
+m**ě**sto || §[mesto] / [mnyesto]* || After {m} you hear “ny”.
+p**ě**t || §[pet] / [pyet]* || After {p} you hear “y”.
+
+?i Write i, y, ě or e
+§d…ti (children) || děti / ě || {dě} is soft
+§t…cho (silence) || ticho / i || Soft {ti}
+§hrad… (castles) || hrady / y || Hard {dy}
+§m…sto (town) || město / ě || You hear [mnye], you write {mě}
+§n…co (something) || něco / ě || {ně} is soft
+§ned…le (Sunday) || neděle / ě || {dě} is soft
+§t… a já (you and I) || ty / y / ty a já || {Ty} is hard
+§n…c (nothing) || nic / i || Soft {ni}
+
+### Sport for your tongue
+Say each sentence three times: slowly, normally, fast.
+- {Tři sta třicet tři.} — Three hundred and thirty-three.
+- {Děti tiše sedí.} — The children are sitting quietly.
+- {Řidič řídí dobře.} — The driver drives well.
+- {Teta tyká, hodiny tikají.} — Auntie says “ty”, the clock ticks.
+- {Dědeček má doma kotě.} — Grandpa has a kitten at home.
+- {Hana hledá chleba v kuchyni.} — Hana is looking for bread in the kitchen.
+- {U dveří stojí Jiří.} — Jiří is standing at the door.
+
+~rule The queen of tongue-twisters: {Tři sta třicet tři stříbrných stříkaček stříkalo přes tři sta třicet tři stříbrných střech.} Three hundred and thirty-three silver fire pumps sprayed over three hundred and thirty-three silver roofs. Can't do it? Czechs practise it too.
+
+### Být: a chain
+?i Write the right form of být
+Já … doma. || jsem || {já jsem}
+Ty … venku. || jsi || {ty jsi}
+On … v práci. || je || {on je}
+Ona … nahoře. || je || {ona je}
+My … v kavárně. || jsme || {my jsme}
+Vy … ve škole. || jste || {vy jste}
+Oni … dole. || jsou || {oni jsou}
+Petr a Eva … tady. || jsou || Two people: {jsou}.
+Nina a já … sousedi. || jsme || Nina + I = we, {jsme}.
+Praha … krásná. || je || One city: {je}.
+
+## vety | Dům v noci: who is where?
+It is night and the windows are lit. Read everything twice, then cover the right-hand column and translate.
+
+| *Czech | English |
+| Pan Dvořák je doma. | Mr Dvořák is at home. |
+| Jeho kotě je na stole. | His kitten is on the table. |
+| Děti jsou v kuchyni. | The children are in the kitchen. |
+| Kde je jejich máma? | Where is their mum? |
+| Máma je v práci. | Mum is at work. |
+| Babička a dědeček jsou v divadle. | Grandma and Grandpa are at the theatre. |
+| Studenti nejsou doma. | The students aren't at home. |
+| Jsou venku na sněhu. | They are outside in the snow. |
+| Výtah není v pořádku. | The lift is out of order. |
+| Petr je u dveří. | Petr is at the door. |
+| Je mu zima. | He is cold. |
+| Nina je dole v kavárně. | Nina is downstairs in the café. |
+| Není tady sama. | She isn't here alone. |
+| My jsme také tady. | We are here too. |
+| A kde jste vy? | And where are you? |
+
+?c True or not?
+Pan Dvořák je v práci. || ano / ne* || {Pan Dvořák je doma.}
+Děti jsou v kuchyni. || ano* / ne || Exactly.
+Babička je v divadle. || ano* / ne || {Babička a dědeček jsou v divadle.}
+Studenti jsou doma. || ano / ne* || {Studenti nejsou doma.}
+Petrovi je zima. || ano* / ne || {Je mu zima.}
+Nina je v kavárně sama. || ano / ne* || {Není tady sama.}
+
+?i Make a sentence from these words
+je / v práci / Petr || Petr je v práci. / V práci je Petr. || The neutral order is {Petr je v práci.}
+doma / nejsem || Nejsem doma. || You don't need {já}.
+jsou / kde / děti || Kde jsou děti? || The question word is first, the verb second.
+z Brna / jste || Jste z Brna? / Jste z Brna. / Z Brna jste? || The verb at the beginning makes it a question.
+není / výtah / v pořádku || Výtah není v pořádku. || {Není} is one word.
+
+## ne | Háček lže: Háček is lying
+Háček is holding up signs, but nothing on them is true. Say no in a full sentence.
+
+?i Say “no”
+Petr je doktor. || Petr není doktor. / Ne, Petr není doktor. / Není doktor. || {je → není}. He is a courier.
+Kavárna je nahoře. || Kavárna není nahoře. / Ne, kavárna není nahoře. / Není nahoře. || It is downstairs: {Je dole!}
+Jsme v Brně. || Nejsme v Brně. / Ne, nejsme v Brně. / My nejsme v Brně. || {jsme → nejsme}. {Jsme v Praze!}
+Háček je pes. || Háček není pes. / Ne, Háček není pes. / Není pes. || {Je to kocour!}
+Oni jsou venku. || Oni nejsou venku. / Nejsou venku. / Ne, nejsou venku. || {jsou → nejsou}
+Jsi doktor. || Nejsi doktor. / Ty nejsi doktor. || {jsi → nejsi}
+Mám hlad. || Nemám hlad. / Já nemám hlad. || We add {ne-} to other verbs too.
+Je mi zima. || Není mi zima. || {je → není}
+
+?c Short answers
+§Jste Petr? (No.) || Ne, nejsem.* / Ne, není. / Ne, nejste. || The question is “you”, the answer is “I”.
+§Je Daniel doma? (Yes.) || Ano, jsem. / Ano, je.* / Ano, jsou. || He: {je}.
+§Jsou tady děti? (No.) || Ne, není. / Ne, nejsou.* / Ne, nejsme. || They: {nejsou}.
+§Jsi student? (Yes.) || Ano, jsem.* / Ano, jsi. / Ano, je. || The question is “you”, the answer is “I”.
+§Je to daleko? (No.) || Ne, není.* / Ne, nejsou. / Ne, neje. || The form “neje” does not exist.
+
+### Guess who I am
+?c Three sentences, one person
+Nejsem doma. Jsem venku a je mi zima. Mám balík. || Petr* / Daniel / Tomáš || Petr the courier.
+Nejsem dole. Jsem nahoře, v pátém patře. Mám polévku. || Nina / Paní Nováková* / Eva || Mrs Nováková.
+Nejsem kurýr. Jsem dole a mám zástěru. Moje káva je dobrá. || Petr / Daniel* / Háček || {Zástěra} is an apron.
+On není člověk. Není pes. Je pod stolem a má sýr. || Háček* / Daniel / Petr || {Člověk} is a human being.
+
+## level3 | Table 3. Uši: two conversations
+Read each conversation twice: first quickly, then out loud, playing the roles. The button above the conversation plays it all.
+
+### Recording 1. Je tady volno?
+> Petr: Dobrý večer! Promiňte, je tady volno? = Good evening! Excuse me, is this seat free?
+> Eva: Ano, je. Prosím! = Yes, it is. Please!
+> Petr: Děkuji. Já jsem Petr. A vy? = Thank you. I'm Petr. And you?
+> Eva: Eva Malá. Těší mě. = Eva Malá. Nice to meet you.
+> Petr: Těší mě. Jste z Prahy? = Nice to meet you. Are you from Prague?
+> Eva: Ne, nejsem. Jsem z Olomouce. A vy? = No, I'm not. I'm from Olomouc. And you?
+> Petr: Já jsem z Brna. Jste tady sama? = I'm from Brno. Are you here on your own?
+> Eva: Ne. Kamarádka je venku. Telefonuje. = No. My friend is outside. She's on the phone.
+> Petr: Aha! Můžeme si tykat? = Aha! Shall we say “ty”?
+> Eva: Jasně! Ahoj, Petře! = Of course! Hi, Petr!
+
+?c Did you understand?
+Odkud je Eva? || z Prahy / z Olomouce* || {Jsem z Olomouce.}
+Odkud je Petr? || z Brna* / z Prahy || {Já jsem z Brna.}
+Kde je kamarádka? || venku* / nahoře || {Kamarádka je venku.}
+Co dělá kamarádka? || telefonuje* / spí || {Telefonuje.}
+Na konci je to… || ty* / vy || {Ahoj, Petře!} is already “ty”.
+
+~tip Useful phrase: {Je tady volno?} means “Is this seat free?” Use it on the tram, in a café, in a waiting room. The answer is {Ano, prosím} or {Bohužel, není}.
+
+### Recording 2. Kdo je ten pán?
+> Nina: Paní Nováková, kdo je ten pán u okna? = Mrs Nováková, who is that man by the window?
+> Paní Nováková: To je pan Dvořák. Je to soused. = That's Mr Dvořák. He's a neighbour.
+> Nina: A ta paní venku? = And that lady outside?
+> Paní Nováková: To je Jana. Je učitelka. = That's Jana. She's a teacher.
+> Nina: Je z Prahy? = Is she from Prague?
+> Paní Nováková: Není. Je ze Slovenska. = No, she isn't. She's from Slovakia.
+> Nina: A kde je Daniel? = And where is Daniel?
+> Paní Nováková: Daniel je v kuchyni. Dělá čaj. = Daniel is in the kitchen. He's making tea.
+> Nina: A Háček? = And Háček?
+> Paní Nováková: Háček je pod stolem. A má... sýr! = Háček is under the table. And he's got... the cheese!
+
+?c Check
+Kdo je u okna? || pan Dvořák* / Petr || {To je pan Dvořák.}
+Jana je… || učitelka* / doktorka || {Je učitelka.}
+Odkud je Jana? || z Prahy / ze Slovenska* || {Je ze Slovenska.}
+Kde je Daniel? || v kuchyni* / venku || {Daniel je v kuchyni.}
+Co má Háček? || chléb / sýr* || {A má sýr!}
+
+### Bonus. Kde je Jana?
+Jana is lost in the snow and phones Daniel.
+
+> Daniel: Haló, Jano? Kde jsi? = Hello, Jana? Where are you?
+> Jana: Ahoj! Jsem venku. Kde je ta kavárna? = Hi! I'm outside. Where is that café?
+> Daniel: Jsi u řeky? = Are you by the river?
+> Jana: Ne, nejsem. Tady je škola a obchod. = No, I'm not. There's a school and a shop here.
+> Daniel: Dobře! To je blízko. Vidíš dům číslo šedesát? = Good! That's close. Can you see house number sixty?
+> Jana: Ne. Vidím jenom sníh! = No. I can only see snow!
+> Daniel: A vidíš kocoura? = And can you see a cat?
+> Jana: Ano! Je tady kocour! = Yes! There's a cat here!
+> Daniel: To je Háček. Jdi za ním! = That's Háček. Follow him!
+> Jana: Haha! Vidím světlo! Jste tam všichni? = Haha! I can see a light! Are you all there?
+> Daniel: Ano, jsme tady! Pojď dál! = Yes, we're here! Come in!
+
+?c Where is Jana?
+Kde je Jana na začátku? || doma / venku* || {Jsem venku.}
+Co je blízko? || škola a obchod* / řeka a nádraží || {Tady je škola a obchod.}
+Kdo jí pomáhá? || Petr / Háček* || {Jdi za ním!} means “Follow him!”
+
+## level4 | Table 4. Oči: name cards and a postcard
+### Three name cards
+{Dobrý den. Jsem Pavel Dvořák. Jsem z Prahy. Jsem soused. Mám rád moře.}
+
+{Ahoj! Jsem Jana. Jsem ze Slovenska. Jsem učitelka. Teď nejsem ve škole, jsem na párty!}
+
+{Dobrý den. Jmenuju se Petr. Jsem z Brna. Jsem kurýr. Nejsem doma, jsem v práci.}
+
+?c Ano, nebo ne?
+Pan Dvořák je z Brna. || ano / ne* || {Jsem z Prahy.}
+Jana je učitelka. || ano* / ne || {Jsem učitelka.}
+Jana je teď ve škole. || ano / ne* || {Teď nejsem ve škole.}
+Petr je kurýr. || ano* / ne || {Jsem kurýr.}
+Petr je doma. || ano / ne* || {Nejsem doma, jsem v práci.}
+
+### A postcard: Nina writes home
+{Ahoj, mami! Jsem v Praze!}
+{Je tady zima, ale město je krásné.}
+{Můj byt je malý. Je nahoře v pátém patře.}
+{Dole je kavárna. Daniel je můj soused a kamarád.}
+{Paní Nováková je také sousedka. Její polévka je dobrá!}
+{Nejsem tady sama. Mám kocoura. Nebo má on mě?}
+{Kde jste vy? Jste doma? Tvoje Nina.}
+
+**Translation:** Hi, Mum! I'm in Prague! It's cold here, but the city is beautiful. My flat is small. It's upstairs, on the fifth floor. Downstairs there is a café. Daniel is my neighbour and friend. Mrs Nováková is a neighbour too. Her soup is good! I'm not alone here. I have a cat. Or does he have me? Where are you all? Are you at home? Your Nina.
+
+?c Questions about the postcard
+Kde je Nina? || v Brně / v Praze* || {Jsem v Praze!}
+Jaký je její byt? || malý* / velký || {Můj byt je malý.}
+Kde je kavárna? || nahoře / dole* || {Dole je kavárna.}
+Čí polévka je dobrá? || paní Novákové* / Daniela || {Její polévka je dobrá!}
+Je Nina v Praze sama? || ano / ne* || {Nejsem tady sama.}
+
+~info Counting floors: Czech floors work as in Britain: {přízemí} is the ground floor and {první patro} is the first floor above it. Americans would call {páté patro} the sixth floor.
+
+### Ty or vy?
+Read the message and decide how the people address each other.
+
+?c Ty or vy?
+Ahoj! Kde jsi? || ty* / vy || {jsi} is ty
+Dobrý den, jste doma? || ty / vy* || {jste} is vy
+Promiň, nejsem tady. || ty* / vy || {Promiň} is “sorry” to a friend
+Odkud jste, prosím? || ty / vy* || {jste} is vy
+Máš hlad? Mám pizzu! || ty* / vy || {máš} is ty
+Dáte si čaj, nebo kávu? || ty / vy* || {dáte} is vy
+
+## level5 | Table 5. Hlas: your turn to speak
+Read the task, say it in Czech out loud, and only then open the answer.
+
+?o Say it in Czech
+§A lady you don't know. Ask her name. || {Jak se jmenujete?}
+§Ask her where she is from. || {Odkud jste?}
+§A girl your own age. Ask her name. || {Jak se jmenuješ?}
+§Ask her where she is from. || {Odkud jsi?}
+§Suggest saying “ty” to each other. || {Můžeme si tykat?}
+§Agree (you are a man). || {Rád!}
+§Agree (you are a woman). || {Ráda!}
+§Ask if the seat is free. || {Je tady volno?}
+§Say that you are not from Prague. || {Nejsem z Prahy.}
+§Ask your neighbour (an older lady) if she is cold. || {Je vám zima?}
+
+?i From vy to ty. Say the same thing to a friend
+Jak se máte? || Jak se máš? || {máte → máš}
+Kde jste? || Kde jsi? || {jste → jsi}
+Jste doma? || Jsi doma? || {jste → jsi}
+Máte hlad? || Máš hlad? || {máte → máš}
+Dáte si kávu? || Dáš si kávu? || {dáte → dáš}
+Promiňte! || Promiň! || Without {-te}
+Na shledanou! || Ahoj! / Čau! / Nashle! / Měj se! || To friends: {Ahoj!}
+Jak se jmenujete? || Jak se jmenuješ? || {-ete → -eš}
+
+### Four scenes
+Read each scene for both people. Then cover Nina's lines and answer instead of her, but about yourself.
+
+**Scene 1. At the party: Mrs Nováková**
+> Paní Nováková: Dobrý večer! Jak se jmenujete? = Good evening! What's your name?
+> Nina: Dobrý večer! Jsem Nina. A vy? = Good evening! I'm Nina. And you?
+> Paní Nováková: Marie Nováková. Těší mě. = Marie Nováková. Nice to meet you.
+> Nina: Těší mě! Jste z Prahy? = Nice to meet you! Are you from Prague?
+> Paní Nováková: Ano, jsem. A odkud jste vy? = Yes, I am. And where are you from?
+> Nina: Já? Promiňte, telefon! = Me? Sorry, the phone!
+
+**Scene 2. At the party: Eva**
+> Eva: Ahoj! Jsem Eva. A ty? = Hi! I'm Eva. And you?
+> Nina: Ahoj! Já jsem Nina. = Hi! I'm Nina.
+> Eva: Těší mě! Jsi studentka? = Nice to meet you! Are you a student?
+> Nina: Ne, nejsem. Jsi z Prahy? = No, I'm not. Are you from Prague?
+> Eva: Nejsem. Jsem z Olomouce. A odkud jsi ty? = No, I'm not. I'm from Olomouc. And where are you from?
+> Nina: Já? Moment... mám hlad! = Me? One moment... I'm hungry!
+
+**Scene 3. First day at work**
+> Karel: Dobrý den! Vy jste nová kolegyně? = Hello! Are you the new colleague?
+> Nina: Dobrý den! Ano, jsem. Jmenuju se Nina. = Hello! Yes, I am. My name is Nina.
+> Karel: Vítejte! Já jsem Karel. Tady je váš stůl. = Welcome! I'm Karel. Here is your desk.
+> Nina: Děkuji! A kde je kuchyně? = Thank you! And where is the kitchen?
+> Karel: Kuchyně je dole. Můžeme si tykat? = The kitchen is downstairs. Shall we say “ty”?
+> Nina: Ráda! Tak ahoj, Karle! = Gladly! Hi then, Karel!
+
+**Scene 4. On the tram**
+> Nina: Promiňte! = Sorry!
+> Pán: To nevadí. Nejste z Prahy? = Never mind. You're not from Prague?
+> Nina: Ne, nejsem. Je tady volno? = No, I'm not. Is this seat free?
+> Pán: Ano, prosím. = Yes, please.
+> Nina: Děkuji. Kde jsme teď? = Thank you. Where are we now?
+> Pán: Jsme na náměstí. = We're at the square.
+
+## odkud | Jsem z… Where are you from?
+?i Put the name into the right form
+Praha → Jsem z … || Prahy / Jsem z Prahy. || {-a → -y}
+Brno → Jsem z … || Brna / Jsem z Brna. || {-o → -a}
+Ostrava → Jsem z … || Ostravy / Jsem z Ostravy. || {-a → -y}
+Slovensko → Jsem ze … || Slovenska / Jsem ze Slovenska. || {-o → -a}
+Ukrajina → Jsem z … || Ukrajiny / Jsem z Ukrajiny. || {-a → -y}
+Vietnam → Jsem z … || Vietnamu / Jsem z Vietnamu. || + {-u}
+Anglie → Jsem z … || Anglie / Jsem z Anglie. || Names in {-ie} don't change
+Polsko → Jsem z … || Polska / Jsem z Polska. || {-o → -a}
+
+?c Z or ze? V or ve?
+Jsem … Slovenska. || z / ze* || Before {s} we say {ze}.
+Jsem … Prahy. || z* / ze || Normally {z}.
+Děti jsou … škole. || v / ve* || Before {šk} we say {ve}.
+Petr je … práci. || v* / ve || Normally {v}.
+Háček je … výtahu. || v / ve* || Before {v} we say {ve}.
+Bydlím … Praze. || v* / ve || Normally {v}.
+
+## chyby | Find the mistake
+There is one mistake in each sentence. Write the sentence correctly.
+
+?i Correct it
+Já je Nina. || Já jsem Nina. / Jsem Nina. || {já jsem}
+Petr doma. || Petr je doma. || {Je} is obligatory.
+Jsem hlad. || Mám hlad. || We “have” hunger.
+On neje v práci. || On není v práci. / Není v práci. || {je → není}
+Nina a Daniel je dole. || Nina a Daniel jsou dole. || Two people: {jsou}.
+Ahoj, paní Nováková! Jsi doma? || Dobrý den, paní Nováková! Jste doma? || With a neighbour we use “vy”.
+Jsem z Brno. || Jsem z Brna. || {-o → -a}
+My jste sousedi. || My jsme sousedi. || {my jsme, vy jste}
+Ne jsem doma. || Nejsem doma. || One word.
+Mám zima. || Je mi zima. || “It is cold to me.”
+
+## psani | Finále: pen and paper
+### Translate into Czech
+Write all the hooks and strokes.
+
+?i Translate
+§I'm hungry. || Mám hlad. || 
+§I'm cold. || Je mi zima. || 
+§I'm not at home. || Nejsem doma. / Já nejsem doma. || 
+§Where are you? (ty) || Kde jsi? || 
+§Where are you from? (vy) || Odkud jste? || 
+§We are friends. || Jsme kamarádi. / My jsme kamarádi. / Jsme přátelé. / My jsme přátelé. || 
+§It isn't a dog, it's a cat. || To není pes, to je kocour. / Není to pes, je to kocour. || 
+§They are at school. || Jsou ve škole. / Oni jsou ve škole. || {Ve}, not {v}.
+§Are you Mrs Nováková? || Jste paní Nováková? / Vy jste paní Nováková? || 
+§Nice to meet you! || Těší mě! || 
+
+### Four sentences about yourself
+This is how Petr introduces himself:
+
+~rule Model: {Dobrý den, jsem Petr. Jsem z Brna. Nejsem student. Jsem kurýr. Těší mě!}
+
+And this is Adam:
+
+~rule Model: {Dobrý den, jmenuju se Adam Miller. Jsem z Londýna. Nejsem doktor. Teď jsem v Praze. Těší mě!}
+
+Write your own four sentences in your notebook:
+1. A greeting and your name.
+2. Where you are from: {Jsem z…}
+3. What you are **not**: {Nejsem…}
+4. Where you are now: {Teď jsem…}
+
+Read them out loud three times, then say them without looking. This is a ready-made start for any conversation, including the exam.
+
+### Mini exam: the first questions
+The speaking part of the A2 exam starts with simple questions about you. Read the conversation, then give your own answers.
+
+> Zkoušející: Dobrý den! Jak se jmenujete? = Hello! What's your name?
+> Vy: Dobrý den! Jmenuji se Adam Miller. = Hello! My name is Adam Miller.
+> Zkoušející: Těší mě. Odkud jste? = Nice to meet you. Where are you from?
+> Vy: Jsem z Londýna. = I'm from London.
+> Zkoušející: Kde je vaše rodina? = Where is your family?
+> Vy: Moje rodina je tady v Praze. = My family is here in Prague.
+> Zkoušející: Jste student? = Are you a student?
+> Vy: Ne, nejsem student. Jsem řidič. = No, I'm not a student. I'm a driver.
+
+~tip Tip: At the exam it is better to answer with a **whole sentence**: not {Ne}, but {Ne, nejsem student. Jsem řidič.} The examiner hears that you know the forms.
+
+## zivot | In real life: a new neighbour
+You have moved in and meet your neighbour on the stairs for the first time. Today's words are enough.
+
+> Sousedka: Dobrý den! Vy jste nový soused? = Hello! Are you the new neighbour?
+> Vy: Dobrý den! Ano, jsem. Jmenuju se Adam Miller. = Hello! Yes, I am. My name is Adam Miller.
+> Sousedka: Těší mě. Já jsem Alena Malá. Odkud jste? = Nice to meet you. I'm Alena Malá. Where are you from?
+> Vy: Prosím? Ještě jednou, pomalu. = Sorry? Once more, slowly.
+> Sousedka: Odkud... jste? = Where... are you from?
+> Vy: Aha! Jsem z Londýna. A vy jste z Prahy? = Aha! I'm from London. And are you from Prague?
+> Sousedka: Ne, nejsem. Jsem z Ostravy. = No, I'm not. I'm from Ostrava.
+> Vy: Promiňte, kde je tady obchod? = Excuse me, where is there a shop here?
+> Sousedka: Je dole, blízko. = It's downstairs, nearby.
+> Vy: Děkuji! Hezký den! = Thank you! Have a nice day!
+
+## heslo | The password for the door
+Today the attic door wants to hear an {ř}. Slowly, then faster:
+
+~rule Heslo: {Tři přátelé u řeky, čtyři kuřata u dveří!}
+
+Three friends by the river, four chickens at the door. The first two {ř} are quiet, the rest are voiced. Did it work at least once? The door is open.
+
+## konec | How many points do you have?
+The counter next to the contents counts the answers you got right the first time.
+
+- **80% and more**: the golden key. You are ready for lesson 3.
+- **50–79%**: the silver key. Go back to the exercises with mistakes.
+- **less than 50%**: never mind. Read the theory again and try tomorrow.
+
+### ✓Can I do this? Tick the boxes
+- I know the six forms: {jsem, jsi, je, jsme, jste, jsou}.
+- I can say no: {nejsem, není}.
+- I can answer briefly: {Ano, jsem. Ne, nejsem.}
+- I know who to say {ty} to, and who to say {vy} to.
+- I can say where I'm from: {Jsem z…}
+- I can hear the difference between {hlad} and {chlad}.
+
+### Homework
+1. Say your four sentences to somebody at home, or record them on your phone.
+2. Every time you feel hungry today, say {Mám hlad!} out loud.
+3. One minute of {ř} in front of the mirror: {řeka, tři, dobře}.
+
+> Daniel: Čí je ten pas? = Whose passport is this?
+> Nina: Moje jméno! = My name!
+> Daniel: Tak odkud jsi, Nino? = So where are you from, Nina?
+> Paní Nováková: Já nevidím! Já nemám brýle! = I can't see! I haven't got my glasses!
+> Daniel: Háčku! Má to háček! = Háček! There's a catch!
+
+The cat ran off with the passport, and once again we didn't find out where Nina is from. Tomorrow, lesson 3: {ten, ta, to}.
