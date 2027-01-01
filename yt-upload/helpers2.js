@@ -3,7 +3,7 @@ window.__sleep=ms=>new Promise(r=>setTimeout(r,ms));
 window.__set=(el,text)=>{ el.textContent=text; el.dispatchEvent(new InputEvent('input',{bubbles:true,inputType:'insertText',data:text})); el.dispatchEvent(new Event('change',{bubbles:true})); el.dispatchEvent(new Event('blur',{bubbles:true})); };
 window.__A=async(id)=>{ const R=window.__R, m=window.__M[id];
   for(let i=0;i<20 && !document.querySelector('input[name=Filedata]');i++) await window.__sleep(500);
-  const b=await (await fetch(R+id+'.mp4')).blob(); const el=document.querySelector('input[name=Filedata]'); const dt=new DataTransfer(); dt.items.add(new File([b],id+'.mp4',{type:'video/mp4'})); el.files=dt.files; el.dispatchEvent(new Event('change',{bubbles:true}));
+  let b; if(m.parts){ const P=[]; for(let i=0;i<m.parts;i++){ const r=await fetch(R+id+'.part'+String(i).padStart(2,'0')); if(!r.ok) throw 'PART '+i; P.push(await r.blob()); window.__prt=i+1; } b=new Blob(P,{type:'video/mp4'}); if(b.size!==m.size) throw 'SIZE '+b.size; } else b=await (await fetch(R+id+'.mp4')).blob(); const el=document.querySelector('input[name=Filedata]'); const dt=new DataTransfer(); dt.items.add(new File([b],id+'.mp4',{type:'video/mp4'})); el.files=dt.files; el.dispatchEvent(new Event('change',{bubbles:true}));
   for(let i=0;i<30 && document.querySelectorAll('ytcp-uploads-dialog #textbox').length<2;i++) await window.__sleep(500);
   await window.__sleep(3000);
   let tb=[...document.querySelectorAll('ytcp-uploads-dialog #textbox')]; window.__set(tb[0], m.title); await window.__sleep(400); window.__set(tb[1], m.desc); await window.__sleep(800);
