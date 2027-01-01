@@ -1,5 +1,5 @@
 # Самовчитель: lekce/NN.t|p.<мова>.txt → /60dni/N/ (теорія) і /60dni/N/praxe/ (практика)
-import re,os,json,html,datetime
+import re,os,json,html,datetime,video
 H=os.path.dirname(os.path.abspath(__file__)); import subprocess,sys; subprocess.run([sys.executable,H+'/sklad.py'],check=True); R=os.path.dirname(os.path.dirname(H)); BASE='https://zkouska-a2.cz'
 PX=dict(uk='/',ru='/ru/',en='/en/',vi='/vi/'); V=json.load(open(H+'/videa.json',encoding='utf-8')); PO=json.load(open(H+'/lekce/postavy.json',encoding='utf-8'))
 E=lambda s:html.escape(s,quote=True)
@@ -82,12 +82,12 @@ def zv(body,used):
     body=re.sub(r'<(p)( lang="cs")>(.*?)</p>',f,body,flags=re.S)
     body=re.sub(r'<(button)( type="button" lang="cs"[^>]*)>(.*?)</button>',f,body,flags=re.S)
     return re.sub(r'<(span)( class="cz" lang="cs")>(.*?)</span>',f,body,flags=re.S)
-CSS=open(H+'/style.css',encoding='utf-8').read().split('/* сцена')[0]+open(H+'/lekce.css',encoding='utf-8').read(); JS=open(H+'/lekce.js',encoding='utf-8').read()
+CSS=open(H+'/style.css',encoding='utf-8').read().split('/* сцена')[0]+open(H+'/lekce.css',encoding='utf-8').read()+next(x for x in open(H+'/style.css',encoding='utf-8') if x.startswith('.vid{')); JS=open(H+'/lekce.js',encoding='utf-8').read()
 def page(l,n,part):
     t=U[l]; f=f'{H}/lekce/{n:02d}.{part}.{l}.txt'; m,secs,nq=parse(open(f,encoding='utf-8').read(),l,f'{n:02d}.{part}'); u=f'{PX[l]}60dni/{n}/'; me=u+('praxe/' if part=='p' else '')
     ls=[x for x in PX if os.path.exists(f'{H}/lekce/{n:02d}.{part}.{x}.txt')]; al=(f'<link rel="alternate" hreflang="x-default" href="{BASE}/60dni/{n}/{"praxe/" if part=="p" else ""}">' if len(ls)>1 else '')+''.join(f'<link rel="alternate" hreflang="{x}" href="{BASE}{PX[x]}60dni/{n}/{"praxe/" if part=="p" else ""}">' for x in ls)
     dd=datetime.date(2027,1,1)+datetime.timedelta(n-1); v=V.get(str(n),{}); vb=v.get(part)
-    vid=f'<p class="vn"><a class="btn main" href="https://youtu.be/{vb}" target="_blank" rel="noopener">{E(t["vt" if part=="t" else "vp"])}</a></p>' if vb else f'<p class="vn">{E(t["vid"].format(d=f"{dd.day} {t["mon"][dd.month-1]}"))}</p>'
+    vid='' if vb else f'<p class="vn">{E(t["vid"].format(d=f"{dd.day} {t["mon"][dd.month-1]}"))}</p>'; pl=f'<section class="lv" id="video">{video.player(l,n,part,vb)}</section>' if vb else ''
     tabs=f'<nav class="tabs" aria-label="{E(t["les"].format(n=n))}"><a href="{u}"{" aria-current=page" if part=="t" else ""}>{t["th"]}</a><a href="{u}praxe/"{" aria-current=page" if part=="p" else ""}>{t["pr"]}</a></nav>'
     toc=''.join(f'<li><a href="#{a}">{inl(b)}</a></li>' for a,b,_ in secs)
     body=''.join(f'<section class="s" id="{a}"><h2>{inl(b)}</h2>{zv("".join(o),set())}</section>' for a,b,o in secs)
@@ -117,13 +117,13 @@ def page(l,n,part):
 <main>
 <section class="lh"><div><p class="ln"><span>{n}</span>{E(t['les'].format(n=n))} / 60</p><p class="lcz" lang="cs">{E(m['cz'])}</p><h1>{E(m['title'].split('. ',1)[1])}</h1><p class="ld">{inl(m['lead'])}</p>{vid}</div><div class="lp" aria-hidden="true">{his}</div></section>
 {tabs}
-<p class="zh">{t['zh']}</p>
+{pl}<p class="zh">{t['zh']}</p>
 <div class="cols"><aside class="toc"><details open><summary>{t['toc']}</summary><ol>{toc}</ol></details>{sc}</aside>
 <article>{body}
 <div class="end act">{end}<a class="btn" href="{PX[l]}60dni/#d{n}">{t['plan']}</a></div></article></div>
 </main>
 <footer><p>{E(t['foot'])} <a href="/ochrana-osobnich-udaju.html">{E(t['priv'])}</a></p></footer>
-<script>{js}</script>
+<script>{video.JS if vb else ''}{js}</script>
 </body></html>
 '''
 for f in sorted(os.listdir(H+'/lekce')):

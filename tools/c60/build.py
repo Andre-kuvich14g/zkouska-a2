@@ -1,6 +1,6 @@
 """Гілка «Čeština A2 za 60 dní»: /60dni/ + /ru|en|vi/60dni/. python3 tools/c60/build.py
 plan.txt = теми; videa.json = {"1":{"t":"YouTube ID теорії","p":"ID практики"}} — додавати в день виходу."""
-import json,html,os
+import json,html,os,video
 H=os.path.dirname(os.path.abspath(__file__)); R=os.path.dirname(os.path.dirname(H)); L=('uk','ru','en','vi'); E=html.escape
 rows=[l.rstrip('\n').split('|') for l in open(H+'/plan.txt',encoding='utf-8') if l.strip() and l[0]!='#']; V=json.load(open(H+'/videa.json'))
 W=[]
@@ -29,7 +29,7 @@ def page(l):
         nm=t['fin'] if w['n']==9 else t['wk'].format(n=w['n']); a,b=dt(w['d'][0][0]),dt(w['d'][-1][0])
         li=''
         for d,c,tr in w['d']:
-            v=V.get(str(d),{}); x=dt(d); vv=''.join(f'<a class="go" href="https://youtu.be/{v[k]}" target="_blank" rel="noopener">{E(t[n])}</a>' for k,n in (('t','th'),('p','pr')) if v.get(k))
+            v=V.get(str(d),{}); x=dt(d); vv=''.join(f'<a class="go" data-od="{video.iso(d,k)}" '+(f'href="{u}{d}/{"praxe/" if k=="p" else ""}#video">' if les(l,d) else f'href="https://youtu.be/{v[k]}" target="_blank" rel="noopener">')+f'{E(t[n])}</a>' for k,n in (('t','th'),('p','pr')) if v.get(k))
             rd=f'<a class="go txt" href="{u}{d}/">{E(t["rd"])}</a>' if les(l,d) else ''
             li+=f'<li id="d{d}" data-d="{d}"{' class="les"' if rd else ''}><span class="dn">{d}</span><span class="tx"><b lang="cs">{E(c)}</b><small>{E(tr[i])}</small></span><span class="st">{rd}{vv or f"""<em data-r="{E(t["ready"])}">{E(t["out"].format(x=f"{x.day}. {x.month}."))}</em>"""}</span><label class="ck" hidden><input type="checkbox" value="{d}"> {E(t["done"])}</label></li>'
         weeks+=f'<section class="wk"><header><h3>{E(nm)}</h3><time>{a.day}. {a.month}. – {b.day}. {b.month}.</time><p><b lang="cs">{E(w["cs"])}</b><span>{E(w["tr"][i])}</span></p></header><ol>{li}</ol></section>'
@@ -61,14 +61,14 @@ def page(l):
 <div class="cafe" aria-hidden="true"><b lang="cs">KAVÁRNA</b><u></u><s></s><i></i></div>
 <div class="ppl" aria-hidden="true"><img class="p-tom" src="/img/c60/tomas.webp" alt=""><img class="p-dan" src="/img/c60/daniel.webp" alt=""><img class="p-kot" src="/img/c60/kot.webp" alt=""><img class="p-nin" src="/img/c60/nina.webp" alt=""><img class="p-pan" src="/img/c60/pani_k.webp" alt=""><img class="p-pet" src="/img/c60/petr.webp" alt=""></div></section>
 <p class="cap">{E(t['win'])}</p>
-<section class="sec"><h2>{E(t['who'])}</h2><ul class="who">{who}</ul></section>
+{video.latest(l,V,u,lambda n:les(l,n))}<section class="sec"><h2>{E(t['who'])}</h2><ul class="who">{who}</ul></section>
 <section class="sec how"><h2>{E(t['how'])}</h2><ol>{steps}</ol></section>
 <section id="anons" class="sec anons"><h2>{E(t['vid'])}</h2><button class="vid" data-id="{PR}" data-l="{l}" aria-label="{E(t['b1'])}"><span class="play" aria-hidden="true"></span><span class="vt" lang="cs">Čeština A2 za 60 dní</span></button><p class="note">{E(t['vn'])}</p></section>
 <section id="plan" class="sec plan"><h2>{E(t['plan'])}</h2><p class="lead">{E(t['pl'])}</p><p class="prog" id="prog" data-t="{E(t['prog'])}" hidden></p>{weeks}</section>
 <section class="exam"><div><h2>{E(t['already'])}</h2><p>{E(t['at'])}</p><p class="act"><a class="btn main" href="{P[l]}">{E(t['ab'])}</a><a class="btn" href="https://www.youtube.com/@zkouska-a2cz?sub_confirmation=1" target="_blank" rel="noopener">{E(t['sub'])}</a><a class="btn" href="https://t.me/zkouska_A2_cz" target="_blank" rel="noopener">{E(t['tg'])}</a></p></div><img src="/img/c60/tomas_r.webp" alt="" width="175" height="250"></section>
 </main>
 <footer><p>{E(t['foot'])} <a href="/ochrana-osobnich-udaju.html">{E(t['priv'])}</a></p></footer>
-<script>{JS}</script>
+<script>{video.JS}{JS}</script>
 </body></html>
 '''
 for l in L:
