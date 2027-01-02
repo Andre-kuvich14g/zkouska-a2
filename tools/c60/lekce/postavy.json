@@ -444,5 +444,224 @@
 "say": "Dobrou noc!"
 }
 ]
+},
+"03.t": {
+"_hero": [
+"nina_c",
+"kot_k"
+],
+"trapas": [
+{
+"img": "nina",
+"side": "r",
+"say": "Kde je ta pas?!"
+}
+],
+"veci": [
+{
+"img": "kot_oci",
+"side": "r",
+"say": "Hledám sýr!"
+}
+],
+"kosiky": [
+{
+"img": "tomas",
+"side": "r",
+"say": "Ten, ta, to!"
+}
+],
+"hacek": [
+{
+"img": "kot",
+"side": "r",
+"say": "Háček jsem já!"
+}
+],
+"rebelove": [
+{
+"img": "tomas_r",
+"side": "l",
+"say": "Pozor! Rebelové!"
+}
+],
+"jinak": [
+{
+"img": "eva",
+"side": "r",
+"say": "To není problém!"
+}
+],
+"jeden": [
+{
+"img": "daniel",
+"side": "r",
+"say": "Jeden čaj?"
+}
+],
+"kdoco": [
+{
+"img": "pani_v",
+"side": "r",
+"say": "Kdo je to?"
+}
+],
+"on": [
+{
+"scene": "sc-patro"
+}
+],
+"zeme": [
+{
+"img": "petr",
+"side": "r",
+"say": "Jsem Čech!"
+}
+],
+"mluvite": [
+{
+"img": "nina",
+"side": "r",
+"say": "Ano, trochu!"
+}
+],
+"ceska": [
+{
+"img": "daniel_r",
+"side": "l",
+"say": "Česká káva!"
+}
+],
+"chyby": [
+{
+"img": "eva",
+"side": "r",
+"say": "Pozor!"
+}
+],
+"epizoda1": [
+{
+"scene": "sc-kavarna"
+}
+],
+"epizoda2": [
+{
+"scene": "sc-balik"
+}
+],
+"epizoda3": [
+{
+"img": "pani_v",
+"side": "r",
+"say": "Já mám brýle."
+}
+],
+"shrnuti": [
+{
+"img": "tomas",
+"side": "r",
+"say": "Výborně!"
+}
+]
+},
+"03.p": {
+"_hero": [
+"petr",
+"kot_oci"
+],
+"pravidla": [
+{
+"img": "petr",
+"side": "r",
+"say": "Vítejte na dražbě!"
+}
+],
+"level1": [
+{
+"img": "nina",
+"side": "r",
+"say": "Ten klíč je můj!"
+}
+],
+"level2": [
+{
+"img": "tomas_r",
+"side": "l",
+"say": "Ten, ta, nebo to?"
+}
+],
+"vety": [
+{
+"img": "kot",
+"side": "r",
+"say": "Ta sova není hračka!"
+}
+],
+"jeden": [
+{
+"img": "petr",
+"side": "r",
+"say": "Jeden, jedna, jedno!"
+}
+],
+"lide": [
+{
+"img": "eva",
+"side": "r",
+"say": "Jsem Češka."
+}
+],
+"level3": [
+{
+"scene": "sc-kavarna"
+}
+],
+"level4": [
+{
+"img": "pani_k",
+"side": "r",
+"say": "Kdo má starý klíč?"
+}
+],
+"level5": [
+{
+"img": "nina_c",
+"side": "r",
+"say": "To je lampa."
+}
+],
+"chyby": [
+{
+"img": "kot_oci",
+"side": "r",
+"say": "To není chyba!"
+}
+],
+"psani": [
+{
+"img": "daniel",
+"side": "r",
+"say": "Co je to?"
+}
+],
+"zivot": [
+{
+"scene": "sc-ulice"
+}
+],
+"heslo": [
+{
+"img": "kot",
+"side": "r",
+"say": "Heslo?"
+}
+],
+"konec": [
+{
+"img": "pani_k",
+"side": "r",
+"say": "Dobrou noc!"
+}
+]
 }
 }

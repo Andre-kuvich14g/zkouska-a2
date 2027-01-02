@@ -26,7 +26,9 @@ for s in F:
     for i,x in enumerate(c):
         if i: P.append(np.zeros(int(.42*SR),np.float32))
         P.append(rd(x))
-    y=np.concatenate(P); dur.append((len(y)/SR/(len(key(s))+2.5),s,round(len(y)/SR,2),len(c)))
+    y=np.concatenate(P); 
+    if len(y)/SR/(len(key(s))+2.5)<.045: print('ОБРІЗАНО, пропуск:',s); continue
+    dur.append((len(y)/SR/(len(key(s))+2.5),s,round(len(y)/SR,2),len(c)))
     subprocess.run(['ffmpeg','-v','error','-y','-f','s16le','-ar',str(SR),'-ac','1','-i','-','-ar','24000','-b:a','40k',f'{O}/{h}.mp3'],input=(y*32767).astype(np.int16).tobytes(),check=True); M[s]=h; tot+=os.path.getsize(f'{O}/{h}.mp3')
 json.dump(M,open(R+'tools/c60/zvuk.json','w'),ensure_ascii=False,indent=0,sort_keys=True)
 dur.sort(); print(len(M),tot//1024,'KB'); print('ШВИДКІ',dur[:25]); print('ПОВІЛЬНІ',dur[-40:])

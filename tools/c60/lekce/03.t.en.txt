@@ -1,0 +1,377 @@
+@gen згенеровано sklad.py з preklad/
+@title Lesson 3. Ten, ta, to: theory
+@cz Ten, ta, to
+@desc Czech from zero, lesson 3: noun gender (ten, ta, to), jeden, jedna, jedno, on, ona, ono, the questions Kdo je to? and Co je to?, countries, nationalities and languages. Tables, dialogues with translation, explanations in English.
+@lead Day three in house number 60. Nina has lost her passport and the whole building is looking for it. Along the way you will learn to put {ten}, {ta} or {to} in front of a word, to ask {Kdo je to?} and {Co je to?}, and to say where people are from and what language they speak.
+
+## uvod | What you will be able to do after this lesson
+- tell the gender of almost any Czech word by its last letter;
+- say {ten stůl, ta kniha, to okno} without mixing them up;
+- count to one: {jeden, jedna, jedno};
+- ask {Kdo je to?} about a person and {Co je to?} about a thing;
+- name a country, a man, a woman and a language: {Česko, Čech, Češka, česky};
+- answer the question {Mluvíte česky?}
+
+### How to work with this lesson
+The order stays the same: theory first, then practice. The topic matches the video for lesson 3, but here you get more tables and explanations. Tap the Czech words, listen and repeat them **out loud**.
+
+~tip Tip: Today learn words **in pairs**: not {stůl}, but {ten stůl}. It costs you one second and saves you months.
+
+## trapas | Mix-up of the day: Ten paní má ta pas!
+Nina is standing in the hallway in a panic. Her passport has disappeared and everybody wants to help.
+
+> Nina: Danieli! Kde je ta pas? = Daniel! Where is the passport? (wrong gender)
+> Daniel: Ta... pes? = The... dog?
+> Nina: Ne! Ta pas! Ten paní má ta pas! = No! The passport! That lady has the passport! (wrong gender twice)
+> Petr: Tady je pes! = Here is a dog!
+> Paní Nováková: Tady je pás! = Here is a belt!
+> Nina: Pas! Malý! Můj! Moje foto! = Passport! Small! Mine! My photo!
+
+Petr has brought a dog, Mrs Nováková has brought the belt of her dressing gown, and meanwhile the cat is holding the passport in his teeth.
+
+Nina has two problems. The first: {pas}, {pes} and {pás} are three different words. The second is more important: {pas} is masculine, so it is {**ten** pas}, and {paní} is feminine, so it is {**ta** paní}.
+
+| *In Czech | Pronunciation | In English |
+| ten pas | [ten pas] | passport |
+| ten pes | [ten pes] | dog |
+| ten pás | [ten pa:s] | belt, sash |
+
+## veci | Words in action: where is the passport?
+We are searching together with Nina. First the room, then a box full of old things.
+
+| *In the room | Pronunciation | In English |
+| ten stůl | [ten stu:l] | table |
+| ta židle | [ta zhidle] | chair |
+| ta postel | [ta postel] | bed |
+| ta skříň | [ta skrshi:ny] | wardrobe |
+| to zrcadlo | [to zrtsadlo] | mirror |
+| ten koberec | [ten koberets] | carpet |
+| ta lampa | [ta lampa] | lamp |
+| to okno | [to okno] | window |
+| ta krabice | [ta krabitse] | box |
+| ta taška | [ta tashka] | bag |
+
+| *In the box | Pronunciation | In English |
+| ta kniha | [ta knyiha] | book |
+| ten dopis | [ten dopis] | letter |
+| ta fotka | [ta fotka] | photo |
+| ta mapa | [ta mapa] | map |
+| ten papír | [ten papi:r] | paper |
+| ta tužka | [ta tushka] | pencil |
+| ten deštník | [ten deshtnyi:k] | umbrella |
+| ta čepice | [ta chepitse] | cap, hat |
+| ta rukavice | [ta rukavitse] | glove |
+| ten hrnek | [ten hrnek] | mug |
+| ten talíř | [ten tali:rsh] | plate |
+| ta lžíce | [ta lzhi:tse] | spoon |
+| to rádio | [to ra:dyio] | radio |
+| to kolo | [to kolo] | bicycle, wheel |
+
+### Sentences from the search
+- {Hledám pas.} I'm looking for my passport.
+- {Kniha je na stole.} The book is on the table.
+- {Dopis je v krabici.} The letter is in the box.
+- {Čepice je na lampě.} The cap is on the lamp.
+- {Rádio je staré, ale hraje.} The radio is old, but it plays.
+- {Pas tady není.} The passport isn't here.
+
+~info Why na stole and not na stůl: After {na} (on) and {v} (in), when we answer “where?”, the end of the word changes: {stůl → na stole}. For now learn these phrases as a whole; the rules will come later.
+
+## kosiky | Round 1. Three baskets: ten, ta, to
+Every Czech word lives in one of three baskets. We call them genders: masculine, feminine and neuter. English does this only with he, she and it; Czech does it with every noun.
+
+| Basket | *Word | *Example | In English |
+| masculine | ten | ten stůl | the / that table |
+| feminine | ta | ta kniha | the / that book |
+| neuter | to | to okno | the / that window |
+
+Look at the **end** of the word. Most of the time it tells you the basket straight away.
+
+| End of the word | Basket | *Examples |
+| a consonant | {ten} | hrnek, dopis, papír, telefon, pas, klíč, vlak |
+| {-a} | {ta} | lampa, mapa, taška, tužka, káva, škola |
+| {-o} | {to} | okno, rádio, kolo, zrcadlo, auto, město |
+
+~rule Rule of the day: A consonant means {ten}. The ending {-a} means {ta}. The ending {-o} means {to}.
+
+A table isn't a man and a book isn't a woman. It is just grammar, but the whole sentence depends on it: {ten starý stůl, ta stará kniha, to staré okno}.
+
+~info What ten means: {Ten, ta, to} means “the” or “that”. Czech has no articles, so you can often leave it out. Czechs use it when the thing is already known from the conversation. {Kde je ten klíč?} “Where's the key?” (the one we were talking about).
+
+## hacek | The endings -e and -í
+The word ends in {-e}. There is a catch: it can be feminine or neuter.
+
+| End of the word | Basket | *Examples | Translation |
+| {-ice} | always {ta} | ta čepice, ta krabice, ta ulice | cap, box, street |
+| {-e} | usually {ta} | ta židle, ta lžíce, ta kuchyně | chair, spoon, kitchen |
+| {-e} (a few words) | {to} | to moře, to slunce, to srdce | sea, sun, heart |
+| {-e} (baby animals) | {to} | to kuře, to kotě, to štěně | chick, kitten, puppy |
+| {-í} | normally {to} | to nádraží, to náměstí, to počasí | railway station, square, weather |
+| {-um} | {to} | to muzeum, to centrum | museum, centre |
+
+~tip A useful picture: Imagine one neuter postcard: the sea, the sun, a kitten and a railway station. {To moře, to slunce, to kotě, to nádraží.} All of them are {to}.
+
+One exception you already know: {ta paní}. The word ends in {-í}, but it is a woman.
+
+## rebelove | Rebelové: words that won't obey
+These words break the rule. There aren't many of them, but you meet them every day.
+
+| *Consonant, but ta | Pronunciation | In English |
+| ta kost | [ta kost] | bone |
+| ta noc | [ta nots] | night |
+| ta věc | [ta vyets] | thing |
+| ta postel | [ta postel] | bed |
+| ta skříň | [ta skrshi:ny] | wardrobe |
+| ta tramvaj | [ta tramvay] | tram |
+| ta láhev | [ta la:hef] | bottle |
+
+| *Ending -a, but ten | Pronunciation | In English |
+| ten kolega | [ten kolega] | colleague (man) |
+| ten táta | [ten ta:ta] | dad |
+| ten turista | [ten turista] | tourist |
+
+{Ten kolega} makes sense: he is a man. For a woman we say {ta kolegyně}.
+
+~rule How to remember them: Always two words together. Not {skříň}, but {ta skříň}. Not {noc}, but {ta noc}.
+
+## jinak | Be careful: pairs people often get wrong
+Learners mix up these words most often. Learn each pair separately.
+
+| *In Czech | Pronunciation | In English |
+| ten problém | [ten problye:m] | problem |
+| ten program | [ten program] | programme |
+| ten obraz | [ten obras] | picture, painting |
+| ten talíř | [ten tali:rsh] | plate |
+| ta tramvaj | [ta tramvay] | tram |
+| ta židle | [ta zhidle] | chair |
+| ta tužka | [ta tushka] | pencil |
+| to kolo | [to kolo] | bicycle |
+| to nádraží | [to na:drazhi:] | railway station |
+
+{Mám problém} means “I have a problem”. {To není problém!} means “It's not a problem!” You will hear these two phrases every day.
+
+## jeden | Jeden, jedna, jedno
+The number “one” also has three forms, and the baskets are the same.
+
+| *Ten | *Ta | *To |
+| jeden stůl | jedna kniha | jedno okno |
+| jeden hrnek | jedna čepice | jedno kolo |
+| jeden dopis | jedna rukavice | jedno rádio |
+| jeden deštník | jedna postel | jedno kuře |
+
+~rule A little trick: {jed**en**} goes with {t**en**}, {jedn**a**} with {t**a**}, {jedn**o**} with {t**o**}. The endings are the same.
+
+### In the café
+- {Jeden čaj, prosím.} One tea, please.
+- {Jednu kávu, prosím.} One coffee, please.
+- {Jedno pivo, prosím.} One beer, please.
+
+{Jednu kávu?} Yes, {káva} has changed, because you are **ordering** it: it is the object of the sentence. More about this in lesson 10; for now learn the phrase as a whole.
+
+## kdoco | Round 2. Kdo je to? Co je to?
+We ask {kdo} (who) about a person and {co} (what) about a thing. Animals are {kdo} too: Háček would be offended by {co}.
+
+| *Question | About | *Answer |
+| Kdo je to? | a person | To je Daniel. |
+| Kdo je to? | an animal | To je Háček! |
+| Co je to? | a thing | To je kniha. |
+| Co je to? | a thing | To je okno. |
+
+~rule The easiest rule of the day: When you point at something and name it, always say {to je}. The basket doesn't matter: {To je stůl. To je kniha. To je okno.}
+
+### To je kniha, but ta kniha je stará
+These are two different situations.
+
+| *I point and name | *I talk about the thing | In English |
+| To je kniha. | Ta kniha je stará. | This is a book. The book is old. |
+| To je dopis. | Ten dopis je z Brna. | This is a letter. The letter is from Brno. |
+| To je okno. | To okno je malé. | This is a window. The window is small. |
+| To je kocour. | Ten kocour je zloděj! | This is a cat. That cat is a thief! |
+
+This is how we say no: {To není můj klíč.} “That's not my key.” {To není balík, to je kufr!} “That's not a parcel, it's a suitcase!”
+
+## on | On, ona, ono: instead of the name
+To avoid repeating a word, we replace it. Czechs say “he” and “she” about things too, depending on the basket.
+
+| *Word | *Instead of it | *Example | In English |
+| ten stůl | on | Je velký. | It is big. |
+| ta lampa | ona | Je na stole. | It is on the table. |
+| to okno | ono | Je malé. | It is small. |
+
+In conversation {on, ona, ono} is usually left out when we talk about things: {Kde je ten hrnek? — Je na stole.} The verb {je} is enough.
+
+- {Kde je ta rukavice? — Je pod židlí.} Where's the glove? It's under the chair.
+- {Kde je to rádio? — Je v krabici.} Where's the radio? It's in the box.
+- {Kde je ten pas? — To nikdo neví.} Where's the passport? Nobody knows.
+
+### Is it breathing or not?
+The masculine basket has two halves: {stůl, hrnek, dopis} don't breathe, while {kluk, soused, pes, kocour} do. Today this is just a curiosity; in a week it will be important.
+
+## zeme | Round 3. Country, person, language
+If we find the passport, we'll learn where Nina is from. For each country we learn four words.
+
+| *Country | *He | *She | *Mluví… | In English |
+| Česko | Čech | Češka | česky | Czechia |
+| Slovensko | Slovák | Slovenka | slovensky | Slovakia |
+| Polsko | Polák | Polka | polsky | Poland |
+| Německo | Němec | Němka | německy | Germany |
+| Ukrajina | Ukrajinec | Ukrajinka | ukrajinsky | Ukraine |
+| Vietnam | Vietnamec | Vietnamka | vietnamsky | Vietnam |
+| Anglie | Angličan | Angličanka | anglicky | England |
+| Amerika | Američan | Američanka | anglicky | America |
+| Francie | Francouz | Francouzka | francouzsky | France |
+| Itálie | Ital | Italka | italsky | Italy |
+| Španělsko | Španěl | Španělka | španělsky | Spain |
+| Rusko | Rus | Ruska | rusky | Russia |
+
+### Capital or small letter?
+~rule The rule: Countries and people take a **capital** letter: {Česko, Čech, Češka}. Languages and adjectives take a **small** one: {česky, česká káva}.
+
+In English we write “I speak Czech” and “Czech coffee” with a capital letter, so it is easy to make a mistake here. {Jsem Angličanka. Mluvím anglicky.}
+
+### The little -ka
+We make the feminine form with {-ka}, as yesterday: {Vietnamec → Vietnamka}. Sometimes a letter or a vowel changes before {-ka}:
+
+| *He | *She | What changed |
+| Čech | Češka | ch → š |
+| Slovák | Slovenka | á → en |
+| Polák | Polka | á disappears |
+| Němec | Němka | -ec disappears |
+| Francouz | Francouzka | only + ka |
+
+## mluvite | Mluvíte česky?
+One of the first questions you will be asked in Czechia. After {mluvím} the word always ends in {-sky} or {-cky}.
+
+| *In Czech | In English |
+| Mluvíte česky? | Do you speak Czech? |
+| Ano, trochu. | Yes, a little. |
+| Mluvím ukrajinsky a trochu česky. | I speak Ukrainian and a little Czech. |
+| Nemluvím anglicky. | I don't speak English. |
+| Jak se to řekne česky? | How do you say it in Czech? |
+
+~warn Trap: {Mluvím český} is a mistake. {Český} is the adjective ({český chléb}, Czech bread), while speaking Czech is {česky}, with a short {y}.
+
+### A one-minute conversation
+> Daniel: Dobrý den! Mluvíte česky? = Hello! Do you speak Czech?
+> Nina: Ano, trochu. = Yes, a little.
+> Daniel: Mluvíte anglicky? = Do you speak English?
+> Nina: Ne, nemluvím. = No, I don't.
+> Daniel: Jste Češka? = Are you Czech?
+> Nina: Ne, nejsem. = No, I'm not.
+> Daniel: Jaký je váš jazyk? = What is your language?
+> Nina: To je tajemství! = That's a secret!
+
+## ceska | Česká káva, český chléb, české pivo
+You can see the three baskets on the adjective as well. This is a taste of lesson 4.
+
+| *Ten: -ý | *Ta: -á | *To: -é |
+| český chléb | česká polévka | české pivo |
+| francouzský sýr | italská káva | německé auto |
+| starý klíč | stará kniha | staré rádio |
+
+English has one form, “Czech”, for everything. Czech has three. Watch the long vowel at the end: {-ý, -á, -é}.
+
+## chyby | Four mistakes of day three
+**Mistake 1. Guessing the gender.** Not {ta problém}, but {ten problém}. Not {ten tramvaj}, but {ta tramvaj}.
+
+**Mistake 2. Ten je, ta je.** When you name a thing, say only {To je kniha}, not {Ta je kniha}.
+
+**Mistake 3. Capital letters.** Not {jsem ukrajinec}, but {jsem Ukrajinec}. But {mluvím ukrajinsky} takes a small letter.
+
+**Mistake 4. Český instead of česky.** {Mluvím česky} and {český chléb}: a short {y} for the language, a long {ý} for the bread.
+
+## epizoda1 | Episode 1. Ztráty a nálezy
+Daniel has a cupboard with lost things in his café. Maybe the passport is there?
+
+> Nina: Dobrý den! Hledám pas. = Hello! I'm looking for a passport.
+> Daniel: Dobrý den. Jaký pas? Velký, malý? = Hello. What kind of passport? Big, small?
+> Nina: Malý. Je tam moje fotka. = Small. My photo is in it.
+> Daniel: Moment. Tady je deštník. = One moment. Here's an umbrella.
+> Nina: Ne, ten deštník není můj. = No, that umbrella isn't mine.
+> Daniel: Tady je rukavice. = Here's a glove.
+> Nina: To je moje rukavice! Ale kde je ta druhá? = That's my glove! But where's the other one?
+> Daniel: Tady je kost. = Here's a bone.
+> Nina: Kost? Čí je ta kost? = A bone? Whose bone is it?
+> Daniel: To je Háček. A tady je něco malého... = That's Háček's. And here's something small...
+> Nina: Ten pas! = The passport!
+
+### Let's take it slowly
+- {Ten deštník není můj.} {Deštník} ends in a consonant, so we say {ten} and {můj}.
+- {To je moje rukavice!} Nina is pointing at a thing, so it is {to je}.
+- {Kde je ta druhá?} “Where's the other one?” {Ta}, because {rukavice} is feminine.
+- {Čí je ta kost?} A rebel word: a consonant at the end, but {ta}.
+
+## epizoda2 | Episode 2. Kdo je u dveří?
+The passport has disappeared again, because Háček is faster. And somebody is standing behind the frosted glass of the door.
+
+> Nina: Kdo je to? = Who is it?
+> Daniel: To je Petr. Vidíš ten balík? = It's Petr. Do you see that parcel?
+> Nina: Ne, to není balík. To je kufr! = No, that's not a parcel. That's a suitcase!
+> Daniel: Je to turista? = Is it a tourist?
+> Nina: Je to jeden muž a jedna žena. = It's one man and one woman.
+> Daniel: Dobrý den! Jste Němci? = Hello! Are you German?
+> Petr: Ne! To jsem já, Petr! A to je moje máma! = No! It's me, Petr! And this is my mum!
+> Máma: Dobrý den! Jsem Petrova máma a jsem Češka! = Hello! I'm Petr's mum and I'm Czech!
+
+{Jeden muž a jedna žena}: the masculine and the feminine basket side by side. {U dveří} means “at the door”.
+
+## epizoda3 | Episode 3. Mokrá strana
+They found the passport! But Háček dropped it in the snow.
+
+> Daniel: Tak co? Odkud jsi? = So? Where are you from?
+> Nina: To slovo není jasné. Je tam a... = This word isn't clear. There's an “a”...
+> Paní Nováková: Ukažte! Já mám brýle. = Show me! I've got my glasses.
+> Daniel: Je to Austrálie? = Is it Australia?
+> Paní Nováková: Ne, to je Albánie! = No, it's Albania!
+> Daniel: Nebo Amerika. = Or America.
+> Nina: Ten pas je mokrý. Škoda! = The passport is wet. What a pity!
+> Paní Nováková: A co je tohle? Klíč? = And what's this? A key?
+> Nina: To není můj klíč. = That's not my key.
+> Paní Nováková: Ten klíč je starý. Velmi starý. = That key is old. Very old.
+
+{Tohle} means “this one here”, an informal word for something you are holding. Whose key is it? We'll find out later.
+
+## shrnuti | Summary: three rules of the day
+~rule 1: {Ten stůl, ta kniha, to okno}. Look at the end of the word and learn words in pairs.
+~rule 2: I point and name: always {to je}. I talk about a thing: {ten, ta, to}.
+~rule 3: {Čech, Češka} with a capital letter, {česky} with a small one.
+
+### Check yourself
+Answer in your head, then open the hint.
+
+?o Eight questions about the theory
+§Ten, ta or to: zrcadlo? || §{To zrcadlo}, because it ends in {-o}.
+§Ten, ta or to: krabice? || §{Ta krabice.} Words in {-ice} are always feminine.
+§Why ta kost and not ten kost? || §It's a rebel word. We learn it as a pair: {ta kost}.
+§How do you ask about a person, and how about a thing? || §{Kdo je to?} and {Co je to?}
+§How do you say “This is a book. The book is old”? || {To je kniha. Ta kniha je stará.}
+§One tea, one cap, one radio? || {Jeden čaj, jedna čepice, jedno rádio.}
+§A Czech man, a Czech woman, “in Czech”? || {Čech, Češka, česky.}
+§What do you answer to Mluvíte česky? || {Ano, trochu!}
+
+## slovnicek | Lesson vocabulary
+| *In Czech | Pronunciation | In English |
+| ten kufr | [ten kufr] | suitcase |
+| ten balík | [ten bali:k] | parcel |
+| ten klíč | [ten kli:ch] | key |
+| ten jazyk | [ten yazik] | language, tongue |
+| ten zloděj | [ten zlodyey] | thief |
+| ten čaj | [ten chay] | tea |
+| ta země | [ta zemnye] | country, earth |
+| ta máma | [ta ma:ma] | mum |
+| to slovo | [to slovo] | word |
+| to tajemství | [to tayemstvi:] | secret |
+| to pivo | [to pivo] | beer |
+| hledám | [hleda:m] | I'm looking for |
+| vidíš | [vidyi:sh] | you see |
+| ukažte! | [ukashte] | show me! |
+| mluvím | [mluvi:m] | I speak |
+| trochu | [trokhu] | a little |
+| nebo | [nebo] | or |
+| ale | [ale] | but |
+| velký / malý | [velki: / mali:] | big / small |
+| starý / nový | [stari: / novi:] | old / new |
+| mokrý | [mokri:] | wet |
+| druhý / druhá | [druhi: / druha:] | second, other (m / f) |
+| něco / nikdo | [nyetso / nyikdo] | something / nobody |
+| škoda | [shkoda] | pity |

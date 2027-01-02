@@ -1,0 +1,377 @@
+@gen згенеровано sklad.py з preklad/
+@title Bài 3. Ten, ta, to: lý thuyết
+@cz Ten, ta, to
+@desc Tiếng Séc từ đầu, bài 3: giống của danh từ (ten, ta, to), jeden, jedna, jedno, on, ona, ono, câu hỏi Kdo je to? và Co je to?, quốc gia, quốc tịch và ngôn ngữ. Có bảng, hội thoại kèm bản dịch, giải thích bằng tiếng Việt.
+@lead Ngày thứ ba trong ngôi nhà số 60. Nina làm mất hộ chiếu và cả tòa nhà cùng đi tìm. Trên đường tìm, bạn sẽ học cách đặt {ten}, {ta} hoặc {to} trước một từ, hỏi {Kdo je to?} và {Co je to?}, rồi nói ai đến từ đâu và nói tiếng gì.
+
+## uvod | Sau bài học bạn sẽ biết
+- xác định giống của hầu hết các từ tiếng Séc nhờ chữ cái cuối;
+- nói {ten stůl, ta kniha, to okno} mà không nhầm;
+- đếm đến một: {jeden, jedna, jedno};
+- hỏi {Kdo je to?} về người và {Co je to?} về đồ vật;
+- gọi tên đất nước, người nam, người nữ và ngôn ngữ: {Česko, Čech, Češka, česky};
+- trả lời câu hỏi {Mluvíte česky?}
+
+### Học bài này thế nào
+Thứ tự vẫn như cũ: lý thuyết trước, thực hành sau. Chủ đề giống video bài 3, nhưng ở đây có nhiều bảng và giải thích hơn. Hãy bấm vào từ tiếng Séc, nghe và nhắc lại **thành tiếng**.
+
+~tip Mẹo: Hôm nay hãy học từ **theo cặp**: không phải {stůl} mà là {ten stůl}. Chỉ mất một giây nhưng tiết kiệm cho bạn nhiều tháng.
+
+## trapas | Chuyện nhầm lẫn trong ngày: Ten paní má ta pas!
+Nina đứng ở sảnh, hoảng hốt. Hộ chiếu biến mất và ai cũng muốn giúp.
+
+> Nina: Danieli! Kde je ta pas? = Daniel! Hộ chiếu đâu rồi? (sai giống)
+> Daniel: Ta... pes? = Con... chó à?
+> Nina: Ne! Ta pas! Ten paní má ta pas! = Không! Hộ chiếu! Bà kia cầm hộ chiếu! (sai giống hai lần)
+> Petr: Tady je pes! = Con chó đây!
+> Paní Nováková: Tady je pás! = Thắt lưng đây!
+> Nina: Pas! Malý! Můj! Moje foto! = Hộ chiếu! Nhỏ! Của tôi! Ảnh của tôi!
+
+Petr dắt đến một con chó, bà Nováková mang đến dây thắt áo choàng, còn hộ chiếu thì con mèo đang ngậm trong miệng.
+
+Nina có hai lỗi. Lỗi thứ nhất: {pas}, {pes} và {pás} là ba từ khác nhau. Lỗi thứ hai quan trọng hơn: {pas} là giống đực nên nói {**ten** pas}, còn {paní} là giống cái nên nói {**ta** paní}.
+
+| *Tiếng Séc | Phát âm | Tiếng Việt |
+| ten pas | [ten pas] | hộ chiếu |
+| ten pes | [ten pes] | con chó |
+| ten pás | [ten pa:s] | thắt lưng, dây lưng |
+
+## veci | Từ vựng: hộ chiếu ở đâu?
+Chúng ta cùng tìm với Nina. Trước hết là căn phòng, sau đó là chiếc hộp đựng đồ cũ.
+
+| *Trong phòng | Phát âm | Tiếng Việt |
+| ten stůl | [ten stu:l] | cái bàn |
+| ta židle | [ta zhiđle] | cái ghế |
+| ta postel | [ta postel] | cái giường |
+| ta skříň | [ta skrshi:nh] | cái tủ |
+| to zrcadlo | [to zrtsađlo] | cái gương |
+| ten koberec | [ten koberets] | tấm thảm |
+| ta lampa | [ta lampa] | cái đèn |
+| to okno | [to okno] | cửa sổ |
+| ta krabice | [ta krabitse] | cái hộp |
+| ta taška | [ta tashka] | cái túi |
+
+| *Trong hộp | Phát âm | Tiếng Việt |
+| ta kniha | [ta knhiha] | quyển sách |
+| ten dopis | [ten đopis] | lá thư |
+| ta fotka | [ta fotka] | tấm ảnh |
+| ta mapa | [ta mapa] | bản đồ |
+| ten papír | [ten papi:r] | tờ giấy |
+| ta tužka | [ta tushka] | bút chì |
+| ten deštník | [ten đeshtnhi:k] | cái ô |
+| ta čepice | [ta chepitse] | cái mũ (len, lưỡi trai) |
+| ta rukavice | [ta rukavitse] | găng tay |
+| ten hrnek | [ten hrnek] | cái cốc |
+| ten talíř | [ten tali:rsh] | cái đĩa |
+| ta lžíce | [ta lzhi:tse] | cái thìa |
+| to rádio | [to ra:đyio] | cái đài |
+| to kolo | [to kolo] | xe đạp, bánh xe |
+
+### Câu dùng khi tìm đồ
+- {Hledám pas.} Tôi đang tìm hộ chiếu.
+- {Kniha je na stole.} Quyển sách ở trên bàn.
+- {Dopis je v krabici.} Lá thư ở trong hộp.
+- {Čepice je na lampě.} Cái mũ ở trên đèn.
+- {Rádio je staré, ale hraje.} Cái đài cũ nhưng vẫn kêu.
+- {Pas tady není.} Hộ chiếu không có ở đây.
+
+~info Vì sao là na stole chứ không phải na stůl: Sau {na} (trên) và {v} (trong), khi trả lời câu hỏi “ở đâu?”, phần cuối của từ thay đổi: {stůl → na stole}. Bây giờ hãy học thuộc cả cụm, quy tắc sẽ học sau.
+
+## kosiky | Vòng 1. Ba chiếc giỏ: ten, ta, to
+Mỗi danh từ tiếng Séc nằm trong một trong ba chiếc giỏ, gọi là giống: đực, cái và trung. Tiếng Việt không có giống, nhưng có “cái”, “con”, “quyển” đứng trước danh từ. Bạn hãy xem {ten, ta, to} gần giống như vậy: học luôn cùng với từ.
+
+| Giỏ | *Từ | *Ví dụ | Tiếng Việt |
+| giống đực | ten | ten stůl | cái bàn (đó) |
+| giống cái | ta | ta kniha | quyển sách (đó) |
+| giống trung | to | to okno | cửa sổ (đó) |
+
+Hãy nhìn vào **cuối** từ. Phần lớn trường hợp, nó cho biết ngay từ đó thuộc giỏ nào.
+
+| Cuối từ | Giỏ | *Ví dụ |
+| phụ âm | {ten} | hrnek, dopis, papír, telefon, pas, klíč, vlak |
+| {-a} | {ta} | lampa, mapa, taška, tužka, káva, škola |
+| {-o} | {to} | okno, rádio, kolo, zrcadlo, auto, město |
+
+~rule Quy tắc trong ngày: Phụ âm là {ten}. Đuôi {-a} là {ta}. Đuôi {-o} là {to}.
+
+Cái bàn không phải đàn ông, quyển sách không phải phụ nữ. Đó chỉ là ngữ pháp, nhưng cả câu phụ thuộc vào nó: {ten starý stůl, ta stará kniha, to staré okno}.
+
+~info Ten nghĩa là gì: {Ten, ta, to} nghĩa là “này”, “đó”, “ấy”. Người Séc dùng rất thường xuyên, khi đồ vật đã được nhắc đến trong câu chuyện. {Kde je ten klíč?} “Cái chìa khóa đâu rồi?” (cái mà chúng ta vừa nói đến).
+
+## hacek | Đuôi -e và -í
+Từ kết thúc bằng {-e}. Ở đây có cái bẫy: nó có thể là giống cái hoặc giống trung.
+
+| Cuối từ | Giỏ | *Ví dụ | Dịch |
+| {-ice} | luôn là {ta} | ta čepice, ta krabice, ta ulice | mũ, hộp, đường phố |
+| {-e} | thường là {ta} | ta židle, ta lžíce, ta kuchyně | ghế, thìa, bếp |
+| {-e} (một vài từ) | {to} | to moře, to slunce, to srdce | biển, mặt trời, trái tim |
+| {-e} (con vật non) | {to} | to kuře, to kotě, to štěně | gà con, mèo con, chó con |
+| {-í} | thường là {to} | to nádraží, to náměstí, to počasí | nhà ga, quảng trường, thời tiết |
+| {-um} | {to} | to muzeum, to centrum | bảo tàng, trung tâm |
+
+~tip Hãy tưởng tượng: Một tấm bưu thiếp giống trung: biển, mặt trời, mèo con và nhà ga. {To moře, to slunce, to kotě, to nádraží.} Tất cả đều là {to}.
+
+Một ngoại lệ bạn đã biết: {ta paní}. Từ này kết thúc bằng {-í} nhưng chỉ phụ nữ.
+
+## rebelove | Rebelové: những từ không nghe lời
+Những từ này phá vỡ quy tắc. Chúng không nhiều, nhưng ngày nào cũng gặp.
+
+| *Phụ âm, nhưng là ta | Phát âm | Tiếng Việt |
+| ta kost | [ta kost] | khúc xương |
+| ta noc | [ta nots] | đêm |
+| ta věc | [ta vyets] | đồ vật, việc |
+| ta postel | [ta postel] | cái giường |
+| ta skříň | [ta skrshi:nh] | cái tủ |
+| ta tramvaj | [ta tramvay] | tàu điện |
+| ta láhev | [ta la:hef] | cái chai |
+
+| *Đuôi -a, nhưng là ten | Phát âm | Tiếng Việt |
+| ten kolega | [ten kolega] | đồng nghiệp (nam) |
+| ten táta | [ten ta:ta] | bố |
+| ten turista | [ten turista] | khách du lịch |
+
+{Ten kolega} rất hợp lý: đó là đàn ông. Với phụ nữ ta nói {ta kolegyně}.
+
+~rule Cách ghi nhớ: Luôn học hai từ cùng nhau. Không phải {skříň} mà là {ta skříň}. Không phải {noc} mà là {ta noc}.
+
+## jinak | Cẩn thận: những cặp hay bị nhầm
+Người học hay nhầm những từ này nhất. Hãy học riêng từng cặp.
+
+| *Tiếng Séc | Phát âm | Tiếng Việt |
+| ten problém | [ten problye:m] | vấn đề |
+| ten program | [ten program] | chương trình |
+| ten obraz | [ten obras] | bức tranh |
+| ten talíř | [ten tali:rsh] | cái đĩa |
+| ta tramvaj | [ta tramvay] | tàu điện |
+| ta židle | [ta zhiđle] | cái ghế |
+| ta tužka | [ta tushka] | bút chì |
+| to kolo | [to kolo] | xe đạp |
+| to nádraží | [to na:đrazhi:] | nhà ga |
+
+{Mám problém} nghĩa là “Tôi có vấn đề”. {To není problém!} nghĩa là “Không vấn đề gì!” Bạn sẽ nghe hai câu này mỗi ngày.
+
+## jeden | Jeden, jedna, jedno
+Số “một” cũng có ba dạng, và các giỏ vẫn như vậy.
+
+| *Ten | *Ta | *To |
+| jeden stůl | jedna kniha | jedno okno |
+| jeden hrnek | jedna čepice | jedno kolo |
+| jeden dopis | jedna rukavice | jedno rádio |
+| jeden deštník | jedna postel | jedno kuře |
+
+~rule Mẹo nhỏ: {jed**en**} đi với {t**en**}, {jedn**a**} đi với {t**a**}, {jedn**o**} đi với {t**o**}. Phần đuôi giống nhau.
+
+### Trong quán cà phê
+- {Jeden čaj, prosím.} Cho tôi một trà.
+- {Jednu kávu, prosím.} Cho tôi một cà phê.
+- {Jedno pivo, prosím.} Cho tôi một bia.
+
+{Jednu kávu?} Đúng vậy, {káva} đã thay đổi vì bạn đang **gọi** nó: nó là tân ngữ trong câu. Chi tiết có ở bài 10, còn bây giờ hãy học thuộc cả câu.
+
+## kdoco | Vòng 2. Kdo je to? Co je to?
+Hỏi về người ta dùng {kdo} (ai), hỏi về đồ vật dùng {co} (cái gì). Con vật cũng là {kdo}: Háček sẽ giận nếu bạn nói {co}.
+
+| *Câu hỏi | Về ai, về cái gì | *Trả lời |
+| Kdo je to? | người | To je Daniel. |
+| Kdo je to? | con vật | To je Háček! |
+| Co je to? | đồ vật | To je kniha. |
+| Co je to? | đồ vật | To je okno. |
+
+~rule Quy tắc dễ nhất trong ngày: Khi chỉ vào và gọi tên, luôn nói {to je}. Giỏ nào không quan trọng: {To je stůl. To je kniha. To je okno.}
+
+### To je kniha, nhưng ta kniha je stará
+Đây là hai tình huống khác nhau.
+
+| *Chỉ và gọi tên | *Kể về đồ vật | Tiếng Việt |
+| To je kniha. | Ta kniha je stará. | Đây là quyển sách. Quyển sách này cũ. |
+| To je dopis. | Ten dopis je z Brna. | Đây là lá thư. Lá thư này từ Brno. |
+| To je okno. | To okno je malé. | Đây là cửa sổ. Cửa sổ này nhỏ. |
+| To je kocour. | Ten kocour je zloděj! | Đây là con mèo. Con mèo này là kẻ trộm! |
+
+Câu phủ định: {To není můj klíč.} “Đây không phải chìa khóa của tôi.” {To není balík, to je kufr!} “Đây không phải bưu kiện, đây là va li!”
+
+## on | On, ona, ono: thay cho tên gọi
+Để không lặp lại một từ, ta thay nó. Với đồ vật, người Séc cũng nói “anh ấy”, “cô ấy” tùy theo giỏ.
+
+| *Từ | *Thay bằng | *Ví dụ | Tiếng Việt |
+| ten stůl | on | Je velký. | Nó to. |
+| ta lampa | ona | Je na stole. | Nó ở trên bàn. |
+| to okno | ono | Je malé. | Nó nhỏ. |
+
+Khi nói về đồ vật, {on, ona, ono} thường được bỏ đi: {Kde je ten hrnek? — Je na stole.} Chỉ cần động từ {je}.
+
+- {Kde je ta rukavice? — Je pod židlí.} Găng tay đâu? Ở dưới ghế.
+- {Kde je to rádio? — Je v krabici.} Cái đài đâu? Ở trong hộp.
+- {Kde je ten pas? — To nikdo neví.} Hộ chiếu đâu? Không ai biết.
+
+### Có thở hay không thở?
+Giỏ giống đực có hai nửa: {stůl, hrnek, dopis} không thở, còn {kluk, soused, pes, kocour} thì thở. Hôm nay đây chỉ là điều thú vị, một tuần nữa sẽ quan trọng.
+
+## zeme | Vòng 3. Đất nước, con người, ngôn ngữ
+Nếu tìm được hộ chiếu, ta sẽ biết Nina đến từ đâu. Với mỗi nước, ta học bốn từ.
+
+| *Đất nước | *Anh ấy | *Cô ấy | *Mluví… | Tiếng Việt |
+| Česko | Čech | Češka | česky | Séc |
+| Slovensko | Slovák | Slovenka | slovensky | Slovakia |
+| Polsko | Polák | Polka | polsky | Ba Lan |
+| Německo | Němec | Němka | německy | Đức |
+| Ukrajina | Ukrajinec | Ukrajinka | ukrajinsky | Ukraina |
+| Vietnam | Vietnamec | Vietnamka | vietnamsky | Việt Nam |
+| Anglie | Angličan | Angličanka | anglicky | Anh |
+| Amerika | Američan | Američanka | anglicky | Mỹ |
+| Francie | Francouz | Francouzka | francouzsky | Pháp |
+| Itálie | Ital | Italka | italsky | Ý |
+| Španělsko | Španěl | Španělka | španělsky | Tây Ban Nha |
+| Rusko | Rus | Ruska | rusky | Nga |
+
+### Chữ hoa hay chữ thường?
+~rule Quy tắc: Đất nước và con người viết **hoa**: {Česko, Čech, Češka}. Ngôn ngữ và tính từ viết **thường**: {česky, česká káva}.
+
+Hãy nhớ câu về chính bạn: {Jsem Vietnamka. Mluvím vietnamsky.} Từ đầu viết hoa, từ sau viết thường.
+
+### Đuôi -ka nhỏ bé
+Dạng giống cái được tạo bằng {-ka}, như hôm qua: {Vietnamec → Vietnamka}. Đôi khi trước {-ka} có chữ cái hoặc nguyên âm thay đổi:
+
+| *Anh ấy | *Cô ấy | Thay đổi gì |
+| Čech | Češka | ch → š |
+| Slovák | Slovenka | á → en |
+| Polák | Polka | mất á |
+| Němec | Němka | mất -ec |
+| Francouz | Francouzka | chỉ thêm ka |
+
+## mluvite | Mluvíte česky?
+Đây là một trong những câu hỏi đầu tiên bạn sẽ nghe ở Séc. Sau {mluvím}, từ luôn kết thúc bằng {-sky} hoặc {-cky}.
+
+| *Tiếng Séc | Tiếng Việt |
+| Mluvíte česky? | Anh/chị có nói tiếng Séc không? |
+| Ano, trochu. | Có, một chút. |
+| Mluvím ukrajinsky a trochu česky. | Tôi nói tiếng Ukraina và một chút tiếng Séc. |
+| Nemluvím anglicky. | Tôi không nói tiếng Anh. |
+| Jak se to řekne česky? | Cái này nói tiếng Séc thế nào? |
+
+~warn Cái bẫy: {Mluvím český} là sai. {Český} là tính từ ({český chléb}, bánh mì Séc), còn “nói tiếng Séc” là {česky}, với {y} ngắn.
+
+### Hội thoại một phút
+> Daniel: Dobrý den! Mluvíte česky? = Xin chào! Cô có nói tiếng Séc không?
+> Nina: Ano, trochu. = Có, một chút.
+> Daniel: Mluvíte anglicky? = Cô có nói tiếng Anh không?
+> Nina: Ne, nemluvím. = Không, tôi không nói.
+> Daniel: Jste Češka? = Cô là người Séc à?
+> Nina: Ne, nejsem. = Không.
+> Daniel: Jaký je váš jazyk? = Tiếng mẹ đẻ của cô là gì?
+> Nina: To je tajemství! = Đó là bí mật!
+
+## ceska | Česká káva, český chléb, české pivo
+Ba chiếc giỏ cũng thấy rõ ở tính từ. Đây là phần nếm trước của bài 4.
+
+| *Ten: -ý | *Ta: -á | *To: -é |
+| český chléb | česká polévka | české pivo |
+| francouzský sýr | italská káva | německé auto |
+| starý klíč | stará kniha | staré rádio |
+
+Tiếng Việt chỉ có một từ “Séc”, tiếng Séc có ba dạng. Hãy chú ý nguyên âm dài ở cuối: {-ý, -á, -é}.
+
+## chyby | Bốn lỗi của ngày thứ ba
+**Lỗi 1. Đoán bừa giống.** Không phải {ta problém} mà là {ten problém}. Không phải {ten tramvaj} mà là {ta tramvaj}.
+
+**Lỗi 2. Ten je, ta je.** Khi gọi tên đồ vật, chỉ nói {To je kniha}, không nói {Ta je kniha}.
+
+**Lỗi 3. Chữ thường.** Không phải {jsem ukrajinec} mà là {jsem Ukrajinec}. Nhưng {mluvím ukrajinsky} thì viết thường.
+
+**Lỗi 4. Český thay vì česky.** {Mluvím česky} và {český chléb}: {y} ngắn cho ngôn ngữ, {ý} dài cho bánh mì.
+
+## epizoda1 | Tập 1. Ztráty a nálezy
+Trong quán của Daniel có tủ đựng đồ thất lạc. Biết đâu hộ chiếu ở đó?
+
+> Nina: Dobrý den! Hledám pas. = Xin chào! Tôi tìm hộ chiếu.
+> Daniel: Dobrý den. Jaký pas? Velký, malý? = Xin chào. Hộ chiếu thế nào? To, nhỏ?
+> Nina: Malý. Je tam moje fotka. = Nhỏ. Trong đó có ảnh của tôi.
+> Daniel: Moment. Tady je deštník. = Chờ một chút. Đây là cái ô.
+> Nina: Ne, ten deštník není můj. = Không, cái ô đó không phải của tôi.
+> Daniel: Tady je rukavice. = Đây là chiếc găng tay.
+> Nina: To je moje rukavice! Ale kde je ta druhá? = Đó là găng tay của tôi! Nhưng chiếc kia đâu?
+> Daniel: Tady je kost. = Đây là khúc xương.
+> Nina: Kost? Čí je ta kost? = Xương à? Khúc xương này của ai?
+> Daniel: To je Háček. A tady je něco malého... = Của Háček. Còn đây là cái gì nho nhỏ...
+> Nina: Ten pas! = Hộ chiếu!
+
+### Phân tích chậm
+- {Ten deštník není můj.} {Deštník} kết thúc bằng phụ âm nên dùng {ten} và {můj}.
+- {To je moje rukavice!} Nina đang chỉ vào đồ vật nên nói {to je}.
+- {Kde je ta druhá?} “Chiếc kia đâu?” {Ta} vì {rukavice} là giống cái.
+- {Čí je ta kost?} Từ nổi loạn: cuối là phụ âm nhưng dùng {ta}.
+
+## epizoda2 | Tập 2. Kdo je u dveří?
+Hộ chiếu lại biến mất vì Háček nhanh hơn. Và sau tấm kính mờ của cánh cửa có ai đó đang đứng.
+
+> Nina: Kdo je to? = Ai đấy?
+> Daniel: To je Petr. Vidíš ten balík? = Là Petr. Em thấy bưu kiện kia không?
+> Nina: Ne, to není balík. To je kufr! = Không, đó không phải bưu kiện. Đó là va li!
+> Daniel: Je to turista? = Là khách du lịch à?
+> Nina: Je to jeden muž a jedna žena. = Là một người đàn ông và một người phụ nữ.
+> Daniel: Dobrý den! Jste Němci? = Xin chào! Hai người là người Đức à?
+> Petr: Ne! To jsem já, Petr! A to je moje máma! = Không! Là tôi, Petr đây! Còn đây là mẹ tôi!
+> Máma: Dobrý den! Jsem Petrova máma a jsem Češka! = Xin chào! Tôi là mẹ của Petr và tôi là người Séc!
+
+{Jeden muž a jedna žena}: giỏ giống đực và giỏ giống cái cạnh nhau. {U dveří} nghĩa là “ở cửa”.
+
+## epizoda3 | Tập 3. Mokrá strana
+Đã tìm thấy hộ chiếu! Nhưng Háček làm rơi nó xuống tuyết.
+
+> Daniel: Tak co? Odkud jsi? = Thế nào? Em đến từ đâu?
+> Nina: To slovo není jasné. Je tam a... = Chữ này không rõ. Có chữ “a”...
+> Paní Nováková: Ukažte! Já mám brýle. = Cho tôi xem! Tôi có kính đây.
+> Daniel: Je to Austrálie? = Là Úc à?
+> Paní Nováková: Ne, to je Albánie! = Không, là Albania!
+> Daniel: Nebo Amerika. = Hoặc là Mỹ.
+> Nina: Ten pas je mokrý. Škoda! = Hộ chiếu bị ướt rồi. Tiếc quá!
+> Paní Nováková: A co je tohle? Klíč? = Còn cái này là gì? Chìa khóa à?
+> Nina: To není můj klíč. = Đó không phải chìa khóa của cháu.
+> Paní Nováková: Ten klíč je starý. Velmi starý. = Chiếc chìa khóa này cũ. Rất cũ.
+
+{Tohle} nghĩa là “cái này đây”, từ thân mật chỉ vật bạn đang cầm trên tay. Chìa khóa của ai? Sau này ta sẽ biết.
+
+## shrnuti | Tóm tắt: ba quy tắc trong ngày
+~rule 1: {Ten stůl, ta kniha, to okno}. Nhìn vào cuối từ và học từ theo cặp.
+~rule 2: Chỉ và gọi tên thì luôn là {to je}. Kể về đồ vật thì dùng {ten, ta, to}.
+~rule 3: {Čech, Češka} viết hoa, {česky} viết thường.
+
+### Tự kiểm tra
+Hãy trả lời trong đầu rồi mở gợi ý.
+
+?o Tám câu hỏi lý thuyết
+§Ten, ta hay to: zrcadlo? || §{To zrcadlo}, vì kết thúc bằng {-o}.
+§Ten, ta hay to: krabice? || §{Ta krabice.} Các từ đuôi {-ice} luôn là giống cái.
+§Vì sao là ta kost chứ không phải ten kost? || §Đây là từ nổi loạn. Ta học theo cặp: {ta kost}.
+§Hỏi về người thế nào, hỏi về đồ vật thế nào? || §{Kdo je to?} và {Co je to?}
+§“Đây là quyển sách. Quyển sách này cũ” nói thế nào? || {To je kniha. Ta kniha je stará.}
+§Một trà, một cái mũ, một cái đài? || {Jeden čaj, jedna čepice, jedno rádio.}
+§Người Séc nam, người Séc nữ, “bằng tiếng Séc”? || {Čech, Češka, česky.}
+§Trả lời thế nào khi nghe Mluvíte česky? || {Ano, trochu!}
+
+## slovnicek | Từ vựng của bài
+| *Tiếng Séc | Phát âm | Tiếng Việt |
+| ten kufr | [ten kufr] | va li |
+| ten balík | [ten bali:k] | bưu kiện |
+| ten klíč | [ten kli:ch] | chìa khóa |
+| ten jazyk | [ten yazik] | ngôn ngữ, cái lưỡi |
+| ten zloděj | [ten zlođyey] | kẻ trộm |
+| ten čaj | [ten chay] | trà |
+| ta země | [ta zemnhe] | đất nước, trái đất |
+| ta máma | [ta ma:ma] | mẹ |
+| to slovo | [to slovo] | từ |
+| to tajemství | [to tayemstvi:] | bí mật |
+| to pivo | [to pivo] | bia |
+| hledám | [hleđa:m] | tôi tìm |
+| vidíš | [viđyi:sh] | bạn thấy |
+| ukažte! | [ukashte] | cho xem nào! |
+| mluvím | [mluvi:m] | tôi nói |
+| trochu | [trokhu] | một chút |
+| nebo | [nebo] | hoặc |
+| ale | [ale] | nhưng |
+| velký / malý | [velki: / mali:] | to / nhỏ |
+| starý / nový | [stari: / novi:] | cũ, già / mới |
+| mokrý | [mokri:] | ướt |
+| druhý / druhá | [đruhi: / đruha:] | thứ hai, khác (đực / cái) |
+| něco / nikdo | [nhetso / nhikđo] | cái gì đó / không ai |
+| škoda | [shkođa] | tiếc |

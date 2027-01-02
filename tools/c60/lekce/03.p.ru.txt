@@ -1,0 +1,449 @@
+@gen згенеровано sklad.py з preklad/
+@title Урок 3. Ten, ta, to: практика
+@cz Dražba na půdě
+@desc Практика к уроку 3 чешского с нуля: ten, ta, to, jeden, jedna, jedno, Kdo je to? и Co je to?, страны, национальности и языки. Упражнения с автоматической проверкой, диалоги, объявления, письмо и мини-экзамен. С ответами.
+@lead Вечер, чердак дома номер 60. Жильцы продают старые вещи, чтобы починить лифт. Но есть правило: кто неправильно скажет {ten}, {ta} или {to}, тот не покупает. Пять сундуков — пять уровней.
+
+## pravidla | Как играть
+> Petr: Dobrý večer! Vítejte na dražbě! = Добрый вечер! Добро пожаловать на аукцион!
+> Petr: Číslo jedna! Ten... ta... to... = Номер один! Этот... эта... это...
+> Daniel: Co je to? = Что это?
+> Petr: To nevím! = Не знаю!
+> Tomáš: Ale pozor! Kdo řekne špatně ten, ta, to, nekupuje! = Но внимание! Кто неправильно скажет ten, ta, to, тот не покупает!
+
+Выбирайте ответ или пишите его в поле: страница сразу покажет, правильно ли, и посчитает баллы. Кнопки с чешскими буквами — под полем. Каждое слово говорите **вслух вместе** с {ten}, {ta} или {to}.
+
+## level1 | 1-й сундук. Rozcvička: быстрые руки
+Смотрите на конец слова. На ответ — четыре секунды.
+
+?c Ten, ta, nebo to?
+… lampa || ten / ta* / to || {Ta lampa}: окончание {-a}.
+… zrcadlo || ten / ta / to* || {To zrcadlo}: окончание {-o}.
+… deštník || ten* / ta / to || {Ten deštník}: согласный.
+… židle || ten / ta* / to || {Ta židle}: {-e}, чаще {ta}.
+… rádio || ten / ta / to* || {To rádio}: окончание {-o}.
+… hrnek || ten* / ta / to || {Ten hrnek}: согласный.
+… mapa || ten / ta* / to || {Ta mapa}: окончание {-a}.
+… kolo || ten / ta / to* || {To kolo}: окончание {-o}.
+… kost || ten / ta* / to || Слово-бунтарь: {ta kost}.
+… klíč || ten* / ta / to || {Ten klíč}: согласный.
+
+### Тени на чердаке: kdo или co?
+На стене видна только тень. Это человек, животное или вещь?
+
+?c Какой вопрос вы зададите?
+To je pan Dvořák. || Kdo je to?* / Co je to? || Человек — {kdo}.
+To je lampa. || Kdo je to? / Co je to?* || Вещь — {co}.
+To je kluk. || Kdo je to?* / Co je to? || Человек — {kdo}.
+To je stůl. || Kdo je to? / Co je to?* || Вещь — {co}.
+To je Háček. || Kdo je to?* / Co je to? || Животное — тоже {kdo}.
+
+## level2 | 2-й сундук. Тридцать вещей, три полки
+Убираем чердак. Слушайте и повторяйте, а потом расставьте вещи по местам.
+
+| *Первая полка: ten | По-русски |
+| ten koberec | ковёр |
+| ten kufr | чемодан |
+| ten obraz | картина |
+| ten míč | мяч |
+| ten klobouk | шляпа |
+| ten časopis | журнал |
+| ten budík | будильник |
+| ten zvonek | звонок |
+| ten vlak | поезд |
+| ten sníh | снег |
+
+| *Вторая полка: ta | По-русски |
+| ta váza | ваза |
+| ta deka | одеяло, плед |
+| ta skříň | шкаф |
+| ta láhev | бутылка |
+| ta kytara | гитара |
+| ta panenka | кукла |
+| ta bota | ботинок |
+| ta krabice | коробка |
+| ta sova | сова |
+| ta věc | вещь |
+
+| *Третья полка: to | По-русски |
+| to světlo | свет |
+| to křeslo | кресло |
+| to pero | перо, ручка |
+| to piano | пианино |
+| to akvárium | аквариум |
+| to divadlo | театр |
+| to jablko | яблоко |
+| to moře | море |
+| to vejce | яйцо |
+| to tajemství | тайна |
+
+?i Напишите слово вместе с ten, ta или to
+koberec || ten koberec || Согласный
+deka || ta deka || {-a}
+světlo || to světlo || {-o}
+láhev || ta láhev || Бунтарь: согласный, но {ta}
+akvárium || to akvárium || {-um} — всегда {to}
+obraz || ten obraz || По-русски картина, по-чешски {ten}
+krabice || ta krabice || {-ice} — всегда {ta}
+vejce || to vejce || Яйцо, как и в русском
+sníh || ten sníh || Согласный
+skříň || ta skříň || Бунтарь
+tajemství || to tajemství || {-í} — обычно {to}
+věc || ta věc || Бунтарь
+
+### Co nepatří na polici? Лишнее слово
+Три слова из одной корзины, четвёртое чужое. Какое?
+
+?c Найдите лишнее
+obraz, budík, váza, vlak || obraz / budík / váza* / vlak || {Ta váza}, остальные — {ten}.
+bota, sova, kytara, křeslo || bota / sova / kytara / křeslo* || {To křeslo}, остальные — {ta}.
+moře, jablko, budík, pero || moře / jablko / budík* / pero || {Ten budík}, остальные — {to}.
+klobouk, kost, míč, kufr || klobouk / kost* / míč / kufr || {Ta kost}, остальные — {ten}.
+káva, lampa, škola, kolega || káva / lampa / škola / kolega* || {Ten kolega}, остальные — {ta}.
+
+## vety | Půda ožívá: слова в предложениях
+Прочитайте вслух. Чердак ночью живёт своей жизнью.
+
+- {Ten budík hraje v noci.} — Этот будильник играет ночью.
+- {Ta sova není hračka.} — Эта сова не игрушка.
+- {To křeslo je moc staré.} — Это кресло очень старое.
+- {Ta panenka je zase tady.} — Эта кукла снова здесь.
+- {To světlo svítí a nesvítí.} — Этот свет горит и не горит.
+- {Ta kytara mluví španělsky.} — Эта гитара говорит по-испански.
+- {To vejce je teplé.} — Это яйцо тёплое.
+- {Ten klobouk nemá pána.} — У этой шляпы нет хозяина.
+
+?i Какое слово пропущено?
+… obraz je hezký. || Ten || {Ten obraz}
+… kytara je stará. || Ta || {Ta kytara}
+… piano není nové. || To || {To piano}
+Kde je … klobouk? || ten || {Ten klobouk}
+… skříň je velká. || Ta || {Ta skříň}
+Co je to? … je láhev. || To || Называем — всегда {to je}.
+… světlo nesvítí. || To || {To světlo}
+… noc je dlouhá. || Ta || Бунтарь: {ta noc}
+… problém je velký. || Ten || {Ten problém}
+Kde je … druhá bota? || ta || {Ta bota}
+
+### Слова на полу
+У Петра рассыпались карточки. Составьте предложение, которое начинается с первого слова.
+
+?i Составьте предложение
+Ten / starý / je / kufr || Ten kufr je starý. || 
+To / můj / není / hrnek || To není můj hrnek. || Глагол сразу после {to}
+Eva / Češka / je || Eva je Češka. || 
+Ta / na stole / je / kniha || Ta kniha je na stole. || 
+Odkud / ten / je / klíč || Odkud je ten klíč? || Вопросительное слово, глагол, остальное
+Mluvím / česky / trochu || Mluvím trochu česky. || {Trochu} стоит перед {česky}
+Kde / ta / je / druhá / bota || Kde je ta druhá bota? || 
+To / nehraje / piano || To piano nehraje. || 
+
+## jeden | Касса Петра: jeden, jedna, jedno
+Петр пишет список проданного. Помогите ему с числом «один».
+
+?i Допишите jeden, jedna или jedno
+… obraz || jeden / jeden obraz || {Ten obraz}
+… kytara || jedna / jedna kytara || {Ta kytara}
+… piano || jedno / jedno piano || {To piano}
+… váza || jedna / jedna váza || {Ta váza}
+… budík || jeden / jeden budík || {Ten budík}
+… křeslo || jedno / jedno křeslo || {To křeslo}
+… skříň || jedna / jedna skříň || Бунтарь: {ta skříň}
+… kolega || jeden / jeden kolega || {Ten kolega}
+
+?c В кофейне после аукциона
+§Вы хотите чай. || Jeden čaj, prosím.* / Jedna čaj, prosím. / Jedno čaj, prosím. || {Ten čaj}
+§Вы хотите кофе. || Jeden kávu, prosím. / Jednu kávu, prosím.* / Jedno kávu, prosím. || Заказываем: {jednu kávu}
+§Вы хотите пиво. || Jeden pivo, prosím. / Jednu pivo, prosím. / Jedno pivo, prosím.* || {To pivo}
+
+## lide | Pexeso: страны и люди
+Найдите пару: он и она.
+
+?i Напишите женскую форму
+Čech || Češka || {ch → š}
+Slovák || Slovenka || {á → en}
+Polák || Polka || {á} исчезает
+Němec || Němka || {-ec} исчезает
+Ukrajinec || Ukrajinka || {-ec} исчезает
+Vietnamec || Vietnamka || {-ec} исчезает
+Angličan || Angličanka || + {-ka}
+Ital || Italka || + {-ka}
+Španěl || Španělka || + {-ka}
+Francouz || Francouzka || + {-ka}
+
+?i На каком языке? Допишите слово
+Čech mluví … || česky || {Česko → česky}
+Polka mluví … || polsky || {Polsko → polsky}
+Němec mluví … || německy || Здесь {-cky}
+Angličanka mluví … || anglicky || Здесь {-cky}
+Ukrajinec mluví … || ukrajinsky || 
+Vietnamka mluví … || vietnamsky || 
+Francouz mluví … || francouzsky || 
+Ital mluví … || italsky || 
+
+?c Большая или маленькая буква?
+Jsem … || Ukrajinka* / ukrajinka || Человек — с большой.
+Mluvím … || Česky / česky* || Язык — с маленькой.
+… je země. || Česko* / česko || Страна — с большой.
+To je … káva. || Česká / česká* || Прилагательное — с маленькой.
+Marek je … || Slovák* / slovák || Человек — с большой.
+
+## level3 | 3-й сундук. Uši: три разговора
+Прочитайте каждый разговор дважды: сначала быстро, потом вслух по ролям. Кнопка над разговором проиграет его целиком.
+
+### Запись 1. Ztracená taška
+Женщина звонит в кофейню. Она что-то потеряла.
+
+> Daniel: Ano, dobrý den. Tady kavárna. = Да, добрый день. Это кофейня.
+> Žena: Dobrý den. Prosím vás, je tam moje taška? = Добрый день. Скажите, пожалуйста, моя сумка там?
+> Daniel: Jaká je ta taška? = Какая это сумка?
+> Žena: Malá, červená. Je v ní kniha a telefon. = Маленькая, красная. В ней книга и телефон.
+> Daniel: Telefon? A odkud teď voláte? = Телефон? А откуда вы сейчас звоните?
+> Žena: To je telefon kolegy. = Это телефон коллеги.
+> Daniel: Aha! Moment... Ano, ta taška je tady. Je na židli. = Ага! Минутку... Да, сумка здесь. Она на стуле.
+> Žena: Děkuju! A ten telefon? = Спасибо! А телефон?
+> Daniel: Ten telefon je také tady. A je tady i sýr. = Телефон тоже здесь. И ещё здесь сыр.
+> Žena: Sýr? To není můj sýr! = Сыр? Это не мой сыр!
+
+?c Поняли ли вы?
+Co žena hledá? || tašku* / kabát || {Je tam moje taška?}
+Jaká je ta taška? || velká / malá* || {Malá, červená.}
+Co je v tašce? || kniha a telefon* / mapa || {Je v ní kniha a telefon.}
+Kde je ta taška? || na stole / na židli* || {Je na židli.}
+Čí je ten sýr? || té ženy / to nevíme* || {To není můj sýr!} Наверное, Гачека.
+
+~tip Полезная фраза: {Jaká je ta taška?} — «Какая это сумка?» О мужском роде спрашиваем {jaký}, о среднем — {jaké}: {Jaký je ten pas? Jaké je to auto?}
+
+### Запись 2. Ve třídě
+Первый урок на курсе чешского. Кто откуда?
+
+> Učitelka: Dobrý den! Jak se jmenujete a odkud jste? = Добрый день! Как вас зовут и откуда вы?
+> Marco: Dobrý den. Jsem Marco. Jsem Ital. = Добрый день. Я Марко. Я итальянец.
+> Učitelka: Mluvíte italsky a... = Вы говорите по-итальянски и...
+> Marco: Italsky, anglicky a trochu česky. = По-итальянски, по-английски и немного по-чешски.
+> Učitelka: Výborně. A vy? = Отлично. А вы?
+> Linh: Já jsem Linh. Jsem Vietnamka, ale můj manžel je Čech. = Я Линь. Я вьетнамка, но мой муж чех.
+> Učitelka: Takže doma mluvíte česky? = Значит, дома вы говорите по-чешски?
+> Linh: Doma mluvíme vietnamsky. Manžel se učí! = Дома мы говорим по-вьетнамски. Муж учится!
+> Učitelka: To je krásné! A kdo je tamhle? = Это прекрасно! А кто там?
+> Nina: Já jsem Nina. = Я Нина.
+> Učitelka: A odkud jste, Nino? = А откуда вы, Нина?
+> Nina: Promiňte... zvoní! = Извините... звонок!
+
+?c Проверка
+Marco je… || Ital* / Španěl || {Jsem Ital.}
+Mluví Marco česky? || ano, trochu* / ne || {A trochu česky.}
+Linh je… || Češka / Vietnamka* || {Jsem Vietnamka.}
+Kdo je její manžel? || Čech* / Vietnamec || {Můj manžel je Čech.}
+Jak mluví doma? || česky / vietnamsky* || {Doma mluvíme vietnamsky.}
+Odkud je Nina? || z Ukrajiny / to nevíme* || {Zvoní!}
+
+### Бонус. Kdo je venku?
+Поздний вечер, звонит домофон.
+
+> Nina: Haló? Kdo je tam? = Алло? Кто там?
+> Pan Veselý: Dobrý večer, tady Karel Veselý, první patro. = Добрый вечер, это Карел Веселый, второй этаж.
+> Nina: Karel? Vy máte klíč, ne? = Карел? У вас же есть ключ, нет?
+> Pan Veselý: Ten klíč je doma. A já jsem venku! = Ключ дома. А я на улице!
+> Nina: Je vám zima? = Вам холодно?
+> Pan Veselý: Velká! A je tady jeden kocour. = Очень! И здесь один кот.
+> Nina: Černý a bílý? = Чёрно-белый?
+> Pan Veselý: Ano. Má v tlamě... to je sýr? = Да. У него в пасти... это сыр?
+> Nina: Pojďte dál. Oba dva! = Заходите. Оба!
+
+?c Кто на улице?
+Kdo je venku? || pan Veselý a Háček* / Petr a Eva || {Jeden kocour} — это Гачек.
+Kde je ten klíč? || venku / doma* || {Ten klíč je doma.}
+Co má Háček? || klíč / sýr* || {To je sýr?}
+
+## level4 | 4-й сундук. Oči: ценники и странное объявление
+### Ценники на аукционе
+| *Cedulka | По-русски |
+| Stará česká kniha. Jedna strana chybí. | Старая чешская книга. Не хватает одной страницы. |
+| Německé rádio. Hraje jenom v noci. | Немецкое радио. Играет только ночью. |
+| Italský klobouk. Skoro nový! | Итальянская шляпа. Почти новая! |
+| Vietnamská lampa. Krásné světlo. | Вьетнамская лампа. Красивый свет. |
+| Obraz: kráva a měsíc. Autor neznámý. | Картина: корова и луна. Автор неизвестен. |
+| Krabice. Co je uvnitř? Tajemství! | Коробка. Что внутри? Тайна! |
+
+?c Ano, nebo ne?
+Ta kniha je česká. || ano* / ne || {Stará česká kniha.}
+To rádio hraje ráno. || ano / ne* || {Hraje jenom v noci.}
+Ten klobouk je starý. || ano / ne* || {Skoro nový!}
+Víme, kdo je autor. || ano / ne* || {Autor neznámý.}
+Víme, co je v krabici. || ano / ne* || {Tajemství!}
+
+?c Выберите форму прилагательного
+Ta lampa je … || vietnamský / vietnamská* / vietnamské || {Ta} → {-á}
+To rádio je … || německý / německá / německé* || {To} → {-é}
+Ten klobouk je … || italský* / italská / italské || {Ten} → {-ý}
+Ta kniha je … || starý / stará* / staré || {Ta} → {-á}
+To světlo je … || krásný / krásná / krásné* || {To} → {-é}
+Ten klíč je … || velký* / velká / velké || {Ten} → {-ý}
+
+### Бумага на доске объявлений
+Кто-то повесил её ночью. Красивый почерк, подписи нет.
+
+{Dobrý den, sousedé!}
+{Kdo má starý klíč?}
+{Ten klíč je velký a těžký. Není nový.}
+{Není to klíč od bytu.}
+{Prosím, neotvírejte nic!}
+{Ta věc není nebezpečná. Je jenom... smutná.}
+{Děkuji.}
+
+**Перевод:** Добрый день, соседи! У кого старый ключ? Этот ключ большой и тяжёлый. Он не новый. Это не ключ от квартиры. Пожалуйста, ничего не открывайте! Эта вещь не опасна. Она просто... грустная. Спасибо.
+
+?c Вопросы к объявлению
+Jaký je ten klíč? || nový a malý / velký a těžký* || {Ten klíč je velký a těžký.}
+Je to klíč od bytu? || ano / ne* || {Není to klíč od bytu.}
+Je ta věc nebezpečná? || ano / ne* || {Je jenom... smutná.}
+Kdo píše ten papír? || Petr / to nevíme* || Подписи нет.
+
+## level5 | 5-й сундук. Hlas: продаёте вы
+Сначала посмотрите, как это делает Нина.
+
+> Pan Dvořák: Dobrý den! Co je to? = Добрый день! Что это?
+> Nina: Dobrý den! To je lampa. = Добрый день! Это лампа.
+> Pan Dvořák: Ta lampa je nová? = Эта лампа новая?
+> Nina: Ne, není. Je stará, ale hezká. = Нет. Она старая, но красивая.
+> Pan Dvořák: Odkud je? = Откуда она?
+> Nina: Je z Itálie. Je italská. = Из Италии. Она итальянская.
+> Pan Dvořák: Dobře. A co je tamto? = Хорошо. А что там?
+> Nina: To je tajemství! = Это тайна!
+
+### Теперь ваша очередь: радио
+Скажите по-чешски вслух и только потом откройте ответ.
+
+?o Вы продаёте старое немецкое радио
+Co je to? || {To je rádio.}
+To rádio je nové? || {Ne, není. To rádio je staré.}
+Hraje? || {Ano, hraje!}
+Odkud je? || {Je z Německa. Je německé.}
+Děkuji. Na shledanou! || {Na shledanou!}
+
+?o Вы покупаете. Спросите
+§Вы не знаете, что это за вещь. || {Prosím vás, co je to?}
+§Вы не знаете чешского слова. || {Jak se to řekne česky?}
+§Спросите, откуда эта вещь. || {Odkud je ta věc?}
+§Спросите, новая она или старая. || {Je nová, nebo stará?}
+§Вы видите незнакомого мужчину. Спросите соседку, кто это. || {Kdo je to?}
+§Спросите, говорит ли он по-чешски. || {Mluvíte česky?}
+
+### Popište svůj stůl: что на столе?
+О каждой вещи два предложения: сначала называем, потом рассказываем.
+
+~rule Образец: {Na stole je jeden hrnek. Ten hrnek je modrý. Tady je jedna lampa. Ta lampa je stará. A tady je jedno jablko. To jablko je moje!}
+
+Посмотрите на свой стол и скажите шесть предложений о трёх вещах.
+
+### Představte kamaráda: друг на фото
+~rule Образец: {To je Marco. Je Ital. Mluví italsky a trochu česky. Teď je v kavárně.}
+
+Расскажите так же об Эмили (Англия, дома) и о Мине (Вьетнам, на работе), а потом о своём друге или подруге.
+
+?o Проверьте себя
+Emily, Anglie, doma || {To je Emily. Je Angličanka. Mluví anglicky. Teď je doma.}
+Minh, Vietnam, v práci || {To je Minh. Je Vietnamec. Mluví vietnamsky. Teď je v práci.}
+
+## chyby | Найдите ошибку
+В каждом предложении одна ошибка. Напишите предложение правильно.
+
+?i Исправьте
+Ta problém je velký. || Ten problém je velký. || {Ten problém}
+Ten tramvaj je tady. || Ta tramvaj je tady. || {Ta tramvaj}
+Ta je kniha. || To je kniha. || Называем — {to je}.
+Kdo je to? To je stůl. || Co je to? To je stůl. / Co je to? || О вещи спрашиваем {co}.
+To je okno. Ten okno je malé. || To je okno. To okno je malé. || {To okno}
+Mluvím český. || Mluvím česky. || {Mluvím} + {-sky, -cky}
+Jeden kniha je tady. || Jedna kniha je tady. || {Ta kniha → jedna}
+Ten kost je Háčkova. || Ta kost je Háčkova. || Бунтарь: {ta kost}
+Eva je Čech. || Eva je Češka. || О женщине — женская форма.
+To okno je malý. || To okno je malé. || {To} → {-é}
+
+## psani | Finále: бумага и карандаш
+### Перевод на чешский
+Пишите со всеми знаками.
+
+?i Переведите
+§Что это? || Co je to? / Co to je? || 
+§Кто это? || Kdo je to? / Kdo to je? || 
+§Это не мой ключ. || To není můj klíč. / Není to můj klíč. || 
+§Эта книга старая. || Ta kniha je stará. || 
+§Где паспорт? || Kde je pas? / Kde je ten pas? || 
+§Я ищу паспорт. || Hledám pas. / Já hledám pas. || 
+§Один чай, пожалуйста. || Jeden čaj, prosím. || 
+§Вы говорите по-чешски? || Mluvíte česky? || 
+§Да, немного. || Ano, trochu. || 
+§Она чешка. || Je Češka. / Ona je Češka. || 
+
+### Moje věta: три предложения об одной вещи
+~rule Образец: {To je moje čepice. Ta čepice je červená. Je z Prahy.}
+
+Напишите в тетради три предложения об одной своей вещи:
+1. Что это: {To je moje… / To je můj…}
+2. Какая она: {Ten… / Ta… / To… je…}
+3. Откуда она: {Je z…}
+
+### Мини-экзамен: расскажите о языке
+На устной части экзамена A2 спрашивают и о языке. Прочитайте разговор, а потом дайте собственные ответы.
+
+> Zkoušející: Odkud jste? = Откуда вы?
+> Vy: Jsem z Kazachstánu. Jsem z Almaty. = Я из Казахстана. Я из Алматы.
+> Zkoušející: Jak mluvíte doma? = На каком языке вы говорите дома?
+> Vy: Doma mluvíme rusky. = Дома мы говорим по-русски.
+> Zkoušející: A v práci? = А на работе?
+> Vy: V práci mluvím trochu česky. = На работе я немного говорю по-чешски.
+> Zkoušející: Je čeština těžká? = Чешский трудный?
+> Vy: Ano, je těžká, ale je krásná! = Да, трудный, но красивый!
+
+~tip Совет: {Čeština} — это название языка, {ta čeština}. А «говорить по-чешски» — {mluvit česky}. Путать их — частая ошибка в этой теме.
+
+## zivot | В жизни: бюро находок
+Вы потеряли зонт в трамвае. Сегодняшних слов уже достаточно.
+
+> Vy: Dobrý den! Hledám deštník. = Добрый день! Ищу зонт.
+> Úředník: Dobrý den. Jaký je ten deštník? = Добрый день. Какой это зонт?
+> Vy: Je černý a velký. = Чёрный и большой.
+> Úředník: Je to tenhle? = Вот этот?
+> Vy: Ne, to není můj deštník. Ten je malý. = Нет, это не мой зонт. Этот маленький.
+> Úředník: A co tenhle? = А этот?
+> Vy: Ano! To je on! = Да! Это он!
+> Úředník: Prosím. A ta rukavice? Je vaše? = Пожалуйста. А эта перчатка? Ваша?
+> Vy: Ne, není. Ale ta taška je moje! = Нет. Но эта сумка моя!
+> Úředník: Tady je. Na shledanou! = Вот она. До свидания!
+
+## heslo | Пароль от чердака
+Дверцы сундука откроются, если вы скажете три корзины без паузы:
+
+~rule Heslo: {Ten klíč, ta skříň, to tajemství!}
+
+Ключ, шкаф, тайна. Скажите медленно, потом втрое быстрее. Получилось? Сундук открыт.
+
+## konec | Сколько у вас баллов?
+Счётчик рядом с содержанием считает правильные ответы с первой попытки.
+
+- **80 % и больше** — золотой ключ. Вы готовы к уроку 4.
+- **50–79 %** — серебряный ключ. Вернитесь к упражнениям с ошибками.
+- **меньше 50 %** — ничего страшного. Прочитайте теорию ещё раз и попробуйте завтра.
+
+### ✓Умею ли я это? Поставьте себе галочку
+- Я смотрю на конец слова и выбираю {ten, ta} или {to}.
+- Я знаю пять бунтарей: {ta kost, ta noc, ta věc, ta postel, ta skříň}.
+- Я спрашиваю {Kdo je to?} и {Co je to?}
+- Я называю вещь словами {To je…}
+- Я скажу, кто я и на каком языке говорю.
+- Я закажу один чай, один кофе и одно пиво.
+
+### Домашнее задание
+1. Напишите на бумажках десять вещей дома: {ten, ta, to} и слово. Приклейте бумажку на каждую вещь.
+2. Каждый раз, когда открываете шкаф, говорите вслух {ta skříň}.
+3. Напишите в комментарии под видео одно предложение: {Ta věc na stole je…}
+
+> Petr: Poslední věc! Jedna krabice! = Последняя вещь! Одна коробка!
+> Paní Nováková: Moje! = Моя!
+> Nina: Paní Nováková? Proč ta krabice? = Пани Новакова? Зачем эта коробка?
+> Paní Nováková: To je... to je jenom krabice. Dobrou noc! = Это... это просто коробка. Спокойной ночи!
+> Tomáš: Křída? Má to háček! = Мел? Тут есть загвоздка!
+
+Что пани Новакова прячет в коробке и при чём тут старый ключ? Завтра урок 4.

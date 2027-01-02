@@ -1,0 +1,448 @@
+@title Урок 3. Ten, ta, to: практика
+@cz Dražba na půdě
+@desc Практика до уроку 3 чеської з нуля: ten, ta, to, jeden, jedna, jedno, Kdo je to? і Co je to?, країни, національності й мови. Вправи з автоматичною перевіркою, діалоги, оголошення, диктант і міні-іспит. З відповідями.
+@lead Вечір, горище будинку номер 60. Мешканці продають старі речі, щоб полагодити ліфт. Але є правило: хто неправильно скаже {ten}, {ta} або {to}, той не купує. П'ять скринь — п'ять рівнів.
+
+## pravidla | Як грати
+> Petr: Dobrý večer! Vítejte na dražbě! = Добрий вечір! Ласкаво просимо на аукціон!
+> Petr: Číslo jedna! Ten... ta... to... = Номер один! Цей... ця... це...
+> Daniel: Co je to? = Що це?
+> Petr: To nevím! = Не знаю!
+> Tomáš: Ale pozor! Kdo řekne špatně ten, ta, to, nekupuje! = Але увага! Хто неправильно скаже ten, ta, to, той не купує!
+
+Обирайте відповідь або пишіть її в поле: сторінка одразу покаже, чи правильно, і порахує бали. Кнопки з чеськими літерами — під полем. Кожне слово кажіть **уголос разом** із {ten}, {ta} або {to}.
+
+## level1 | 1-ша скриня. Rozcvička: швидкі руки
+Дивіться на кінець слова. На відповідь — чотири секунди.
+
+?c Ten, ta, nebo to?
+… lampa || ten / ta* / to || {Ta lampa}: закінчення {-a}.
+… zrcadlo || ten / ta / to* || {To zrcadlo}: закінчення {-o}.
+… deštník || ten* / ta / to || {Ten deštník}: приголосний.
+… židle || ten / ta* / to || {Ta židle}: {-e}, частіше {ta}.
+… rádio || ten / ta / to* || {To rádio}: закінчення {-o}.
+… hrnek || ten* / ta / to || {Ten hrnek}: приголосний.
+… mapa || ten / ta* / to || {Ta mapa}: закінчення {-a}.
+… kolo || ten / ta / to* || {To kolo}: закінчення {-o}.
+… kost || ten / ta* / to || Слово-бунтар: {ta kost}.
+… klíč || ten* / ta / to || {Ten klíč}: приголосний.
+
+### Тіні на горищі: kdo, чи co?
+На стіні видно лише тінь. Людина це, тварина чи річ?
+
+?c Яке питання поставите?
+To je pan Dvořák. || Kdo je to?* / Co je to? || Людина — {kdo}.
+To je lampa. || Kdo je to? / Co je to?* || Річ — {co}.
+To je kluk. || Kdo je to?* / Co je to? || Людина — {kdo}.
+To je stůl. || Kdo je to? / Co je to?* || Річ — {co}.
+To je Háček. || Kdo je to?* / Co je to? || Тварина — теж {kdo}.
+
+## level2 | 2-га скриня. Тридцять речей, три полиці
+Прибираємо горище. Слухайте й повторюйте, а тоді розставте речі по місцях.
+
+| *Перша полиця: ten | Українською |
+| ten koberec | килим |
+| ten kufr | валіза |
+| ten obraz | картина |
+| ten míč | м'яч |
+| ten klobouk | капелюх |
+| ten časopis | журнал |
+| ten budík | будильник |
+| ten zvonek | дзвінок |
+| ten vlak | поїзд |
+| ten sníh | сніг |
+
+| *Друга полиця: ta | Українською |
+| ta váza | ваза |
+| ta deka | ковдра |
+| ta skříň | шафа |
+| ta láhev | пляшка |
+| ta kytara | гітара |
+| ta panenka | лялька |
+| ta bota | черевик |
+| ta krabice | коробка |
+| ta sova | сова |
+| ta věc | річ |
+
+| *Третя полиця: to | Українською |
+| to světlo | світло |
+| to křeslo | крісло |
+| to pero | перо, ручка |
+| to piano | піаніно |
+| to akvárium | акваріум |
+| to divadlo | театр |
+| to jablko | яблуко |
+| to moře | море |
+| to vejce | яйце |
+| to tajemství | таємниця |
+
+?i Напишіть слово разом із ten, ta або to
+koberec || ten koberec || Приголосний
+deka || ta deka || {-a}
+světlo || to světlo || {-o}
+láhev || ta láhev || Бунтар: приголосний, але {ta}
+akvárium || to akvárium || {-um} — завжди {to}
+obraz || ten obraz || Українською картина, чеською {ten}
+krabice || ta krabice || {-ice} — завжди {ta}
+vejce || to vejce || Яйце, як і в українській
+sníh || ten sníh || Приголосний
+skříň || ta skříň || Бунтар
+tajemství || to tajemství || {-í} — зазвичай {to}
+věc || ta věc || Бунтар
+
+### Co nepatří na polici? Зайве слово
+Три слова з одного кошика, четверте чуже. Яке?
+
+?c Знайдіть зайве
+obraz, budík, váza, vlak || obraz / budík / váza* / vlak || {Ta váza}, решта — {ten}.
+bota, sova, kytara, křeslo || bota / sova / kytara / křeslo* || {To křeslo}, решта — {ta}.
+moře, jablko, budík, pero || moře / jablko / budík* / pero || {Ten budík}, решта — {to}.
+klobouk, kost, míč, kufr || klobouk / kost* / míč / kufr || {Ta kost}, решта — {ten}.
+káva, lampa, škola, kolega || káva / lampa / škola / kolega* || {Ten kolega}, решта — {ta}.
+
+## vety | Půda ožívá: слова в реченнях
+Прочитайте вголос. Горище вночі живе своїм життям.
+
+- {Ten budík hraje v noci.} — Цей будильник грає вночі.
+- {Ta sova není hračka.} — Ця сова не іграшка.
+- {To křeslo je moc staré.} — Це крісло дуже старе.
+- {Ta panenka je zase tady.} — Ця лялька знову тут.
+- {To světlo svítí a nesvítí.} — Це світло світить і не світить.
+- {Ta kytara mluví španělsky.} — Ця гітара говорить іспанською.
+- {To vejce je teplé.} — Це яйце тепле.
+- {Ten klobouk nemá pána.} — Цей капелюх не має господаря.
+
+?i Яке слово пропущено?
+… obraz je hezký. || Ten || {Ten obraz}
+… kytara je stará. || Ta || {Ta kytara}
+… piano není nové. || To || {To piano}
+Kde je … klobouk? || ten || {Ten klobouk}
+… skříň je velká. || Ta || {Ta skříň}
+Co je to? … je láhev. || To || Називаємо — завжди {to je}.
+… světlo nesvítí. || To || {To světlo}
+… noc je dlouhá. || Ta || Бунтар: {ta noc}
+… problém je velký. || Ten || {Ten problém}
+Kde je … druhá bota? || ta || {Ta bota}
+
+### Слова на підлозі
+У Петра розсипалися картки. Складіть речення, яке починається з першого слова.
+
+?i Складіть речення
+Ten / starý / je / kufr || Ten kufr je starý. || 
+To / můj / není / hrnek || To není můj hrnek. || Дієслово одразу після {to}
+Eva / Češka / je || Eva je Češka. || 
+Ta / na stole / je / kniha || Ta kniha je na stole. || 
+Odkud / ten / je / klíč || Odkud je ten klíč? || Питальне слово, дієслово, решта
+Mluvím / česky / trochu || Mluvím trochu česky. || {Trochu} стоїть перед {česky}
+Kde / ta / je / druhá / bota || Kde je ta druhá bota? || 
+To / nehraje / piano || To piano nehraje. || 
+
+## jeden | Петрова каса: jeden, jedna, jedno
+Петро пише список проданого. Допоможіть йому з числом «один».
+
+?i Допишіть jeden, jedna або jedno
+… obraz || jeden / jeden obraz || {Ten obraz}
+… kytara || jedna / jedna kytara || {Ta kytara}
+… piano || jedno / jedno piano || {To piano}
+… váza || jedna / jedna váza || {Ta váza}
+… budík || jeden / jeden budík || {Ten budík}
+… křeslo || jedno / jedno křeslo || {To křeslo}
+… skříň || jedna / jedna skříň || Бунтар: {ta skříň}
+… kolega || jeden / jeden kolega || {Ten kolega}
+
+?c У кав'ярні після аукціону
+Ви хочете чай. || Jeden čaj, prosím.* / Jedna čaj, prosím. / Jedno čaj, prosím. || {Ten čaj}
+Ви хочете каву. || Jeden kávu, prosím. / Jednu kávu, prosím.* / Jedno kávu, prosím. || Замовляємо: {jednu kávu}
+Ви хочете пиво. || Jeden pivo, prosím. / Jednu pivo, prosím. / Jedno pivo, prosím.* || {To pivo}
+
+## lide | Pexeso: країни й люди
+Знайдіть пару: він і вона.
+
+?i Напишіть жіночу форму
+Čech || Češka || {ch → š}
+Slovák || Slovenka || {á → en}
+Polák || Polka || {á} зникає
+Němec || Němka || {-ec} зникає
+Ukrajinec || Ukrajinka || {-ec} зникає
+Vietnamec || Vietnamka || {-ec} зникає
+Angličan || Angličanka || + {-ka}
+Ital || Italka || + {-ka}
+Španěl || Španělka || + {-ka}
+Francouz || Francouzka || + {-ka}
+
+?i Якою мовою? Допишіть слово
+Čech mluví … || česky || {Česko → česky}
+Polka mluví … || polsky || {Polsko → polsky}
+Němec mluví … || německy || Тут {-cky}
+Angličanka mluví … || anglicky || Тут {-cky}
+Ukrajinec mluví … || ukrajinsky || 
+Vietnamka mluví … || vietnamsky || 
+Francouz mluví … || francouzsky || 
+Ital mluví … || italsky || 
+
+?c Велика чи мала літера?
+Jsem … || Ukrajinka* / ukrajinka || Людина — з великої.
+Mluvím … || Česky / česky* || Мова — з малої.
+… je země. || Česko* / česko || Країна — з великої.
+To je … káva. || Česká / česká* || Прикметник — з малої.
+Marek je … || Slovák* / slovák || Людина — з великої.
+
+## level3 | 3-тя скриня. Uši: три розмови
+Прочитайте кожну розмову двічі: спершу швидко, потім уголос за ролями. Кнопка над розмовою програє її цілком.
+
+### Запис 1. Ztracená taška
+Жінка телефонує до кав'ярні. Вона щось загубила.
+
+> Daniel: Ano, dobrý den. Tady kavárna. = Так, добрий день. Це кав'ярня.
+> Žena: Dobrý den. Prosím vás, je tam moje taška? = Добрий день. Скажіть, будь ласка, моя сумка там?
+> Daniel: Jaká je ta taška? = Яка ця сумка?
+> Žena: Malá, červená. Je v ní kniha a telefon. = Маленька, червона. У ній книга й телефон.
+> Daniel: Telefon? A odkud teď voláte? = Телефон? А звідки ви зараз телефонуєте?
+> Žena: To je telefon kolegy. = Це телефон колеги.
+> Daniel: Aha! Moment... Ano, ta taška je tady. Je na židli. = Ага! Хвилинку... Так, сумка тут. Вона на стільці.
+> Žena: Děkuju! A ten telefon? = Дякую! А телефон?
+> Daniel: Ten telefon je také tady. A je tady i sýr. = Телефон теж тут. І ще тут є сир.
+> Žena: Sýr? To není můj sýr! = Сир? Це не мій сир!
+
+?c Чи зрозуміли ви?
+Co žena hledá? || tašku* / kabát || {Je tam moje taška?}
+Jaká je ta taška? || velká / malá* || {Malá, červená.}
+Co je v tašce? || kniha a telefon* / mapa || {Je v ní kniha a telefon.}
+Kde je ta taška? || na stole / na židli* || {Je na židli.}
+Čí je ten sýr? || té ženy / to nevíme* || {To není můj sýr!} Мабуть, Гачеків.
+
+~tip Корисна фраза: {Jaká je ta taška?} — «Яка ця сумка?» Про чоловічий рід питаємо {jaký}, про середній — {jaké}: {Jaký je ten pas? Jaké je to auto?}
+
+### Запис 2. Ve třídě
+Перший урок на курсі чеської. Хто звідки?
+
+> Učitelka: Dobrý den! Jak se jmenujete a odkud jste? = Добрий день! Як вас звати і звідки ви?
+> Marco: Dobrý den. Jsem Marco. Jsem Ital. = Добрий день. Я Марко. Я італієць.
+> Učitelka: Mluvíte italsky a... = Ви говорите італійською і...
+> Marco: Italsky, anglicky a trochu česky. = Італійською, англійською і трохи чеською.
+> Učitelka: Výborně. A vy? = Чудово. А ви?
+> Linh: Já jsem Linh. Jsem Vietnamka, ale můj manžel je Čech. = Я Лінь. Я в'єтнамка, але мій чоловік чех.
+> Učitelka: Takže doma mluvíte česky? = Отже, удома ви говорите чеською?
+> Linh: Doma mluvíme vietnamsky. Manžel se učí! = Удома ми говоримо в'єтнамською. Чоловік вчиться!
+> Učitelka: To je krásné! A kdo je tamhle? = Це чудово! А хто там?
+> Nina: Já jsem Nina. = Я Ніна.
+> Učitelka: A odkud jste, Nino? = А звідки ви, Ніно?
+> Nina: Promiňte... zvoní! = Вибачте... дзвінок!
+
+?c Перевірка
+Marco je… || Ital* / Španěl || {Jsem Ital.}
+Mluví Marco česky? || ano, trochu* / ne || {A trochu česky.}
+Linh je… || Češka / Vietnamka* || {Jsem Vietnamka.}
+Kdo je její manžel? || Čech* / Vietnamec || {Můj manžel je Čech.}
+Jak mluví doma? || česky / vietnamsky* || {Doma mluvíme vietnamsky.}
+Odkud je Nina? || z Ukrajiny / to nevíme* || {Zvoní!}
+
+### Бонус. Kdo je venku?
+Пізній вечір, дзвонить домофон.
+
+> Nina: Haló? Kdo je tam? = Алло? Хто там?
+> Pan Veselý: Dobrý večer, tady Karel Veselý, první patro. = Добрий вечір, це Карел Веселий, другий поверх.
+> Nina: Karel? Vy máte klíč, ne? = Карел? У вас же є ключ, ні?
+> Pan Veselý: Ten klíč je doma. A já jsem venku! = Ключ удома. А я надворі!
+> Nina: Je vám zima? = Вам холодно?
+> Pan Veselý: Velká! A je tady jeden kocour. = Дуже! І тут один кіт.
+> Nina: Černý a bílý? = Чорно-білий?
+> Pan Veselý: Ano. Má v tlamě... to je sýr? = Так. У нього в пащі... це сир?
+> Nina: Pojďte dál. Oba dva! = Заходьте. Обидва!
+
+?c Хто надворі?
+Kdo je venku? || pan Veselý a Háček* / Petr a Eva || {Jeden kocour} — це Гачек.
+Kde je ten klíč? || venku / doma* || {Ten klíč je doma.}
+Co má Háček? || klíč / sýr* || {To je sýr?}
+
+## level4 | 4-та скриня. Oči: цінники й дивне оголошення
+### Цінники на аукціоні
+| *Cedulka | Українською |
+| Stará česká kniha. Jedna strana chybí. | Стара чеська книга. Бракує однієї сторінки. |
+| Německé rádio. Hraje jenom v noci. | Німецьке радіо. Грає лише вночі. |
+| Italský klobouk. Skoro nový! | Італійський капелюх. Майже новий! |
+| Vietnamská lampa. Krásné světlo. | В'єтнамська лампа. Гарне світло. |
+| Obraz: kráva a měsíc. Autor neznámý. | Картина: корова й місяць. Автор невідомий. |
+| Krabice. Co je uvnitř? Tajemství! | Коробка. Що всередині? Таємниця! |
+
+?c Ano, nebo ne?
+Ta kniha je česká. || ano* / ne || {Stará česká kniha.}
+To rádio hraje ráno. || ano / ne* || {Hraje jenom v noci.}
+Ten klobouk je starý. || ano / ne* || {Skoro nový!}
+Víme, kdo je autor. || ano / ne* || {Autor neznámý.}
+Víme, co je v krabici. || ano / ne* || {Tajemství!}
+
+?c Оберіть форму прикметника
+Ta lampa je … || vietnamský / vietnamská* / vietnamské || {Ta} → {-á}
+To rádio je … || německý / německá / německé* || {To} → {-é}
+Ten klobouk je … || italský* / italská / italské || {Ten} → {-ý}
+Ta kniha je … || starý / stará* / staré || {Ta} → {-á}
+To světlo je … || krásný / krásná / krásné* || {To} → {-é}
+Ten klíč je … || velký* / velká / velké || {Ten} → {-ý}
+
+### Папір на дошці оголошень
+Хтось повісив його вночі. Гарний почерк, підпису немає.
+
+{Dobrý den, sousedé!}
+{Kdo má starý klíč?}
+{Ten klíč je velký a těžký. Není nový.}
+{Není to klíč od bytu.}
+{Prosím, neotvírejte nic!}
+{Ta věc není nebezpečná. Je jenom... smutná.}
+{Děkuji.}
+
+**Переклад:** Добрий день, сусіди! У кого старий ключ? Цей ключ великий і важкий. Він не новий. Це не ключ від квартири. Будь ласка, нічого не відчиняйте! Ця річ не небезпечна. Вона просто... сумна. Дякую.
+
+?c Запитання до оголошення
+Jaký je ten klíč? || nový a malý / velký a těžký* || {Ten klíč je velký a těžký.}
+Je to klíč od bytu? || ano / ne* || {Není to klíč od bytu.}
+Je ta věc nebezpečná? || ano / ne* || {Je jenom... smutná.}
+Kdo píše ten papír? || Petr / to nevíme* || Підпису немає.
+
+## level5 | 5-та скриня. Hlas: продаєте ви
+Спершу подивіться, як це робить Ніна.
+
+> Pan Dvořák: Dobrý den! Co je to? = Добрий день! Що це?
+> Nina: Dobrý den! To je lampa. = Добрий день! Це лампа.
+> Pan Dvořák: Ta lampa je nová? = Ця лампа нова?
+> Nina: Ne, není. Je stará, ale hezká. = Ні. Вона стара, але гарна.
+> Pan Dvořák: Odkud je? = Звідки вона?
+> Nina: Je z Itálie. Je italská. = З Італії. Вона італійська.
+> Pan Dvořák: Dobře. A co je tamto? = Добре. А що там?
+> Nina: To je tajemství! = Це таємниця!
+
+### Тепер ваша черга: радіо
+Скажіть чеською вголос і лише тоді відкрийте відповідь.
+
+?o Ви продаєте старе німецьке радіо
+Co je to? || {To je rádio.}
+To rádio je nové? || {Ne, není. To rádio je staré.}
+Hraje? || {Ano, hraje!}
+Odkud je? || {Je z Německa. Je německé.}
+Děkuji. Na shledanou! || {Na shledanou!}
+
+?o Ви купуєте. Запитайте
+Ви не знаєте, що це за річ. || {Prosím vás, co je to?}
+Ви не знаєте чеського слова. || {Jak se to řekne česky?}
+Запитайте, звідки ця річ. || {Odkud je ta věc?}
+Запитайте, нова вона чи стара. || {Je nová, nebo stará?}
+Ви бачите незнайомого чоловіка. Запитайте сусідку, хто це. || {Kdo je to?}
+Запитайте, чи він говорить чеською. || {Mluvíte česky?}
+
+### Popište svůj stůl: що на столі?
+Про кожну річ два речення: спершу називаємо, потім розповідаємо.
+
+~rule Взірець: {Na stole je jeden hrnek. Ten hrnek je modrý. Tady je jedna lampa. Ta lampa je stará. A tady je jedno jablko. To jablko je moje!}
+
+Подивіться на свій стіл і скажіть шість речень про три речі.
+
+### Představte kamaráda: друг на фото
+~rule Взірець: {To je Marco. Je Ital. Mluví italsky a trochu česky. Teď je v kavárně.}
+
+Розкажіть так само про Емілі (Англія, вдома) і про Міня (В'єтнам, на роботі), а потім про свого друга чи подругу.
+
+?o Перевірте себе
+Emily, Anglie, doma || {To je Emily. Je Angličanka. Mluví anglicky. Teď je doma.}
+Minh, Vietnam, v práci || {To je Minh. Je Vietnamec. Mluví vietnamsky. Teď je v práci.}
+
+## chyby | Знайдіть помилку
+У кожному реченні одна помилка. Напишіть речення правильно.
+
+?i Виправте
+Ta problém je velký. || Ten problém je velký. || {Ten problém}
+Ten tramvaj je tady. || Ta tramvaj je tady. || {Ta tramvaj}
+Ta je kniha. || To je kniha. || Називаємо — {to je}.
+Kdo je to? To je stůl. || Co je to? To je stůl. / Co je to? || Про річ питаємо {co}.
+To je okno. Ten okno je malé. || To je okno. To okno je malé. || {To okno}
+Mluvím český. || Mluvím česky. || {Mluvím} + {-sky, -cky}
+Jeden kniha je tady. || Jedna kniha je tady. || {Ta kniha → jedna}
+Ten kost je Háčkova. || Ta kost je Háčkova. || Бунтар: {ta kost}
+Eva je Čech. || Eva je Češka. || Про жінку — жіноча форма.
+To okno je malý. || To okno je malé. || {To} → {-é}
+
+## psani | Finále: папір і олівець
+### Переклад на чеську
+Пишіть з усіма знаками.
+
+?i Перекладіть
+Що це? || Co je to? / Co to je? || 
+Хто це? || Kdo je to? / Kdo to je? || 
+Це не мій ключ. || To není můj klíč. / Není to můj klíč. || 
+Ця книга стара. || Ta kniha je stará. || 
+Де паспорт? || Kde je pas? / Kde je ten pas? || 
+Я шукаю паспорт. || Hledám pas. / Já hledám pas. || 
+Один чай, будь ласка. || Jeden čaj, prosím. || 
+Ви говорите чеською? || Mluvíte česky? || 
+Так, трохи. || Ano, trochu. || 
+Вона чешка. || Je Češka. / Ona je Češka. || 
+
+### Moje věta: три речення про одну річ
+~rule Взірець: {To je moje čepice. Ta čepice je červená. Je z Prahy.}
+
+Напишіть у зошиті три речення про одну свою річ:
+1. Що це: {To je moje… / To je můj…}
+2. Яка вона: {Ten… / Ta… / To… je…}
+3. Звідки вона: {Je z…}
+
+### Міні-іспит: розкажіть про мову
+На усній частині іспиту A2 питають і про мову. Прочитайте розмову, а потім дайте власні відповіді.
+
+> Zkoušející: Odkud jste? = Звідки ви?
+> Vy: Jsem z Ukrajiny. Jsem Ukrajinec. = Я з України. Я українець.
+> Zkoušející: Jak mluvíte doma? = Якою мовою ви говорите вдома?
+> Vy: Doma mluvíme ukrajinsky. = Удома ми говоримо українською.
+> Zkoušející: A v práci? = А на роботі?
+> Vy: V práci mluvím trochu česky. = На роботі я говорю трохи чеською.
+> Zkoušející: Je čeština těžká? = Чеська важка?
+> Vy: Ano, je těžká, ale je krásná! = Так, важка, але гарна!
+
+~tip Порада: {Čeština} — це назва мови, {ta čeština}. А «говорити чеською» — {mluvit česky}. Плутати їх — найчастіша помилка цієї теми.
+
+## zivot | У житті: бюро знахідок
+Ви загубили парасольку в трамваї. Сьогоднішніх слів уже вистачає.
+
+> Vy: Dobrý den! Hledám deštník. = Добрий день! Шукаю парасольку.
+> Úředník: Dobrý den. Jaký je ten deštník? = Добрий день. Яка ця парасолька?
+> Vy: Je černý a velký. = Чорна й велика.
+> Úředník: Je to tenhle? = Оця?
+> Vy: Ne, to není můj deštník. Ten je malý. = Ні, це не моя парасолька. Ця маленька.
+> Úředník: A co tenhle? = А ця?
+> Vy: Ano! To je on! = Так! Це вона!
+> Úředník: Prosím. A ta rukavice? Je vaše? = Прошу. А ця рукавичка? Ваша?
+> Vy: Ne, není. Ale ta taška je moje! = Ні. Але ця сумка моя!
+> Úředník: Tady je. Na shledanou! = Ось вона. До побачення!
+
+## heslo | Пароль від горища
+Двері скрині відчиняться, якщо ви скажете три кошики без паузи:
+
+~rule Heslo: {Ten klíč, ta skříň, to tajemství!}
+
+Ключ, шафа, таємниця. Скажіть повільно, потім утричі швидше. Вийшло? Скриню відчинено.
+
+## konec | Скільки у вас балів?
+Лічильник поруч зі змістом рахує правильні відповіді з першої спроби.
+
+- **80 % і більше** — золотий ключ. Ви готові до уроку 4.
+- **50–79 %** — срібний ключ. Поверніться до вправ із помилками.
+- **менше ніж 50 %** — нічого страшного. Прочитайте теорію ще раз і спробуйте завтра.
+
+### Чи вмію я це? Поставте собі галочку
+- Я дивлюся на кінець слова й обираю {ten, ta} або {to}.
+- Я знаю п'ять бунтарів: {ta kost, ta noc, ta věc, ta postel, ta skříň}.
+- Я питаю {Kdo je to?} і {Co je to?}
+- Я називаю річ словами {To je…}
+- Я скажу, хто я і якою мовою говорю.
+- Я замовлю один чай, одну каву й одне пиво.
+
+### Домашнє завдання
+1. Напишіть на папірцях десять речей удома: {ten, ta, to} і слово. Приклейте папірець на кожну річ.
+2. Щоразу, коли відчиняєте шафу, скажіть уголос {ta skříň}.
+3. Напишіть у коментарі під відео одне речення: {Ta věc na stole je…}
+
+> Petr: Poslední věc! Jedna krabice! = Остання річ! Одна коробка!
+> Paní Nováková: Moje! = Моя!
+> Nina: Paní Nováková? Proč ta krabice? = Пані Новакова? Чому ця коробка?
+> Paní Nováková: To je... to je jenom krabice. Dobrou noc! = Це... це просто коробка. На добраніч!
+> Tomáš: Křída? Má to háček! = Крейда? Є тут заковика!
+
+Що пані Новакова ховає в коробці й до чого тут старий ключ? Завтра урок 4.
