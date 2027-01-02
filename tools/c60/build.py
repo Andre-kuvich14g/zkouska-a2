@@ -56,7 +56,7 @@ def page(l):
 <div class="langs">{langs}</div></header>
 <main>
 <section class="scene"><div class="ht"><p class="when" id="when" data-today="{E(t['today'])}" data-end="{E(t['end'])}">{E(t['soon'])}</p><h1>{E(t['h'])}</h1><p class="lead">{E(t['lead'])}</p>
-<p class="act">{f'<a class="btn main" id="dnes" data-u="{u}" data-n="{max(d for d in range(1,61) if les(l,d))}" href="{u}1/">{E(t["rd"])} 1</a>' if les(l,1) else ''}<a class="btn{'' if les(l,1) else ' main'}" href="#anons">{E(t['b1'])}</a><a class="btn" href="#plan">{E(t['b2'])}</a></p><p class="free">{E(t['free'])}</p></div>
+<p class="act">{f'<a class="btn main" id="btnDnes" data-u="{u}" data-n="{max(d for d in range(1,61) if les(l,d))}" href="{u}1/">{E(t["rd"])} 1</a>' if les(l,1) else ''}<a class="btn{'' if les(l,1) else ' main'}" href="#anons">{E(t['b1'])}</a><a class="btn" href="#plan">{E(t['b2'])}</a></p><p class="free">{E(t['free'])}</p></div>
 <div class="house" role="group" aria-label="{E(t['win'])}"><div class="roof"></div><div class="corn"></div><div class="wall">{floors}<div class="gr"><span class="gw l"></span><span class="gw r"></span><div class="door"></div><div class="plate" aria-hidden="true">60</div></div></div></div>
 <div class="cafe" aria-hidden="true"><b lang="cs">KAVÁRNA</b><u></u><s></s><i></i></div>
 <div class="ppl" aria-hidden="true"><img class="p-tom" src="/img/c60/tomas.webp" alt=""><img class="p-dan" src="/img/c60/daniel.webp" alt=""><img class="p-kot" src="/img/c60/kot.webp" alt=""><img class="p-nin" src="/img/c60/nina.webp" alt=""><img class="p-pan" src="/img/c60/pani_k.webp" alt=""><img class="p-pet" src="/img/c60/petr.webp" alt=""></div></section>
