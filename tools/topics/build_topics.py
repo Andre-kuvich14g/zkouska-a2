@@ -95,12 +95,13 @@ def page(title, desc, canon, h1, inner, ld):
 </head>
 <body><main>
 {inner}
-</main><script src="/winter.js" defer></script></body></html>
+</main><script src="/winter.js" defer></script><script src="/ga.js" defer></script></body></html>
 '''
 
 def cta(sec, n):
     return (f'<div class="cta"><a class="btn y" href="/?utm_source=temata&amp;utm_content={sec}-{n}">▶ Cvičná zkouška A2 zdarma / Безкоштовний пробний іспит</a>'
             f'<a class="btn" href="/learn/?utm_source=temata#{sec}-{n - 1}">🎧 Procvičit s audiem</a>'
+            f'<a class="btn" href="/kurz/?src=temata">🎧 Audiokurz «Zkouška A2 do sluchátek» / Аудіокурс</a><a class="btn" href="/60dni/?utm_source=temata">📅 Čeština A2 za 60 dní zdarma / Курс з нуля</a>'
             f'<a class="btn r" href="https://www.youtube.com/channel/UCpkz24CVlceUnyC8PIF9KMA?sub_confirmation=1" rel="noopener">🔔 YouTube</a>'
             f'<a class="btn tg" href="https://t.me/+zNCpFZYhnf45MGNk" rel="noopener">✈ Telegram</a></div>'
             # 26.11 (+1 % сайт): помітний блок Telegram на кожній сторінці теми (посилання сайту — рахується окремо)

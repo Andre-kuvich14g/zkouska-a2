@@ -69,7 +69,7 @@ def page(l):
 </main>
 <footer><p>{E(t['foot'])} <a href="/ochrana-osobnich-udaju.html">{E(t['priv'])}</a></p></footer>
 <script>{video.JS}{JS}</script>
-</body></html>
+<script src="/ga.js" defer></script></body></html>
 '''
 for l in L:
     d=R+P[l]+'60dni'; os.makedirs(d,exist_ok=True); open(d+'/index.html','w',encoding='utf-8').write(page(l)); print('OK',P[l]+'60dni/')

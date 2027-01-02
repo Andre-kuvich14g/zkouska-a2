@@ -89,6 +89,7 @@ for lang, d in L.items():
 <div class="cta"><a class="btn y" href="/{lang}/?utm_source=faq">{d["b4"]}</a><a class="btn tg" href="https://t.me/+zNCpFZYhnf45MGNk" rel="noopener" target="_blank">{d["b5"]}</a></div>
 <p class="src">{d["src"]}: <a href="https://cestina-pro-cizince.cz/trvaly-pobyt/a2/" rel="noopener">cestina-pro-cizince.cz/trvaly-pobyt/a2</a> (NPI ČR / MŠMT), <a href="https://cestina-pro-cizince.cz/trvaly-pobyt/a2/informace-ke-zkousce/" rel="noopener">Informace ke zkoušce</a>. {d["srcn"]} · <a href="/ochrana-osobnich-udaju.html">Ochrana osobních údajů</a></p>
 </main>
+<script src="/ga.js" defer></script>
 </body>
 </html>
 '''
